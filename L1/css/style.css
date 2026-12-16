@@ -187,7 +187,8 @@ footer.site { padding-top: 1rem; text-align: center; font-size: .75rem; color: v
 .quiz-link { margin: 1rem 0 0; }
 .quiz-link a { color: var(--accent); font-weight: 600; }
 @media (min-width: 900px) {
-  .story-list { display: grid; grid-template-columns: 1fr 1fr; }
+  .story-list { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .story-list li { min-width: 0; }
   .story-list li + li { border-top: none; }
   .story-list li { border-top: 1px solid var(--border); }
   .story-list li:nth-child(-n+2) { border-top: none; }
