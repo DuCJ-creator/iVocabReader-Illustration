@@ -193,6 +193,7 @@
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function coverSrc(unit) { return "images/story-" + pad2(unit) + "/cover.webp"; }
   function pageSrc(unit, page) { return "images/story-" + pad2(unit) + "/p" + page + ".webp"; }
+  function quizUrl(unit) { return "https://ducj-creator.github.io/iVocab-Readers/L1.html?unit=" + unit; }
 
   var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>';
   var ICON_BOOK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>';
@@ -287,11 +288,11 @@
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
       '<input type="search" id="search" aria-label="搜尋故事" placeholder="搜尋故事標題或單元編號…" value="' + esc(shelfQuery) + '"></div>' +
-      '<section aria-label="可以閱讀的故事"><div class="card-grid">' + cards + "</div></section>" +
-      '<section aria-label="全部故事"><h2 class="list-title">全部故事（Unit 1–50）</h2>' +
+      '<section aria-label="目錄"><h2 class="list-title">目錄（Unit 1–50）</h2>' +
       '<ul class="story-list">' + rows + "</ul>" +
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
+      '<section aria-label="故事封面"><h2 class="list-title">故事封面</h2><div class="card-grid">' + cards + "</div></section>" +
       '<footer class="site">iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
       "</main>";
     var input = document.getElementById("search");
@@ -409,14 +410,25 @@
         '<p class="kicker">Unit ' + story.unit + " · " + esc(story.code) + " · " + esc(BOOK.titleEn) + "</p>" +
         "<h2>" + esc(story.titleEn) + "</h2>" +
         '<p class="zh">' + esc(story.titleZh) + "</p>" +
-        '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button></div>";
+        '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button>" +
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">閱讀理解測驗（Unit ' + story.unit + "）</a></p></div>";
     } else if (page) {
+      var seenVocab = {};
+      story.pages.slice(0, slide - 1).forEach(function (pg) {
+        pg.sentences.forEach(function (sn) {
+          splitSentence(current.vocabMap, sn.en).forEach(function (pt) {
+            if (pt.vocab) seenVocab[pt.vocab.n] = true;
+          });
+        });
+      });
       var sentences = page.sentences.map(function (sentence, idx) {
         var parts = splitSentence(current.vocabMap, sentence.en).map(function (part) {
           if (part.vocab) {
+            var sup = "";
+            if (!seenVocab[part.vocab.n]) { seenVocab[part.vocab.n] = true; sup = '<sup class="vocab-n">' + part.vocab.n + "</sup>"; }
             return '<button type="button" class="vocab-word" data-word="' + esc(part.vocab.word.toLowerCase()) +
-              '" aria-label="生詞 ' + esc(part.vocab.word) + "，" + esc(part.vocab.pos) + " " + esc(part.vocab.zh) + '">' +
-              esc(part.text) + "</button>";
+              '" aria-label="生詞 ' + part.vocab.n + " " + esc(part.vocab.word) + "，" + esc(part.vocab.pos) + " " + esc(part.vocab.zh) + '">' +
+              esc(part.text) + sup + "</button>";
           }
           return "<span>" + esc(part.text) + "</span>";
         }).join("");
@@ -430,7 +442,7 @@
       body = "<article>" +
         '<img class="page-img" src="' + pageSrc(story.unit, slide) + '" alt="《' + esc(story.titleEn) + "》第 " + slide + ' 頁插圖">' +
         '<div class="sentences">' + sentences + "</div>" +
-        '<p class="hint">點句子可以聽單句朗讀 · 點有底線的生詞看中文意思</p></article>';
+        '<p class="hint">點句子可以聽單句朗讀 · 點有底線的生詞看中文意思，右上角數字對應生詞表編號</p></article>';
     } else if (slide === LAST) {
       var items = story.vocabulary.map(function (v) {
         return '<li><button type="button" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
@@ -443,7 +455,8 @@
         '<ul class="vocab-list">' + items + "</ul>" +
         '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
-        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div></div></section>';
+        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p></div></section>";
     }
 
     app.innerHTML =
