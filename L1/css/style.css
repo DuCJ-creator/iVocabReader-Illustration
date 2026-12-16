@@ -2,20 +2,20 @@
    Palette mirrors the Muse space preview (light + dark via system setting). */
 :root {
   color-scheme: light dark;
-  --bg: #f3f7ee;
+  --bg: #f7f4ec;
   --surface: #ffffff;
-  --surface-alt: #e9f1e0;
-  --text: #22301f;
-  --dim: #6d7f68;
-  --border: #d8e2cd;
-  --accent: #2f5d3a;
+  --surface-alt: #edf0e6;
+  --text: #14221d;
+  --dim: #65716b;
+  --border: #d9dfd2;
+  --accent: #123b31;
   --on-accent: #ffffff;
-  --accent-warm: #e19a2f;
-  --on-warm: #3a2a08;
-  --highlight: #fdf3d3;
+  --accent-warm: #b24b32;
+  --on-warm: #ffffff;
+  --highlight: #fff8dc;
   --radius: 14px;
   --font-story: Georgia, "Songti TC", "Noto Serif TC", "PMingLiU", serif;
-  --font-ui: system-ui, "PingFang TC", "PingFang SC", "Microsoft JhengHei", sans-serif;
+  --font-ui: Inter, system-ui, "Noto Sans TC", "PingFang TC", "PingFang SC", "Microsoft JhengHei", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -193,3 +193,12 @@ footer.site { padding-top: 1rem; text-align: center; font-size: .75rem; color: v
   .story-list li:nth-child(-n+2) { border-top: none; }
   .story-list li:nth-child(odd) { border-right: 1px solid var(--border); }
 }
+
+/* 漫遊故事林 To Wander in Stories alignment */
+.shelf-head .eyebrow { letter-spacing: .18em; font-size: .72rem; font-weight: 700; text-transform: uppercase; color: #718f5f; margin: 0 0 .35rem; }
+.shelf-head .tagline { font-family: var(--font-story); font-style: italic; color: var(--dim); margin-top: .4rem; }
+.list-title { letter-spacing: .06em; }
+.vocab-n { color: #b24b32; }
+.quiz-link a { color: #b24b32; }
+footer.site a { color: inherit; }
+@media (prefers-color-scheme: dark) { .vocab-n, .quiz-link a { color: #ee8078; } }
