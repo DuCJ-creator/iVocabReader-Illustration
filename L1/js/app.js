@@ -284,16 +284,17 @@
     var anyMatch = CATALOG.some(matchesQuery);
     app.innerHTML =
       '<main class="wrap">' +
-      '<header class="shelf-head"><h1>' + esc(BOOK.titleZh) + "</h1>" +
-      "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p></header>" +
+      '<header class="shelf-head"><p class="eyebrow">漫遊故事林 · To Wander in Stories</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
+      '<p class="tagline">循著文字的小徑，走進故事深處。Follow the trail of words into the stories.</p></header>' +
       '<div class="search-box">' + ICON_SEARCH +
       '<input type="search" id="search" aria-label="搜尋故事" placeholder="搜尋故事標題或單元編號…" value="' + esc(shelfQuery) + '"></div>' +
-      '<section aria-label="目錄"><h2 class="list-title">目錄（Unit 1–50）</h2>' +
+      '<section aria-label="目錄"><h2 class="list-title">目錄 / Contents（Unit 1–50）</h2>' +
       '<ul class="story-list">' + rows + "</ul>" +
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
-      '<section aria-label="故事封面"><h2 class="list-title">故事封面</h2><div class="card-grid">' + cards + "</div></section>" +
-      '<footer class="site">iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
+      '<section aria-label="故事封面"><h2 class="list-title">故事封面 / Story Covers</h2><div class="card-grid">' + cards + "</div></section>" +
+      '<footer class="site">每個故事都會留下一條路徑。Every story leaves a trail.<br>iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權 · <a href="https://ducj-creator.github.io/gaoyou-FRP/projects/stories/" target="_blank" rel="noopener">漫遊故事林專案頁</a></footer>' +
       "</main>";
     var input = document.getElementById("search");
     input.addEventListener("input", function () {
