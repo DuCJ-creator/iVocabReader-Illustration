@@ -191,8 +191,8 @@
     });
   }
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
-  function coverSrc(unit) { return "../images/story-" + pad2(unit) + "/cover.webp"; }
-  function pageSrc(unit, page) { return "../images/story-" + pad2(unit) + "/p" + page + ".webp"; }
+  function coverSrc(unit) { return "images/story-" + pad2(unit) + "/cover.webp"; }
+  function pageSrc(unit, page) { return "images/story-" + pad2(unit) + "/p" + page + ".webp"; }
 
   var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>';
   var ICON_BOOK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>';
