@@ -1,0 +1,265 @@
+{
+  "story": {
+    "unit": 9,
+    "code": "L1U9",
+    "title_en": "From Peaks to Pastries",
+    "title_zh": "從山峰到糕點",
+    "pdf_page": 27,
+    "character_guide": "John: Taiwanese man in his early 30s, athletic build, short black hair, warm determined smile; as a climber he wears a red climbing jacket, harness and backpack, and in town scenes a navy-blue sweater and khaki trousers, with a cream apron over them in the bakery. Helen: Taiwanese woman in her early 30s, graceful former dancer, long dark-brown hair in a low ponytail, gentle smile, soft rose-pink cardigan, cream blouse and long beige skirt, with a matching cream apron in the bakery. Soldiers (page 2 only): two kind Taiwanese soldiers in green uniforms. Consistent characters, faces and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, majestic snow-capped mountain peaks and a cozy small-town Taiwan bakery interior with wooden shelves, cakes and pastries. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "John the skilled climber in a red climbing jacket with harness and backpack, searching far and wide among majestic challenging mountain peaks under a bright sky; then a dramatic moment as he falls from a snowy mountain peak.",
+        "sentences": [
+          {
+            "en": "John was a skilled climber.",
+            "zh": "約翰是一位技術高超的登山者。"
+          },
+          {
+            "en": "Each year, he would search far and wide for new challenging peaks to climb.",
+            "zh": "每年，他都會到處尋找新的、具挑戰性的山峰來攀登。"
+          },
+          {
+            "en": "His story would have continued very differently if not for the accident on the third day of March five years ago, when he fell from a mountain peak.",
+            "zh": "要不是五年前三月的第三天那場事故——他從一座山峰上墜落——他的人生故事原本會以很不同的方式延續下去。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Two kind soldiers rescuing the injured John on the mountainside; then time passing, John in town clothes walking hopefully toward a cozy local bakery on a Saturday morning.",
+        "sentences": [
+          {
+            "en": "He survived after being saved by soldiers stationed there, but his life as a mountain climber came to an end.",
+            "zh": "被駐紮在那裡的士兵救起後，他活了下來，但他身為登山者的人生就此畫下句點。"
+          },
+          {
+            "en": "Later, John found a new interest in baking.",
+            "zh": "後來，約翰找到了一個新的興趣：烘焙。"
+          },
+          {
+            "en": "Every Saturday, he would get off at the bus stop in town and walk to the local bakery.",
+            "zh": "每個星期六，他都會在鎮上的公車站下車，再走到那家在地的麵包店。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Inside the warm bakery, John in a cream apron learning to bake cakes and proudly building a tall cream mountain like a snowy peak; through the bakery window, a beautiful woman outside greets him with a charming laugh, admiring his cake.",
+        "sentences": [
+          {
+            "en": "There, beside shelves made of wood, he learned how to bake cakes.",
+            "zh": "在那裡，在木材製成的架子旁，他學會了如何烤蛋糕。"
+          },
+          {
+            "en": "Although he could not reach the mountaintop covered with snow shining like silver again, he could build his own mountain of cream in the warm inside of the bakery.",
+            "zh": "雖然他再也無法登上覆蓋著如銀般閃耀的雪的山頂，他卻能在麵包店溫暖的內部堆起屬於自己的奶油山。"
+          },
+          {
+            "en": "One day, a beautiful woman standing outside caught his attention with a direct, friendly greeting and a charming laugh; she was attracted by a cake that John was making and wanted to learn to bake, too.",
+            "zh": "有一天，一位站在外面的美麗女子以直接而友善的招呼和迷人的笑聲吸引了他的注意；她被約翰正在製作的蛋糕吸引，也想學烘焙。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "John and Helen as baking classmates side by side in matching aprons, Helen gracefully remembering her days as a professional dancer on stage; the two sharing their stories with sympathy, then happily dating and marrying.",
+        "sentences": [
+          {
+            "en": "Then they became classmates.",
+            "zh": "接著，他們成了同學。"
+          },
+          {
+            "en": "The woman, named Helen, told John that she had been a professional dancer, but one accident on the stage put a stop to her life as a dancer.",
+            "zh": "這位名叫海倫的女子告訴約翰，她曾經是職業舞者，但舞台上的一場事故終止了她身為舞者的人生。"
+          },
+          {
+            "en": "They felt sorry for each other.",
+            "zh": "他們都為彼此感到惋惜。"
+          },
+          {
+            "en": "Soon they started to date, and then she became his wife.",
+            "zh": "不久，他們開始交往，後來她成了他的妻子。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "John and Helen baking happily together in the bakery, then running slowly side by side through green woods, a well-matched couple sharing the same hopes and letting go of sorrow.",
+        "sentences": [
+          {
+            "en": "They were such a good match indeed — not just because of their shared experiences, but also because of their shared hope for the future.",
+            "zh": "他們確實非常相配——不只是因為有著相似的經歷，也因為他們對未來抱著共同的希望。"
+          },
+          {
+            "en": "They would bake together, run slowly through the woods, and share the same simple wants in life.",
+            "zh": "他們會一起烘焙、一起在樹林裡慢慢跑步，並有著相同而簡單的生活需求。"
+          },
+          {
+            "en": "They both knew that life was short and that letting their emotions hold them back was a waste of time.",
+            "zh": "他們都知道人生短暫，讓情緒拖住自己只是浪費時間。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Seasons changing around John and Helen through spring blossoms, summer green, autumn leaves and winter snow; the couple supporting each other, symbolically climbing the mountain of life and dancing on the stage of life together, neither fighting alone.",
+        "sentences": [
+          {
+            "en": "Time went by, and the seasons came and went.",
+            "zh": "時間流逝，季節來了又去。"
+          },
+          {
+            "en": "John and Helen, supporting each other, kept “climbing” the mountain of life and “dancing” on the stage of life.",
+            "zh": "約翰和海倫互相扶持，不斷「攀登」人生的高山，也在人生的舞台上「起舞」。"
+          },
+          {
+            "en": "What was important to them was that neither of them was fighting alone.",
+            "zh": "對他們來說重要的是，他們兩人誰都不是孤軍奮戰的。"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "cake",
+        "pos": "n.",
+        "zh": "蛋糕"
+      },
+      {
+        "n": 2,
+        "word": "climb",
+        "pos": "v. n.",
+        "zh": "爬；攀登"
+      },
+      {
+        "n": 3,
+        "word": "dancer",
+        "pos": "n.",
+        "zh": "舞蹈演員；舞蹈家"
+      },
+      {
+        "n": 4,
+        "word": "date",
+        "pos": "v.",
+        "zh": "約會；註明日期"
+      },
+      {
+        "n": 5,
+        "word": "direct",
+        "pos": "adj.",
+        "zh": "直接的"
+      },
+      {
+        "n": 6,
+        "word": "end",
+        "pos": "n.",
+        "zh": "盡頭；結局"
+      },
+      {
+        "n": 7,
+        "word": "inside",
+        "pos": "n.",
+        "zh": "內部；裡面；內幕"
+      },
+      {
+        "n": 8,
+        "word": "laugh",
+        "pos": "n.",
+        "zh": "笑；笑聲"
+      },
+      {
+        "n": 9,
+        "word": "outside",
+        "pos": "adv.",
+        "zh": "外面地"
+      },
+      {
+        "n": 10,
+        "word": "run",
+        "pos": "v.",
+        "zh": "跑"
+      },
+      {
+        "n": 11,
+        "word": "season",
+        "pos": "n.",
+        "zh": "季節"
+      },
+      {
+        "n": 12,
+        "word": "short",
+        "pos": "adj.",
+        "zh": "矮的；短的"
+      },
+      {
+        "n": 13,
+        "word": "silver",
+        "pos": "n.",
+        "zh": "銀"
+      },
+      {
+        "n": 14,
+        "word": "sorry",
+        "pos": "adj.",
+        "zh": "抱歉；遺憾的"
+      },
+      {
+        "n": 15,
+        "word": "station",
+        "pos": "v.",
+        "zh": "駐紮；部署；配置"
+      },
+      {
+        "n": 16,
+        "word": "stop",
+        "pos": "n.",
+        "zh": "車站"
+      },
+      {
+        "n": 17,
+        "word": "such",
+        "pos": "adj.",
+        "zh": "如此的"
+      },
+      {
+        "n": 18,
+        "word": "third",
+        "pos": "adj.",
+        "zh": "第三"
+      },
+      {
+        "n": 19,
+        "word": "want",
+        "pos": "n.",
+        "zh": "需要的東西；必需品；缺乏；匱乏"
+      },
+      {
+        "n": 20,
+        "word": "waste",
+        "pos": "n.",
+        "zh": "浪費"
+      },
+      {
+        "n": 21,
+        "word": "wide",
+        "pos": "adv.",
+        "zh": "張得（或開得）很大地；充分地"
+      },
+      {
+        "n": 22,
+        "word": "wife",
+        "pos": "n.",
+        "zh": "妻子"
+      },
+      {
+        "n": 23,
+        "word": "wood",
+        "pos": "n.",
+        "zh": "木材"
+      }
+    ]
+  }
+}

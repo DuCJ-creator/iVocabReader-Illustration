@@ -1,0 +1,401 @@
+{
+  "story": {
+    "unit": 15,
+    "code": "L1U15",
+    "title_en": "Grandmothers' Hat Factory",
+    "title_zh": "奶奶們的帽子工廠",
+    "pdf_page": 42,
+    "character_guide": "The grandmothers: a large group of kind elderly women with silver or white hair in buns, glasses, colorful cardigans and floral aprons, knitting and sewing at long wooden tables; keep the same few faces in the foreground on every page, especially the lead grandmother with a silver bun, round glasses, a teal cardigan and a floral apron. Jerry's father: a man in his late 30s with short dark hair and a tired, gentle face, wearing a brown jacket, a plain shirt and dusty gray pants. Jerry (seen only in the photo on the last page): a young boy with no hair, smiling weakly but happily, wearing the finished deep-blue knitted hat with a pompom, a knitted picture of a little spaceman standing on the moon, and a scarf-like part covering his neck, holding a beautiful glass planet. Townspeople: friendly small-town factory workers in simple everyday clothes. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a cozy small factory town on the South Island with small workshops, and the warm interior of the grandmothers' hat factory with long wooden tables, balls of yarn, sewing tools and colorful hats. Gentle, hopeful mood even in the sad ending. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A cozy small town on the South Island where neighbours live close together; small factories along one street, including a glass factory, a hat factory, a lamp factory and a rubber factory, with townspeople walking proudly to work in the morning.",
+        "sentences": [
+          {
+            "en": "In a small town on the South Island, the people lived close together, and most of them made a living by working in one of its many factories: a glass factory, a hat factory, a lamp factory, a rubber factory, and so on.",
+            "zh": "在南島的一個小鎮上，人們住得很靠近，他們大多靠在鎮上眾多工廠中的一家工作來謀生：有玻璃工廠、帽子工廠、燈具工廠、橡膠工廠等等。"
+          },
+          {
+            "en": "Each day, the people went off to their factories to work.",
+            "zh": "每天，人們都前往各自的工廠工作。"
+          },
+          {
+            "en": "Many of the jobs were hard, but they did them with a sense of pride, knowing that they were working for their community.",
+            "zh": "許多工作都很辛苦，但他們做得很自豪，因為他們知道自己是在為社區工作。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the warm hat factory: a large group of ninety elderly grandmothers with silver buns, glasses, cardigans and floral aprons, skillfully knitting, sewing and coloring hats at long wooden tables covered with yarn and colorful hats.",
+        "sentences": [
+          {
+            "en": "Perhaps the most special group of all was the ninety grandmothers who worked in the hat factory.",
+            "zh": "也許其中最特別的一群人，就是在帽子工廠工作的九十位奶奶。"
+          },
+          {
+            "en": "Outsiders might have gotten a false impression of them, since old people usually stay at home, but in this town it was common for people to keep working into old age.",
+            "zh": "外地人可能會對她們產生錯誤的印象，因為老人通常都待在家裡；但在這個小鎮，人們一直工作到年老是很常見的事。"
+          },
+          {
+            "en": "The grandmothers were very skillful and knew how to knit, sew, and color hats.",
+            "zh": "奶奶們手藝非常精巧，知道如何編織、縫製帽子，並為帽子上色。"
+          },
+          {
+            "en": "They would even design special hats for particular people, because for them, bringing happiness into someone's life mattered more than making money.",
+            "zh": "她們甚至會為特定的人設計特別的帽子，因為對她們來說，把幸福帶進某個人的人生，比賺錢更重要。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A foggy Thursday afternoon outside the hat factory, thick fog covering the small town; inside, the grandmothers work and chat happily together until a nervous man in dusty gray pants appears at the door.",
+        "sentences": [
+          {
+            "en": "One Thursday afternoon, the weather turned bad, and a thick fog covered the town.",
+            "zh": "一個星期四的下午，天氣變差了，濃霧籠罩著整個小鎮。"
+          },
+          {
+            "en": "While the grandmothers were working and gassing happily with one another, they heard a deep voice call out, \"Is there anyone who can help?\"",
+            "zh": "當奶奶們一邊工作、一邊愉快地閒聊時，她們聽見一個低沉的聲音喊道：「有人可以幫忙嗎？」"
+          },
+          {
+            "en": "Suddenly, a man appeared at the door.",
+            "zh": "突然，一名男子出現在門口。"
+          },
+          {
+            "en": "He seemed a bit nervous, and the dirt on his pants showed that he had come a long way.",
+            "zh": "他看起來有點緊張，褲子上的塵土顯示他已經走了很長一段路。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Inside the hat factory, several kind grandmothers lead Jerry's father in and listen with concern as he tells them about his sick son Jerry; balls of yarn and colorful hats on the tables around them, a gentle and serious mood.",
+        "sentences": [
+          {
+            "en": "Some of the old ladies led the man inside and asked, \"How may we help you, mister?\"",
+            "zh": "幾位老太太把這名男子帶進屋裡，問道：「先生，我們能幫您什麼忙？」"
+          },
+          {
+            "en": "Then the man began to tell them why he had come: his son Jerry had suffered from cancer ever since he was little, and lately he had been suffering worse than ever.",
+            "zh": "接著，這名男子開始訴說他來的原因：他的兒子傑瑞從小就罹患癌症，而最近他受的苦比以往任何時候都更嚴重。"
+          },
+          {
+            "en": "All of Jerry's hair was gone now, so his father had thought of having a special hat made for him to help him through the worst part of his cancer treatment.",
+            "zh": "傑瑞的頭髮現在全都掉光了，所以他的父親想到要請人為他做一頂特別的帽子，幫助他度過癌症治療最艱難的階段。"
+          },
+          {
+            "en": "He hoped the hat would warm Jerry and give him a lift as well, and when he heard that the grandmothers in this factory could design special hats for individual people, he had come from another town to ask for their help.",
+            "zh": "他希望這頂帽子能讓傑瑞暖和，也能鼓舞他；當他聽說這家工廠的奶奶們能為個人設計特別的帽子時，他便從另一個小鎮趕來請求她們幫忙。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "The lead grandmother with a silver bun and round glasses shares her idea with Jerry's father: a deep-blue knitted hat with a pompom, a knitted picture of a little spaceman standing on the moon, and a scarf-like part to cover Jerry's neck; yarn and knitting needles on the table.",
+        "sentences": [
+          {
+            "en": "Hearing that the boy had always dreamed of being a spaceman, one grandmother had an idea: she would knit a picture of a little boy in a spacesuit standing on the moon.",
+            "zh": "聽到這個男孩一直夢想成為太空人，一位奶奶有了主意：她要編織出一幅圖案，畫面是一個穿著太空衣的小男孩站在月亮上。"
+          },
+          {
+            "en": "To warm him as well, she designed the hat with a scarf-like part that would cover his neck.",
+            "zh": "為了也讓他暖和，她把帽子設計成帶有一部分像圍巾一樣，可以包住他的脖子。"
+          },
+          {
+            "en": "\"That's wonderful, but when can I have it?\" asked the father.",
+            "zh": "「太好了，但我什麼時候可以拿到呢？」父親問道。"
+          },
+          {
+            "en": "\"You needn't worry. We'll have it ready before the weekend,\" said the lady.",
+            "zh": "「您不用擔心，我們會在週末前做好。」那位老太太說。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "The grandmothers welcome Jerry's father to stay in town, serving him yummy home-cooked meals at a warm table; other townspeople come to show their support, and a glass-factory worker brings a beautiful glass planet as a gift for Jerry.",
+        "sentences": [
+          {
+            "en": "The kind ladies then offered the father a two-day stay in town while he waited for the hat to be ready.",
+            "zh": "接著，這些善良的老太太邀請這位父親在鎮上停留兩天，等待帽子做好。"
+          },
+          {
+            "en": "They also cooked him yummy meals.",
+            "zh": "她們還為他煮了美味的餐點。"
+          },
+          {
+            "en": "When the other townspeople heard the story of the father and his son Jerry, they came to show their support too.",
+            "zh": "其他鎮民聽說這位父親和他兒子傑瑞的故事後，也前來表達支持。"
+          },
+          {
+            "en": "A worker from the glass factory even brought a beautiful planet made of glass as a gift for Jerry, and the father was deeply moved by all this kindness.",
+            "zh": "一位玻璃工廠的工人甚至帶來一顆用玻璃做的美麗星球，作為送給傑瑞的禮物；這位父親被所有的善意深深感動。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "One month later in the hat factory, the grandmothers quietly read a letter from Jerry's father; beside it lies a photo of Jerry smiling weakly but happily, wearing his deep-blue spaceman hat and holding the glass planet, soft gentle light and a tender, hopeful mood.",
+        "sentences": [
+          {
+            "en": "One month later, a letter arrived from the father, saying that Jerry had passed away.",
+            "zh": "一個月後，父親寄來一封信，信中說傑瑞已經過世了。"
+          },
+          {
+            "en": "With the letter came a photo of Jerry wearing the hat and holding the planet in his hand, smiling weakly but happily.",
+            "zh": "隨信附有一張傑瑞的照片：他戴著那頂帽子，手裡拿著那顆星球，虛弱卻快樂地微笑著。"
+          },
+          {
+            "en": "\"He kept sporting his favorite hat and showing the planet to his friends right up until his last few days,\" the father said in the letter.",
+            "zh": "「直到他生命的最後幾天，他一直神氣地戴著他最喜歡的帽子，並把那顆星球展示給朋友們看。」父親在信中說道。"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "bit",
+        "pos": "n.",
+        "zh": "小片；少量；一點點；片刻；位元"
+      },
+      {
+        "n": 2,
+        "word": "close",
+        "pos": "adv.",
+        "zh": "接近；靠近地；緊密地；緊緊地"
+      },
+      {
+        "n": 3,
+        "word": "color",
+        "pos": "v.",
+        "zh": "著色；渲染；文飾；歪曲；影響（美式拼寫）"
+      },
+      {
+        "n": 4,
+        "word": "day",
+        "pos": "n.",
+        "zh": "白天；日"
+      },
+      {
+        "n": 5,
+        "word": "each",
+        "pos": "adj.",
+        "zh": "每個"
+      },
+      {
+        "n": 6,
+        "word": "ever",
+        "pos": "adv.",
+        "zh": "從來；曾經"
+      },
+      {
+        "n": 7,
+        "word": "factory",
+        "pos": "n.",
+        "zh": "工廠"
+      },
+      {
+        "n": 8,
+        "word": "fog",
+        "pos": "n.",
+        "zh": "霧"
+      },
+      {
+        "n": 9,
+        "word": "gas",
+        "pos": "v.",
+        "zh": "放出氣體；加油；空談；吹牛"
+      },
+      {
+        "n": 10,
+        "word": "glass",
+        "pos": "n.",
+        "zh": "玻璃杯；玻璃"
+      },
+      {
+        "n": 11,
+        "word": "grandmother",
+        "pos": "n.",
+        "zh": "祖母；外祖母（=grandma）"
+      },
+      {
+        "n": 12,
+        "word": "group",
+        "pos": "n.",
+        "zh": "一群"
+      },
+      {
+        "n": 13,
+        "word": "hard",
+        "pos": "adj.",
+        "zh": "硬的；難的"
+      },
+      {
+        "n": 14,
+        "word": "hat",
+        "pos": "n.",
+        "zh": "帽子"
+      },
+      {
+        "n": 15,
+        "word": "home",
+        "pos": "n.",
+        "zh": "家"
+      },
+      {
+        "n": 16,
+        "word": "how",
+        "pos": "adv.",
+        "zh": "如何"
+      },
+      {
+        "n": 17,
+        "word": "lamp",
+        "pos": "n.",
+        "zh": "燈"
+      },
+      {
+        "n": 18,
+        "word": "life",
+        "pos": "n.",
+        "zh": "人生；生命"
+      },
+      {
+        "n": 19,
+        "word": "lift",
+        "pos": "n.",
+        "zh": "提；吊；升；鼓舞；電梯"
+      },
+      {
+        "n": 20,
+        "word": "mister",
+        "pos": "n.",
+        "zh": "先生（=Mr.）"
+      },
+      {
+        "n": 21,
+        "word": "moon",
+        "pos": "n.",
+        "zh": "月亮"
+      },
+      {
+        "n": 22,
+        "word": "neck",
+        "pos": "n.",
+        "zh": "脖子"
+      },
+      {
+        "n": 23,
+        "word": "need",
+        "pos": "v.",
+        "zh": "（用於疑問句和否定句）需要；必須"
+      },
+      {
+        "n": 24,
+        "word": "ninety",
+        "pos": "n. adj.",
+        "zh": "九十（的）"
+      },
+      {
+        "n": 25,
+        "word": "pants",
+        "pos": "n.",
+        "zh": "褲子"
+      },
+      {
+        "n": 26,
+        "word": "rubber",
+        "pos": "n.",
+        "zh": "橡膠"
+      },
+      {
+        "n": 27,
+        "word": "say",
+        "pos": "v.",
+        "zh": "說"
+      },
+      {
+        "n": 28,
+        "word": "someone",
+        "pos": "n.",
+        "zh": "某人；有名氣的人"
+      },
+      {
+        "n": 29,
+        "word": "south",
+        "pos": "adj.",
+        "zh": "南方的"
+      },
+      {
+        "n": 30,
+        "word": "sport",
+        "pos": "v.",
+        "zh": "炫耀；誇示；遊戲；開玩笑；嘲弄；突變"
+      },
+      {
+        "n": 31,
+        "word": "stay",
+        "pos": "n.",
+        "zh": "停留；逗留；停止；延後；持續力"
+      },
+      {
+        "n": 32,
+        "word": "Thursday",
+        "pos": "n.",
+        "zh": "星期四"
+      },
+      {
+        "n": 33,
+        "word": "until",
+        "pos": "prep.",
+        "zh": "直到"
+      },
+      {
+        "n": 34,
+        "word": "voice",
+        "pos": "n.",
+        "zh": "（人的）聲音"
+      },
+      {
+        "n": 35,
+        "word": "warm",
+        "pos": "v.",
+        "zh": "使暖和"
+      },
+      {
+        "n": 36,
+        "word": "weekend",
+        "pos": "n.",
+        "zh": "周末"
+      },
+      {
+        "n": 37,
+        "word": "worse",
+        "pos": "adv.",
+        "zh": "更壞；更糟；更厲害地"
+      },
+      {
+        "n": 38,
+        "word": "worst",
+        "pos": "adj.",
+        "zh": "最壞的；最差的"
+      },
+      {
+        "n": 39,
+        "word": "yummy",
+        "pos": "adj.",
+        "zh": "好吃的"
+      },
+      {
+        "n": 40,
+        "word": "false",
+        "pos": "adj.",
+        "zh": "假的"
+      }
+    ]
+  }
+}

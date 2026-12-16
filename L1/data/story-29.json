@@ -1,0 +1,305 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft golden light, an elegant wedding hall inside a beautiful city building, fresh flowers, wrapped gifts, a long gift table, rows of guest seats and a small stage. Joyful, romantic and gently humorous mood; the rope joke is clearly harmless and everyone is laughing. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Bride: a smiling East Asian woman in her late twenties, long dark hair in an elegant updo, white wedding gown with a long train decorated with fresh flowers, holding a small bouquet. Groom: a smiling East Asian man in his late twenties, short dark hair, dark navy suit, white shirt and light-colored tie. The two best friends: cheerful East Asian men in their late twenties, one in a grey suit and one in a brown suit, carrying a short soft rope only for the harmless ankle-tying joke on the last page. Guests: about sixty adults in neat formal clothes. Singers and band: a small wedding band with two singers at the side of the hall. Consistent characters and outfits on every page.",
+    "code": "L1U29",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Late afternoon outside a beautiful city wedding building: the bride in her white gown and the groom in a dark navy suit waiting and smiling at the front door, guests in formal clothes arriving from an underground railroad station entrance beneath the building, warm golden light, no signs with words.",
+        "sentences": [
+          {
+            "en": "A wedding was about to take place in a beautiful building at five o'clock.",
+            "zh": "一場婚禮即將在五點鐘於一棟美麗的建築物裡舉行。"
+          },
+          {
+            "en": "The bride and groom were waiting for their guests at the front door.",
+            "zh": "新娘和新郎正在大門口等候他們的賓客。"
+          },
+          {
+            "en": "They had invited sixty guests, and most of them were coming by train, mainly because a railroad station was right under the building.",
+            "zh": "他們邀請了六十位賓客，其中大多數人搭火車前來，主要是因為建築物正下方就有一座鐵路車站。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the wedding hall entrance: guests checking in at a front desk and greeting the smiling bride and groom, a simple no-smoking pictogram sign with no words on the wall, singers and a small band performing at the side, snacks and drinks being served, lively joyful atmosphere.",
+        "sentences": [
+          {
+            "en": "Many guests soon began to arrive.",
+            "zh": "許多賓客很快就開始陸續抵達。"
+          },
+          {
+            "en": "They checked in at the front desk, greeted the bride and groom, and then entered the wedding hall.",
+            "zh": "他們在櫃檯辦理報到，向新娘和新郎打招呼，然後進入婚禮大廳。"
+          },
+          {
+            "en": "On the wall, a sign gave a firm no to smoking, so nobody smoked inside.",
+            "zh": "牆上的一個標誌堅決對吸菸說不，所以沒有人在室內抽菸。"
+          },
+          {
+            "en": "Inside, the atmosphere was lively and joyful; the singers were singing, the band was playing music, and snacks and drinks were being served.",
+            "zh": "大廳裡氣氛熱鬧又歡樂；歌手們正在唱歌，樂團正在演奏音樂，點心和飲料也正在供應。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A wedding snack table with salt peanuts, cheesecake and orange juice, a special dish of tasty salted yam; at the front of the hall a long table covered with wrapped gifts, fresh flowers, cute toys and two soft stuffed tigers, guests admiring them.",
+        "sentences": [
+          {
+            "en": "There were salt peanuts, cheesecake, and orange juice.",
+            "zh": "現場有鹹花生、起司蛋糕和柳橙汁。"
+          },
+          {
+            "en": "Of all the food, the most special was the tasty yam that the groom's grandma had salted herself.",
+            "zh": "在所有食物中，最特別的是新郎的奶奶親手用鹽醃製的美味山芋。"
+          },
+          {
+            "en": "At the front of the hall stood a long table covered with wrapped gifts, fresh flowers, and cute toys.",
+            "zh": "大廳前方放著一張長桌，上面擺滿了包裝好的禮物、鮮花和可愛的玩具。"
+          },
+          {
+            "en": "Among them were two soft stuffed tigers, because, according to some inside information, both the bride and the groom were born in the Year of the Tiger.",
+            "zh": "其中有兩隻柔軟的填充老虎，因為根據一些內部消息，新娘和新郎都出生於虎年。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Guests gathered around the gift table laughing as one gently touches a soft stuffed tiger; then all sixty guests seated in rows as the hall lights go out and everyone waits in the dark, followed by the front door opening and the smiling bride and groom coming in together in warm light.",
+        "sentences": [
+          {
+            "en": "\"Hopefully, they will not fight,\" joked those guests who had gathered around the table, as one of them fingered a soft tiger gently.",
+            "zh": "「希望他們不會打架，」那些聚集在桌邊的賓客開玩笑說，其中一人還輕輕撥弄著一隻柔軟的填充老虎。"
+          },
+          {
+            "en": "Soon the wedding was about to start, and all the guests went to their seats.",
+            "zh": "婚禮很快就要開始了，所有賓客都走到自己的座位上。"
+          },
+          {
+            "en": "They waited till everyone was seated; then the lights went out, the music stopped, and the guests sat waiting in the dark.",
+            "zh": "他們一直等到每個人都坐好；接著燈光熄滅，音樂停止，賓客們坐在黑暗中等待。"
+          },
+          {
+            "en": "Then the front door opened, and the bride and groom came in together, their smiles lighting up the here and now.",
+            "zh": "接著大門打開，新娘和新郎一起走了進來，他們的笑容照亮了此時此地。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "The bride and groom walking together toward a small stage, fresh flowers all along the long train of the bride's white gown, guests watching in admiration; two men in grey and brown suits standing up from seats near a tall window and walking toward the couple, smiling.",
+        "sentences": [
+          {
+            "en": "Some guests discovered fresh flowers all along the train of the bride's wedding gown.",
+            "zh": "有些賓客發現，新娘婚紗的裙裾上到處都裝飾著鮮花。"
+          },
+          {
+            "en": "Everything was beautiful.",
+            "zh": "一切都美極了。"
+          },
+          {
+            "en": "After the couple walked to the stage, two men sitting near the window stood up and walked toward them.",
+            "zh": "這對新人走到舞台上之後，兩位坐在窗邊的男士站起身，朝他們走去。"
+          },
+          {
+            "en": "They were the best friends of the bride and groom.",
+            "zh": "他們是新娘和新郎最好的朋友。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "On the wedding stage, the two best friends smiling as they gently rope the bride's ankle to the groom's ankle with a short soft rope, the couple looking surprised for a moment and then bursting out laughing, all the guests laughing joyfully as the wedding celebration continues, clearly a harmless joke.",
+        "sentences": [
+          {
+            "en": "Smiling, and catching the couple by surprise, they suddenly took out a rope and roped the bride's ankle to the groom's ankle.",
+            "zh": "他們面帶微笑，出其不意地突然拿出一條繩子，把新娘的腳踝和新郎的腳踝綁在一起。"
+          },
+          {
+            "en": "Everyone was shocked at first.",
+            "zh": "起初，每個人都嚇了一跳。"
+          },
+          {
+            "en": "\"You will now stay with each other forever,\" said the two men, and nobody realized it was a fun, harmless joke until the bride and groom burst out laughing too.",
+            "zh": "「你們現在要永遠相守在一起了，」那兩位男士說道；直到新娘和新郎也忍不住大笑起來，大家才明白這只是一個有趣又無害的玩笑。"
+          },
+          {
+            "en": "Everyone laughed, and the wedding — and the happiness — went on.",
+            "zh": "每個人都笑了，婚禮——以及幸福——繼續下去。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 78,
+    "title_en": "A Joyful Wedding",
+    "title_zh": "歡樂的婚禮",
+    "unit": 29,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "n.",
+        "word": "building",
+        "zh": "建築物"
+      },
+      {
+        "n": 2,
+        "pos": "v.",
+        "word": "check",
+        "zh": "檢查"
+      },
+      {
+        "n": 3,
+        "pos": "n.",
+        "word": "dark",
+        "zh": "黑暗；暗處；曖昧；隱晦"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "discover",
+        "zh": "發現"
+      },
+      {
+        "n": 5,
+        "pos": "v.",
+        "word": "fight",
+        "zh": "打架；作戰"
+      },
+      {
+        "n": 6,
+        "pos": "v.",
+        "word": "finger",
+        "zh": "撥弄；指出；告密；告發"
+      },
+      {
+        "n": 7,
+        "pos": "n.; adj.",
+        "word": "five",
+        "zh": "五（的）"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "here",
+        "zh": "這裡；今世"
+      },
+      {
+        "n": 9,
+        "pos": "adj.",
+        "word": "inside",
+        "zh": "裡面的；內側的；內幕的"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "no",
+        "zh": "不／沒有（用於否定回答）；拒絕；反對票"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "railroad",
+        "zh": "鐵路"
+      },
+      {
+        "n": 12,
+        "pos": "v.",
+        "word": "rope",
+        "zh": "捆；紮；縛；綁"
+      },
+      {
+        "n": 13,
+        "pos": "adj.",
+        "word": "salt",
+        "zh": "鹹水的；含鹽的；（故事；笑話等）猥褻的"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "salt",
+        "zh": "給…加鹽；用鹽醃"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "singer",
+        "zh": "歌手"
+      },
+      {
+        "n": 16,
+        "pos": "n.; adj.",
+        "word": "sixty",
+        "zh": "六十（的）"
+      },
+      {
+        "n": 17,
+        "pos": "v.",
+        "word": "smoke",
+        "zh": "抽煙；冒煙"
+      },
+      {
+        "n": 18,
+        "pos": "adj.",
+        "word": "soft",
+        "zh": "柔軟的"
+      },
+      {
+        "n": 19,
+        "pos": "adj.",
+        "word": "those",
+        "zh": "那些的；那些"
+      },
+      {
+        "n": 20,
+        "pos": "n.",
+        "word": "tiger",
+        "zh": "老虎"
+      },
+      {
+        "n": 21,
+        "pos": "conj.",
+        "word": "till",
+        "zh": "直到…為止"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "train",
+        "zh": "火車；隊列；裙裾"
+      },
+      {
+        "n": 23,
+        "pos": "prep.",
+        "word": "under",
+        "zh": "在…下面"
+      },
+      {
+        "n": 24,
+        "pos": "conj.",
+        "word": "until",
+        "zh": "直到…時"
+      },
+      {
+        "n": 25,
+        "pos": "n.",
+        "word": "wedding",
+        "zh": "婚禮"
+      },
+      {
+        "n": 26,
+        "pos": "n.",
+        "word": "window",
+        "zh": "窗戶"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "yam",
+        "zh": "山芋類植物"
+      }
+    ]
+  }
+}

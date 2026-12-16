@@ -1,0 +1,267 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a chilly December morning, a cozy local café, a sunny public green space with flower beds, and a family backyard with holiday decorations in the late afternoon. Gentle, heartwarming mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "The narrator: a 14-year-old student with short black hair and a cheerful smile, wearing a mustard-yellow winter coat, a red scarf, jeans, and white sneakers all day. The older brother: a friendly man in his late twenties with short black hair, wearing a dark-green winter coat over a navy sweater, dark trousers, and brown shoes. The waiter: a kind young man in a white shirt and brown apron. The gardener: a warm older man with grey hair, wearing a brown work jacket, gloves, and holding pruning shears. The brother's small silver car looks the same whenever it appears. Consistent characters and outfits on every page.",
+    "code": "L1U40",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A dark, chilly December morning outside a cozy local café: the young narrator in a mustard-yellow coat and red scarf walking beside the older brother in a dark-green coat, both dressed warmly and smiling despite the cold grey sky, warm light glowing in the café windows.",
+        "sentences": [
+          {
+            "en": "My brother and I had been spending less time together than usual, so we decided to spend a whole Saturday together and enjoy ourselves.",
+            "zh": "我和哥哥最近相處的時間比平常少，所以我們決定一起度過一整個星期六，好好享受這一天。"
+          },
+          {
+            "en": "Early that morning, we woke up to a dark, chilly day, but it didn't get us down.",
+            "zh": "那天一大早，我們醒來時天色昏暗、天氣寒冷，但這並沒有讓我們掃興。"
+          },
+          {
+            "en": "We dressed warmly and headed out to a local café, where we wanted to start the day with a big breakfast.",
+            "zh": "我們穿得暖暖的，前往一家附近的咖啡館，想用一頓豐盛的早餐展開這一天。"
+          },
+          {
+            "en": "I knew the hot chocolate there was really good — just right for such a cold day.",
+            "zh": "我知道那裡的熱巧克力非常好喝，正適合這樣寒冷的天氣。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "The brother parking his small silver car on the street across from the café after driving around the block, the narrator beside him; inside the café doorway, many early customers already seated at wooden tables, the brother laughing and hurrying the narrator in.",
+        "sentences": [
+          {
+            "en": "After driving around the block, my brother finally sighted an open spot and parked the car on the street across from the café.",
+            "zh": "繞了街區一圈後，哥哥終於發現一個空的停車位，把車停在咖啡館對面的街道上。"
+          },
+          {
+            "en": "Inside, the café was already full of people.",
+            "zh": "咖啡館裡已經坐滿了人。"
+          },
+          {
+            "en": "“Why are there so many early birds?” I asked my brother.",
+            "zh": "「為什麼有這麼多早起的人啊？」我問哥哥。"
+          },
+          {
+            "en": "He laughed and said, “Hurry up! Let's get a table.”",
+            "zh": "他笑著說：「快一點！我們去找個位子吧。」"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Inside the warm café: the waiter setting up a small table for the narrator and brother, then the two of them seated with a sandwich and a steaming hot chocolate in front of the narrator, and a fish burger and a cup of tea in front of the brother, other customers chatting around them.",
+        "sentences": [
+          {
+            "en": "We waited about 20 minutes before the waiter set up a table for us.",
+            "zh": "我們等了大約20分鐘，服務生才為我們準備好一張桌子。"
+          },
+          {
+            "en": "I didn't drink coffee that morning, nor did my brother.",
+            "zh": "那天早上我沒有喝咖啡，哥哥也沒有。"
+          },
+          {
+            "en": "I ordered a sandwich and a hot chocolate, and my brother ordered a fish burger and a cup of tea.",
+            "zh": "我點了一份三明治和一杯熱巧克力，哥哥點了一個魚肉漢堡和一杯茶。"
+          },
+          {
+            "en": "Ten minutes later, our food arrived.",
+            "zh": "十分鐘後，我們的餐點送來了。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "The narrator and brother talking happily over breakfast at the café table, the brother gesturing as he tells stories; then the two of them walking in a huge sunny public green space with flower beds, noticing some wilting flowers and speaking to the gardener.",
+        "sentences": [
+          {
+            "en": "Over breakfast, I told him about my school life, and he told me a lot about his work, especially his business trips to foreign countries.",
+            "zh": "吃早餐時，我跟他聊我的學校生活，他也跟我說了很多工作上的事，特別是他到國外出差的經歷。"
+          },
+          {
+            "en": "After breakfast, the sun came out.",
+            "zh": "早餐後，太陽出來了。"
+          },
+          {
+            "en": "Nearby there was a huge green space with flower beds, so we decided to take a walk there.",
+            "zh": "附近有一大片綠地，裡面有花圃，所以我們決定去那裡散散步。"
+          },
+          {
+            "en": "As we walked around, we noticed that some of the flowers were dying, so we reported what we had seen to a gardener.",
+            "zh": "我們四處走走時，注意到有些花快枯死了，於是把看到的情況告訴了一位園丁。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "The friendly grey-haired gardener chatting with the narrator and brother beside the flower beds in the sunny green space, showing them how to care for plants; then the two siblings heading home with a new idea, and later working together in their family backyard after lunch.",
+        "sentences": [
+          {
+            "en": "The gardener thanked us for letting him know.",
+            "zh": "園丁謝謝我們告訴他這件事。"
+          },
+          {
+            "en": "We chatted with him for a while, and he even taught us a little about how to garden.",
+            "zh": "我們和他聊了一會兒，他甚至教了我們一點園藝的方法。"
+          },
+          {
+            "en": "That gave us an idea: we could garden together in our own backyard, so we headed home.",
+            "zh": "這給了我們一個想法：我們可以在自家後院一起種花草，於是我們就回家了。"
+          },
+          {
+            "en": "After lunch, we got to work in the backyard.",
+            "zh": "午餐後，我們開始在後院忙了起來。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Late-afternoon December light in the family backyard: the narrator and brother putting up colorful holiday decorations and string lights on a fence and small tree, then sitting together warmly as the day ends, smiling and promising each other more weekends like this.",
+        "sentences": [
+          {
+            "en": "Best of all, we put up some holiday decorations, since it was already December, a time to look forward to Christmas and the New Year, when the whole family would gather together.",
+            "zh": "最棒的是，我們掛上了一些節日裝飾，因為已經是十二月了，正是期待聖誕節和新年的時候，到時全家人會聚在一起。"
+          },
+          {
+            "en": "As the day came to an end, we talked about our day and realized how important it was to spend quality time together.",
+            "zh": "一天即將結束時，我們聊著今天的點點滴滴，也體會到一起度過美好時光有多麼重要。"
+          },
+          {
+            "en": "It had been silly of me to mistake my brother's busy schedule for a sign that he didn't care about me.",
+            "zh": "我以前把哥哥忙碌的行程誤以為是他不在乎我的跡象，真是太傻了。"
+          },
+          {
+            "en": "We promised each other more weekends like this, full of learning, exploring, and enjoying each other's company.",
+            "zh": "我們向彼此承諾，以後要有更多像這樣的週末，充滿學習、探索，並享受彼此的陪伴。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 107,
+    "title_en": "A Saturday with Brother",
+    "title_zh": "與哥哥共度的星期六",
+    "unit": 40,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adv.; prep.",
+        "word": "across",
+        "zh": "橫過；寬；在對面；向對面"
+      },
+      {
+        "n": 2,
+        "pos": "adj.",
+        "word": "dark",
+        "zh": "黑暗的"
+      },
+      {
+        "n": 3,
+        "pos": "n.",
+        "word": "December",
+        "zh": "十二月"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "drink",
+        "zh": "喝"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "fish",
+        "zh": "魚"
+      },
+      {
+        "n": 6,
+        "pos": "adj.",
+        "word": "foreign",
+        "zh": "外國的；陌生的；外來的"
+      },
+      {
+        "n": 7,
+        "pos": "v.",
+        "word": "garden",
+        "zh": "從事園藝；在園中種植"
+      },
+      {
+        "n": 8,
+        "pos": "adj.",
+        "word": "huge",
+        "zh": "巨大的"
+      },
+      {
+        "n": 9,
+        "pos": "adj.",
+        "word": "important",
+        "zh": "重要的"
+      },
+      {
+        "n": 10,
+        "pos": "adj.",
+        "word": "less",
+        "zh": "較少的"
+      },
+      {
+        "n": 11,
+        "pos": "v.",
+        "word": "mistake",
+        "zh": "弄錯；誤解；弄錯；搞錯"
+      },
+      {
+        "n": 12,
+        "pos": "conj.",
+        "word": "nor",
+        "zh": "亦不"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "park",
+        "zh": "停放車輛；放置"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "put",
+        "zh": "放置"
+      },
+      {
+        "n": 15,
+        "pos": "v.",
+        "word": "report",
+        "zh": "報告；報導"
+      },
+      {
+        "n": 16,
+        "pos": "v.",
+        "word": "set",
+        "zh": "安放；沒入"
+      },
+      {
+        "n": 17,
+        "pos": "v.",
+        "word": "sight",
+        "zh": "看見；發現；瞄準；察看"
+      },
+      {
+        "n": 18,
+        "pos": "adj.",
+        "word": "silly",
+        "zh": "傻的；無聊的"
+      },
+      {
+        "n": 19,
+        "pos": "n.",
+        "word": "street",
+        "zh": "街道"
+      },
+      {
+        "n": 20,
+        "pos": "prep.",
+        "word": "than",
+        "zh": "比；超過"
+      }
+    ]
+  }
+}

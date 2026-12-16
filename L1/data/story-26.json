@@ -1,0 +1,321 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small island pig farm with a red barn, white fences, pens, muddy pools, a river path, and changing seasons from late autumn to winter to spring. Gentle, bittersweet mood; the truck scene is calm and not graphic. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Johnny: a cheerful farm boy about 9 years old, short light-brown hair, straw hat, red-and-white plaid shirt under blue denim overalls, brown boots. Mother: warm smile, dark hair in a ponytail, cream sweater, long skirt and apron. Father: tall, short dark hair, green work shirt, brown trousers and boots. Buyer: a middle-aged man in a brown coat and flat cap, holding a plain clipboard. Pigs: pink farm pigs, some with grey-black spots, curly tails; piglets smaller and rounder. Consistent characters and outfits on every page.",
+    "code": "L1U26",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A small pig farm on North Island in late autumn: Johnny with his mother and father beside a white fence and red barn, pink pigs in a pen behind them, bare trees and a grey winter sky approaching in the distance, the family looking calm and hopeful.",
+        "sentences": [
+          {
+            "en": "On North Island, Johnny lived with his parents, who raised pigs on their farm.",
+            "zh": "在北島上，強尼和父母住在一起，父母在他們的農場裡養豬。"
+          },
+          {
+            "en": "Life on the farm was not easy, especially as winter neared and brought the cold with it.",
+            "zh": "農場的生活並不容易，尤其是冬天漸漸接近、帶來寒冷的時候。"
+          },
+          {
+            "en": "Still, for Johnny and his parents, everything was fine as long as there was no unexpected jump in the price of their pigs during winter.",
+            "zh": "不過，對強尼和父母來說，只要冬天豬價沒有意外暴漲，一切都還好。"
+          },
+          {
+            "en": "They also hoped for a good start when spring came.",
+            "zh": "他們也希望春天來臨時能有一個好的開始。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Johnny counting a group of pink pigs in his head with a thoughtful smile, no pencil in his hand; nearby some muddy pigs calming down as he gently herds them down a path toward a small river for a wash, the pigs relaxed and trusting around him.",
+        "sentences": [
+          {
+            "en": "Johnny was only a child, but he was a good helper to his parents.",
+            "zh": "強尼只是個孩子，卻是父母的好幫手。"
+          },
+          {
+            "en": "He could always do a quick count of a group of pigs in his head, without using a pencil.",
+            "zh": "他總能不用鉛筆，就在心裡快速數完一群豬的數量。"
+          },
+          {
+            "en": "After some pigs jumped into muddy pools, he could quiet them and drive them down the path to the river for a good wash.",
+            "zh": "有些豬跳進泥水池之後，他能讓牠們安靜下來，再趕著牠們沿小路向下走到河邊，好好洗一洗。"
+          },
+          {
+            "en": "The pigs seemed to understand Johnny, and they felt safe when he was around.",
+            "zh": "豬兒們似乎聽得懂強尼的話，他在身邊時，牠們覺得很安全。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A bright morning on the farm: Johnny waving a cheerful hello to his pigs, some pigs lying freely on the grass, others following him happily as he shows them around the farmyard, warm and friendly mood.",
+        "sentences": [
+          {
+            "en": "To Johnny, the pigs were equal to his human friends, and he loved them very much.",
+            "zh": "對強尼來說，這些豬和他的人類朋友一樣重要，他非常愛牠們。"
+          },
+          {
+            "en": "Every morning, he would say a cheerful hello to his pigs.",
+            "zh": "每天早上，他都會開心地向豬兒們打招呼。"
+          },
+          {
+            "en": "He would let them lie freely on the ground and show them around the farm.",
+            "zh": "他會讓牠們自由地躺在地上，還帶牠們在農場裡到處看看。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "A sunny midday scene with pigs happily eating at their feeding stands while Johnny watches with delight; the same farm at sunset, the sun low and orange light fading as the pigs walk into their pens in a peaceful line.",
+        "sentences": [
+          {
+            "en": "Lunch time on a sunny day was especially fun, as Johnny watched all the pigs enjoying their food at their feeding stands.",
+            "zh": "晴天的午餐時間特別有趣，強尼看著所有豬在餵食架旁開心地吃東西。"
+          },
+          {
+            "en": "When the sun sank low and the orange light faded, Johnny would watch all the pigs go into their pens.",
+            "zh": "當太陽低低沉下、橙色的光漸漸消退時，強尼會看著所有豬走進豬欄。"
+          },
+          {
+            "en": "It was a view second to none.",
+            "zh": "那是無可比擬的景象。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Winter on the farm with light snow: a buyer in a brown coat talking with Johnny's parents by the fence, grown pigs being gently loaded onto a farm truck in the background, Johnny waving goodbye with a sad but trusting expression, his parents kneeling beside him comfortingly.",
+        "sentences": [
+          {
+            "en": "The pigs grew, and winter came.",
+            "zh": "豬兒們長大了，冬天也來了。"
+          },
+          {
+            "en": "A buyer came to the farm and placed an in-person order for many of the grown pigs, and soon they were loaded onto trucks.",
+            "zh": "一位買家來到農場，親自下了一筆訂單買下許多長大的豬，不久牠們就被裝上卡車。"
+          },
+          {
+            "en": "For Johnny, it was time to say goodbye.",
+            "zh": "對強尼來說，這是道別的時候了。"
+          },
+          {
+            "en": "His parents told him only that the pigs would not survive the cold winter if they stayed on the farm, so they were being taken to a better place.",
+            "zh": "父母只告訴他，如果豬兒們留在農場，就熬不過寒冷的冬天，所以牠們要被帶去一個更好的地方。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Early spring on the farm with fresh green grass and blossoms: Johnny smiling hopefully at a new group of cute pink piglets in a clean pen, reaching out a gentle hand to greet his new friends, soft hopeful light.",
+        "sentences": [
+          {
+            "en": "Were they lying? Maybe!",
+            "zh": "他們在說謊嗎？也許吧！"
+          },
+          {
+            "en": "Did Johnny believe his parents? Yes, he did!",
+            "zh": "強尼相信父母嗎？是的，他相信！"
+          },
+          {
+            "en": "After all, a new group of cute piglets would come in spring, and he hoped they would become his new friends.",
+            "zh": "畢竟，春天會來一群可愛的小豬，他希望牠們會成為他的新朋友。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 71,
+    "title_en": "The Tale of Oinks",
+    "title_zh": "哼哼豬的故事",
+    "unit": 26,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "n.",
+        "word": "child",
+        "zh": "小孩"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "cold",
+        "zh": "感冒；寒冷"
+      },
+      {
+        "n": 3,
+        "pos": "n.",
+        "word": "count",
+        "zh": "計數；計算"
+      },
+      {
+        "n": 4,
+        "pos": "prep.",
+        "word": "down",
+        "zh": "向下"
+      },
+      {
+        "n": 5,
+        "pos": "v.",
+        "word": "drive",
+        "zh": "開車"
+      },
+      {
+        "n": 6,
+        "pos": "adj.",
+        "word": "equal",
+        "zh": "相等的；平等的"
+      },
+      {
+        "n": 7,
+        "pos": "adj.",
+        "word": "fine",
+        "zh": "好的"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "hello",
+        "zh": "（表示問候的）你好；哈囉"
+      },
+      {
+        "n": 9,
+        "pos": "adj.",
+        "word": "human",
+        "zh": "人類的"
+      },
+      {
+        "n": 10,
+        "pos": "adj.",
+        "word": "in",
+        "zh": "在裡面的"
+      },
+      {
+        "n": 11,
+        "pos": "v.",
+        "word": "jump",
+        "zh": "跳躍"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "jump",
+        "zh": "跳躍；暴漲"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "let",
+        "zh": "讓"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "lie",
+        "zh": "說謊；躺"
+      },
+      {
+        "n": 15,
+        "pos": "adv.",
+        "word": "low",
+        "zh": "低；向下地；低聲地；低價地"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "lunch",
+        "zh": "午餐"
+      },
+      {
+        "n": 17,
+        "pos": "adv.",
+        "word": "much",
+        "zh": "非常；很；差不多；幾乎"
+      },
+      {
+        "n": 18,
+        "pos": "v.",
+        "word": "near",
+        "zh": "近；接近；幾乎；差不多"
+      },
+      {
+        "n": 19,
+        "pos": "adj.",
+        "word": "north",
+        "zh": "北方的"
+      },
+      {
+        "n": 20,
+        "pos": "adv.",
+        "word": "not",
+        "zh": "不（構成助動詞的否定形式）"
+      },
+      {
+        "n": 21,
+        "pos": "adj.",
+        "word": "orange",
+        "zh": "橙色的"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "order",
+        "zh": "定單"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "pencil",
+        "zh": "鉛筆"
+      },
+      {
+        "n": 24,
+        "pos": "n.",
+        "word": "pig",
+        "zh": "豬"
+      },
+      {
+        "n": 25,
+        "pos": "v.",
+        "word": "quiet",
+        "zh": "使安靜；撫慰；安慰"
+      },
+      {
+        "n": 26,
+        "pos": "adj.",
+        "word": "safe",
+        "zh": "安全的"
+      },
+      {
+        "n": 27,
+        "pos": "adv.",
+        "word": "second",
+        "zh": "居第二位；第二；其次"
+      },
+      {
+        "n": 28,
+        "pos": "v.",
+        "word": "show",
+        "zh": "表演；顯示"
+      },
+      {
+        "n": 29,
+        "pos": "n.",
+        "word": "stand",
+        "zh": "攤子；停止；站立；立場；態度"
+      },
+      {
+        "n": 30,
+        "pos": "v.",
+        "word": "tell",
+        "zh": "告訴"
+      },
+      {
+        "n": 31,
+        "pos": "adv.",
+        "word": "yes",
+        "zh": "是"
+      }
+    ]
+  }
+}

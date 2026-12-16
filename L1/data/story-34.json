@@ -1,0 +1,403 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small village with an old stone church, a tall tower with a silver cross, quiet streets, and a block of small shops. Peaceful and curious mood, warm and hopeful at the end. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Timmy: a curious boy about 10 years old, short black hair, bright dark eyes; he wears a teal hoodie, beige shorts, and white sneakers throughout, and blue pajamas in bed on the last page. Priest: a kind man in his fifties, short grey-streaked black hair, glasses, a dark suit, white shirt, and a red tie. Worker: a tired but friendly man in his forties, short black hair, a brown work jacket, grey trousers, and a flat cap, pushing a wooden cart full of old radios. Villagers and worshippers: men, women, and older people in simple Sunday clothes. Dove: a gentle white dove. Rat: a small grey rat, not scary. Careless driver: seen briefly in a small blue car. Consistent characters and outfits on every page.",
+    "code": "L1U34",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Sunday morning in a small village: an old stone church with a tall tower and a silver cross on top, villagers and visitors walking toward it along a quiet street, warm sunlight, the church clearly the chief landmark of the village.",
+        "sentences": [
+          {
+            "en": "In a small village, there was an old church.",
+            "zh": "在一個小村莊裡，有一座古老的教堂。"
+          },
+          {
+            "en": "Its tall tower had a silver cross on top, and the church was the chief landmark of the village.",
+            "zh": "它高高的塔樓頂端有一座銀色的十字架，而這座教堂是村莊最主要的地標。"
+          },
+          {
+            "en": "It had even appeared in many local plays, always drawing the attention of villagers and visitors.",
+            "zh": "它甚至出現在許多當地的戲劇中，總是吸引村民和訪客的注意。"
+          },
+          {
+            "en": "Every Sunday, the villagers gathered at the church to pray to God.",
+            "zh": "每個星期天，村民們都聚集在教堂裡向上帝祈禱。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the bright church: the priest in a dark suit, red tie, and glasses leading the Sunday service and speaking kindly to the worshippers, while young Timmy in a teal hoodie slips quietly in through a side door at the back, unnoticed.",
+        "sentences": [
+          {
+            "en": "The church had a priest who had mastered the art of leading the Sunday service.",
+            "zh": "這座教堂有一位牧師，他已經精通主持主日禮拜的藝術。"
+          },
+          {
+            "en": "He would speak about the teachings of Jesus and about faith; talking about faith was an important part of the service.",
+            "zh": "他會講述耶穌的教導和信仰；談論信仰是禮拜中重要的一部分。"
+          },
+          {
+            "en": "One Sunday, a kid named Timmy was passing by the church.",
+            "zh": "一個星期天，一個名叫提米的小孩正經過教堂。"
+          },
+          {
+            "en": "Timmy was a curious child who always wanted to explore new places, so he slipped inside without anyone noticing.",
+            "zh": "提米是個好奇的孩子，總是想探索新的地方，所以他悄悄溜了進去，沒有人注意到。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Inside the church: the priest in a suit, red tie, and glasses addressing the worshippers, who listen with full attention; at the back, Timmy sits quietly on a chair, looking in amazement at a gentle white dove on a windowsill in bright light.",
+        "sentences": [
+          {
+            "en": "Inside, the priest, wearing a suit, a tie, and glasses, was addressing the worshippers, who were all ears.",
+            "zh": "在教堂裡，穿著西裝、打著領帶、戴著眼鏡的牧師正在向信眾致詞，信眾們都專心聆聽。"
+          },
+          {
+            "en": "Looking around, Timmy was amazed to see a dove sitting on a windowsill in the bright light.",
+            "zh": "提米環顧四周，驚訝地看見一隻鴿子坐在明亮光線中的窗台上。"
+          },
+          {
+            "en": "He had heard that the dove was a symbol of peace, and he felt a sense of calm.",
+            "zh": "他曾聽說鴿子是和平的象徵，他感到一陣平靜。"
+          },
+          {
+            "en": "So Timmy decided to act as calmly as that dove and sat quietly on a chair at the back of the church, even though he did not understand what the priest was saying.",
+            "zh": "於是提米決定像那隻鴿子一樣平靜地行動，靜靜地坐在教堂後面的一張椅子上，即使他聽不懂牧師在說什麼。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Inside the quiet church: a small grey rat running across the floor near the back chairs; Timmy bravely tossing a small stone near it to scare it away while the worshippers keep listening, unaware, and the white dove watches from the windowsill.",
+        "sentences": [
+          {
+            "en": "Then he noticed a rat running across the floor.",
+            "zh": "接著，他注意到一隻老鼠跑過地板。"
+          },
+          {
+            "en": "Timmy thought rats were yucky creatures, but he was afraid that telling someone would disturb the others.",
+            "zh": "提米覺得老鼠是噁心的動物，但他擔心告訴別人會打擾其他人。"
+          },
+          {
+            "en": "So, bravely, he picked up a small stone and threw it near the rat to scare it away, not to make a kill.",
+            "zh": "於是，他勇敢地撿起一顆小石頭，把它丟在老鼠附近嚇走牠，而不是要殺死牠。"
+          },
+          {
+            "en": "He had to do it twice, because the rat came back.",
+            "zh": "他不得不這樣做兩次，因為老鼠又跑回來了。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Outside the church by its stone stairs: a tired worker in a brown jacket and flat cap with a wooden cart full of old radios, the cart blocked by the stairs; Timmy has come out and is talking with him, the church tower behind them.",
+        "sentences": [
+          {
+            "en": "While the priest was talking, Timmy heard wheels rolling outside.",
+            "zh": "牧師講話的時候，提米聽見外面有輪子滾動的聲音。"
+          },
+          {
+            "en": "He turned around and saw a worker pushing a cart full of old radios, but some stairs blocked the cart.",
+            "zh": "他轉過身，看見一名工人推著一輛裝滿舊收音機的手推車，但一些階梯擋住了手推車。"
+          },
+          {
+            "en": "Curious again, Timmy went out to see what was going on, and he soon understood that the man was looking for a good place to market the radios.",
+            "zh": "提米又好奇了起來，他走出去看看發生了什麼事，很快就明白那個人正在找一個好地方銷售這些收音機。"
+          },
+          {
+            "en": "But the church was not the right place for selling, so the worker was wasting his time; selling there could even bring a heavy fine.",
+            "zh": "但教堂不是適合販賣的地方，所以那名工人是在浪費時間；在那裡販賣甚至可能招來一筆沉重的罰款。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "On the village street: Timmy and the worker pushing the cart of old radios together, a small blue car speeding past them a little too close, and ahead of them a block lined with small shops in warm afternoon light.",
+        "sentences": [
+          {
+            "en": "When Timmy told the man this, the man looked very down.",
+            "zh": "當提米把這件事告訴那個人時，那個人看起來非常沮喪。"
+          },
+          {
+            "en": "Timmy asked if he would like some help, and the worker agreed at once.",
+            "zh": "提米問他是否需要幫忙，那名工人立刻同意了。"
+          },
+          {
+            "en": "Together, they pushed the cart along the street, and a careless driver sped past and almost hit them.",
+            "zh": "他們一起沿著街道推著手推車，一名粗心的司機疾駛而過，差點撞到他們。"
+          },
+          {
+            "en": "At the end of the street, they reached a block lined with shops, and the worker thanked Timmy and headed toward the shops.",
+            "zh": "在街道的盡頭，他們到達了一個兩旁都是商店的街區，工人向提米道謝，然後朝商店走去。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "A gentle split scene: on one side Timmy back inside the church, listening to the priest speak about kindness; on the other side, that night, Timmy in blue pajamas lying in bed and smiling as he thinks about his adventure, a white dove silhouetted at the moonlit window.",
+        "sentences": [
+          {
+            "en": "Timmy wished the worker good luck and hurried back to the church, feeling like a hero; it was a super feeling.",
+            "zh": "提米祝工人好運，然後趕回教堂，感覺自己像個英雄；那是一種超棒的感覺。"
+          },
+          {
+            "en": "Inside, the priest was speaking about the importance of kindness and helping others.",
+            "zh": "在教堂裡，牧師正在講述善良和幫助別人的重要性。"
+          },
+          {
+            "en": "“Maybe tonight will be a good night for the worker,” Timmy thought.",
+            "zh": "「也許今晚對那名工人來說會是個美好的夜晚。」提米心想。"
+          },
+          {
+            "en": "That night, as Timmy lay in bed thinking about his adventure at the old church, he realized that even a small act of kindness can make a big difference in someone's life.",
+            "zh": "那天晚上，提米躺在床上想著他在古老教堂的冒險，他明白，即使是一個小小的善行，也能為別人的生活帶來很大的改變。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 91,
+    "title_en": "The Dove's Call",
+    "title_zh": "鴿子的呼喚",
+    "unit": 34,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "v.",
+        "word": "act",
+        "zh": "扮演；行動"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "act",
+        "zh": "（議會通過的）法案；行為"
+      },
+      {
+        "n": 3,
+        "pos": "n.; v.",
+        "word": "address",
+        "zh": "地址；演說；寫上收件人姓名地址；向...致詞"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "agree",
+        "zh": "同意"
+      },
+      {
+        "n": 5,
+        "pos": "adv.",
+        "word": "always",
+        "zh": "總是"
+      },
+      {
+        "n": 6,
+        "pos": "v.",
+        "word": "block",
+        "zh": "阻塞；阻止"
+      },
+      {
+        "n": 7,
+        "pos": "n.",
+        "word": "block",
+        "zh": "街區；大塊"
+      },
+      {
+        "n": 8,
+        "pos": "adj.",
+        "word": "chief",
+        "zh": "為首的；主要的"
+      },
+      {
+        "n": 9,
+        "pos": "n.",
+        "word": "church",
+        "zh": "教堂"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "dove",
+        "zh": "鴿"
+      },
+      {
+        "n": 11,
+        "pos": "adj.",
+        "word": "down",
+        "zh": "情緒低落；消沈；（分期付款的）第一期的"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "driver",
+        "zh": "司機"
+      },
+      {
+        "n": 13,
+        "pos": "n.",
+        "word": "ear",
+        "zh": "耳朵"
+      },
+      {
+        "n": 14,
+        "pos": "n.",
+        "word": "fine",
+        "zh": "好天氣；罰金；罰款"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "glasses",
+        "zh": "眼鏡"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "kid",
+        "zh": "小孩"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "kill",
+        "zh": "獵獲物；屠殺"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "light",
+        "zh": "光線；燈"
+      },
+      {
+        "n": 19,
+        "pos": "v.",
+        "word": "market",
+        "zh": "（在市場上）銷售；營銷"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "master",
+        "zh": "精通"
+      },
+      {
+        "n": 21,
+        "pos": "adv.",
+        "word": "maybe",
+        "zh": "可能；也許"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "part",
+        "zh": "部份"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "play",
+        "zh": "遊戲；戲劇"
+      },
+      {
+        "n": 24,
+        "pos": "n.",
+        "word": "radio",
+        "zh": "收音機"
+      },
+      {
+        "n": 25,
+        "pos": "n.",
+        "word": "rat",
+        "zh": "老鼠"
+      },
+      {
+        "n": 26,
+        "pos": "adj.",
+        "word": "right",
+        "zh": "右邊；對的"
+      },
+      {
+        "n": 27,
+        "pos": "v.",
+        "word": "roll",
+        "zh": "捲；滾"
+      },
+      {
+        "n": 28,
+        "pos": "v.",
+        "word": "see",
+        "zh": "看見"
+      },
+      {
+        "n": 29,
+        "pos": "adj.",
+        "word": "silver",
+        "zh": "銀的；銀白的"
+      },
+      {
+        "n": 30,
+        "pos": "v.",
+        "word": "speak",
+        "zh": "說；講"
+      },
+      {
+        "n": 31,
+        "pos": "adj.",
+        "word": "super",
+        "zh": "超級的"
+      },
+      {
+        "n": 32,
+        "pos": "adj.",
+        "word": "that",
+        "zh": "那；那個"
+      },
+      {
+        "n": 33,
+        "pos": "v.",
+        "word": "throw",
+        "zh": "投；拋"
+      },
+      {
+        "n": 34,
+        "pos": "n.",
+        "word": "tie",
+        "zh": "結；領帶；平手"
+      },
+      {
+        "n": 35,
+        "pos": "n.",
+        "word": "tonight",
+        "zh": "今夜；今晚"
+      },
+      {
+        "n": 36,
+        "pos": "adv.",
+        "word": "twice",
+        "zh": "兩次"
+      },
+      {
+        "n": 37,
+        "pos": "v.",
+        "word": "waste",
+        "zh": "浪費"
+      },
+      {
+        "n": 38,
+        "pos": "n.",
+        "word": "worker",
+        "zh": "工人"
+      },
+      {
+        "n": 39,
+        "pos": "adj.",
+        "word": "yucky",
+        "zh": "討人厭的；噁心的"
+      }
+    ]
+  }
+}

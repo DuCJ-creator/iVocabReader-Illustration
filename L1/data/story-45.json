@@ -1,0 +1,265 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a grand museum with tall columns, ancient Egyptian mummy cases and artifacts, a small historic airplane, a cozy museum café, a friendly police chief talking with children, a warm bookstore, and a family dinner at home in the evening. Cheerful, gentle, curious mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Sam: a thoughtful 18-year-old boy, short black hair, bright curious eyes; he wears a blue button-up shirt, khaki pants, and white sneakers all day. Lily: Sam's cheerful 10-year-old younger sister, long black hair in a ponytail with a red hair tie; she wears a yellow striped T-shirt, denim shorts, and pink sneakers. Mother: a kind woman in her mid-40s, shoulder-length dark-brown hair; she wears a soft green blouse and beige pants. Father: a friendly man in his late 40s, short black hair with a little gray; he wears a gray polo shirt and dark-blue pants. The museum guide: a knowledgeable woman in her 30s with her hair in a bun, wearing a navy blazer. The police chief: a friendly man in his 50s in a neat dark-blue police uniform and cap. The mummy cases, the small historic airplane, and Sam's new book about ancient civilizations look the same wherever they appear. Consistent characters and outfits on every page.",
+    "code": "L1U45",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Sam's eighteenth birthday: Sam smiling with his mother, father, and younger sister Lily at home, the family getting ready to go out together to celebrate, bright morning light.",
+        "sentences": [
+          {
+            "en": "Today was a special day for Sam, as he turned eighteen.",
+            "zh": "今天對 Sam 來說是個特別的日子，因為他滿十八歲了。"
+          },
+          {
+            "en": "To celebrate, his family planned to go to the museum.",
+            "zh": "為了慶祝，他的家人計畫去博物館。"
+          },
+          {
+            "en": "Sam was excited because he loved learning about history and was especially interested in the ancient artifacts on display.",
+            "zh": "Sam 很興奮，因為他喜歡學習歷史，尤其對展出的古代文物很感興趣。"
+          },
+          {
+            "en": "His mother had always encouraged his curiosity.",
+            "zh": "他的媽媽一直鼓勵他的好奇心。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the grand museum entrance hall with tall columns: little Lily tugging at the sleeve of Sam's blue shirt and pointing eagerly, the family following signs up toward the top floor, other visitors around them, ancient Egyptian statues in the background.",
+        "sentences": [
+          {
+            "en": "As they entered the museum, Sam felt a pull on his shirt.",
+            "zh": "他們一走進博物館，Sam 就感覺有人拉了一下他的襯衫。"
+          },
+          {
+            "en": "It was Lily, Sam's younger sister, who wanted to see the mummies.",
+            "zh": "是 Sam 的妹妹 Lily，她想去看木乃伊。"
+          },
+          {
+            "en": "The mummy exhibit was on the top floor, so they followed the signs and made their way up.",
+            "zh": "木乃伊展覽在最頂樓，所以他們跟著指示牌往上走。"
+          },
+          {
+            "en": "The museum was pretty crowded, but they found a quiet corner where a guide was explaining the history of the ancient Egyptians.",
+            "zh": "博物館裡人相當多，但他們找到一個安靜的角落，那裡有一位嚮導正在講解古埃及人的歷史。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "The guide explaining beside glass cases with mummies and ancient Egyptian artifacts while Sam listens eagerly and asks questions; nearby, to one side, the aviation section with a small historic airplane that Sam gazes at with wonder.",
+        "sentences": [
+          {
+            "en": "The guide knew a great deal and did an excellent job of explaining how the mummies were preserved.",
+            "zh": "這位嚮導知識豐富，把木乃伊如何保存講解得非常好。"
+          },
+          {
+            "en": "Sam wanted to learn as much as possible about ancient Egypt, so he asked many questions.",
+            "zh": "Sam 想盡可能多了解古埃及，所以他問了很多問題。"
+          },
+          {
+            "en": "Next, they visited the aviation section, which was to the left of the mummy exhibit.",
+            "zh": "接著，他們參觀了航空展區，它就在木乃伊展覽的左邊。"
+          },
+          {
+            "en": "Sam had always dreamed of learning to fly, and the exhibit displayed many historic aircraft and information about flight, including a model of the first airplane.",
+            "zh": "Sam 一直夢想著學會飛行，這個展區展示了許多歷史悠久的飛行器和有關飛行的資訊，其中還包括第一架飛機的模型。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "The family resting at a cozy museum café table with bowls of soup and sandwiches, father joking and pretending to be tired while everyone laughs, warm light and museum visitors in the background.",
+        "sentences": [
+          {
+            "en": "Feeling hungry, the family decided to take a break at the museum café.",
+            "zh": "家人覺得肚子餓了，決定在博物館的咖啡廳休息一下。"
+          },
+          {
+            "en": "They ordered some soup and sandwiches, and Sam's father joked that he needed a good meal to stay strong because he felt weak after all that walking.",
+            "zh": "他們點了一些湯和三明治，Sam 的爸爸開玩笑說，他走了這麼多路，覺得全身無力，需要好好吃一頓來保持體力。"
+          },
+          {
+            "en": "They laughed and enjoyed their meal while talking about all the interesting things they had seen so far.",
+            "zh": "他們邊笑邊享用餐點，聊著到目前為止看到的所有有趣事物。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Near the museum entrance, a friendly police chief in uniform talking with a group of children and showing them his equipment, a few policemen standing nearby, Sam and his family watching with interest.",
+        "sentences": [
+          {
+            "en": "As they were leaving the museum, they noticed a group of policemen near the entrance.",
+            "zh": "他們離開博物館時，注意到入口附近有一群警察。"
+          },
+          {
+            "en": "The police chief was talking to a group of children, explaining his job and showing them his equipment.",
+            "zh": "警察局長正在和一群孩子說話，向他們說明他的工作，並展示他的裝備。"
+          },
+          {
+            "en": "Sam thought it was a great idea to teach kids about the role the police play in building a just society.",
+            "zh": "Sam 覺得，讓孩子了解警察在建立一個公平正義的社會中所扮演的角色，是個很好的想法。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "A warm bookstore where Sam happily holds his new book about ancient civilizations beside his father, then the family sitting down together for dinner at home in the evening, Sam thanking them with a happy, hopeful smile, warm lamplight.",
+        "sentences": [
+          {
+            "en": "On their way home, they stopped at a bookstore, where Sam's parents had promised to buy him a book as a birthday gift.",
+            "zh": "回家的路上，他們在一家書店停了下來，Sam 的爸媽曾答應買一本書當作他的生日禮物。"
+          },
+          {
+            "en": "After learning about ancient Egypt, Sam wanted to get a book about ancient civilizations, and his dad happily bought it for him.",
+            "zh": "了解了古埃及之後，Sam 想買一本關於古代文明的書，爸爸很開心地買給了他。"
+          },
+          {
+            "en": "That evening, as they sat down for dinner, Sam thanked his family for the wonderful birthday trip.",
+            "zh": "那天晚上，他們坐下來吃晚餐時，Sam 感謝家人給了他這趟美好的生日之旅。"
+          },
+          {
+            "en": "He knew that turning eighteen meant more learning and exploration, and he was excited about the many adventures that lay ahead.",
+            "zh": "他知道，滿十八歲意味著更多的學習和探索，他對未來許多即將到來的冒險感到興奮。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 119,
+    "title_en": "A Special Birthday Gift",
+    "title_zh": "特別的生日禮物",
+    "unit": 45,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "n.",
+        "word": "chief",
+        "zh": "首領；長官"
+      },
+      {
+        "n": 2,
+        "pos": "adv.",
+        "word": "down",
+        "zh": "向下；下降；（境況）變差；減少；減弱"
+      },
+      {
+        "n": 3,
+        "pos": "n. adj.",
+        "word": "eighteen",
+        "zh": "十八（的）"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "fly",
+        "zh": "飛"
+      },
+      {
+        "n": 5,
+        "pos": "v.",
+        "word": "follow",
+        "zh": "遵循；跟隨"
+      },
+      {
+        "n": 6,
+        "pos": "v.",
+        "word": "get",
+        "zh": "得到；拿到"
+      },
+      {
+        "n": 7,
+        "pos": "v.",
+        "word": "go",
+        "zh": "去；走"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "guide",
+        "zh": "嚮導"
+      },
+      {
+        "n": 9,
+        "pos": "adj.",
+        "word": "just",
+        "zh": "正直的；公平的；應得的；正確的"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "left",
+        "zh": "左；左邊；激進分子們"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "mummy",
+        "zh": "木乃伊；（兒語）媽媽"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "policeman",
+        "zh": "警察；警員"
+      },
+      {
+        "n": 13,
+        "pos": "adj.",
+        "word": "possible",
+        "zh": "可能的"
+      },
+      {
+        "n": 14,
+        "pos": "adv.",
+        "word": "pretty",
+        "zh": "十分地"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "pull",
+        "zh": "拉；拖；吸引（力）"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "shirt",
+        "zh": "襯衫"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "soup",
+        "zh": "湯"
+      },
+      {
+        "n": 18,
+        "pos": "v.",
+        "word": "teach",
+        "zh": "教"
+      },
+      {
+        "n": 19,
+        "pos": "adv.",
+        "word": "today",
+        "zh": "今天；當代"
+      },
+      {
+        "n": 20,
+        "pos": "adj.",
+        "word": "top",
+        "zh": "最高的"
+      },
+      {
+        "n": 21,
+        "pos": "adj.",
+        "word": "weak",
+        "zh": "虛弱的"
+      }
+    ]
+  }
+}

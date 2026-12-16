@@ -1,0 +1,337 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a theater stage with red curtains in the early pages and a simple house, vegetable garden, kitchen, and study in the later pages. Moving and hopeful mood on stage, quiet and peaceful at home. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "John: a warm, calm man in his thirties, short black hair, kind dark eyes, gentle smile; on stage he wears a dark navy suit with a white shirt, at home the same man wears a plain green T-shirt, blue jeans, and sandals. Audience and fans: a diverse group of adults in everyday clothes, some with tears in their eyes at the theater, curious but not unkind outside it. Settings: a warm theater stage with red curtains and soft spotlights, and John's simple house with a small vegetable garden beside it, a cozy kitchen, and a quiet study with a wooden desk and bookshelves. Consistent characters and outfits on every page.",
+    "code": "L1U35",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "On a warm theater stage with red curtains and soft spotlights, John the actor in a dark navy suit performing with deep feeling, one hand over his heart; in the front rows, audience members watching with moved expressions and tears in their eyes.",
+        "sentences": [
+          {
+            "en": "John was an actor, known for his ability to touch the audience's hearts and stir a wide range of feelings.",
+            "zh": "約翰是一位演員，以能觸動觀眾的心、喚起各種情感而聞名。"
+          },
+          {
+            "en": "His live shows totaled more than two hundred.",
+            "zh": "他的現場演出總計超過兩百場。"
+          },
+          {
+            "en": "He was also a good director.",
+            "zh": "他也是一位優秀的導演。"
+          },
+          {
+            "en": "His plays were known for taking hold of the audience's hearts during a live show.",
+            "zh": "他的戲劇以在現場演出時緊緊抓住觀眾的心而聞名。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "John on stage looking out warmly at the audience's faces, many of them with tears in their eyes; beside the stage, fellow performers listening as John speaks to them with a sincere, encouraging expression.",
+        "sentences": [
+          {
+            "en": "During shows, he loved to look at the audience's faces, eyeing the many people who had tears in their eyes.",
+            "zh": "演出時，他喜歡看著觀眾的臉，注視著許多眼中含淚的人。"
+          },
+          {
+            "en": "People often heard him say, “The people in the audience are here for a reason: they want to enjoy the show.”",
+            "zh": "人們常聽到他說：「觀眾來到這裡是有原因的：他們想享受這場演出。」"
+          },
+          {
+            "en": "“Only by working hard can we give them the best show.”",
+            "zh": "「只有努力工作，我們才能給他們最好的演出。」"
+          },
+          {
+            "en": "Above all, he did his best to make sure no one in the audience felt wronged after paying for a bad play.",
+            "zh": "最重要的是，他盡力確保沒有觀眾在付錢看了一齣不好的戲之後覺得受了委屈。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Outside the theater, curious fans following John and peering toward his simple house, a few whispering unkindly; through the garden gate, John in his green T-shirt and jeans is seen living quietly and simply, watering vegetables, unaware of the attention.",
+        "sentences": [
+          {
+            "en": "Some of John's fans wanted to pry into his personal life, and a few even made little digs at him when he kept it private.",
+            "zh": "約翰的一些粉絲想窺探他的私人生活，有些人甚至在他保持低調時對他冷嘲熱諷。"
+          },
+          {
+            "en": "It was hard for John to escape their constant chase after news about his private life.",
+            "zh": "約翰很難擺脫他們對他私人生活消息的窮追不捨。"
+          },
+          {
+            "en": "But what they found went against everything they had expected or imagined: away from the stage, John was simply a human living a simple life.",
+            "zh": "但他們所發現的，與他們所期待或想像的一切完全相反：離開舞台後，約翰只是一個過著簡單生活的人。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Early morning beside John's simple house: John in a green T-shirt, jeans, and sandals stretching his arms in the sunlight, then carrying a woven basket and turning left toward the small piece of land beside the house, full of green vegetable rows after rain.",
+        "sentences": [
+          {
+            "en": "In the morning, after getting up, he would stretch his arms and flex his fingers to get ready for the day.",
+            "zh": "早上起床後，他會伸展手臂、活動手指，為一天做好準備。"
+          },
+          {
+            "en": "Then he would carry a basket and turn left toward the small piece of land beside his house, where he grew vegetables.",
+            "zh": "然後，他會提著籃子，向左轉，走向房子旁邊那小塊土地，他在那裡種蔬菜。"
+          },
+          {
+            "en": "Growing vegetables there not only helped green the area, but also provided his family with fresh, natural food.",
+            "zh": "在那裡種蔬菜不僅有助於綠化那一帶，也為他的家人提供了新鮮、天然的食物。"
+          },
+          {
+            "en": "His vegetables grew well, especially after plenty of rain.",
+            "zh": "他的蔬菜長得很好，尤其是在雨水充足之後。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "In John's cozy kitchen, a basket of freshly picked vegetables on the wooden table; John spooning fish from an open can into a big mug of vegetable soup, steam rising, a simple peaceful breakfast.",
+        "sentences": [
+          {
+            "en": "After gathering some fresh vegetables, he would go back to the house and make breakfast.",
+            "zh": "採集了一些新鮮蔬菜後，他會回到屋裡做早餐。"
+          },
+          {
+            "en": "His favorite dish was a special soup made with fresh vegetables and fish.",
+            "zh": "他最喜歡的菜是一道用新鮮蔬菜和魚做的特製湯。"
+          },
+          {
+            "en": "He would spoon fish out of a can and put it into a big mug of soup.",
+            "zh": "他會用湯匙從罐頭裡舀出魚，放進一大杯湯裡。"
+          },
+          {
+            "en": "He ate this way every day.",
+            "zh": "他每天都這樣吃。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "John in his quiet study in the late afternoon, writing stories at a wooden desk beside bookshelves, soft light through the window; he pauses, touches his stomach hungrily, and stands up to walk out of the study toward the kitchen.",
+        "sentences": [
+          {
+            "en": "On days when he did not need to work at the theater, he enjoyed staying in his study, penning stories.",
+            "zh": "在不需要去劇院工作的日子裡，他喜歡待在書房裡寫故事。"
+          },
+          {
+            "en": "He would often write for long hours without stopping, until he felt hungry.",
+            "zh": "他常常連續寫好幾個小時不停下來，直到感到肚子餓。"
+          },
+          {
+            "en": "Then he would ask himself, “What am I going to have for dinner tonight?” and walk out of his study.",
+            "zh": "然後他會問自己：「我今晚晚餐要吃什麼？」接著走出書房。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 95,
+    "title_en": "A Journey from the Stage to Simplicity",
+    "title_zh": "從舞台走向簡樸",
+    "unit": 35,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adj.; adv.; prep.",
+        "word": "above",
+        "zh": "上文的；前述的；在上面"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "actor",
+        "zh": "男演員"
+      },
+      {
+        "n": 3,
+        "pos": "prep.",
+        "word": "against",
+        "zh": "反對"
+      },
+      {
+        "n": 4,
+        "pos": "n.",
+        "word": "arm",
+        "zh": "手臂"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "basket",
+        "zh": "籃子"
+      },
+      {
+        "n": 6,
+        "pos": "n.; v.",
+        "word": "breakfast",
+        "zh": "早餐；吃早餐；為...供應早餐"
+      },
+      {
+        "n": 7,
+        "pos": "v.",
+        "word": "can",
+        "zh": "能；會；可能；可以；必須"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "can",
+        "zh": "金屬罐"
+      },
+      {
+        "n": 9,
+        "pos": "n.",
+        "word": "chase",
+        "zh": "追逐；追擊；角逐"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "dig",
+        "zh": "刺；戳；碰；挖苦"
+      },
+      {
+        "n": 11,
+        "pos": "prep.",
+        "word": "during",
+        "zh": "在...期間"
+      },
+      {
+        "n": 12,
+        "pos": "v.",
+        "word": "eye",
+        "zh": "看；注視；審視"
+      },
+      {
+        "n": 13,
+        "pos": "n.",
+        "word": "feelings",
+        "zh": "感覺；觸覺"
+      },
+      {
+        "n": 14,
+        "pos": "n.",
+        "word": "finger",
+        "zh": "手指"
+      },
+      {
+        "n": 15,
+        "pos": "v.",
+        "word": "green",
+        "zh": "使成為綠色"
+      },
+      {
+        "n": 16,
+        "pos": "v.",
+        "word": "hear",
+        "zh": "聽見；聽審"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "heart",
+        "zh": "心臟"
+      },
+      {
+        "n": 18,
+        "pos": "adv.",
+        "word": "here",
+        "zh": "在這裡"
+      },
+      {
+        "n": 19,
+        "pos": "n.",
+        "word": "hold",
+        "zh": "抓住；握住；延遲；延期；耽擱"
+      },
+      {
+        "n": 20,
+        "pos": "n.",
+        "word": "human",
+        "zh": "人"
+      },
+      {
+        "n": 21,
+        "pos": "n.",
+        "word": "land",
+        "zh": "陸地"
+      },
+      {
+        "n": 22,
+        "pos": "adv.",
+        "word": "left",
+        "zh": "在左邊；向左"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "mug",
+        "zh": "（有柄）大杯子"
+      },
+      {
+        "n": 24,
+        "pos": "adv.",
+        "word": "only",
+        "zh": "只；僅僅；才；不料；反而"
+      },
+      {
+        "n": 25,
+        "pos": "v.",
+        "word": "pen",
+        "zh": "寫；寫作；囚禁"
+      },
+      {
+        "n": 26,
+        "pos": "n.",
+        "word": "rain",
+        "zh": "雨"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "reason",
+        "zh": "理由"
+      },
+      {
+        "n": 28,
+        "pos": "v.",
+        "word": "spoon",
+        "zh": "用匙舀；舀取"
+      },
+      {
+        "n": 29,
+        "pos": "adv.",
+        "word": "tonight",
+        "zh": "今夜；今晚"
+      },
+      {
+        "n": 30,
+        "pos": "v.",
+        "word": "total",
+        "zh": "總計；合計"
+      },
+      {
+        "n": 31,
+        "pos": "v.",
+        "word": "want",
+        "zh": "想要"
+      },
+      {
+        "n": 32,
+        "pos": "v.",
+        "word": "work",
+        "zh": "工作；運轉"
+      },
+      {
+        "n": 33,
+        "pos": "v.",
+        "word": "wrong",
+        "zh": "冤枉；委屈；無禮地對待"
+      }
+    ]
+  }
+}

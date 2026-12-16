@@ -1,0 +1,263 @@
+{
+  "story": {
+    "unit": 11,
+    "code": "L1U11",
+    "title_en": "The Poetic Journey of a Young Boy",
+    "title_zh": "一個小男孩的詩意旅程",
+    "pdf_page": 32,
+    "character_guide": "Tommy: 11-year-old boy, short neat brown hair, thoughtful gentle expression, navy-blue sweater over a white collared shirt, khaki trousers, brown shoes, holding a small notebook of his poems. Townspeople: friendly diverse small-town families and neighbours in casual autumn clothes. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, cozy small town in November, town common with green lawn, autumn trees, small wooden stage, houses in the distance. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A sunny November morning in a small friendly town where neighbours greet and support one another; townspeople planning their annual gathering, and 11-year-old Tommy with his poem notebook deciding to do something special this year.",
+        "sentences": [
+          {
+            "en": "In a small town, everyone knew each other and shared the belief in staying together and supporting one another.",
+            "zh": "在一個小鎮上，大家彼此認識，並共同堅信要團結在一起、互相扶持。"
+          },
+          {
+            "en": "This story begins on a sunny morning in November, when the community was planning their annual gathering to celebrate the town's history and spirit.",
+            "zh": "這個故事始於十一月一個陽光明媚的早晨，當時社區正在籌劃一年一度的聚會，以慶祝小鎮的歷史與精神。"
+          },
+          {
+            "en": "Tommy, an eleven-year-old boy who loved poetry, decided that he would do something special this year.",
+            "zh": "湯米是一個熱愛詩歌的十一歲男孩，他決定今年要做一件特別的事。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Young Tommy writing poems at a desk while other boys his age play with toy guns and nose around the playground outside; then Tommy reading a request that arrived in the mail, and later weaving words together at his desk late into the night under a warm lamp.",
+        "sentences": [
+          {
+            "en": "Tommy had been talented enough at writing poems ever since he was a little child, while other boys his age were interested in playing with toy guns and nosing around the playground.",
+            "zh": "湯米從小就在寫詩方面很有天分，而其他同齡男孩感興趣的是玩玩具槍，並在遊樂場上四處探看。"
+          },
+          {
+            "en": "Months ago, he received a request in the mail ordering some new poems from him for this year's gathering.",
+            "zh": "幾個月前，他收到一封信，信中向他訂購幾首為今年聚會而寫的新詩。"
+          },
+          {
+            "en": "Since then, he had been working on poems about the spirit of the town, weaving words together late into the night.",
+            "zh": "從那時起，他便一直創作關於小鎮精神的詩，常常把文字編織到深夜。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "As the gathering day approaches, Tommy looking both excited and nervous with six finished poems spread on his desk, his feelings for the town shining through; Tommy gathering his courage to let his voice be heard in public for the first time.",
+        "sentences": [
+          {
+            "en": "As the day of the gathering approached, Tommy felt a mixture of excitement and nervousness.",
+            "zh": "隨著聚會的日子接近，湯米感到既興奮又緊張。"
+          },
+          {
+            "en": "He had written six poems in total, with such ease that his feelings for the town and the people shone through brightly.",
+            "zh": "他總共已寫了六首詩，寫得如此輕鬆流暢，以至於他對小鎮和人們的感情鮮明地流露出來。"
+          },
+          {
+            "en": "He had never shared his poems in public before.",
+            "zh": "他以前從未在公開場合分享過自己的詩。"
+          },
+          {
+            "en": "He knew it was time to let his voice be heard, though.",
+            "zh": "不過，他知道，是時候讓大家聽見他的聲音了。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "The night before the event Tommy lying awake in bed running over the lines of his poem in his head; then the gathering at the town common, the open green where townspeople usually gather, filling with guests as Tommy's heart races.",
+        "sentences": [
+          {
+            "en": "The night before the event, Tommy couldn't sleep, running the lines over and over in his head, hoping they would be well-received.",
+            "zh": "活動前一晚，湯米睡不著，在腦海中一遍又一遍地複誦詩句，希望它們能受到好評。"
+          },
+          {
+            "en": "The gathering took place at the town common, a unit of open land where the townspeople usually gathered together.",
+            "zh": "聚會在鎮上的公共用地舉行，那是一處開放的土地，是鎮民平常聚集在一起的地方。"
+          },
+          {
+            "en": "As the common was peopled with guests, Tommy's heart raced.",
+            "zh": "隨著公共用地上擠滿了來賓，湯米的心跳加速。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Tommy downing a glass of water to calm his nervousness, then walking up to the small central stage on the town common, taking a deep breath and reading his poem in a steady voice to the seated townspeople; a moment of silence, then warm applause erupting from the crowd.",
+        "sentences": [
+          {
+            "en": "When it was his turn to speak, he downed a glass of water to calm his nervousness, then walked up to the center stage, took a deep breath, and began to read one of his poems; his voice was steady even though he was nervous.",
+            "zh": "輪到他發言時，他一口氣喝下一杯水，讓自己鎮定下來，然後走上中央的舞台，深吸一口氣，開始朗讀他的一首詩；即使很緊張，他的聲音依然沉穩。"
+          },
+          {
+            "en": "His poem spoke of the town's trials and triumphs and of the hope that even in times worse than any they had known, they found strength in each other.",
+            "zh": "他的詩談到小鎮經歷的考驗與勝利，也談到一種希望：即使在比他們所經歷過的任何時期都更艱難的時刻，他們也能在彼此身上找到力量。"
+          },
+          {
+            "en": "Last of all, as he finished reading the poem, the common fell silent for a moment, then the crowd erupted into applause.",
+            "zh": "最後，當他讀完這首詩時，公共用地上安靜了片刻，然後人群爆發出掌聲。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Tommy glowing with warmth after the applause, then that night lying in bed with a deep sense of fulfillment, feeling closer than ever to his town and understanding how sharing one's art brings people together.",
+        "sentences": [
+          {
+            "en": "Tommy felt a warmth spreading through him, realizing he had achieved what he set out to do.",
+            "zh": "湯米感到一股暖意在心中蔓延，意識到自己已經完成了原本想做的事。"
+          },
+          {
+            "en": "That night, after the event, as he lay in bed, Tommy felt a deep sense of fulfillment.",
+            "zh": "活動結束後的那天晚上，湯米躺在床上，感到深深的滿足。"
+          },
+          {
+            "en": "Through this experience, he had shared a part of himself with his town and felt closer to the town than ever.",
+            "zh": "透過這次經驗，他把自己的一部分分享給了小鎮，也覺得與小鎮比以往任何時候都更親近。"
+          },
+          {
+            "en": "Tommy understood better than ever that sharing one's art could be a powerful way to bring people together.",
+            "zh": "湯米比以往任何時候都更明白，分享自己的藝術可以是把人們凝聚在一起的有力方式。"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "common",
+        "pos": "n.",
+        "zh": "公共用地；公有地"
+      },
+      {
+        "n": 2,
+        "word": "down",
+        "pos": "v.",
+        "zh": "擊倒；一口氣喝下/吃下"
+      },
+      {
+        "n": 3,
+        "word": "ease",
+        "pos": "n.",
+        "zh": "容易；不費力；舒適；悠閒；放鬆；緩和"
+      },
+      {
+        "n": 4,
+        "word": "eleven",
+        "pos": "n.; adj.",
+        "zh": "十一（的）"
+      },
+      {
+        "n": 5,
+        "word": "enough",
+        "pos": "adv.",
+        "zh": "足夠地；充分地；很；十分"
+      },
+      {
+        "n": 6,
+        "word": "even",
+        "pos": "adv.",
+        "zh": "即使"
+      },
+      {
+        "n": 7,
+        "word": "feeling",
+        "pos": "n.",
+        "zh": "感覺"
+      },
+      {
+        "n": 8,
+        "word": "gun",
+        "pos": "n.; v.",
+        "zh": "槍；用槍射擊"
+      },
+      {
+        "n": 9,
+        "word": "last",
+        "pos": "adv.",
+        "zh": "最後地"
+      },
+      {
+        "n": 10,
+        "word": "mail",
+        "pos": "n.",
+        "zh": "信件"
+      },
+      {
+        "n": 11,
+        "word": "nose",
+        "pos": "v.",
+        "zh": "探問；探著；引導；嗅；聞"
+      },
+      {
+        "n": 12,
+        "word": "order",
+        "pos": "v.",
+        "zh": "點菜；訂購"
+      },
+      {
+        "n": 13,
+        "word": "over",
+        "pos": "adv.",
+        "zh": "在上方；越過；過分；太；再一次"
+      },
+      {
+        "n": 14,
+        "word": "people",
+        "pos": "v.",
+        "zh": "使人住在；居住於"
+      },
+      {
+        "n": 15,
+        "word": "poetry",
+        "pos": "n.",
+        "zh": "詩；詩歌；韻文"
+      },
+      {
+        "n": 16,
+        "word": "six",
+        "pos": "n.; adj.",
+        "zh": "六（的）"
+      },
+      {
+        "n": 17,
+        "word": "stay",
+        "pos": "v.",
+        "zh": "停留"
+      },
+      {
+        "n": 18,
+        "word": "this",
+        "pos": "adj.",
+        "zh": "這"
+      },
+      {
+        "n": 19,
+        "word": "though",
+        "pos": "adv.",
+        "zh": "（一般放在句尾）然而；還是"
+      },
+      {
+        "n": 20,
+        "word": "unit",
+        "pos": "n.",
+        "zh": "單位；單元；組件"
+      },
+      {
+        "n": 21,
+        "word": "word",
+        "pos": "n.",
+        "zh": "字"
+      },
+      {
+        "n": 22,
+        "word": "worse",
+        "pos": "adj.",
+        "zh": "更壞的；更差的"
+      }
+    ]
+  }
+}

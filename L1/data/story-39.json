@@ -1,0 +1,281 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, city streets in rain and snow, a cozy home in the evening, Sunday art and piano lessons, and a quiet piano contest hall. Tender, hopeful mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Jack: a kind cab driver in his late thirties, short dark-brown hair, warm brown eyes, gentle smile; he wears a blue denim shirt and dark trousers, with a brown jacket outdoors. Lily: Jack's daughter — a baby wrapped in a pale-yellow blanket on page 1, then the same girl at about ten years old from page 2 onward, long dark-brown hair, warm brown eyes; she wears a pale-yellow dress with a white cardigan at home and on Sundays, and a light-blue dress at the piano contest. Jack's cab is the same warm-yellow cab on every page. A vase of white lilies appears in their cozy home. Consistent characters and outfits on every page.",
+    "code": "L1U39",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Jack driving his warm-yellow cab through a rainy, snowy city street; then at home in soft window light, Jack tenderly holding baby Lily wrapped in a pale-yellow blanket, a vase of white lilies beside them.",
+        "sentences": [
+          {
+            "en": "Jack was a hard-working cab driver.",
+            "zh": "傑克是一位勤奮的計程車司機。"
+          },
+          {
+            "en": "Whether it rained or snowed, he went out to work.",
+            "zh": "無論下雨還是下雪，他都會出門工作。"
+          },
+          {
+            "en": "His wife died giving birth to their daughter, so Jack decided to name her Lily because his wife had loved lilies.",
+            "zh": "他的妻子在生下女兒時過世了，所以傑克決定為女兒取名莉莉，因為他的妻子生前喜歡百合花。"
+          },
+          {
+            "en": "From then on, Jack nursed and raised Lily all by himself.",
+            "zh": "從那時起，傑克獨自一人照護並撫養莉莉長大。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "A cozy home in the evening after supper: Jack and ten-year-old Lily at a small table under warm lamplight, reading a book together, writing in a notebook, and drawing a simple chart, a vase of white lilies nearby.",
+        "sentences": [
+          {
+            "en": "Although Jack worked hard all day, he always made time for Lily in the evening.",
+            "zh": "雖然傑克整天辛勤工作，他總是會在晚上撥出時間陪莉莉。"
+          },
+          {
+            "en": "After supper, they would read books together.",
+            "zh": "晚餐後，他們會一起讀書。"
+          },
+          {
+            "en": "They would also write sentences and draw charts.",
+            "zh": "他們也會寫句子、畫圖表。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A bright Sunday outdoors: Jack and Lily walking hand in hand through a sunny street, Lily carrying a watercolor painting; nearby, Lily at a piano lesson while Jack watches proudly and supportively.",
+        "sentences": [
+          {
+            "en": "On Sundays, Jack did not work.",
+            "zh": "星期日時，傑克不工作。"
+          },
+          {
+            "en": "Instead, he took Lily to her watercolor painting class or her piano lessons, and they enjoyed the outside world together on the way.",
+            "zh": "他改為帶莉莉去上水彩畫課或鋼琴課，兩人也在路上一起享受外面的世界。"
+          },
+          {
+            "en": "Like her mother, Lily had a gift for art, and she never grew tired of practice.",
+            "zh": "莉莉和媽媽一樣有藝術天分，而且從不厭倦練習。"
+          },
+          {
+            "en": "Jack always supported her.",
+            "zh": "傑克總是支持她。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "At home, Lily handing Jack a plain piece of paper with no writing on it; Jack looking surprised and thoughtful, a piano behind them, Lily watching him hopefully.",
+        "sentences": [
+          {
+            "en": "One day, Lily handed Jack a piece of paper, and what he saw surprised him.",
+            "zh": "有一天，莉莉遞給傑克一張紙，他看到的內容讓他很驚訝。"
+          },
+          {
+            "en": "It was an entry pass to a piano contest for the whole state.",
+            "zh": "那是一張全州鋼琴比賽的入場通行證。"
+          },
+          {
+            "en": "Jack knew the contest would be hard and that entering would mean at least two days away from work, but he let Lily decide for herself whether she wanted to enter.",
+            "zh": "傑克知道這場比賽會很不容易，參加比賽也代表他至少有兩天不能工作，但他還是讓莉莉自己決定是否要參賽。"
+          },
+          {
+            "en": "Even the smallest prize in her age group was one thousand dollars, and Lily wanted to win it and give the money to her father.",
+            "zh": "即使是她年齡組最小的獎項也有一千美元，莉莉想贏得獎金，把錢送給爸爸。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "A piano contest hall: Lily in a light-blue dress playing the grand piano beautifully; then the other players and audience leaving, Lily still sitting alone in her seat, looking down sadly in the quiet hall.",
+        "sentences": [
+          {
+            "en": "On the day of the contest, Lily played “Set Fire to the Rain” on the piano.",
+            "zh": "比賽當天，莉莉用鋼琴演奏了〈Set Fire to the Rain〉。"
+          },
+          {
+            "en": "She played well, but the other players were better, and she did not reach the final round.",
+            "zh": "她彈得很好，但其他參賽者更出色，她沒有進入決賽。"
+          },
+          {
+            "en": "She felt as if the judges had sentenced her to failure.",
+            "zh": "她覺得自己彷彿被評審宣判了失敗。"
+          },
+          {
+            "en": "After all the other players and the audience had walked clean out of the contest hall, Lily stayed in her seat.",
+            "zh": "在其他所有參賽者和觀眾都完全離開比賽廳之後，莉莉仍然坐在她的座位上。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Jack kneeling beside Lily's seat in the empty contest hall, gently touching her cheek and comforting her, Lily smiling again; then Jack giving her a gentle kiss on the head as they hold hands and walk happily to his warm-yellow cab outside.",
+        "sentences": [
+          {
+            "en": "She said, “I’m sorry, Dad. Have I troubled you?”",
+            "zh": "她說：「對不起，爸爸。我是不是給你添麻煩了？」"
+          },
+          {
+            "en": "Jack gently rubbed her cheek and said, “Of course not, darling. You did great, and it’s no big deal. To me, you will always be my young lady.”",
+            "zh": "傑克輕輕撫摸她的臉頰，說：「當然沒有，親愛的。你表現得很棒，這沒什麼大不了的。對我來說，你永遠是我的小淑女。」"
+          },
+          {
+            "en": "Lily smiled.",
+            "zh": "莉莉笑了。"
+          },
+          {
+            "en": "Then Jack gave her a gentle kiss on the head, took her hand, and they walked to his cab, hopped in, and drove home happily.",
+            "zh": "接著，傑克輕輕吻了她的頭，牽起她的手，兩人走到他的計程車旁，跳上車，開心地開車回家。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 105,
+    "title_en": "A Father’s Love",
+    "title_zh": "父親的愛",
+    "unit": 39,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "n.",
+        "word": "cab",
+        "zh": "計程車；出租馬車"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "chart",
+        "zh": "圖表"
+      },
+      {
+        "n": 3,
+        "pos": "adv.",
+        "word": "clean",
+        "zh": "完全地；全然地；乾淨地"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "decide",
+        "zh": "決定"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "fire",
+        "zh": "火"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "kiss",
+        "zh": "吻"
+      },
+      {
+        "n": 7,
+        "pos": "n.",
+        "word": "lady",
+        "zh": "淑女"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "lily",
+        "zh": "百合花"
+      },
+      {
+        "n": 9,
+        "pos": "v.",
+        "word": "nurse",
+        "zh": "看護；護理；給...餵奶；培育；當奶媽"
+      },
+      {
+        "n": 10,
+        "pos": "adj.",
+        "word": "outside",
+        "zh": "外邊的；外部的"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "pass",
+        "zh": "通行證；護照；及格；傳球動作；山隘"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "practice",
+        "zh": "練習"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "rain",
+        "zh": "下雨"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "rub",
+        "zh": "磨擦"
+      },
+      {
+        "n": 15,
+        "pos": "v.",
+        "word": "sentence",
+        "zh": "宣判；判決"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "sentence",
+        "zh": "句子；判決"
+      },
+      {
+        "n": 17,
+        "pos": "v.",
+        "word": "snow",
+        "zh": "下雪"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "state",
+        "zh": "狀態；美國的州"
+      },
+      {
+        "n": 19,
+        "pos": "n.",
+        "word": "Sunday",
+        "zh": "星期日"
+      },
+      {
+        "n": 20,
+        "pos": "n.",
+        "word": "supper",
+        "zh": "晚餐"
+      },
+      {
+        "n": 21,
+        "pos": "v.",
+        "word": "surprise",
+        "zh": "使驚奇"
+      },
+      {
+        "n": 22,
+        "pos": "n. adj.",
+        "word": "thousand",
+        "zh": "千（的）"
+      },
+      {
+        "n": 23,
+        "pos": "v.",
+        "word": "trouble",
+        "zh": "麻煩；煩惱；費心"
+      }
+    ]
+  }
+}

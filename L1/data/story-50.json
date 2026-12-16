@@ -1,0 +1,385 @@
+{
+  "story": {
+    "unit": 50,
+    "code": "L1U50",
+    "title_en": "A Day at the Zoo",
+    "title_zh": "動物園一日遊",
+    "pdf_page": 135,
+    "character_guide": "The narrator: a cheerful 16-year-old boy, short black hair, wearing a green T-shirt, khaki shorts, white sneakers, and a small grey backpack all day. His two friends stay the same on every page: a 16-year-old girl with a black ponytail, wearing a yellow blouse, blue jeans, and white sneakers; and a 16-year-old boy with round glasses and short dark hair, wearing a striped blue-and-white T-shirt, navy shorts, and sneakers. The rooster, colorful birds, snakes and lizards, monkeys, lions, and tigers look the same wherever they appear. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), a green city zoo from early morning to sunset, bird and reptile exhibits, a monkey enclosure beside a flower garden, a shady picnic tree, and a big-cat enclosure in golden afternoon light. Joyful yet thoughtful mood. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A sunny Saturday morning outside a city zoo entrance with green trees and a city skyline behind: the narrator and his two friends arriving with backpacks, smiling and eager, warm morning light.",
+        "sentences": [
+          {
+            "en": "Last Saturday, my friends and I decided to visit the zoo in the city.",
+            "zh": "上星期六，我和朋友們決定去城裡的動物園玩。"
+          },
+          {
+            "en": "We had all been very busy with work and school.",
+            "zh": "我們大家一直都忙於工作和學業，非常忙碌。"
+          },
+          {
+            "en": "My school basketball team had just reached the final, and I had been named its Most Valuable Player.",
+            "zh": "我的學校籃球隊剛打進決賽，而我被選為隊上的最有價值球員。"
+          },
+          {
+            "en": "It would be a lie to say I was not tired, so a relaxing day at the zoo sounded perfect.",
+            "zh": "說我不累那是謊言，所以在動物園放鬆一天聽起來再完美不過了。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Early morning at the zoo gates as the sun rises: visitors waiting in line, a proud rooster crowing near the entrance, then colorful birds with bright feathers perched in trees beside a path while the three friends take pictures.",
+        "sentences": [
+          {
+            "en": "We arrived early in the morning, just as the sun was starting to rise and the zoo gates were opening.",
+            "zh": "我們一大早就到了，正好太陽開始升起，動物園的大門也正在打開。"
+          },
+          {
+            "en": "The zoo was already bustling with visitors, and we had to wait for our turn to go in, but the wait did not bother us.",
+            "zh": "動物園裡已經擠滿了遊客，我們得排隊等輪到我們進去，但等待並不讓我們覺得困擾。"
+          },
+          {
+            "en": "As soon as we entered, a rooster greeted us, crowing loud and clear, which made us laugh.",
+            "zh": "我們一進去，一隻雄雞就迎接我們，響亮而清楚地啼叫，讓我們都笑了。"
+          },
+          {
+            "en": "Our first stop was the bird exhibit, where colorful birds perched in the trees beside the path, and their bright feathers caught our eyes, so we took lots of pictures.",
+            "zh": "我們的第一站是鳥類展區，五彩繽紛的鳥兒停在步道旁的樹上，牠們鮮豔的羽毛吸引了我們的目光，於是我們拍了好多照片。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Inside a reptile house floored with flat stones and a rock path: snakes and lizards lying still on warm rocks in glass enclosures, the three friends watching quietly with slightly worried expressions.",
+        "sentences": [
+          {
+            "en": "Next, we made our way to the reptile house, which was floored with flat stones, with a rock path running through it.",
+            "zh": "接著，我們前往爬蟲館，館內鋪著平坦的石板地板，一條岩石小徑穿過其中。"
+          },
+          {
+            "en": "Some snakes and lizards lay very still on the rocks, while others moved slowly around their enclosures.",
+            "zh": "有些蛇和蜥蜴一動也不動地躺在岩石上，其他的則在飼養區裡緩慢移動。"
+          },
+          {
+            "en": "Even so, they still moved far less than the other animals, and that made us worry about their health.",
+            "zh": "儘管如此，牠們仍然比其他動物動得少得多，這讓我們擔心牠們的健康。"
+          },
+          {
+            "en": "We waited and watched for about fifteen minutes to make sure they were okay.",
+            "zh": "我們等著觀察了大約十五分鐘，確認牠們都沒事。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "A lively monkey enclosure with monkeys jumping between trees and munching leaves, the three friends smiling; beside the enclosure a beautiful flower garden in full bloom with a quiet bench.",
+        "sentences": [
+          {
+            "en": "Then we stopped to watch the playful monkeys jumping from tree to tree and munching on pieces of leaves.",
+            "zh": "然後我們停下來，看著活潑的猴子在樹與樹之間跳來跳去，啃著一片片樹葉。"
+          },
+          {
+            "en": "We could not help but smile at their energy.",
+            "zh": "看到牠們充滿活力的樣子，我們忍不住微笑。"
+          },
+          {
+            "en": "Beside the monkey enclosure was a beautiful garden filled with flowers.",
+            "zh": "猴子飼養區旁邊有一座美麗的花園，開滿了花。"
+          },
+          {
+            "en": "The flowers added a touch of beauty to our visit, and we took a moment to enjoy the peaceful atmosphere.",
+            "zh": "這些花為我們的參觀增添了一份美，我們停留片刻，享受寧靜的氣氛。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Noon picnic under a big shady tree: the three friends sitting on a bench with popcorn and drinks, chatting and laughing, then turning thoughtful as they discuss how to help wildlife.",
+        "sentences": [
+          {
+            "en": "By noon we were hungry, so we bought some popcorn and drinks.",
+            "zh": "到了中午，我們餓了，於是買了一些爆米花和飲料。"
+          },
+          {
+            "en": "We found a shady spot beside a big tree and sat down to enjoy our snacks.",
+            "zh": "我們在大樹旁找到一個陰涼的地方，坐下來享用點心。"
+          },
+          {
+            "en": "While we ate, we talked about our favorite animals and shared funny stories about past zoo visits.",
+            "zh": "吃東西時，我們聊起最喜歡的動物，也分享了以前逛動物園的有趣故事。"
+          },
+          {
+            "en": "Then our talk turned serious, and we came to a big question: how could we each be of help to wildlife conservation?",
+            "zh": "接著，我們的談話變得嚴肅起來，並談到一個大問題：我們每個人能如何為野生動物保育出一份力？"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Afternoon at the big-cat enclosure: majestic lions and tigers moving gracefully behind a railing, the three friends edging closer in awe, with a thoughtful, slightly troubled mood.",
+        "sentences": [
+          {
+            "en": "In the afternoon, we visited the big cats.",
+            "zh": "下午，我們去看了大型貓科動物。"
+          },
+          {
+            "en": "Watching the lions and tigers up close was a thrilling experience; their powerful presence and graceful movements were mesmerizing.",
+            "zh": "近距離觀看獅子和老虎是一次令人興奮的體驗；牠們強大的氣勢和優雅的動作令人著迷。"
+          },
+          {
+            "en": "We edged closer to the railing, admiring these majestic creatures and trying not to miss a single movement.",
+            "zh": "我們慢慢靠近欄杆，欣賞這些雄偉的生物，不想錯過牠們的任何一個動作。"
+          },
+          {
+            "en": "But should they really be kept locked up in a zoo?",
+            "zh": "但牠們真的應該被關在動物園裡嗎？"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "Sunset at the zoo entrance: the three friends walking back toward the gates under an orange sky as night falls, animals resting in enclosures behind them, thoughtful and hopeful expressions.",
+        "sentences": [
+          {
+            "en": "As the day drew to a close, we glanced at the clock and saw that closing time was near, and the sun was beginning to set.",
+            "zh": "一天即將結束時，我們看了看時鐘，發現快到閉園時間了，太陽也開始西下。"
+          },
+          {
+            "en": "We walked back to the entrance just as night was falling, happy after a wonderful day of laughter, learning, and a little adventure.",
+            "zh": "夜幕降臨時，我們走回入口，度過了充滿歡笑、學習和一點小冒險的美好一天，心裡很開心。"
+          },
+          {
+            "en": "At the same time, the visit had opened my mind: all these animals made me see zoos as a double-edged sword.",
+            "zh": "同時，這次參觀也開闊了我的想法：所有這些動物讓我覺得，動物園是一把雙刃劍。"
+          },
+          {
+            "en": "A zoo can teach people about animal issues, but keeping wild animals in enclosures may not be good for them in the long run — so how can we face this problem?",
+            "zh": "動物園能讓人們了解動物議題，但長期把野生動物關在飼養區裡，對牠們可能並不好——那麼，我們該如何面對這個問題呢？"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "beside",
+        "pos": "prep.",
+        "zh": "在...旁側"
+      },
+      {
+        "n": 2,
+        "word": "busy",
+        "pos": "adj.",
+        "zh": "忙碌的"
+      },
+      {
+        "n": 3,
+        "word": "city",
+        "pos": "n.",
+        "zh": "都市"
+      },
+      {
+        "n": 4,
+        "word": "clock",
+        "pos": "n.",
+        "zh": "鐘"
+      },
+      {
+        "n": 5,
+        "word": "each",
+        "pos": "adv.",
+        "zh": "各個（地）；各自（地）；每一個"
+      },
+      {
+        "n": 6,
+        "word": "edge",
+        "pos": "v.",
+        "zh": "使鋒利；使漸進"
+      },
+      {
+        "n": 7,
+        "word": "eye",
+        "pos": "n.",
+        "zh": "眼睛"
+      },
+      {
+        "n": 8,
+        "word": "face",
+        "pos": "v.",
+        "zh": "面向；正對；正視；朝；向"
+      },
+      {
+        "n": 9,
+        "word": "final",
+        "pos": "n.",
+        "zh": "決賽；期末考；（當日報紙的）末版"
+      },
+      {
+        "n": 10,
+        "word": "floor",
+        "pos": "v.",
+        "zh": "在...鋪設地板；使大為震驚"
+      },
+      {
+        "n": 11,
+        "word": "flower",
+        "pos": "n.",
+        "zh": "花"
+      },
+      {
+        "n": 12,
+        "word": "help",
+        "pos": "n.",
+        "zh": "幫助；幫手；助手"
+      },
+      {
+        "n": 13,
+        "word": "lie",
+        "pos": "n.",
+        "zh": "謊言"
+      },
+      {
+        "n": 14,
+        "word": "loud",
+        "pos": "adv.",
+        "zh": "大聲地；響亮地"
+      },
+      {
+        "n": 15,
+        "word": "mind",
+        "pos": "n.",
+        "zh": "心智"
+      },
+      {
+        "n": 16,
+        "word": "minute",
+        "pos": "n.",
+        "zh": "分鐘；簡短紀錄"
+      },
+      {
+        "n": 17,
+        "word": "miss",
+        "pos": "v.",
+        "zh": "想念；惦記；未達到"
+      },
+      {
+        "n": 18,
+        "word": "night",
+        "pos": "n.",
+        "zh": "夜晚"
+      },
+      {
+        "n": 19,
+        "word": "okay",
+        "pos": "adj. adv.",
+        "zh": "對（的）；可以（的）；不錯（的）"
+      },
+      {
+        "n": 20,
+        "word": "piece",
+        "pos": "n.",
+        "zh": "件；片"
+      },
+      {
+        "n": 21,
+        "word": "player",
+        "pos": "n.",
+        "zh": "遊戲者；運動者；表演者"
+      },
+      {
+        "n": 22,
+        "word": "popcorn",
+        "pos": "n.",
+        "zh": "爆米花"
+      },
+      {
+        "n": 23,
+        "word": "question",
+        "pos": "n.",
+        "zh": "問題"
+      },
+      {
+        "n": 24,
+        "word": "rooster",
+        "pos": "n.",
+        "zh": "雄雞；狂妄自負的人"
+      },
+      {
+        "n": 25,
+        "word": "smile",
+        "pos": "v.",
+        "zh": "微笑"
+      },
+      {
+        "n": 26,
+        "word": "some",
+        "pos": "adj.",
+        "zh": "一些的"
+      },
+      {
+        "n": 27,
+        "word": "still",
+        "pos": "adv.",
+        "zh": "仍然；還是"
+      },
+      {
+        "n": 28,
+        "word": "story",
+        "pos": "n.",
+        "zh": "故事；樓層（Ar.E）"
+      },
+      {
+        "n": 29,
+        "word": "sun",
+        "pos": "n.",
+        "zh": "太陽"
+      },
+      {
+        "n": 30,
+        "word": "these",
+        "pos": "adj.",
+        "zh": "這些"
+      },
+      {
+        "n": 31,
+        "word": "tree",
+        "pos": "n.",
+        "zh": "樹木"
+      },
+      {
+        "n": 32,
+        "word": "turn",
+        "pos": "n.",
+        "zh": "輪到"
+      },
+      {
+        "n": 33,
+        "word": "very",
+        "pos": "adv.",
+        "zh": "很；非常"
+      },
+      {
+        "n": 34,
+        "word": "wait",
+        "pos": "v.",
+        "zh": "等候"
+      },
+      {
+        "n": 35,
+        "word": "worry",
+        "pos": "v.",
+        "zh": "擔心"
+      },
+      {
+        "n": 36,
+        "word": "zoo",
+        "pos": "n.",
+        "zh": "動物園"
+      }
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "story": {
+    "unit": 19,
+    "code": "L1U19",
+    "title_en": "Buddy",
+    "title_zh": "巴迪",
+    "pdf_page": 54,
+    "character_guide": "Jack: a young boy, about 11, short black hair, yellow T-shirt, blue shorts, blue sneakers on the bridge and new red-and-white shoes at home after receiving them as a gift. Jack's friends: two children about his age, a boy in a green shirt and a girl with a ponytail in a pink shirt, both in shorts and sneakers. Grandfather: kind older man with gray hair and glasses, light beige shirt, brown trousers, carrying a large canvas travel bag. Buddy: a cute little fluffy puppy with a round face, cream-and-light-brown fur and floppy ears. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a hot summer day on a wide pedestrian bridge over a river with shady trees, then a cozy home interior and yard in the warm evening light. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Jack and his two friends playing a game with a ball on a wide pedestrian bridge over a river on a hot summer day, shady trees at the end of the bridge and bright sunshine on the water.",
+        "sentences": [
+          {
+            "en": "Jack was a young boy who loved playing dozens of games with other kids in his free time.",
+            "zh": "傑克是個年輕男孩，喜歡在空閒時間和其他孩子一起玩幾十種遊戲。"
+          },
+          {
+            "en": "Whether they were catching fish, kicking a ball, or playing hide-and-seek, Jack and his friends always enjoyed the cool of the shade, even on a hot summer day.",
+            "zh": "無論是抓魚、踢球，還是玩捉迷藏，傑克和朋友們總能享受陰涼處的清涼，即使在炎熱的夏日也是如此。"
+          },
+          {
+            "en": "One day, they were playing a game on a bridge.",
+            "zh": "有一天，他們在一座橋上玩遊戲。"
+          },
+          {
+            "en": "The weather was hot, but they didn't mind the heat.",
+            "zh": "天氣很熱，但他們並不介意那股熱氣。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Jack and his friends turning in surprise toward the far end of the bridge, where Jack's gray-haired grandfather is waving and handing Jack a new pair of shoes, a large closed canvas travel bag at his feet.",
+        "sentences": [
+          {
+            "en": "Suddenly, they heard a shout from the other side of the bridge.",
+            "zh": "突然，他們聽見橋的另一端傳來一聲呼喊。"
+          },
+          {
+            "en": "It was Jack's grandfather, who lived in another town.",
+            "zh": "那是傑克的爺爺，他住在另一個城鎮。"
+          },
+          {
+            "en": "He had come to surprise Jack with a visit.",
+            "zh": "他特地來探望傑克，想給他一個驚喜。"
+          },
+          {
+            "en": "His grandfather had brought him two gifts, and the first one he handed Jack was a pair of shoes.",
+            "zh": "爺爺帶了兩份禮物給他，第一份遞給傑克的是一雙鞋子。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "On the bridge, a cute little fluffy puppy with a round face popping its head out of the grandfather's open canvas bag, Jack kneeling beside it in delight, his grandfather smiling and the new shoes beside Jack.",
+        "sentences": [
+          {
+            "en": "Then, to Jack's surprise, a round face popped out of his grandfather's bag—it was a cute little dog.",
+            "zh": "接著，一張圓圓的臉出人意料地從爺爺的袋子裡探了出來——原來是一隻可愛的小狗。"
+          },
+          {
+            "en": "Animals had always been one of Jack's likes.",
+            "zh": "動物一直都是傑克的愛好之一。"
+          },
+          {
+            "en": "For example, he had even kept a mouse as a pet for nineteen months, until it died.",
+            "zh": "例如，他甚至曾經養過一隻老鼠當寵物，養了十九個月，直到牠死去。"
+          },
+          {
+            "en": "This little dog made Jack so happy, and he named him \"Buddy.\"",
+            "zh": "這隻小狗讓傑克非常開心，他為牠取名叫「巴迪」。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "At home in a cozy bathroom, Jack laughing as the wet little puppy Buddy shakes water droplets everywhere after a bath, a bowl of milk waiting on the floor nearby.",
+        "sentences": [
+          {
+            "en": "After the game, Jack could not wait to lead him home.",
+            "zh": "遊戲結束後，傑克迫不及待地領著牠回家。"
+          },
+          {
+            "en": "When they got home, the first thing Jack did was bathe him.",
+            "zh": "回到家後，傑克做的第一件事就是幫牠洗澡。"
+          },
+          {
+            "en": "To Jack's surprise, Buddy dried himself off with a single shake, and it was so cute.",
+            "zh": "令傑克驚訝的是，巴迪用力一甩，就把自己甩乾了，模樣非常可愛。"
+          },
+          {
+            "en": "Then Jack brought him some milk; Buddy tasted a little of it first, then drank it all up.",
+            "zh": "接著，傑克拿了一些牛奶給牠；巴迪先嚐了一點，然後就全部喝完了。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "In the warm evening light in the yard at home, Jack sanding the old wooden doghouse smooth with sandpaper while Buddy watches beside him, the plain wooden door of the doghouse facing them.",
+        "sentences": [
+          {
+            "en": "It was almost time to go to bed.",
+            "zh": "快到上床睡覺的時間了。"
+          },
+          {
+            "en": "To make Buddy more comfortable, Jack used some sandpaper to sand the old wooden doghouse smooth.",
+            "zh": "為了讓巴迪更舒服，傑克用砂紙把那座舊木狗屋磨得平滑。"
+          },
+          {
+            "en": "Then he painted Buddy's name on the door, spelling it carefully letter by letter.",
+            "zh": "然後，他在狗屋的門上漆上巴迪的名字，仔細地一個字母一個字母拼寫出來。"
+          },
+          {
+            "en": "It seemed Jack already thought of Buddy as his own son.",
+            "zh": "傑克似乎已經把巴迪當成自己的兒子了。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "At night in front of Buddy's refurbished wooden doghouse, Jack holding the little puppy up with one hand and taking a selfie of the two of them with a phone in his other hand, both looking happy, the phone screen blank.",
+        "sentences": [
+          {
+            "en": "When everything was done, Jack couldn't help taking lots of pictures of Buddy and Buddy's new home.",
+            "zh": "一切完成後，傑克忍不住拍了許多巴迪和牠新家的照片。"
+          },
+          {
+            "en": "Then he held Buddy up with one hand and took a selfie of the two of them.",
+            "zh": "接著，他用一隻手把巴迪抱起來，拍了一張兩人的自拍照。"
+          },
+          {
+            "en": "Then he sent the picture to his grandfather with a message: \"See how cute he is!\"",
+            "zh": "然後，他把照片傳給爺爺，並附上一則訊息：「你看牠多可愛啊！」"
+          },
+          {
+            "en": "\"Thank you so much, Grandpa!\"",
+            "zh": "「非常謝謝你，爺爺！」"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "bridge",
+        "pos": "n.; v.",
+        "zh": "橋；架橋於；把...連結（或彌合）起來"
+      },
+      {
+        "n": 2,
+        "word": "catch",
+        "pos": "v.",
+        "zh": "接（球）；捕獲"
+      },
+      {
+        "n": 3,
+        "word": "cool",
+        "pos": "n.",
+        "zh": "涼爽"
+      },
+      {
+        "n": 4,
+        "word": "dozen",
+        "pos": "n.",
+        "zh": "一打"
+      },
+      {
+        "n": 5,
+        "word": "example",
+        "pos": "n.",
+        "zh": "例子"
+      },
+      {
+        "n": 6,
+        "word": "free",
+        "pos": "adj.",
+        "zh": "空閒的；自由的；免費的"
+      },
+      {
+        "n": 7,
+        "word": "game",
+        "pos": "n.",
+        "zh": "比賽；遊戲"
+      },
+      {
+        "n": 8,
+        "word": "grandfather",
+        "pos": "n.",
+        "zh": "祖父；外祖父（=grandpa）"
+      },
+      {
+        "n": 9,
+        "word": "hold",
+        "pos": "v.",
+        "zh": "拿著"
+      },
+      {
+        "n": 10,
+        "word": "hot",
+        "pos": "adj.",
+        "zh": "熱的"
+      },
+      {
+        "n": 11,
+        "word": "is",
+        "pos": "v.",
+        "zh": "是；在；be 動詞第三人稱；單數；現在式"
+      },
+      {
+        "n": 12,
+        "word": "kick",
+        "pos": "v.",
+        "zh": "踢"
+      },
+      {
+        "n": 13,
+        "word": "lead",
+        "pos": "v.",
+        "zh": "引導"
+      },
+      {
+        "n": 14,
+        "word": "like",
+        "pos": "n.",
+        "zh": "愛好"
+      },
+      {
+        "n": 15,
+        "word": "milk",
+        "pos": "n.",
+        "zh": "牛奶"
+      },
+      {
+        "n": 16,
+        "word": "mind",
+        "pos": "v.",
+        "zh": "介意"
+      },
+      {
+        "n": 17,
+        "word": "nineteen",
+        "pos": "n. adj.",
+        "zh": "十九（的）"
+      },
+      {
+        "n": 18,
+        "word": "pet",
+        "pos": "n.",
+        "zh": "寵物"
+      },
+      {
+        "n": 19,
+        "word": "picture",
+        "pos": "n.",
+        "zh": "圖畫；照片"
+      },
+      {
+        "n": 20,
+        "word": "round",
+        "pos": "adj.",
+        "zh": "圓形的"
+      },
+      {
+        "n": 21,
+        "word": "sand",
+        "pos": "v.",
+        "zh": "磨光；以沙堵塞"
+      },
+      {
+        "n": 22,
+        "word": "shake",
+        "pos": "n.",
+        "zh": "搖動；奶昔"
+      },
+      {
+        "n": 23,
+        "word": "shoe",
+        "pos": "n.",
+        "zh": "鞋子"
+      },
+      {
+        "n": 24,
+        "word": "shout",
+        "pos": "n.",
+        "zh": "呼喊；喊叫聲"
+      },
+      {
+        "n": 25,
+        "word": "son",
+        "pos": "n.",
+        "zh": "兒子"
+      },
+      {
+        "n": 26,
+        "word": "spell",
+        "pos": "v.",
+        "zh": "拼字"
+      },
+      {
+        "n": 27,
+        "word": "taste",
+        "pos": "v.",
+        "zh": "嘗"
+      },
+      {
+        "n": 28,
+        "word": "to",
+        "pos": "prep.",
+        "zh": "到；向"
+      },
+      {
+        "n": 29,
+        "word": "use",
+        "pos": "v.",
+        "zh": "利用"
+      },
+      {
+        "n": 30,
+        "word": "young",
+        "pos": "adj.",
+        "zh": "年輕的"
+      }
+    ]
+  }
+}

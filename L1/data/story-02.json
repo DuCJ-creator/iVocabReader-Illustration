@@ -1,0 +1,333 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, cozy small-town Taiwan barber shop interior with mirrors, barber chairs and potted plants, quiet Xinfeng township streets. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Jake: 14-year-old Taiwanese boy, kind smile, teal T-shirt, jeans, white sneakers; at the start his straight black hair is long, almost down to his shoulders, and after the haircut it is a short, trendy hairstyle. Young barber: Taiwanese man in his early 20s, neat short black hair, white shirt with a tan vest, dark trousers, holding scissors and a comb. Receptionist: friendly Taiwanese woman in her 30s at the front counter. Parents: ordinary Taiwanese couple in casual home clothes (page 1 only). Consistent characters and outfits on every page.",
+    "code": "L1U2",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "In the small township of Xinfeng, Taiwan: teenage Jake with long hair almost down to his shoulders, smiling kindly, a small dog and cat nearby hinting at his love of animals and his dream of becoming a veterinarian; Jake glancing at his reflection, caring about how he looks.",
+        "sentences": [
+          {
+            "en": "In a small township called Xinfeng, there lived a teenage boy named Jake.",
+            "zh": "在一個名叫新豐的小鄉鎮，住著一位名叫傑克的青少年。"
+          },
+          {
+            "en": "Jake was known for his strong character and kind personality.",
+            "zh": "傑克以堅強的個性和親切的性格聞名。"
+          },
+          {
+            "en": "He had a passion for animals and dreamed of becoming a veterinarian one day.",
+            "zh": "他熱愛動物，夢想有一天成為獸醫。"
+          },
+          {
+            "en": "Like many teenagers, Jake cared a lot about how he looked.",
+            "zh": "和許多青少年一樣，傑克很在意自己的外表。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "At home Jake's long hair bothers him and his concerned parents; Jake counting his saved-up allowance, choosing the cozy local barber shop in town, entering as the friendly receptionist greets him and hands him a numbered slip showing his turn.",
+        "sentences": [
+          {
+            "en": "His hair was almost down to his shoulders and it bothered both him and his parents.",
+            "zh": "他的頭髮幾乎垂到肩膀，這讓他和爸媽都很困擾。"
+          },
+          {
+            "en": "Jake wanted to look great, only he did not want a haircut to cost too much, as he had saved up his allowance for weeks.",
+            "zh": "傑克想看起來很帥，只是他不想讓理髮花太多錢，因為他已經存了好幾個星期的零用錢。"
+          },
+          {
+            "en": "The local barber shop in town seemed to be the best choice.",
+            "zh": "鎮上那間在地髮廊似乎是最好的選擇。"
+          },
+          {
+            "en": "As Jake entered the barber shop, the receptionist greeted him and ticketed him, handing him a slip of paper showing his turn.",
+            "zh": "傑克一走進髮廊，接待員就向他打招呼，並給了他一張寫著號碼順序的紙條。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Inside the barber shop about nine people waiting; Jake sitting patiently on a chair beside a potted plant, relaxed and drowsy as scissors snip around the shop like music, until finally his turn comes.",
+        "sentences": [
+          {
+            "en": "It was not too bad as there were only about nine people waiting before him.",
+            "zh": "情況還不算太糟，因為他前面只有大約九個人在等。"
+          },
+          {
+            "en": "Jake then sat down on the chair beside a plant and waited patiently.",
+            "zh": "接著，傑克在一株植物旁邊的椅子上坐下，耐心地等候。"
+          },
+          {
+            "en": "The snips of scissors sounded like music to Jake and nearly made him fall asleep.",
+            "zh": "剪刀喀嚓喀嚓的聲音在傑克聽來像音樂，差點讓他睡著。"
+          },
+          {
+            "en": "Finally it was his turn.",
+            "zh": "終於輪到他了。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Jake in the barber chair as the young barber asks how he wants his hair cut; Jake explaining he wants a short and trendy hairstyle, the barber nodding and beginning to work his magic, everything going well.",
+        "sentences": [
+          {
+            "en": "A young barber asked Jake how he wanted his hair cut.",
+            "zh": "一位年輕的理髮師問傑克想怎麼剪頭髮。"
+          },
+          {
+            "en": "Jake explained that he wanted a short and trendy hairstyle.",
+            "zh": "傑克說明他想要一個短而時髦的髮型。"
+          },
+          {
+            "en": "The barber nodded and began to work his magic.",
+            "zh": "理髮師點點頭，開始施展他的魔法。"
+          },
+          {
+            "en": "Everything went well.",
+            "zh": "一切都很順利。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Jake and the young barber chatting and laughing happily about their pets during the haircut; suddenly Jake winces with a sharp pain on his left ear as the nervous barber apologizes, then Jake checks his ear in the mirror and sees it is nothing serious.",
+        "sentences": [
+          {
+            "en": "They talked happily and even shared funny stories about their pets with each other.",
+            "zh": "他們開心地聊天，甚至互相分享彼此寵物的有趣故事。"
+          },
+          {
+            "en": "When they were only a few snips from the finish, suddenly, Jake felt a sharp pain on his left ear and heard a nervous \"oh, sorry\" from the barber.",
+            "zh": "就在只剩下幾剪就要完成時，突然，傑克感到左耳一陣劇痛，並聽到理髮師緊張地說「喔，對不起」。"
+          },
+          {
+            "en": "It turned out that the barber, by accident, nicked Jake's left ear with the scissors as he tried to trim his hair.",
+            "zh": "原來，理髮師在試著修剪頭髮時，不小心用剪刀碰到了傑克的左耳。"
+          },
+          {
+            "en": "Jake quickly checked his ear in the mirror and found there was nothing serious, although it still hurt.",
+            "zh": "傑克趕緊照鏡子檢查耳朵，發現沒什麼大礙，雖然還是很痛。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "The embarrassed young barber explaining it is his first day working; Jake smiling warmly and encouraging him instead of getting angry, the barber bringing Jake a bottle of soda and carefully finishing the last touches.",
+        "sentences": [
+          {
+            "en": "The barber explained that it was actually his first day on the job.",
+            "zh": "理髮師解釋說，這其實是他上班的第一天。"
+          },
+          {
+            "en": "Then, instead of a fight with the barber, Jake encouraged him.",
+            "zh": "接著，傑克沒有和理髮師吵起來，反而鼓勵他。"
+          },
+          {
+            "en": "He smiled and said, \"It's OK. Just go ahead.\"",
+            "zh": "他微笑著說：「沒關係，繼續剪就好。」"
+          },
+          {
+            "en": "To show how sorry he was, the barber brought Jake a bottle of soda, then continued with more care and finished the last touches.",
+            "zh": "為了表達歉意，理髮師拿了一瓶汽水給傑克，然後更小心地繼續剪，完成了最後的修飾。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "Jake admiring his new short trendy hairstyle in the mirror with delight, then standing up and heading to the cashier where the barber apologizes again.",
+        "sentences": [
+          {
+            "en": "Jake looked in the mirror again and loved his new hairstyle.",
+            "zh": "傑克再次照鏡子，很喜歡自己的新髮型。"
+          },
+          {
+            "en": "He stood up and headed to the cashier.",
+            "zh": "他站起身，走向收銀台。"
+          },
+          {
+            "en": "The barber was waiting for him there and apologized again.",
+            "zh": "理髮師在那裡等他，又再次道歉。"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "scene": "At the cashier Jake writing down his address for coupons and thanking the barber warmly, then walking home happily through the small town streets with his great-looking new haircut, feeling on top of the world.",
+        "sentences": [
+          {
+            "en": "He asked Jake to write down his address and said he would mail him some coupons later.",
+            "zh": "他請傑克寫下地址，並說之後會寄一些優惠券給他。"
+          },
+          {
+            "en": "Jake was very happy and said, \"Thank you. I believe your haircutting level will keep rising as long as you keep practicing.\"",
+            "zh": "傑克非常開心，說：「謝謝你。我相信只要你持續練習，你的理髮技術會越來越好。」"
+          },
+          {
+            "en": "Then, with a great-looking haircut and a happy mood, Jake happily headed up the street back home, as if he had just won the world.",
+            "zh": "接著，帶著帥氣的新髮型和愉快的心情，傑克開心地回家，彷彿剛贏得了全世界。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 10,
+    "title_en": "A Story behind a Haircut",
+    "title_zh": "一次理髮背後的故事",
+    "unit": 2,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adv.",
+        "word": "almost",
+        "zh": "幾乎"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "animal",
+        "zh": "動物"
+      },
+      {
+        "n": 3,
+        "pos": "v.",
+        "word": "begin",
+        "zh": "開始"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "cost",
+        "zh": "花費"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "fight",
+        "zh": "打架；戰鬥"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "finish",
+        "zh": "結束；（傢具等）末道漆"
+      },
+      {
+        "n": 7,
+        "pos": "adj.",
+        "word": "funny",
+        "zh": "可笑的；滑稽的"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "haircut",
+        "zh": "理髮"
+      },
+      {
+        "n": 9,
+        "pos": "adv.",
+        "word": "home",
+        "zh": "在家；回家；到家"
+      },
+      {
+        "n": 10,
+        "pos": "v.",
+        "word": "hurt",
+        "zh": "傷害；使疼痛"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "level",
+        "zh": "水平線"
+      },
+      {
+        "n": 12,
+        "pos": "v.",
+        "word": "mail",
+        "zh": "寄信"
+      },
+      {
+        "n": 13,
+        "pos": "n.; adj.",
+        "word": "nine",
+        "zh": "九（的）"
+      },
+      {
+        "n": 14,
+        "pos": "prep.",
+        "word": "on",
+        "zh": "在…上面"
+      },
+      {
+        "n": 15,
+        "pos": "conj.",
+        "word": "only",
+        "zh": "可是；不過；要不是；若非"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "plant",
+        "zh": "植物；農作物；工廠"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "soda",
+        "zh": "蘇打；汽水"
+      },
+      {
+        "n": 18,
+        "pos": "v.",
+        "word": "sound",
+        "zh": "聽起來"
+      },
+      {
+        "n": 19,
+        "pos": "adj.",
+        "word": "strong",
+        "zh": "強壯的"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "ticket",
+        "zh": "加標籤於；開違規罰單"
+      },
+      {
+        "n": 21,
+        "pos": "n.",
+        "word": "touch",
+        "zh": "觸；碰；接觸；潤色；特長；才能；少許"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "town",
+        "zh": "城市"
+      },
+      {
+        "n": 23,
+        "pos": "prep.",
+        "word": "up",
+        "zh": "向…上"
+      },
+      {
+        "n": 24,
+        "pos": "v.",
+        "word": "win",
+        "zh": "贏得"
+      },
+      {
+        "n": 25,
+        "pos": "n.",
+        "word": "world",
+        "zh": "世界"
+      }
+    ]
+  }
+}

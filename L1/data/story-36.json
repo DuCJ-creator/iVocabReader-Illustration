@@ -1,0 +1,319 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a bright school classroom and schoolyard, a quiet park at dusk, and a cozy home birthday party in the evening. Hopeful, gentle mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Jake: a kind 17-year-old boy, short dark-brown hair, warm brown eyes, gentle smile; he wears a grey sweater over a white collared shirt and dark trousers at school, and puts on a black coat in the evening park scene. Adam: Jake's best friend, also 17, curly black hair, cheerful grin, navy-blue hoodie and jeans. Classmates: friendly teenagers in casual school clothes. Jake's family and friends at the birthday party: warm, casually dressed adults and teenagers. The white paper airplane looks the same on every page. Consistent characters and outfits on every page.",
+    "code": "L1U36",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A bright school classroom: kind Jake smiling and helping a classmate, friends gathered warmly around him; then Jake holding a white paper airplane by an open window during a school contest, the airplane flying out toward the school roof, classmates watching in amazement.",
+        "sentences": [
+          {
+            "en": "Jake was a kind-hearted person who was always ready to help others.",
+            "zh": "傑克是個心地善良的人，總是樂意幫助別人。"
+          },
+          {
+            "en": "He was known among his friends for his sweet nature and his willingness to continue trying, even when things did not go well.",
+            "zh": "他在朋友之間以親切溫和的個性聞名，而且即使事情不順利，他也願意繼續嘗試。"
+          },
+          {
+            "en": "One day, there was a paper airplane contest at school, and Jake had entered it.",
+            "zh": "有一天，學校舉辦了一場紙飛機比賽，傑克也報名參加了。"
+          },
+          {
+            "en": "With a deep breath, Jake let go of his airplane and watched as it flew out the window and landed on the roof.",
+            "zh": "傑克深吸一口氣，放開他的飛機，看著它飛出窗外，落在屋頂上。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "The white paper airplane gliding smoothly through the air outside the school, curving gracefully like a snake over the schoolyard toward the roof; below, Jake and his best friend Adam looking up in amazement and joy, classmates cheering.",
+        "sentences": [
+          {
+            "en": "It glided smoothly through the air, curving like a snake, and flew farther than he had expected.",
+            "zh": "它在空中平穩地滑翔，像蛇一樣彎曲前進，飛得比他預期的還要遠。"
+          },
+          {
+            "en": "With a total of 80 points, Jake earned a place in the final round.",
+            "zh": "傑克總共得到80分，贏得了進入決賽的資格。"
+          },
+          {
+            "en": "Adam, Jake's best friend, said, “Wow, I didn't expect it to fly this high or this far. Good job, Jake!”",
+            "zh": "傑克最好的朋友亞當說：「哇，我沒想到它能飛得這麼高、這麼遠。做得好，傑克！」"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "The final round in the schoolyard: Jake throwing his paper airplane with all his power, but the airplane soon falling to the ground; Jake down on his knees picking it up while concerned friends and classmates gather around him kindly.",
+        "sentences": [
+          {
+            "en": "In the final round, Jake threw his paper airplane into the air with all his power.",
+            "zh": "在決賽中，傑克用盡全身的力量，把紙飛機拋向空中。"
+          },
+          {
+            "en": "To everyone's surprise, the airplane flew for a while and then fell to the ground.",
+            "zh": "令所有人驚訝的是，飛機飛了一會兒，然後就掉到了地上。"
+          },
+          {
+            "en": "Jake got down on his knees and picked it up.",
+            "zh": "傑克跪下來，把它撿了起來。"
+          },
+          {
+            "en": "His friends and classmates came over to check whether he was okay and to show him their love and support.",
+            "zh": "他的朋友和同學走過來，看看他是否沒事，並向他表達他們的愛與支持。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Jake smiling bravely at his worried friends in the schoolyard, then parting from them with a disappointed look; later, Jake walking home alone and stopping in a quiet, empty park in the late afternoon light.",
+        "sentences": [
+          {
+            "en": "Jake smiled and said, “Well, failure happens to everyone; it is not the worst. Don't worry; I'm fine.”",
+            "zh": "傑克微笑著說：「嗯，每個人都會遇到失敗；這不是最糟糕的情況。別擔心，我沒事。」"
+          },
+          {
+            "en": "Feeling disappointed, he parted from his friends.",
+            "zh": "他感到失望，和朋友們道別離開。"
+          },
+          {
+            "en": "After school, Jake walked home.",
+            "zh": "放學後，傑克走路回家。"
+          },
+          {
+            "en": "On his way, he passed a park where there was nobody about, and he stopped there for a while.",
+            "zh": "在回家的路上，他經過一座附近空無一人的公園，並在那裡停留了一會兒。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Jake sitting quietly alone in the empty park at dusk, looking down at his paper airplane and thinking, then feeling calmer; he puts on his black coat and walks home under the soft evening sky.",
+        "sentences": [
+          {
+            "en": "Though he knew that he could not rule everything that happened in his life, and that there would always be things he could not control, Jake still felt a bit down.",
+            "zh": "雖然他知道自己無法掌控生活中發生的一切，也總會有些事情是他無法控制的，傑克還是覺得有點低落。"
+          },
+          {
+            "en": "After a while, he felt better. After all, learning from the past was more important than feeling sorry for himself.",
+            "zh": "過了一會兒，他感覺好多了。畢竟，從過去中學習比自怨自艾更重要。"
+          },
+          {
+            "en": "It was getting late, so Jake put on his black coat and headed home.",
+            "zh": "天色漸漸晚了，於是傑克穿上他的黑色外套，往家裡走去。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "A cozy home birthday party in the evening: Jake opening the door in surprise, his family and friends gathered around smiling, a table full of dishes and a plate of his favorite cookies, warm golden light, joyful ending.",
+        "sentences": [
+          {
+            "en": "When he got home, he was surprised to find a party waiting for him.",
+            "zh": "當他回到家時，他驚訝地發現有一場派對正在等著他。"
+          },
+          {
+            "en": "His family and friends had gathered around.",
+            "zh": "他的家人和朋友都聚集在那裡。"
+          },
+          {
+            "en": "On the table, there were many dishes and a plate of his favorite cookies.",
+            "zh": "桌上有許多菜餚，還有一盤他最喜歡的餅乾。"
+          },
+          {
+            "en": "Not until then did he realize that he had forgotten it was his birthday. He had turned seventeen years old that day — what a memorable birthday!",
+            "zh": "直到那時，他才想起自己忘了今天是他的生日。他那天滿十七歲了——真是個難忘的生日！"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 98,
+    "title_en": "A “Flight”",
+    "title_zh": "一次「飛行」",
+    "unit": 36,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adv.",
+        "word": "about",
+        "zh": "在四周；在附近；大約"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "airplane",
+        "zh": "飛機"
+      },
+      {
+        "n": 3,
+        "pos": "prep.",
+        "word": "among",
+        "zh": "在...之中"
+      },
+      {
+        "n": 4,
+        "pos": "adj.; n.",
+        "word": "black",
+        "zh": "黑色的；黑色"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "coat",
+        "zh": "外套"
+      },
+      {
+        "n": 6,
+        "pos": "v.",
+        "word": "continue",
+        "zh": "繼續"
+      },
+      {
+        "n": 7,
+        "pos": "n.",
+        "word": "cookie",
+        "zh": "餅乾"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "dish",
+        "zh": "盤子；一盤菜"
+      },
+      {
+        "n": 9,
+        "pos": "n.",
+        "word": "knee",
+        "zh": "膝蓋"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "love",
+        "zh": "愛"
+      },
+      {
+        "n": 11,
+        "pos": "adv.",
+        "word": "more",
+        "zh": "更多；另外；再"
+      },
+      {
+        "n": 12,
+        "pos": "prep.",
+        "word": "of",
+        "zh": "...的"
+      },
+      {
+        "n": 13,
+        "pos": "n.",
+        "word": "paper",
+        "zh": "紙張"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "part",
+        "zh": "使分開；使分離；斷裂；告別"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "party",
+        "zh": "派對；黨派；當事人；一方"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "past",
+        "zh": "過去；昔日；往事；經歷；過去式"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "person",
+        "zh": "人"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "power",
+        "zh": "權力；動力"
+      },
+      {
+        "n": 19,
+        "pos": "n.",
+        "word": "roof",
+        "zh": "屋頂"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "rule",
+        "zh": "統治；裁決"
+      },
+      {
+        "n": 21,
+        "pos": "n.",
+        "word": "school",
+        "zh": "學校"
+      },
+      {
+        "n": 22,
+        "pos": "n. adj.",
+        "word": "seventeen",
+        "zh": "十七（的）"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "snake",
+        "zh": "蛇"
+      },
+      {
+        "n": 24,
+        "pos": "adj.",
+        "word": "sweet",
+        "zh": "甜的"
+      },
+      {
+        "n": 25,
+        "pos": "n.",
+        "word": "table",
+        "zh": "桌子；表；目錄"
+      },
+      {
+        "n": 26,
+        "pos": "adv.",
+        "word": "this",
+        "zh": "這麼；這樣地"
+      },
+      {
+        "n": 27,
+        "pos": "conj.",
+        "word": "though",
+        "zh": "雖然"
+      },
+      {
+        "n": 28,
+        "pos": "n.",
+        "word": "total",
+        "zh": "總額"
+      },
+      {
+        "n": 29,
+        "pos": "conj.",
+        "word": "whether",
+        "zh": "是否"
+      },
+      {
+        "n": 30,
+        "pos": "n.",
+        "word": "worst",
+        "zh": "最壞者；最壞的部分；最壞的情況"
+      }
+    ]
+  }
+}

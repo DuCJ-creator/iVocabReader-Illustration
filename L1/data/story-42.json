@@ -1,0 +1,345 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, green mountains, open fields, low hills, a peaceful pond with ducks, and a cozy study in the evening. Cheerful, gentle mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Anna: a brave young woman in her late twenties, long dark-brown hair in a ponytail, warm smile; she wears a rust-red T-shirt, blue jeans, and hiking shoes all day, with a large backpack over her shoulders outdoors (backpack off at the pond and at home) and a camera on a strap. Tom: her friendly artist friend in his late twenties, short brown hair; he wears a light-green shirt, khaki trousers, and carries an easel and paint tubes by the pond. The pond, ducks, picnic basket, and framed nature photos look the same wherever they appear. Consistent characters and outfits on every page.",
+    "code": "L1U42",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "Anna at home near green mountains on a sunny November morning, camera in hand, deciding to go on a small adventure; clean air and pleasant sunshine outside her window.",
+        "sentences": [
+          {
+            "en": "Anna, a young and brave woman, lived near the mountains.",
+            "zh": "安娜是一位年輕勇敢的女子，住在群山附近。"
+          },
+          {
+            "en": "A nature lover, she loved to capture the true beauty of nature with her camera.",
+            "zh": "她熱愛大自然，喜歡用相機捕捉大自然真實的美。"
+          },
+          {
+            "en": "Once, in November, she decided to go on a small adventure.",
+            "zh": "有一次，在十一月，她決定來一趟小小的冒險。"
+          },
+          {
+            "en": "It was a sunny morning; the air was clean, and the day felt quite pleasant.",
+            "zh": "那是一個陽光明媚的早晨，空氣清新，天氣感覺相當宜人。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Anna setting out with her backpack over her shoulders, walking past wide open fields and low green hills under a blue sky, then arriving at a small pond where a few ducks swim peacefully in a line; Anna pausing to take in the beauty around her.",
+        "sentences": [
+          {
+            "en": "With her backpack over her shoulders, Anna set out.",
+            "zh": "安娜把背包背在肩上，出發了。"
+          },
+          {
+            "en": "As she walked past the open fields and low hills, she felt as if she were in a movie.",
+            "zh": "她走過空曠的田野和低矮的山丘時，感覺自己彷彿置身於一部電影之中。"
+          },
+          {
+            "en": "She came to a small pond, where a few ducks were swimming peacefully in a line.",
+            "zh": "她來到一座小池塘邊，幾隻鴨子正平靜地排成一列游泳。"
+          },
+          {
+            "en": "She paused to think about all the beauty within her reach.",
+            "zh": "她停下腳步，想著她伸手可及的這一切美景。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Anna by the pond looking up at the beautiful earth and sky in wonder, then enjoying a picnic lunch with a sandwich, a small salad, and a fork, lost in memories of climbing the nearby mountain and the view from its top.",
+        "sentences": [
+          {
+            "en": "She wondered whether God had created this beautiful earth.",
+            "zh": "她不禁想，這美麗的大地是否是上帝創造的。"
+          },
+          {
+            "en": "After a while, she found the perfect spot for lunch, unpacked her picnic basket, and took out a sandwich, a small salad, and a fork.",
+            "zh": "過了一會兒，她找到一個完美的午餐地點，打開野餐籃，拿出三明治、一小份沙拉和一支叉子。"
+          },
+          {
+            "en": "While she ate, she thought about her past adventures, especially the time she first climbed the nearby mountain.",
+            "zh": "吃東西時，她想起了過去的冒險，特別是她第一次爬上附近那座山的時候。"
+          },
+          {
+            "en": "The climb had been challenging, but the view from the top was worth it.",
+            "zh": "那次攀登很具挑戰性，但山頂的景色讓一切都值得。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Anna reflecting peacefully by the pond, then turning in surprise as her friend Tom, an artist with his easel, shouts her name from a distance and joins her, showing her his empty paint tubes.",
+        "sentences": [
+          {
+            "en": "Anna believed that every experience was a chance to learn and grow.",
+            "zh": "安娜相信，每一次經歷都是學習和成長的機會。"
+          },
+          {
+            "en": "Suddenly, she heard someone shouting her name in the distance.",
+            "zh": "突然，她聽到有人在遠處喊她的名字。"
+          },
+          {
+            "en": "It was her friend Tom, an artist who loved painting in nature, and he joined her by the pond.",
+            "zh": "原來是她的朋友湯姆，一位喜歡在大自然中作畫的藝術家，他來到池塘邊和她會合。"
+          },
+          {
+            "en": "Tom told her he had run out of paint.",
+            "zh": "湯姆告訴她，他的顏料用完了。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Anna teasing Tom with a mischievous smile while holding up her camera, Tom thanking her warmly, both bursting out laughing by the pond, then walking home together in lovely afternoon light after taking many photos.",
+        "sentences": [
+          {
+            "en": "“Don't worry — I have my camera. But you'll have to pay me for the photos!” Anna said with a mischievous smile.",
+            "zh": "安娜帶著調皮的微笑說：「別擔心——我有相機。不過你得付我照片的錢喔！」"
+          },
+          {
+            "en": "“Oh, thank you, my dear friend. That's so kind of you,” Tom replied.",
+            "zh": "湯姆回答：「喔，謝謝你，我親愛的朋友。你真是太好心了。」"
+          },
+          {
+            "en": "They both burst out laughing.",
+            "zh": "兩個人都大笑起來。"
+          },
+          {
+            "en": "After a lovely afternoon spent taking photos, they headed back home.",
+            "zh": "度過一個愉快的下午、拍了許多照片之後，他們動身回家。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Evening at home: Anna hanging framed prints of her nature photos on her study wall, then shutting the study door and going to bed tired but happy, dreaming of another adventure and beautiful moments waiting to be captured.",
+        "sentences": [
+          {
+            "en": "At home, Anna chose some of her best photos, had prints made of them, sized each print to fit its frame, and hung them on the wall of her study; each picture reminded her of the wonderful time she had spent outdoors.",
+            "zh": "回到家後，安娜挑選了幾張她拍得最好的照片，把它們印成照片，將每一張調整成適合相框的尺寸，掛在書房的牆上；每一幅照片都讓她想起在戶外度過的美好時光。"
+          },
+          {
+            "en": "When everything was done, she shut her study door and went to bed.",
+            "zh": "一切都完成後，她關上書房的門，上床睡覺。"
+          },
+          {
+            "en": "Although she was tired, she made a secret guess: she would soon have another go at adventuring.",
+            "zh": "雖然她很累，她在心裡偷偷猜測：她很快就會再去冒險一次。"
+          },
+          {
+            "en": "She knew that life was full of beautiful moments waiting to be captured — with a camera, or simply with one's eyes.",
+            "zh": "她知道，生活中充滿了美麗的時刻，等待著被捕捉下來——用相機，或者單單用自己的眼睛。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 113,
+    "title_en": "A Day in Nature",
+    "title_zh": "大自然中的一天",
+    "unit": 42,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adj.",
+        "word": "another",
+        "zh": "另一個"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "camera",
+        "zh": "照相機"
+      },
+      {
+        "n": 3,
+        "pos": "adj.",
+        "word": "clean",
+        "zh": "乾淨的"
+      },
+      {
+        "n": 4,
+        "pos": "adj.",
+        "word": "dear",
+        "zh": "親愛的"
+      },
+      {
+        "n": 5,
+        "pos": "adj.",
+        "word": "few",
+        "zh": "少數的；一些"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "fork",
+        "zh": "叉子"
+      },
+      {
+        "n": 7,
+        "pos": "n.",
+        "word": "go",
+        "zh": "輪到的機會；嘗試"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "god",
+        "zh": "上帝"
+      },
+      {
+        "n": 9,
+        "pos": "n.",
+        "word": "guess",
+        "zh": "猜測"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "line",
+        "zh": "線；隊伍"
+      },
+      {
+        "n": 11,
+        "pos": "v.",
+        "word": "love",
+        "zh": "愛好；喜歡"
+      },
+      {
+        "n": 12,
+        "pos": "adj.",
+        "word": "low",
+        "zh": "低的；矮的"
+      },
+      {
+        "n": 13,
+        "pos": "n.",
+        "word": "mountain",
+        "zh": "山"
+      },
+      {
+        "n": 14,
+        "pos": "n.",
+        "word": "movie",
+        "zh": "電影"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "November",
+        "zh": "十一月"
+      },
+      {
+        "n": 16,
+        "pos": "adv.",
+        "word": "once",
+        "zh": "一次"
+      },
+      {
+        "n": 17,
+        "pos": "adj.",
+        "word": "open",
+        "zh": "打開的；空曠的；未定的；營業的；公開的"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "paint",
+        "zh": "油漆；塗料"
+      },
+      {
+        "n": 19,
+        "pos": "prep.",
+        "word": "past",
+        "zh": "走過；晚於"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "pay",
+        "zh": "付錢"
+      },
+      {
+        "n": 21,
+        "pos": "n.",
+        "word": "pond",
+        "zh": "池塘"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "print",
+        "zh": "圖片印刷品；出版物；印刷字體"
+      },
+      {
+        "n": 23,
+        "pos": "adv.",
+        "word": "quite",
+        "zh": "完全地；相當"
+      },
+      {
+        "n": 24,
+        "pos": "n.",
+        "word": "reach",
+        "zh": "可及之範圍"
+      },
+      {
+        "n": 25,
+        "pos": "n.",
+        "word": "shoulder",
+        "zh": "肩膀"
+      },
+      {
+        "n": 26,
+        "pos": "v.",
+        "word": "shout",
+        "zh": "呼叫"
+      },
+      {
+        "n": 27,
+        "pos": "v.",
+        "word": "shut",
+        "zh": "關閉"
+      },
+      {
+        "n": 28,
+        "pos": "v.",
+        "word": "size",
+        "zh": "按一定尺寸製作；估算"
+      },
+      {
+        "n": 29,
+        "pos": "v.",
+        "word": "thank",
+        "zh": "感謝"
+      },
+      {
+        "n": 30,
+        "pos": "v.",
+        "word": "think",
+        "zh": "想"
+      },
+      {
+        "n": 31,
+        "pos": "n.",
+        "word": "time",
+        "zh": "時間；次數"
+      },
+      {
+        "n": 32,
+        "pos": "n.",
+        "word": "woman",
+        "zh": "女人"
+      },
+      {
+        "n": 33,
+        "pos": "adj.",
+        "word": "true",
+        "zh": "真實的；正確的"
+      }
+    ]
+  }
+}

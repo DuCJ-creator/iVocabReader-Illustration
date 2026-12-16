@@ -1,0 +1,325 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small riverside village in winter at Christmas time, rowing boats on a calm river, festive but gentle holiday mood. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Lily: 12-year-old girl with long straight black hair in a ponytail, bright determined eyes, deep-red team jacket over a white top, dark-blue pants and white sneakers; at home she wears the same deep-red sweater. Father: kind man in his late 30s, short black hair, navy winter coat and grey scarf, carrying a travel bag. Team members: four diverse village teenagers in matching deep-red team jackets. Consistent characters and outfits on every page.",
+    "code": "L1U6",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A small riverside village in winter; inside a cozy home, Lily reading a letter from her father, daydreaming of a distant desert with camels under a hot sun, so different from her quiet village.",
+        "sentences": [
+          {
+            "en": "In a small village, there lived a little girl named Lily.",
+            "zh": "在一個小村莊裡，住著一個名叫莉莉的小女孩。"
+          },
+          {
+            "en": "Her father was away for work and came back only once a year.",
+            "zh": "她的爸爸在外地工作，一年只回家一次。"
+          },
+          {
+            "en": "Lily liked reading the letters from her father telling her about where he worked: the desert, the camels, the heat; everything was so different from what she saw in the village.",
+            "zh": "莉莉喜歡讀爸爸寄來的信，信中告訴她爸爸工作的地方：沙漠、駱駝、炎熱的天氣；一切都和她在村莊裡看到的很不一樣。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Lily gazing out the window at Christmas lights, wishing to see her father; then Lily practicing rowing on the river with her team in matching deep-red jackets, determined to win the year-end boat race as a gift for her father's return.",
+        "sentences": [
+          {
+            "en": "It would be better to hear those stories in person, so every year, Lily’s greatest wish was to see her father on Christmas.",
+            "zh": "如果能親自聽爸爸講那些故事就更好了，所以每一年，莉莉最大的願望就是能在聖誕節見到爸爸。"
+          },
+          {
+            "en": "As a village tradition, there was a boat-racing competition at the end of every year.",
+            "zh": "依照村莊的傳統，每年年底都會舉辦一場划船比賽。"
+          },
+          {
+            "en": "Brave Lily was on a team and she practiced regularly, mainly because winning the race would be the best welcome-home gift for her father.",
+            "zh": "勇敢的莉莉參加了一支隊伍，定期練習，主要是因為贏得比賽會是送給父親最好的迎接禮物。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A bitterly cold early morning by the river, breath visible in the air; Lily and her teammates straining together to pull their grounded rowing boat off the muddy shallows back to the river bank.",
+        "sentences": [
+          {
+            "en": "One early morning, it was very cold; Lily felt the cold air biting her nose.",
+            "zh": "一個清晨，天氣非常寒冷；莉莉覺得冷空氣像在咬她的鼻子。"
+          },
+          {
+            "en": "Even worse, their boat was grounded in the mud.",
+            "zh": "更糟的是，他們的船擱淺了。"
+          },
+          {
+            "en": "Lily and her team pulled and pulled, and when they finally pulled the boat back to the riverbank, it was already lunchtime.",
+            "zh": "莉莉和隊友們拉了又拉，終於把船拉回河岸時，已經是午餐時間了。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "The relieved but tired team resting beside their rescued boat, still determined; then race day in the excited village, crowds gathering along the river bank, Lily nervous yet confident at the starting line.",
+        "sentences": [
+          {
+            "en": "They were saved — the boat could race again.",
+            "zh": "他們得救了——船又可以比賽了。"
+          },
+          {
+            "en": "Although a bit sad and angry, no team member gave up.",
+            "zh": "雖然有點難過又生氣，但沒有人放棄。"
+          },
+          {
+            "en": "The day of the race arrived, and the village was filled with excitement.",
+            "zh": "比賽的日子到了，整個村莊充滿了興奮的氣氛。"
+          },
+          {
+            "en": "Lily felt nervous but had a confident look.",
+            "zh": "莉莉感到緊張，但臉上帶著自信的表情。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "The race in full swing: Lily and her teammates rowing as one with splashing oars, passing rival boats one after another, eyes fixed on the finish line, then crossing it first ahead of all the other boats.",
+        "sentences": [
+          {
+            "en": "As the race began, with their hearts beating fast, Lily and her team members worked as one.",
+            "zh": "比賽開始時，莉莉和隊員們心跳加速，齊心協力。"
+          },
+          {
+            "en": "They raced past one boat after another, their eyes on the finish line.",
+            "zh": "他們一艘接一艘地超越其他船，目光緊盯著終點線。"
+          },
+          {
+            "en": "Finally, their boat, numbered with the word “Eleven” in big English letters, crossed the finish line first, leaving all other boats behind.",
+            "zh": "最後，他們那艘用大大的英文字母編號為「Eleven」的船率先衝過終點線，把其他所有船都拋在後面。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Celebration on the river bank: Lily and her team cheering their victory, then Lily spotting her father in his navy coat and grey scarf among the cheering crowd, tears of joy on her proud face as they reunite.",
+        "sentences": [
+          {
+            "en": "Lily won the race, not just for herself but for her team.",
+            "zh": "莉莉贏得了比賽，不只是為了自己，也是為了她的團隊。"
+          },
+          {
+            "en": "Among the cheering crowd, to her surprise, Lily saw her dad.",
+            "zh": "在歡呼的人群中，莉莉驚訝地看到了她的爸爸。"
+          },
+          {
+            "en": "His plane landed late, so he was the last to arrive, but it was just in time to see his daughter’s victory.",
+            "zh": "飛機沒有準時降落，所以他是最後一個到達的人，但剛好來得及看到女兒獲勝。"
+          },
+          {
+            "en": "Lily cried tears of joy, no longer sad but proud of herself.",
+            "zh": "莉莉流下了喜悅的淚水，不再難過，而是為自己感到驕傲。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "That night at home, Lily sitting at her desk writing in a notebook by warm lamplight, Christmas decorations glowing nearby, her family together again in the background, a peaceful and joyful ending.",
+        "sentences": [
+          {
+            "en": "That night, sitting behind her desk, Lily noted in her diary that the true taste of victory wasn’t just about winning, but about winning as a team and sharing the victory with family.",
+            "zh": "那天晚上，莉莉坐在書桌後面，寫下：勝利真正的滋味不只是贏，而是以團隊的力量獲勝，並與家人分享勝利。"
+          },
+          {
+            "en": "And her Christmas wish?",
+            "zh": "那她的聖誕願望呢？"
+          },
+          {
+            "en": "It had come true in more ways than one.",
+            "zh": "它已經以不只一種方式實現了。"
+          },
+          {
+            "en": "Not only had she won the race, but her family was together again.",
+            "zh": "她不僅贏得了比賽，家人也再次團聚了。"
+          },
+          {
+            "en": "It was indeed a Christmas to remember, a story that would light up their family memories for years to come.",
+            "zh": "這確實是一個值得記住的聖誕節，一個在未來許多年都會照亮他們家人回憶的故事。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 20,
+    "title_en": "A Christmas Victory",
+    "title_zh": "聖誕節的勝利",
+    "unit": 6,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adj.",
+        "word": "angry",
+        "zh": "生氣的"
+      },
+      {
+        "n": 2,
+        "pos": "v.; n.",
+        "word": "beat",
+        "zh": "擊敗；敲擊；心跳聲；滴答聲；拍子"
+      },
+      {
+        "n": 3,
+        "pos": "adv.; prep.",
+        "word": "behind",
+        "zh": "在背後；向背後；遲；落後"
+      },
+      {
+        "n": 4,
+        "pos": "adj.",
+        "word": "brave",
+        "zh": "勇敢的"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "camel",
+        "zh": "駱駝"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "Christmas",
+        "zh": "耶誕節"
+      },
+      {
+        "n": 7,
+        "pos": "adj.",
+        "word": "cold",
+        "zh": "寒冷的"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "daughter",
+        "zh": "女兒"
+      },
+      {
+        "n": 9,
+        "pos": "n.",
+        "word": "desk",
+        "zh": "書桌"
+      },
+      {
+        "n": 10,
+        "pos": "adj.",
+        "word": "early",
+        "zh": "早的；提早的"
+      },
+      {
+        "n": 11,
+        "pos": "adj.",
+        "word": "English",
+        "zh": "英格蘭的；英國的；英國人的；英語的"
+      },
+      {
+        "n": 12,
+        "pos": "prep.",
+        "word": "for",
+        "zh": "為…做的；給"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "ground",
+        "zh": "使擱淺；使停飛；依靠；根據；基於"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "land",
+        "zh": "登陸"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "last",
+        "zh": "最後的人（或東西）；最後；上回"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "letter",
+        "zh": "信；字母"
+      },
+      {
+        "n": 17,
+        "pos": "v.",
+        "word": "light",
+        "zh": "點（火）；點燃；照亮"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "look",
+        "zh": "看；瞥；臉色；眼神；表情"
+      },
+      {
+        "n": 19,
+        "pos": "adj.",
+        "word": "no",
+        "zh": "沒有；不"
+      },
+      {
+        "n": 20,
+        "pos": "n.",
+        "word": "nose",
+        "zh": "鼻子"
+      },
+      {
+        "n": 21,
+        "pos": "v.",
+        "word": "note",
+        "zh": "注意；記下"
+      },
+      {
+        "n": 22,
+        "pos": "v.",
+        "word": "number",
+        "zh": "編號；總數達到；共計"
+      },
+      {
+        "n": 23,
+        "pos": "v.",
+        "word": "pull",
+        "zh": "拉"
+      },
+      {
+        "n": 24,
+        "pos": "v.",
+        "word": "race",
+        "zh": "與…賽跑"
+      },
+      {
+        "n": 25,
+        "pos": "adj.",
+        "word": "sad",
+        "zh": "難過的"
+      },
+      {
+        "n": 26,
+        "pos": "v.",
+        "word": "save",
+        "zh": "救；省；存錢"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "taste",
+        "zh": "味道；滋味；體驗；風雅；得體；興趣"
+      },
+      {
+        "n": 28,
+        "pos": "n.",
+        "word": "wish",
+        "zh": "希望；願望；祝福；祈頌"
+      }
+    ]
+  }
+}

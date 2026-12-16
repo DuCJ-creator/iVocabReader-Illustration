@@ -1,0 +1,556 @@
+/* iVocab Reader Level 1 — static reader (no server, no build step).
+   Feature port of the Muse space preview:
+   - bookshelf with search + per-story progress (localStorage)
+   - reader: cover -> pages -> vocabulary list
+   - English text with per-sentence Traditional Chinese toggle
+   - browser speechSynthesis (en-US): whole page, single sentence, word,
+     stop, slower speed, current-sentence highlight
+   - vocabulary highlighting incl. irregular inflected forms; tap a word
+     for its part of speech / Chinese meaning / pronunciation
+   Story data loads from data/story-XX.json; when fetch() is unavailable
+   (e.g. file://), the generated js/data-fallback.js copy is used instead. */
+(function () {
+  "use strict";
+
+  var BOOK = { titleEn: "iVocab Reader Level 1", titleZh: "初一英文繪本", totalStories: 50 };
+  var CATALOG = window.IVOCAB_CATALOG || [];
+  var CATALOG_BY_UNIT = {};
+  CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
+
+  /* ---------------- vocabulary matching (ported from the space) ---------------- */
+
+  // Irregular inflected forms that appear in the stories and cannot be
+  // reduced to their vocabulary entry by suffix rules alone.
+  var IRREGULAR_FORMS = {
+    began: "begin", won: "win", wore: "wear", mice: "mouse", wrote: "write",
+    rang: "ring", held: "hold", became: "become", told: "tell", felt: "feel",
+    lying: "lie", lighter: "light", geese: "goose", blew: "blow", blown: "blow",
+    took: "take", grown: "grow", threw: "throw", heard: "hear", met: "meet",
+    dug: "dig", shook: "shake", leaves: "leaf", laid: "lay",
+    policemen: "policeman", spent: "spend", wound: "wind", had: "have"
+  };
+
+  function buildVocabMap(story) {
+    // A unit may list the same word twice with different parts of speech
+    // (e.g. Unit 4 "front"); the first entry wins for in-text highlighting,
+    // and both stay in the end-of-story vocabulary list.
+    var map = {};
+    story.vocabulary.forEach(function (v) {
+      var key = v.word.toLowerCase();
+      if (!(key in map)) map[key] = v;
+    });
+    return map;
+  }
+
+  // Finds the vocabulary entry a word in the text belongs to, allowing simple
+  // inflections (shots -> shot, handed -> hand, making -> make, radioed -> radio).
+  function vocabFor(map, token) {
+    var t = token.toLowerCase();
+    if (map[t]) return map[t];
+    var irregular = IRREGULAR_FORMS[t];
+    if (irregular && map[irregular]) return map[irregular];
+    var candidates = [];
+    if (t.endsWith("n't")) candidates.push(t.slice(0, -3));
+    if (t.endsWith("'s")) candidates.push(t.slice(0, -2));
+    if (t.endsWith("ies") && t.length > 3) candidates.push(t.slice(0, -3) + "y");
+    if (t.endsWith("ied") && t.length > 3) candidates.push(t.slice(0, -3) + "y");
+    if (t.endsWith("ing")) {
+      var baseIng = t.slice(0, -3);
+      candidates.push(baseIng, baseIng + "e");
+      if (baseIng.length > 1 && baseIng[baseIng.length - 1] === baseIng[baseIng.length - 2]) {
+        candidates.push(baseIng.slice(0, -1));
+      }
+    }
+    if (t.endsWith("ed")) {
+      var baseEd = t.slice(0, -2);
+      candidates.push(baseEd, baseEd + "e", t.slice(0, -1));
+      if (baseEd.length > 1 && baseEd[baseEd.length - 1] === baseEd[baseEd.length - 2]) {
+        candidates.push(baseEd.slice(0, -1));
+      }
+    }
+    if (t.endsWith("es")) candidates.push(t.slice(0, -2));
+    if (t.endsWith("s")) candidates.push(t.slice(0, -1));
+    for (var i = 0; i < candidates.length; i++) {
+      if (map[candidates[i]]) return map[candidates[i]];
+    }
+    return undefined;
+  }
+
+  // Splits a sentence into plain / vocabulary parts.
+  function splitSentence(map, en) {
+    var parts = [];
+    var re = /[A-Za-z]+(?:'[A-Za-z]+)?/g;
+    var last = 0, m;
+    while ((m = re.exec(en)) !== null) {
+      if (m.index > last) parts.push({ text: en.slice(last, m.index) });
+      parts.push({ text: m[0], vocab: vocabFor(map, m[0]) });
+      last = m.index + m[0].length;
+    }
+    if (last < en.length) parts.push({ text: en.slice(last) });
+    return parts;
+  }
+
+  /* ---------------- speech ---------------- */
+
+  var SPEECH_OK = "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+  var speechSession = 0;
+  var speakingIdx = null;   // index within the current page's sentences
+  var playingAll = false;
+
+  function pickVoice() {
+    var voices = window.speechSynthesis.getVoices();
+    for (var i = 0; i < voices.length; i++) if (voices[i].lang === "en-US") return voices[i];
+    for (var j = 0; j < voices.length; j++) if (voices[j].lang.indexOf("en") === 0) return voices[j];
+    return null;
+  }
+  if (SPEECH_OK) {
+    pickVoice();
+    window.speechSynthesis.addEventListener("voiceschanged", pickVoice);
+  }
+
+  function isSlow() { return localStorage.getItem("pb-slow") === "1"; }
+
+  function stopSpeech() {
+    speechSession += 1;
+    if (SPEECH_OK) window.speechSynthesis.cancel();
+    speakingIdx = null;
+    playingAll = false;
+    refreshSpeechUI();
+  }
+
+  // texts: array of English strings; highlightFrom: sentence index of texts[0]
+  // on the current page (so single-sentence playback highlights that sentence).
+  function speakList(texts, highlightFrom, all) {
+    if (!SPEECH_OK || texts.length === 0) return;
+    var session = ++speechSession;
+    window.speechSynthesis.cancel();
+    playingAll = all;
+    var rate = isSlow() ? 0.75 : 1;
+    var step = function (idx) {
+      if (speechSession !== session) return;
+      if (idx >= texts.length) {
+        speakingIdx = null; playingAll = false; refreshSpeechUI(); return;
+      }
+      speakingIdx = highlightFrom + idx;
+      refreshSpeechUI();
+      var utter = new SpeechSynthesisUtterance(texts[idx]);
+      utter.lang = "en-US";
+      utter.rate = rate;
+      var voice = pickVoice();
+      if (voice) utter.voice = voice;
+      utter.onend = function () { step(idx + 1); };
+      utter.onerror = function () {
+        if (speechSession === session) {
+          speakingIdx = null; playingAll = false; refreshSpeechUI();
+        }
+      };
+      window.speechSynthesis.speak(utter);
+    };
+    step(0);
+  }
+
+  function speakWord(word) {
+    if (!SPEECH_OK) return;
+    speechSession += 1;
+    window.speechSynthesis.cancel();
+    speakingIdx = null; playingAll = false; refreshSpeechUI();
+    var utter = new SpeechSynthesisUtterance(word);
+    utter.lang = "en-US";
+    utter.rate = isSlow() ? 0.75 : 0.9;
+    var voice = pickVoice();
+    if (voice) utter.voice = voice;
+    window.speechSynthesis.speak(utter);
+  }
+
+  /* ---------------- progress (localStorage) ---------------- */
+
+  var PROGRESS_KEY = "ivocab-progress-v1";
+  function loadProgress() {
+    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}") || {}; }
+    catch (e) { return {}; }
+  }
+  function saveProgress(unit, lastPage, finished) {
+    var all = loadProgress();
+    all[unit] = { lastPage: lastPage, finished: finished, updatedAt: new Date().toISOString() };
+    try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(all)); } catch (e) { /* private mode */ }
+  }
+  function lastSlideOf(story) { return story.pages.length + 1; }
+  function progressLabel(p, meta) {
+    if (!p) return "尚未開始";
+    if (p.finished) return "已讀完";
+    if (p.lastPage === 0) return "讀到封面";
+    if (p.lastPage >= meta.pageCount + 1) return "讀到生詞表";
+    return "讀到第 " + p.lastPage + " 頁";
+  }
+
+  /* ---------------- helpers ---------------- */
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function coverSrc(unit) { return "images/story-" + pad2(unit) + "/cover.webp"; }
+  function pageSrc(unit, page) { return "images/story-" + pad2(unit) + "/p" + page + ".webp"; }
+
+  var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>';
+  var ICON_BOOK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>';
+  var ICON_CHECK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>';
+  var ICON_VOL = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>';
+  var ICON_PLAY = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>';
+  var ICON_STOP = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect></svg>';
+  var ICON_X = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>';
+  var ICON_LEFT = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>';
+  var ICON_RIGHT = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>';
+
+  var app = document.getElementById("app");
+  var popoverRoot = document.getElementById("popover-root");
+
+  /* ---------------- story loading ---------------- */
+
+  var storyCache = {};
+  function loadStory(unit) {
+    if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
+    var url = "data/story-" + pad2(unit) + ".json";
+    var fromFallback = function () {
+      var s = (window.IVOCAB_STORIES || {})[unit];
+      if (!s) throw new Error("找不到故事資料");
+      storyCache[unit] = s;
+      return s;
+    };
+    if (window.location.protocol === "file:") {
+      return Promise.resolve().then(fromFallback);
+    }
+    return fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (json) {
+        var raw = json.story || json;
+        var s = {
+          unit: raw.unit, code: raw.code,
+          titleEn: raw.title_en, titleZh: raw.title_zh,
+          pages: raw.pages.map(function (p) { return { page: p.page, sentences: p.sentences }; }),
+          vocabulary: raw.vocabulary
+        };
+        storyCache[unit] = s;
+        return s;
+      })
+      .catch(fromFallback);
+  }
+
+  /* ---------------- bookshelf ---------------- */
+
+  var shelfQuery = "";
+  function matchesQuery(meta) {
+    var q = shelfQuery.trim().toLowerCase();
+    if (q === "") return true;
+    return meta.titleEn.toLowerCase().indexOf(q) !== -1 ||
+      String(meta.unit).indexOf(q) !== -1 ||
+      ("unit " + meta.unit).indexOf(q) !== -1 ||
+      meta.titleZh.indexOf(shelfQuery.trim()) !== -1;
+  }
+
+  function renderShelf() {
+    closePopover();
+    var progress = loadProgress();
+    var cards = CATALOG.filter(matchesQuery).map(function (meta) {
+      var p = progress[meta.unit];
+      var label = progressLabel(p, meta);
+      var resume = p && !p.finished && p.lastPage > 0;
+      return '<article class="card">' +
+        '<img src="' + coverSrc(meta.unit) + '" alt="《' + esc(meta.titleEn) + '》封面插圖" loading="lazy">' +
+        '<div class="card-body"><div class="badges">' +
+        '<span class="badge badge-unit">Unit ' + meta.unit + " · " + esc(meta.code) + "</span>" +
+        '<span class="badge badge-soft">' + esc(label) + "</span>" +
+        (p && p.finished ? '<span class="badge badge-done">' + ICON_CHECK + " 完成</span>" : "") +
+        "</div>" +
+        "<h2>" + esc(meta.titleEn) + "</h2>" +
+        '<p class="zh">' + esc(meta.titleZh) + "</p>" +
+        '<p class="meta">' + meta.pageCount + " 頁繪本 · " + meta.vocabCount + " 個生詞 · 點句子或生詞都可以聽發音</p>" +
+        '<button type="button" class="btn-read" data-open="' + meta.unit + '">' + ICON_BOOK +
+        (resume ? "繼續閱讀（" + esc(label) + "）" : "開始閱讀") + "</button>" +
+        "</div></article>";
+    }).join("");
+    var rows = CATALOG.filter(matchesQuery).map(function (meta) {
+      var p = progress[meta.unit];
+      var label = progressLabel(p, meta);
+      return '<li><button type="button" data-open="' + meta.unit + '">' +
+        '<span class="unit">Unit ' + meta.unit + "</span>" +
+        '<span class="titles"><span class="en">' + esc(meta.titleEn) + "</span>" +
+        '<span class="sub">' + esc(meta.titleZh) + " · " + esc(label) + "</span></span>" +
+        '<span class="tag">可閱讀</span></button></li>';
+    }).join("");
+    var anyMatch = CATALOG.some(matchesQuery);
+    app.innerHTML =
+      '<main class="wrap">' +
+      '<header class="shelf-head"><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p></header>" +
+      '<div class="search-box">' + ICON_SEARCH +
+      '<input type="search" id="search" aria-label="搜尋故事" placeholder="搜尋故事標題或單元編號…" value="' + esc(shelfQuery) + '"></div>' +
+      '<section aria-label="可以閱讀的故事"><div class="card-grid">' + cards + "</div></section>" +
+      '<section aria-label="全部故事"><h2 class="list-title">全部故事（Unit 1–50）</h2>' +
+      '<ul class="story-list">' + rows + "</ul>" +
+      (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
+      "</section>" +
+      '<footer class="site">iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
+      "</main>";
+    var input = document.getElementById("search");
+    input.addEventListener("input", function () {
+      shelfQuery = input.value;
+      var pos = input.selectionStart;
+      renderShelf();
+      var again = document.getElementById("search");
+      again.focus();
+      try { again.setSelectionRange(pos, pos); } catch (e) { /* noop */ }
+    });
+    app.querySelectorAll("[data-open]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var unit = Number(btn.getAttribute("data-open"));
+        var p = loadProgress()[unit];
+        var meta = CATALOG_BY_UNIT[unit];
+        var slide = p && !p.finished ? Math.min(p.lastPage, meta.pageCount + 1) : 0;
+        openReader(unit, slide);
+      });
+    });
+  }
+
+  /* ---------------- reader ---------------- */
+
+  var current = null; // { story, slide, vocabMap, alreadyFinished }
+
+  function openReader(unit, slide) {
+    loadStory(unit).then(function (story) {
+      var p = loadProgress()[unit];
+      current = {
+        story: story,
+        slide: slide,
+        vocabMap: buildVocabMap(story),
+        alreadyFinished: !!(p && p.finished)
+      };
+      try { history.replaceState(null, "", "#story-" + unit); } catch (e) { /* file:// */ }
+      renderReader();
+      window.scrollTo(0, 0);
+    }).catch(function () {
+      app.innerHTML = '<main class="wrap"><p class="empty-note">故事資料載入失敗，請重新整理頁面再試一次。</p></main>';
+    });
+  }
+
+  function exitReader() {
+    stopSpeech();
+    closePopover();
+    current = null;
+    try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* noop */ }
+    renderShelf();
+    window.scrollTo(0, 0);
+  }
+
+  function goTo(next) {
+    if (!current) return;
+    var LAST = lastSlideOf(current.story);
+    var clamped = Math.max(0, Math.min(LAST, next));
+    stopSpeech();
+    closePopover();
+    current.slide = clamped;
+    saveProgress(current.story.unit, clamped, current.alreadyFinished || clamped >= LAST);
+    if (clamped >= LAST) current.alreadyFinished = true;
+    renderReader();
+    window.scrollTo(0, 0);
+  }
+
+  function showZh() { return localStorage.getItem("pb-show-zh") !== "0"; }
+
+  function refreshSpeechUI() {
+    if (!current) return;
+    document.querySelectorAll(".sentence").forEach(function (el) {
+      var idx = Number(el.getAttribute("data-idx"));
+      el.classList.toggle("speaking", speakingIdx === idx);
+    });
+    var playBtn = document.getElementById("btn-play-all");
+    if (playBtn) {
+      playBtn.innerHTML = (playingAll ? ICON_STOP + "停止" : ICON_PLAY + "朗讀整頁");
+      playBtn.setAttribute("aria-label", playingAll ? "停止朗讀" : "朗讀整頁");
+    }
+    if (speakingIdx !== null) {
+      var el = document.getElementById("sentence-" + current.slide + "-" + speakingIdx);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }
+
+  function openPopover(vocab) {
+    popoverRoot.innerHTML =
+      '<div class="popover-wrap"><div class="popover">' +
+      '<div class="info"><p class="word">' + esc(vocab.word) +
+      ' <span class="pos">' + esc(vocab.pos) + "</span></p>" +
+      '<p class="zh">' + esc(vocab.zh) + "</p></div>" +
+      (SPEECH_OK ? '<button type="button" class="round play" id="pop-speak" aria-label="播放 ' + esc(vocab.word) + ' 的發音">' + ICON_VOL + "</button>" : "") +
+      '<button type="button" class="round close" id="pop-close" aria-label="關閉生詞說明">' + ICON_X + "</button>" +
+      "</div></div>";
+    var speak = document.getElementById("pop-speak");
+    if (speak) speak.addEventListener("click", function () { speakWord(vocab.word); });
+    document.getElementById("pop-close").addEventListener("click", closePopover);
+  }
+  function closePopover() { popoverRoot.innerHTML = ""; }
+
+  function renderReader() {
+    if (!current) return;
+    var story = current.story;
+    var slide = current.slide;
+    var pageCount = story.pages.length;
+    var LAST = lastSlideOf(story);
+    var zh = showZh();
+    var slow = isSlow();
+    var slideLabel = slide === 0 ? "封面" : slide === LAST ? "生詞表" : "第 " + slide + " 頁，共 " + pageCount + " 頁";
+    var page = slide >= 1 && slide <= pageCount ? story.pages[slide - 1] : null;
+
+    var body = "";
+    if (slide === 0) {
+      body = '<div class="cover-slide">' +
+        '<img src="' + coverSrc(story.unit) + '" alt="《' + esc(story.titleEn) + '》封面插圖">' +
+        '<p class="kicker">Unit ' + story.unit + " · " + esc(story.code) + " · " + esc(BOOK.titleEn) + "</p>" +
+        "<h2>" + esc(story.titleEn) + "</h2>" +
+        '<p class="zh">' + esc(story.titleZh) + "</p>" +
+        '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button></div>";
+    } else if (page) {
+      var sentences = page.sentences.map(function (sentence, idx) {
+        var parts = splitSentence(current.vocabMap, sentence.en).map(function (part) {
+          if (part.vocab) {
+            return '<button type="button" class="vocab-word" data-word="' + esc(part.vocab.word.toLowerCase()) +
+              '" aria-label="生詞 ' + esc(part.vocab.word) + "，" + esc(part.vocab.pos) + " " + esc(part.vocab.zh) + '">' +
+              esc(part.text) + "</button>";
+          }
+          return "<span>" + esc(part.text) + "</span>";
+        }).join("");
+        return '<div class="sentence" data-idx="' + idx + '" id="sentence-' + slide + "-" + idx + '">' +
+          '<div class="sentence-row">' +
+          (SPEECH_OK ? '<button type="button" class="btn-speak" data-speak="' + idx + '" aria-label="朗讀第 ' + (idx + 1) + ' 句">' + ICON_VOL + "</button>" : "") +
+          '<p class="sentence-text" data-speak="' + idx + '">' + parts + "</p></div>" +
+          (zh ? '<p class="sentence-zh">' + esc(sentence.zh) + "</p>" : "") +
+          "</div>";
+      }).join("");
+      body = "<article>" +
+        '<img class="page-img" src="' + pageSrc(story.unit, slide) + '" alt="《' + esc(story.titleEn) + "》第 " + slide + ' 頁插圖">' +
+        '<div class="sentences">' + sentences + "</div>" +
+        '<p class="hint">點句子可以聽單句朗讀 · 點有底線的生詞看中文意思</p></article>';
+    } else if (slide === LAST) {
+      var items = story.vocabulary.map(function (v) {
+        return '<li><button type="button" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
+          '<span class="n">' + v.n + '</span><span class="w">' +
+          '<span class="word">' + esc(v.word) + '</span> <span class="pos">' + esc(v.pos) + "</span>" +
+          '<span class="zh">' + esc(v.zh) + "</span></span>" + ICON_VOL + "</button></li>";
+      }).join("");
+      body = '<section aria-label="本課生詞"><h2 style="font-family:var(--font-story);font-size:1.5rem;margin:0">本課生詞</h2>' +
+        '<p style="margin:.25rem 0 0;font-size:.875rem;color:var(--dim)">Unit ' + story.unit + " · 共 " + story.vocabulary.length + " 個生詞 · 點一下聽發音</p>" +
+        '<ul class="vocab-list">' + items + "</ul>" +
+        '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
+        '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
+        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div></div></section>';
+    }
+
+    app.innerHTML =
+      '<div class="reader">' +
+      '<div class="topbar"><div class="topbar-row">' +
+      '<button type="button" class="btn-back" id="btn-back">' + ICON_LEFT + "書架</button>" +
+      '<div class="topbar-title"><p class="t">' + esc(story.titleEn) + '</p><p class="s">' + esc(slideLabel) + "</p></div>" +
+      '<span class="topbar-count">' + (slide + 1) + " / " + (LAST + 1) + "</span></div>" +
+      '<div class="controls">' +
+      (page && SPEECH_OK ? '<button type="button" class="chip chip-play" id="btn-play-all" aria-label="朗讀整頁">' + ICON_PLAY + "朗讀整頁</button>" : "") +
+      (page && !SPEECH_OK ? '<span class="note">此裝置的瀏覽器不支援朗讀功能</span>' : "") +
+      '<button type="button" class="chip ' + (zh ? "chip-on" : "chip-off") + '" id="btn-zh" aria-pressed="' + zh + '">中文翻譯' + (zh ? "：開" : "：關") + "</button>" +
+      '<button type="button" class="chip ' + (slow ? "chip-on" : "chip-off") + '" id="btn-slow" aria-pressed="' + slow + '">慢速' + (slow ? "：開" : "：關") + "</button>" +
+      (slide !== LAST ? '<button type="button" class="chip chip-jump" id="btn-vocab">' + ICON_BOOK + "生詞表</button>" : "") +
+      "</div></div>" +
+      '<main class="reader-main" id="reader-main">' + body + "</main>" +
+      '<nav class="pagenav" aria-label="翻頁"><div class="pagenav-row">' +
+      '<button type="button" id="btn-prev" ' + (slide === 0 ? "disabled" : "") + ">" + ICON_LEFT + "上一頁</button>" +
+      '<span class="dots">' + esc(slideLabel) + "</span>" +
+      '<button type="button" id="btn-next" ' + (slide === LAST ? "disabled" : "") + ">下一頁" + ICON_RIGHT + "</button>" +
+      "</div></nav></div>";
+
+    // wire controls
+    document.getElementById("btn-back").addEventListener("click", exitReader);
+    document.getElementById("btn-prev").addEventListener("click", function () { goTo(slide - 1); });
+    document.getElementById("btn-next").addEventListener("click", function () { goTo(slide + 1); });
+    document.getElementById("btn-zh").addEventListener("click", function () {
+      localStorage.setItem("pb-show-zh", showZh() ? "0" : "1");
+      renderReader();
+    });
+    document.getElementById("btn-slow").addEventListener("click", function () {
+      localStorage.setItem("pb-slow", isSlow() ? "0" : "1");
+      if (playingAll) stopSpeech();
+      renderReader();
+    });
+    var vocabBtn = document.getElementById("btn-vocab");
+    if (vocabBtn) vocabBtn.addEventListener("click", function () { goTo(LAST); });
+    var playAll = document.getElementById("btn-play-all");
+    if (playAll && page) playAll.addEventListener("click", function () {
+      if (playingAll) stopSpeech();
+      else speakList(page.sentences.map(function (s) { return s.en; }), 0, true);
+    });
+    var start = document.getElementById("btn-start");
+    if (start) start.addEventListener("click", function () { goTo(1); });
+    var again = document.getElementById("btn-again");
+    if (again) again.addEventListener("click", function () { goTo(0); });
+    var shelf = document.getElementById("btn-shelf");
+    if (shelf) shelf.addEventListener("click", exitReader);
+
+    // sentence + vocabulary interactions (event delegation)
+    var main = document.getElementById("reader-main");
+    main.addEventListener("click", function (e) {
+      var wordBtn = e.target.closest(".vocab-word");
+      if (wordBtn) {
+        e.stopPropagation();
+        var entry = current.vocabMap[wordBtn.getAttribute("data-word")];
+        if (entry) openPopover(entry);
+        return;
+      }
+      var speakEl = e.target.closest("[data-speak]");
+      if (speakEl && page) {
+        var idx = Number(speakEl.getAttribute("data-speak"));
+        speakList([page.sentences[idx].en], idx, false);
+        return;
+      }
+      var vocabItem = e.target.closest("[data-vocab-word]");
+      if (vocabItem) speakWord(vocabItem.getAttribute("data-vocab-word"));
+    });
+
+    // swipe to turn pages
+    var touch = null;
+    main.addEventListener("touchstart", function (e) {
+      var t = e.touches[0];
+      touch = t ? { x: t.clientX, y: t.clientY } : null;
+    }, { passive: true });
+    main.addEventListener("touchend", function (e) {
+      if (!touch) return;
+      var t = e.changedTouches[0];
+      var startTouch = touch; touch = null;
+      if (!t) return;
+      var dx = t.clientX - startTouch.x;
+      var dy = t.clientY - startTouch.y;
+      if (Math.abs(dx) > 64 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+        goTo(current.slide + (dx < 0 ? 1 : -1));
+      }
+    }, { passive: true });
+  }
+
+  // arrow-key paging
+  document.addEventListener("keydown", function (e) {
+    if (!current) return;
+    if (e.key === "ArrowRight") goTo(current.slide + 1);
+    if (e.key === "ArrowLeft") goTo(current.slide - 1);
+  });
+  window.addEventListener("beforeunload", function () {
+    if (SPEECH_OK) window.speechSynthesis.cancel();
+  });
+
+  /* ---------------- boot ---------------- */
+
+  var hashMatch = /^#story-(\d+)$/.exec(window.location.hash || "");
+  if (hashMatch && CATALOG_BY_UNIT[Number(hashMatch[1])]) {
+    var unit = Number(hashMatch[1]);
+    var p = loadProgress()[unit];
+    var meta = CATALOG_BY_UNIT[unit];
+    openReader(unit, p && !p.finished ? Math.min(p.lastPage, meta.pageCount + 1) : 0);
+  } else {
+    renderShelf();
+  }
+})();

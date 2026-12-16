@@ -1,0 +1,269 @@
+{
+  "story": {
+    "unit": 5,
+    "code": "L1U5",
+    "title_en": "The Blossom Guardians",
+    "title_zh": "花朵的守護者",
+    "pdf_page": 17,
+    "character_guide": "John: 16-year-old Taiwanese boy, short black hair, cheerful and hardworking, green work shirt with rolled-up sleeves, brown work pants, straw hat, gardening gloves tucked in his pocket. Eric (John's papa): kind Taiwanese man in his late 40s, short black hair with a little gray, gentle smile, blue plaid work shirt, dark work pants, straw hat. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small family-owned flower farm in Taiwan with flowering plants and cherry blossom trees in different seasons, green fields and gentle hills. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A small family-owned farm of about thirteen acres: John and his papa Eric standing together in front of their farmhouse and flowering fields, ready to work side by side as they do every day.",
+        "sentences": [
+          {
+            "en": "On a small family-owned farm lived John and his papa, Eric.",
+            "zh": "在一座小小的家族農場上，住著約翰和他的爸爸艾瑞克。"
+          },
+          {
+            "en": "The farm was only about thirteen acres, yet taking good care of it was not an easy job at all.",
+            "zh": "這座農場只有大約十三英畝，但要好好照顧它，一點也不輕鬆。"
+          },
+          {
+            "en": "So, John and his papa had an agreement that they would work together on the farm every day.",
+            "zh": "所以，約翰和爸爸約定好，每天都要一起在農場工作。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "John working happily as a farmer alongside his father among rows of beautiful flowering plants that bloom all year round, a rich and lovely scene different from other farms.",
+        "sentences": [
+          {
+            "en": "John loved working as a farmer alongside his father, as it gave him a sense of joy and a feeling of being part of something important.",
+            "zh": "約翰喜歡和父親一起當農夫工作，因為這讓他感到快樂，也覺得自己是某件重要事情的一部分。"
+          },
+          {
+            "en": "The history of their family's farm was rich, and John cherished every moment spent with his father, as they created a beautiful scene together.",
+            "zh": "他們家族農場的歷史十分豐富，約翰珍惜和父親相處的每一刻，因為他們一起創造了美麗的景色。"
+          },
+          {
+            "en": "Perhaps the most special scene on their farm, different from other farms, was of beautiful plants that flower all year round.",
+            "zh": "也許他們農場最特別的景象，和其他農場不同，就是全年開花的美麗植物。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Thousands of visitors admiring blossoms of many kinds in different seasons; John and Eric digging holes, planting and watering trees, and coating trunks in winter with their tool sets, smiling at the shining faces of the visitors.",
+        "sentences": [
+          {
+            "en": "In different seasons, the farm would welcome visits from thousands of people eager to view various types of blossoms.",
+            "zh": "在不同的季節，農場會迎來成千上萬的遊客，他們都渴望欣賞各種各樣的花朵。"
+          },
+          {
+            "en": "Taking care of all those flowering plants required a great deal of hard work, though: from holing the ground for new trees, planting them, and watering them, to coating their trunks in winter to protect them, using tools from their tool sets.",
+            "zh": "不過，照顧所有這些開花植物需要付出大量的辛勞：從為新樹在地上挖洞、種植、澆水，到冬天用工具組裡的工具塗覆樹幹來保護它們。"
+          },
+          {
+            "en": "However, when they saw the shine in the visitors' eyes, they both felt their hard work was well worth the effort.",
+            "zh": "然而，當他們看到來農場參觀的人們臉上閃耀的光彩時，兩人都覺得所有的辛苦都很值得。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Early spring under blooming cherry blossom trees after the tourists have left: John doing his daily thorough check of the farm, then stopping in surprise at many twigs lying on the ground.",
+        "sentences": [
+          {
+            "en": "One day in early spring, when the cherry blossoms were blooming, after all the tourists had left, John gave the farm a thorough check.",
+            "zh": "初春的一天，櫻花正在盛開，在所有遊客都離開之後，約翰仔細地巡查了整座農場。"
+          },
+          {
+            "en": "This was part of his daily routine.",
+            "zh": "這是他每天例行工作的一部分。"
+          },
+          {
+            "en": "To his surprise, however, he noticed that there were many twigs lying on the ground.",
+            "zh": "然而，他驚訝地發現，地上躺著許多小樹枝。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Close view of snapped cherry twigs still carrying buds on the ground beneath trees grouped by blooming time; John cleaning up all the mess, upset, and telling his papa he will not open the farm again.",
+        "sentences": [
+          {
+            "en": "Many of the twigs still had buds on them (John and his father had classed the cherry trees by their different blooming times).",
+            "zh": "許多小樹枝上還帶著花苞（約翰和父親依照不同的開花時間，把櫻花樹分了類）。"
+          },
+          {
+            "en": "Apparently, some selfish tourists entered the restricted area and snapped twigs off the trees just for their own enjoyment.",
+            "zh": "顯然，有些自私的遊客進入了管制區，只為了自己的享受就折斷了樹枝。"
+          },
+          {
+            "en": "After a thorough clean of all the mess, John told his papa that he would not open the farm to visitors again.",
+            "zh": "把所有的髒亂徹底清理乾淨後，約翰告訴爸爸，他不想再開放農場了。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Eric gently comforting John among the cherry blossoms in soft evening light, both looking out over the beautiful farm that most people respect and enjoy.",
+        "sentences": [
+          {
+            "en": "Eric said, “We shall not stop doing what is right just because of something unpleasant along the way.",
+            "zh": "艾瑞克說：「我們不應該因為途中發生了不愉快的事，就停止做正確的事。"
+          },
+          {
+            "en": "On the whole, most people respect our flowers and enjoy their beauty.”",
+            "zh": "整體來說，大多數人都尊重我們的花，也欣賞它們的美。」"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "again",
+        "pos": "adv.",
+        "zh": "再一次"
+      },
+      {
+        "n": 2,
+        "word": "agreement",
+        "pos": "n.",
+        "zh": "同意"
+      },
+      {
+        "n": 3,
+        "word": "class",
+        "pos": "v.",
+        "zh": "把…分類；把…分等級"
+      },
+      {
+        "n": 4,
+        "word": "clean",
+        "pos": "n.",
+        "zh": "打掃；去垢"
+      },
+      {
+        "n": 5,
+        "word": "coat",
+        "pos": "v.",
+        "zh": "塗在…上；給…穿上外套"
+      },
+      {
+        "n": 6,
+        "word": "farmer",
+        "pos": "n.",
+        "zh": "農夫"
+      },
+      {
+        "n": 7,
+        "word": "flower",
+        "pos": "v.",
+        "zh": "開花；發育；成熟；繁榮"
+      },
+      {
+        "n": 8,
+        "word": "history",
+        "pos": "n.",
+        "zh": "歷史"
+      },
+      {
+        "n": 9,
+        "word": "hole",
+        "pos": "v.",
+        "zh": "鑿洞於；穿孔於；進入洞中"
+      },
+      {
+        "n": 10,
+        "word": "job",
+        "pos": "n.",
+        "zh": "職業；工作"
+      },
+      {
+        "n": 11,
+        "word": "joy",
+        "pos": "n.",
+        "zh": "歡喜；樂趣"
+      },
+      {
+        "n": 12,
+        "word": "other",
+        "pos": "adj.",
+        "zh": "其他的"
+      },
+      {
+        "n": 13,
+        "word": "papa",
+        "pos": "n.",
+        "zh": "爸爸"
+      },
+      {
+        "n": 14,
+        "word": "scene",
+        "pos": "n.",
+        "zh": "景色；場面"
+      },
+      {
+        "n": 15,
+        "word": "selfish",
+        "pos": "adj.",
+        "zh": "自私的"
+      },
+      {
+        "n": 16,
+        "word": "set",
+        "pos": "n.",
+        "zh": "套；組"
+      },
+      {
+        "n": 17,
+        "word": "shine",
+        "pos": "n.",
+        "zh": "光；光亮；光澤；擦亮；陽光；晴天"
+      },
+      {
+        "n": 18,
+        "word": "something",
+        "pos": "n.",
+        "zh": "某人；某事；重要的人（或事物）"
+      },
+      {
+        "n": 19,
+        "word": "special",
+        "pos": "adj.",
+        "zh": "特別的"
+      },
+      {
+        "n": 20,
+        "word": "thirteen",
+        "pos": "n.; adj.",
+        "zh": "十三（的）"
+      },
+      {
+        "n": 21,
+        "word": "view",
+        "pos": "v.",
+        "zh": "察看；將…看成是"
+      },
+      {
+        "n": 22,
+        "word": "visit",
+        "pos": "n.",
+        "zh": "訪問"
+      },
+      {
+        "n": 23,
+        "word": "welcome",
+        "pos": "v.",
+        "zh": "歡迎"
+      },
+      {
+        "n": 24,
+        "word": "whole",
+        "pos": "n.",
+        "zh": "全部；全體；整體"
+      },
+      {
+        "n": 25,
+        "word": "yet",
+        "pos": "adv.",
+        "zh": "尚未；但是"
+      }
+    ]
+  }
+}

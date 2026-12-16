@@ -1,0 +1,321 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, quiet small-town and park scenery, flowers, trees and the four seasons. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Girl: shown as a baby on page 1, then as the same girl at about 12 years old for the rest of the story; long straight black hair in a low ponytail, gentle expressive eyes, soft teal cardigan over a cream top, light-blue jeans, white sneakers; from page 2 onward her right hand is lightly bandaged. Parents: warm, caring couple in their late 30s in simple casual home clothes. Old man: 70 years old, white hair and short white beard, kind smile, light-blue sweater vest over a white shirt, brown trousers, brown shoes. Kitten: small grey tabby kitten. Consistent characters and outfits on every page.",
+    "code": "L1U4",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A quiet small town far from the city long ago: loving parents holding their baby girl outside a small home; beside them, the girl grown older, happily drawing pictures of spring flowers, summer sunshine, red autumn leaves and white winter snow.",
+        "sentences": [
+          {
+            "en": "A long time ago, a baby girl was born in a small town far away from the city.",
+            "zh": "很久以前，一個女寶寶出生在一個遠離城市的小鎮上。"
+          },
+          {
+            "en": "Her parents took great care of her and were certain that she would grow up to do great things.",
+            "zh": "她的父母非常用心照顧她，並且深信她長大後會成就一番大事。"
+          },
+          {
+            "en": "The girl grew up and learned how to draw; she would often create pictures of the world she saw around her: fresh flowers in the spring, bright sunshine in the summer, red leaves in the fall, and white snow in the winter.",
+            "zh": "女孩長大了，學會了畫畫；她經常描繪她眼中所見的世界：春天的鮮花、夏天明亮的陽光、秋天火紅的樹葉，以及冬天潔白的雪。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "The artistic girl proudly showing her drawings at home, then sadly sitting with her injured, lightly bandaged right hand after a fall, her paintbrush lying unused beside her while her worried parents try to hide their concern from her.",
+        "sentences": [
+          {
+            "en": "She was the first in her family to be so artistic.",
+            "zh": "她是家裡第一個這麼有藝術天分的人。"
+          },
+          {
+            "en": "However, one day, she fell and hurt her right hand.",
+            "zh": "然而，有一天，她跌倒了，傷到了右手。"
+          },
+          {
+            "en": "In order not to discourage her, her parents tried to fog over how serious the situation was in front of her.",
+            "zh": "為了不讓她灰心，她的父母試著在她面前掩飾情況。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "The parents earnestly searching for help for their daughter, hoping she can pick up her brush again; at home the girl, understanding everything, puts on a brave smile in front of her parents and tries to look happy.",
+        "sentences": [
+          {
+            "en": "They tried their best to search for help, with the hope that their daughter could soon pick up the brush again.",
+            "zh": "他們竭盡全力尋求幫助，希望女兒能很快再次拿起畫筆。"
+          },
+          {
+            "en": "The girl understood the situation but didn't want to disappoint her parents.",
+            "zh": "女孩明白情況，但不想讓父母失望。"
+          },
+          {
+            "en": "Thus, when fronting her parents, she put on a smile and tried to act happy.",
+            "zh": "因此，在父母面前時，她總是掛著微笑，努力裝作開心的樣子。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Feeling down, the girl in her freshly-ironed casual clothes walks into the familiar green park for fresh air, where she curiously watches a kind old man playing with a little grey kitten and singing happily, then gathers her courage to talk to him.",
+        "sentences": [
+          {
+            "en": "One day, she felt very down and wanted some fresh air.",
+            "zh": "有一天，她心情非常低落，想呼吸一些新鮮空氣。"
+          },
+          {
+            "en": "Then, putting on her freshly ironed casual wear, she went out to the park where she used to play.",
+            "zh": "於是，她穿上剛熨好的休閒服，去了她常去玩的公園。"
+          },
+          {
+            "en": "There, she saw an old man playing with a little kitten and singing a song happily.",
+            "zh": "在那裡，她看到一位老先生正在和小貓玩耍，還開心地唱著歌。"
+          },
+          {
+            "en": "Curious, she decided to leave her shyness behind and talk to him.",
+            "zh": "她感到好奇，決定拋開害羞，上前和他說話。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "On a park bench, the old man tells the girl about his past as the local soccer team's keeper: a memory of being fiercely kneed to the ground in a match, and of doctors and nurses caring for him over the years until he could walk again, though he could never play soccer again.",
+        "sentences": [
+          {
+            "en": "The old man told her that he used to be the keeper for the local soccer team.",
+            "zh": "老先生告訴她，他以前是當地足球隊的守門員。"
+          },
+          {
+            "en": "Once in a match, a player from the other team kneed him hard and knocked him to the ground.",
+            "zh": "有一次比賽中，對方球隊的一名球員用膝蓋狠狠地把他撞倒在地。"
+          },
+          {
+            "en": "After years of care from doctors and nurses, he could walk, but it was never possible for him to play soccer again.",
+            "zh": "經過醫生和護士多年的照護，他能夠走路了，但再也不可能踢足球了。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "The seventy-year-old man smiling warmly at the girl on the park bench, the little kitten at their feet, flowers and bright sunshine around them as he shares his hopeful words about enjoying life and being ready for its journey.",
+        "sentences": [
+          {
+            "en": "\"It's not the end of the world,\" said the old man.",
+            "zh": "「這不是世界末日。」老先生說。"
+          },
+          {
+            "en": "\"I am seventy years old now.",
+            "zh": "「我現在七十歲了。"
+          },
+          {
+            "en": "I know that sometimes life may turn sour or we do things wrong, but nothing can stop me from enjoying the sweet smell of flowers and the brightness of sunshine.",
+            "zh": "我知道，有時候生活可能會變得苦澀，或者我們會做錯事，但沒有任何事能阻止我享受花朵的甜美芬芳和陽光的明亮。"
+          },
+          {
+            "en": "Remember, always ready yourself for whatever lies ahead on the journey of life.\"",
+            "zh": "記住，永遠要為人生的旅程做好準備，無論前方有什麼在等著你。」"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "The girl walking out of the park with a hopeful smile, smelling fresh flowers and hearing birds singing in the distance, heading home where her parents are waiting to have dinner with her, quietly resolving to start practicing with chopsticks again.",
+        "sentences": [
+          {
+            "en": "As the little girl walked out of the park, she smelled the fresh scent of flowers and heard birds singing beautifully in the distance.",
+            "zh": "當小女孩走出公園時，她聞到了花朵清新的香氣，也聽見遠處鳥兒美妙的歌聲。"
+          },
+          {
+            "en": "Wearing a smile on her face, she headed back home.",
+            "zh": "她臉上帶著微笑，朝家的方向走去。"
+          },
+          {
+            "en": "She was sure that her parents were waiting to have dinner with her.",
+            "zh": "她確定父母正在等她一起吃晚餐。"
+          },
+          {
+            "en": "\"Maybe I can start practicing with chopsticks again,\" she said to herself.",
+            "zh": "「也許我可以重新開始練習使用筷子了。」她對自己說。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 15,
+    "title_en": "Never Too Late to Start Again",
+    "title_zh": "永遠不嫌晚，重新開始",
+    "unit": 4,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adv.",
+        "word": "ago",
+        "zh": "以前"
+      },
+      {
+        "n": 2,
+        "pos": "adj.",
+        "word": "born",
+        "zh": "出生的；誕生的"
+      },
+      {
+        "n": 3,
+        "pos": "v.; n.",
+        "word": "care",
+        "zh": "關心；照顧；看護；關懷"
+      },
+      {
+        "n": 4,
+        "pos": "adj.",
+        "word": "certain",
+        "zh": "肯定的"
+      },
+      {
+        "n": 5,
+        "pos": "v.",
+        "word": "draw",
+        "zh": "畫；繪製；描寫"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "fall",
+        "zh": "秋天"
+      },
+      {
+        "n": 7,
+        "pos": "adj.",
+        "word": "far",
+        "zh": "遠的"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "first",
+        "zh": "第一；第一個；第一名；優等；開始；開始時間"
+      },
+      {
+        "n": 9,
+        "pos": "v.",
+        "word": "fog",
+        "zh": "以霧籠罩；使困惑；使模糊"
+      },
+      {
+        "n": 10,
+        "pos": "adj.",
+        "word": "fresh",
+        "zh": "新鮮的"
+      },
+      {
+        "n": 11,
+        "pos": "v.",
+        "word": "front",
+        "zh": "向前；在前面；面對"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "front",
+        "zh": "前方"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "iron",
+        "zh": "熨燙"
+      },
+      {
+        "n": 14,
+        "pos": "n.",
+        "word": "keeper",
+        "zh": "保管人；守衛"
+      },
+      {
+        "n": 15,
+        "pos": "n.",
+        "word": "kitten",
+        "zh": "小貓"
+      },
+      {
+        "n": 16,
+        "pos": "v.",
+        "word": "knee",
+        "zh": "用膝蓋碰（撞）"
+      },
+      {
+        "n": 17,
+        "pos": "v.",
+        "word": "leave",
+        "zh": "離開；丟下"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "nurse",
+        "zh": "護士"
+      },
+      {
+        "n": 19,
+        "pos": "adv.; prep.",
+        "word": "out",
+        "zh": "在外；向外"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "ready",
+        "zh": "預先；事先；使準備好"
+      },
+      {
+        "n": 21,
+        "pos": "n.; adj.",
+        "word": "seventy",
+        "zh": "七十（的）"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "smell",
+        "zh": "氣味；香味；臭味；嗅覺；一嗅；一聞；少許；跡象；影蹤"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "song",
+        "zh": "歌曲"
+      },
+      {
+        "n": 24,
+        "pos": "v.",
+        "word": "sour",
+        "zh": "使變酸；厭煩；變壞"
+      },
+      {
+        "n": 25,
+        "pos": "adj.",
+        "word": "sure",
+        "zh": "確定"
+      },
+      {
+        "n": 26,
+        "pos": "adv.",
+        "word": "thus",
+        "zh": "如此；這樣"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "wear",
+        "zh": "穿；戴；佩；磨損"
+      },
+      {
+        "n": 28,
+        "pos": "adv.",
+        "word": "wrong",
+        "zh": "錯誤地；邪惡地；不正當地"
+      }
+    ]
+  }
+}

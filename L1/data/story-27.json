@@ -1,0 +1,361 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small village beside a green forest, a cozy cottage with a backyard garden and a stone well, and a warm family dining room. The hunting scenes are calm and not graphic, with no blood shown. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Jack: a sturdy hunter about 35 years old, short dark hair and a short beard, green hunting cap, brown jacket over a cream shirt, dark green trousers and brown boots, carrying a wooden bow. Jack's wife: warm smile, long dark hair tied back, rust-red dress with a cream apron. Rick: Jack's nephew, a lively boy about 9 years old, short black hair, mustard-yellow shirt, blue shorts and brown shoes. Buck: a large brown deer with branching antlers and a white tail. Consistent characters and outfits on every page.",
+    "code": "L1U27",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A small village at the edge of a green forest in the morning: Jack the hunter in his green cap and brown jacket standing proudly with his bow outside a cozy cottage, neighbors smiling in the background, his notebook tucked under one arm.",
+        "sentences": [
+          {
+            "en": "In a small village, there lived a hunter named Jack.",
+            "zh": "在一個小村莊裡，住著一位名叫傑克的獵人。"
+          },
+          {
+            "en": "Jack was well known in the village as a hunter who moved fast and hunted well.",
+            "zh": "傑克在村裡很有名，大家都知道他行動迅速、打獵本領高強。"
+          },
+          {
+            "en": "He had already hunted many animals, and after every hunt he recorded each one in his notebook.",
+            "zh": "他已經獵過許多動物，每次打獵後，他都會把獵到的動物記錄在筆記本裡。"
+          },
+          {
+            "en": "Many pages were already filled with his records.",
+            "zh": "筆記本裡已經有許多頁寫滿了他的紀錄。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Jack setting out from his cottage toward the nearby forest, wearing his hunting cap and carrying his bow, then moving quietly between tall trees as he follows animal tracks, focused and careful.",
+        "sentences": [
+          {
+            "en": "One day, Jack decided to hunt for a buck in the nearby forest.",
+            "zh": "有一天，傑克決定到附近的森林裡獵一頭雄鹿。"
+          },
+          {
+            "en": "He put on his hunting cap, grabbed his bow, and set out.",
+            "zh": "他戴上獵帽，拿起弓，便出發了。"
+          },
+          {
+            "en": "He knew he needed to be close to the deer for a clear shot.",
+            "zh": "他知道自己必須靠近那頭鹿，才能有清楚的射擊機會。"
+          },
+          {
+            "en": "That was not easy, but Jack was an expert at following his prey quietly.",
+            "zh": "這並不容易，但傑克很擅長悄悄地跟蹤獵物。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "Deep in the forest, a large brown buck with branching antlers grazing on grass near a tree full of red fruit; Jack hidden behind bushes at a distance, calmly aiming his bow, peaceful light through the leaves, no blood shown.",
+        "sentences": [
+          {
+            "en": "After a few hours of searching, Jack finally spotted a buck eating grass, roots and all, near a tree full of fruit.",
+            "zh": "搜尋了幾個小時後，傑克終於發現一頭雄鹿在一棵結滿果實的樹旁吃草，連草根都一起吃。"
+          },
+          {
+            "en": "Jack carefully aimed at the buck and shot an arrow toward it.",
+            "zh": "傑克小心地瞄準雄鹿，朝牠射出一支箭。"
+          },
+          {
+            "en": "The arrow hit one of its legs, and the buck fell to the ground.",
+            "zh": "箭射中了牠的一條腿，雄鹿倒在地上。"
+          },
+          {
+            "en": "It tried to run away, but it was too late.",
+            "zh": "牠想逃跑，但已經太遲了。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "Jack standing beside the fallen buck in a quiet forest clearing, looking super excited and proud, then lifting the heavy buck onto his shoulder and starting the walk home along a forest path, calm and not graphic.",
+        "sentences": [
+          {
+            "en": "With one final shot, Jack killed the buck.",
+            "zh": "傑克射出最後一箭，獵殺了那頭雄鹿。"
+          },
+          {
+            "en": "Feeling super excited, he went up to the buck and prepared to carry it back to his house.",
+            "zh": "他興奮極了，走到雄鹿旁邊，準備把牠扛回家。"
+          },
+          {
+            "en": "The buck was heavy, but Jack was strong and well enough to raise it onto his shoulder.",
+            "zh": "雄鹿很重，但傑克身體強壯又健康，足以把牠舉上肩膀。"
+          },
+          {
+            "en": "With the buck on his shoulder, he began his return home.",
+            "zh": "他把雄鹿扛在肩上，踏上了回家的路。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "On the path back to the village, young Rick in a yellow shirt running excitedly toward Jack and calling out to him, Jack turning with the buck on his shoulder, then Rick proudly helping to carry the buck as they walk together.",
+        "sentences": [
+          {
+            "en": "As he walked, Jack heard someone calling, \"Uncle!\"",
+            "zh": "走著走著，傑克聽見有人喊：「叔叔！」"
+          },
+          {
+            "en": "He turned and saw a little boy running toward him; it was Rick, his sister's son.",
+            "zh": "他轉過身，看見一個小男孩朝他跑來；那是他姊姊的兒子瑞克。"
+          },
+          {
+            "en": "Rick was excited to see the deer and asked if he could help carry it.",
+            "zh": "瑞克看到那頭鹿很興奮，問自己能不能幫忙扛。"
+          },
+          {
+            "en": "Jack was glad to accept the help, so he handed the buck over to Rick, and they walked on together.",
+            "zh": "傑克很高興有人幫忙，便把雄鹿交給瑞克，兩人一起繼續往前走。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "At the edge of the village, Rick handing the buck back to Jack and waving goodbye; then Jack arriving at his cottage doorstep with the buck on his shoulder, his wife in a rust-red dress and apron looking amazed at its weight.",
+        "sentences": [
+          {
+            "en": "When they reached the village, Rick handed the buck back to Jack and went home.",
+            "zh": "他們到達村莊後，瑞克把雄鹿交還給傑克，然後回家了。"
+          },
+          {
+            "en": "Jack's wife was waiting for her husband at the doorstep.",
+            "zh": "傑克的妻子正在門口等她的丈夫。"
+          },
+          {
+            "en": "When she noticed the weight of the buck, she asked Jack how he had managed to carry it all by himself.",
+            "zh": "她注意到那頭雄鹿的重量，便問傑克是怎麼一個人把牠扛回來的。"
+          },
+          {
+            "en": "Jack smiled and told her about Rick, his little helper.",
+            "zh": "傑克笑了笑，告訴她瑞克這個小幫手的事。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "Jack's wife at the cottage doorstep with her hands on her hips, playfully scolding Jack while he grins; inside, the family and Rick gathering around a warm dining table as she serves steaming bowls of stew.",
+        "sentences": [
+          {
+            "en": "\"You just let him go home? Are you kidding?\" she said.",
+            "zh": "「你就這樣讓他回家了？你是在開玩笑嗎？」她說。"
+          },
+          {
+            "en": "\"Go and call him back. I'll have dinner ready soon.\"",
+            "zh": "「快去把他叫回來。晚餐很快就準備好了。」"
+          },
+          {
+            "en": "At dinnertime, everyone gathered around the dining table, and Jack's wife served each of them a bowl of the freshly cooked deer and lamb stew.",
+            "zh": "晚餐時間，大家圍坐在餐桌旁，傑克的妻子為每個人盛了一碗剛煮好的鹿肉羊肉燉湯。"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "scene": "A cozy family dinner with Jack, his wife and Rick enjoying bowls of stew, smiling with delight; through the window, the stone well and backyard spice garden are visible in the soft evening light, Jack looking proud and happy.",
+        "sentences": [
+          {
+            "en": "The stew was delicious not only because of the fresh meat, but also because of the water fetched from the well and the spices she had planted in their backyard.",
+            "zh": "這鍋燉湯之所以美味，不只是因為肉很新鮮，也因為用了從井裡打來的水，以及她種在後院的香料。"
+          },
+          {
+            "en": "Those were the two real secrets behind his wife's cooking.",
+            "zh": "那正是他妻子廚藝的兩個真正祕訣。"
+          },
+          {
+            "en": "Everyone enjoyed the meal, and the taste of the stew stayed fresh on everyone's lips and in their mouths.",
+            "zh": "大家都吃得很開心，燉湯的滋味還鮮明地留在每個人的嘴唇和口中。"
+          },
+          {
+            "en": "For Jack, that was the taste of victory and happiness.",
+            "zh": "對傑克來說，那是勝利與幸福的滋味。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 74,
+    "title_en": "The Hunter's Triumph",
+    "title_zh": "獵人的勝利",
+    "unit": 27,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adv.",
+        "word": "already",
+        "zh": "已經"
+      },
+      {
+        "n": 2,
+        "pos": "n.",
+        "word": "bowl",
+        "zh": "碗"
+      },
+      {
+        "n": 3,
+        "pos": "n.",
+        "word": "buck",
+        "zh": "雄性動物（鹿羊或兔等）"
+      },
+      {
+        "n": 4,
+        "pos": "n.; v.",
+        "word": "cap",
+        "zh": "帽子；蓋子；給...戴帽；加蓋於"
+      },
+      {
+        "n": 5,
+        "pos": "adj.",
+        "word": "close",
+        "zh": "近的；密切的"
+      },
+      {
+        "n": 6,
+        "pos": "n.",
+        "word": "deer",
+        "zh": "鹿"
+      },
+      {
+        "n": 7,
+        "pos": "adj.",
+        "word": "easy",
+        "zh": "容易的"
+      },
+      {
+        "n": 8,
+        "pos": "adv.",
+        "word": "fast",
+        "zh": "快；迅速；緊緊地；牢固地；接近著"
+      },
+      {
+        "n": 9,
+        "pos": "adj.",
+        "word": "final",
+        "zh": "最終的"
+      },
+      {
+        "n": 10,
+        "pos": "n.",
+        "word": "fruit",
+        "zh": "水果"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "house",
+        "zh": "房子"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "husband",
+        "zh": "丈夫"
+      },
+      {
+        "n": 13,
+        "pos": "v.",
+        "word": "kid",
+        "zh": "戲弄"
+      },
+      {
+        "n": 14,
+        "pos": "n.",
+        "word": "lamb",
+        "zh": "小羊"
+      },
+      {
+        "n": 15,
+        "pos": "adj.",
+        "word": "late",
+        "zh": "晚的；遲的"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "leg",
+        "zh": "腿"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "lip",
+        "zh": "嘴唇"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "mouth",
+        "zh": "嘴巴"
+      },
+      {
+        "n": 19,
+        "pos": "n.",
+        "word": "page",
+        "zh": "頁"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "plant",
+        "zh": "栽種；播種"
+      },
+      {
+        "n": 21,
+        "pos": "v.",
+        "word": "prepare",
+        "zh": "準備"
+      },
+      {
+        "n": 22,
+        "pos": "v.",
+        "word": "raise",
+        "zh": "舉起；提高"
+      },
+      {
+        "n": 23,
+        "pos": "n.",
+        "word": "return",
+        "zh": "回答；收益；利息；來回票；退貨"
+      },
+      {
+        "n": 24,
+        "pos": "n.",
+        "word": "root",
+        "zh": "根"
+      },
+      {
+        "n": 25,
+        "pos": "adv.",
+        "word": "super",
+        "zh": "很；極"
+      },
+      {
+        "n": 26,
+        "pos": "n.",
+        "word": "uncle",
+        "zh": "叔叔"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "weight",
+        "zh": "重量"
+      },
+      {
+        "n": 28,
+        "pos": "adj.",
+        "word": "well",
+        "zh": "健康的"
+      },
+      {
+        "n": 29,
+        "pos": "n.",
+        "word": "well",
+        "zh": "井；水井；採光井；通風井"
+      }
+    ]
+  }
+}

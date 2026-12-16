@@ -1,0 +1,301 @@
+{
+  "story": {
+    "unit": 3,
+    "code": "L1U3",
+    "title_en": "A Journey to Health and Happiness",
+    "title_zh": "通往健康與幸福的旅程",
+    "pdf_page": 13,
+    "character_guide": "Narrator (first person): Taiwanese woman in her early 30s, shoulder-length straight black hair, gentle tired expression that brightens later, favorite mustard-yellow sweater, cream scarf, dark gray trousers, brown flat shoes, small shoulder bag. Nurse: kind Taiwanese woman in her 40s, hair in a neat bun, light blue nurse uniform. Doctor: friendly Taiwanese man in his 50s, short graying hair, glasses, white coat over a shirt and tie. Little girl at the piano: about 6 years old, black hair in two small pigtails, pink dress. Other children in the play area: diverse Taiwanese kids aged 4-8 in colorful casual clothes. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, cozy small Taiwanese clinic interior with a waiting room and a children's play corner, gentle everyday-life atmosphere. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A chilly Wednesday at home: the narrator feeling unwell, wrapped in her favorite yellow sweater and cream scarf, heading out the door toward the doctor's office, relieved to have an appointment.",
+        "sentences": [
+          {
+            "en": "Yesterday was Wednesday, and I had to go to the doctor's office for an examination.",
+            "zh": "昨天是星期三，我得去診所做檢查。"
+          },
+          {
+            "en": "I wasn't feeling well, but I was glad that I had an appointment.",
+            "zh": "我覺得不太舒服，不過很慶幸自己有預約。"
+          },
+          {
+            "en": "To keep myself warm, I wore my favorite yellow sweater and scarf, and headed to the doctor’s office.",
+            "zh": "為了保暖，我穿上最喜歡的黃色毛衣、圍上圍巾，前往診所。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the clinic: the nurse taking the narrator's temperature and penciling notes on a piece of paper, then the narrator seated in the waiting room watching TV to pass the time.",
+        "sentences": [
+          {
+            "en": "When I arrived at the office, the nurse took my temperature and penciled down some information on a piece of paper.",
+            "zh": "我到診所時，護理師幫我量了體溫，並用鉛筆在一張紙上記下一些資料。"
+          },
+          {
+            "en": "She then asked me to stay inside the waiting room.",
+            "zh": "接著，她請我留在候診室裡等候。"
+          },
+          {
+            "en": "While waiting, I watched TV to kill time.",
+            "zh": "等候的時候，我看電視打發時間。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "The waiting-room TV showing a documentary with lions, elephants and cowboys from different countries; the narrator looking bored, then laughing in surprise at a small green frog on the floor while the nurse gently picks it up to take it outside.",
+        "sentences": [
+          {
+            "en": "On the TV was a documentary about people and animals in different countries, including lions, elephants, and cowboys.",
+            "zh": "電視上播著一部紀錄片，介紹不同國家的人和動物，包括獅子、大象和牛仔。"
+          },
+          {
+            "en": "It was kind of boring.",
+            "zh": "內容有點無聊。"
+          },
+          {
+            "en": "Suddenly, I saw a frog on the floor, which made me laugh because I never expected to see a frog in a doctor's office!",
+            "zh": "突然，我看到地板上有一隻青蛙，讓我忍不住笑了出來，因為我從沒想過會在診所裡看到青蛙！"
+          },
+          {
+            "en": "The nurse quickly picked it up and took it outside.",
+            "zh": "護理師趕緊把牠抱起來，帶到外面去。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "A small children's play area outside the waiting room: some kids painting, some playing with sand, others on a seesaw, and a little girl in a pink dress playing the piano in the corner; the narrator sitting still nearby, smiling as she listens to the music.",
+        "sentences": [
+          {
+            "en": "Outside the waiting room, there was a small area for kids to have fun.",
+            "zh": "候診室外有一小塊讓孩子們玩耍的區域。"
+          },
+          {
+            "en": "Some were painting, some were playing with sand, and others were playing on the seesaw.",
+            "zh": "有些孩子在畫畫，有些在玩沙，還有些在玩蹺蹺板。"
+          },
+          {
+            "en": "Right in the corner, a little girl was playing the piano.",
+            "zh": "就在角落裡，一個小女孩正在彈鋼琴。"
+          },
+          {
+            "en": "Sitting still, I enjoyed the beautiful music and realized that it had been a long time since my childhood.",
+            "zh": "我靜靜地坐著，享受著美妙的音樂，忽然意識到，距離我的童年已經過了好長一段時間。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "In the examination room, the doctor kindly handing the narrator a small bag of medicine and advising her to rest at home for a few days and come back next week.",
+        "sentences": [
+          {
+            "en": "After the examination, the doctor gave me some medicine and told me to except myself from work for the next few days and rest at home.",
+            "zh": "檢查後，醫生給了我一些藥，告訴我這幾天免於工作，在家休息。"
+          },
+          {
+            "en": "He also told me that I had to take medicine every day and then come back for a second examination next week.",
+            "zh": "他還告訴我，我必須每天吃藥，然後下週再回來做第二次檢查。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "The narrator waving goodbye as she leaves the clinic and walks home in soft afternoon light, thoughtful and peaceful, resolving to stop working so hard and take care of her health.",
+        "sentences": [
+          {
+            "en": "Saying goodbye, I left the doctor’s office and headed back home.",
+            "zh": "我說了聲「再見」，離開診所，往家的方向走去。"
+          },
+          {
+            "en": "I realized that sometimes I really should stop working so hard.",
+            "zh": "我意識到，有時候我真的應該別再這麼拚命工作了。"
+          },
+          {
+            "en": "After all, a strong will to succeed is not enough without good health.",
+            "zh": "畢竟，如果沒有健康的身體，再強烈的成功意志也派不上用場。"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "come",
+        "pos": "v.",
+        "zh": "到來"
+      },
+      {
+        "n": 2,
+        "word": "country",
+        "pos": "n.",
+        "zh": "國家；鄉下"
+      },
+      {
+        "n": 3,
+        "word": "cowboy",
+        "pos": "n.",
+        "zh": "牛仔"
+      },
+      {
+        "n": 4,
+        "word": "every",
+        "pos": "adj.",
+        "zh": "每一個的"
+      },
+      {
+        "n": 5,
+        "word": "examination",
+        "pos": "n.",
+        "zh": "檢查；調查；考試（=exam）"
+      },
+      {
+        "n": 6,
+        "word": "except",
+        "pos": "v.",
+        "zh": "把…除外；反對"
+      },
+      {
+        "n": 7,
+        "word": "frog",
+        "pos": "n.",
+        "zh": "青蛙"
+      },
+      {
+        "n": 8,
+        "word": "glad",
+        "pos": "adj.",
+        "zh": "高興的"
+      },
+      {
+        "n": 9,
+        "word": "goodbye",
+        "pos": "n.",
+        "zh": "告別"
+      },
+      {
+        "n": 10,
+        "word": "inside",
+        "pos": "prep.",
+        "zh": "在…裡面"
+      },
+      {
+        "n": 11,
+        "word": "laugh",
+        "pos": "v.",
+        "zh": "笑"
+      },
+      {
+        "n": 12,
+        "word": "lion",
+        "pos": "n.",
+        "zh": "獅子"
+      },
+      {
+        "n": 13,
+        "word": "never",
+        "pos": "adv.",
+        "zh": "永不"
+      },
+      {
+        "n": 14,
+        "word": "paint",
+        "pos": "v.",
+        "zh": "畫圖；油漆"
+      },
+      {
+        "n": 15,
+        "word": "pencil",
+        "pos": "v.",
+        "zh": "草擬；起草"
+      },
+      {
+        "n": 16,
+        "word": "piano",
+        "pos": "n.",
+        "zh": "鋼琴"
+      },
+      {
+        "n": 17,
+        "word": "right",
+        "pos": "adv.",
+        "zh": "向右地；馬上；正好"
+      },
+      {
+        "n": 18,
+        "word": "sand",
+        "pos": "n.",
+        "zh": "沙"
+      },
+      {
+        "n": 19,
+        "word": "second",
+        "pos": "adj.",
+        "zh": "第二的；次要的；副的；從屬的"
+      },
+      {
+        "n": 20,
+        "word": "seesaw",
+        "pos": "n.; v.",
+        "zh": "（玩）蹺蹺板"
+      },
+      {
+        "n": 21,
+        "word": "sometimes",
+        "pos": "adv.",
+        "zh": "有時候"
+      },
+      {
+        "n": 22,
+        "word": "still",
+        "pos": "adj.",
+        "zh": "靜止的"
+      },
+      {
+        "n": 23,
+        "word": "stop",
+        "pos": "v.",
+        "zh": "停止"
+      },
+      {
+        "n": 24,
+        "word": "wear",
+        "pos": "v.",
+        "zh": "穿著；磨損；使力竭"
+      },
+      {
+        "n": 25,
+        "word": "Wednesday",
+        "pos": "n.",
+        "zh": "星期三"
+      },
+      {
+        "n": 26,
+        "word": "well",
+        "pos": "adv.",
+        "zh": "很好地；充分地"
+      },
+      {
+        "n": 27,
+        "word": "will",
+        "pos": "n.",
+        "zh": "意志；決心；遺囑"
+      },
+      {
+        "n": 28,
+        "word": "yellow",
+        "pos": "n.; adj.",
+        "zh": "黃色（的）"
+      },
+      {
+        "n": 29,
+        "word": "yesterday",
+        "pos": "adv.",
+        "zh": "昨天"
+      }
+    ]
+  }
+}

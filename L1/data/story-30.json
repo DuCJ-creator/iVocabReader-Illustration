@@ -1,0 +1,427 @@
+{
+  "story": {
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a beautiful wooden house by a river flowing through green hills toward the ocean, a cozy kite-making workshop, and a green park with a big shady tree, from festive holiday skies to golden sunset. No text, no letters, no watermark in the illustrations.",
+    "character_guide": "Grandpa: a gentle elderly kite maker with white hair and a short white beard, kind eyes, cream shirt under a brown vest, grey trousers and comfortable shoes. Charlie: his cute grandson, about 9 years old, short black hair, green-and-white striped T-shirt, blue shorts and sneakers. Kites: diamond-shaped kites with long ribbon tails; Charlie's two new kites are one red and one blue, the same on every page. Geese: white-and-grey adult geese with small fluffy yellow-grey goslings. Consistent characters, outfits and kite colors on every page.",
+    "code": "L1U30",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A festive holiday sky filled with hundreds of colorful kites above a beautiful wooden house by a river; a gentle white-haired grandfather and his young grandson Charlie looking up together in wonder, warm celebration mood.",
+        "sentences": [
+          {
+            "en": "There was a gentle old grandfather who was known for honoring his nation on every holiday, when he filled the sky with hundreds of kites.",
+            "zh": "有一位溫和的老爺爺，每逢節日，他都會讓數百隻風箏飛滿天空，以此向自己的國家致敬，因此遠近聞名。"
+          },
+          {
+            "en": "He had a grandson, a cute young boy named Charlie.",
+            "zh": "他有一個孫子，是個可愛的小男孩，名叫查理。"
+          },
+          {
+            "en": "Thanks to his grandfather, Charlie had loved kites ever since his early childhood.",
+            "zh": "多虧了爺爺，查理從小就愛上了風箏。"
+          },
+          {
+            "en": "He longed to make and fly kites just like his grandfather.",
+            "zh": "他渴望能像爺爺一樣，親手做風箏、放風箏。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "Inside the wooden house, Grandpa's great kite collection displayed on the walls; three especially fine kites beside a small locked safe, and through the open door visitors from far away flying kites outside by the river, with green hills and the distant ocean beyond.",
+        "sentences": [
+          {
+            "en": "Grandpa had a great collection of kites, and more than half of them were expensive and hard to find.",
+            "zh": "爺爺有一大批風箏收藏，其中一半以上都很貴，而且很難找到。"
+          },
+          {
+            "en": "He kept his three most expensive kites locked in a safe and only flew them when celebrities from out of town guested at his house.",
+            "zh": "他把三隻最貴的風箏鎖在保險箱裡，只有外地來的名人到他家作客時，才會拿出來放。"
+          },
+          {
+            "en": "Many tourists and other special visitors came from around the world to visit him.",
+            "zh": "許多遊客和其他特別的訪客從世界各地來拜訪他。"
+          },
+          {
+            "en": "They came to fly kites outside his beautiful wooden house, by the river that flowed deep through the hills toward the ocean.",
+            "zh": "他們來到他美麗的木屋外放風箏；木屋旁有一條河，河流深入山丘之間，一路流向海洋。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A cozy kite-making workshop: Grandpa guiding Charlie at a wooden table with bamboo sticks, colored paper, string and a half-finished diamond kite laid out in a careful plan, a finished kite soaring like a bird outside the window.",
+        "sentences": [
+          {
+            "en": "His grandfather taught Charlie how to make kites of his own.",
+            "zh": "爺爺教查理如何親手做自己的風箏。"
+          },
+          {
+            "en": "First, Charlie would map out how the kite would look, then carefully space the sticks of its frame evenly apart.",
+            "zh": "查理會先詳細規劃風箏的樣子，再小心地把骨架的竹條均勻隔開。"
+          },
+          {
+            "en": "It was important to build the kite well so that it could soar high in the sky, like a kind of bird blown along by the wind.",
+            "zh": "把風箏做好很重要，這樣它才能像一種被風吹著飛翔的鳥兒一樣，在天空中高高翱翔。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "At home, Grandpa smiling as he presents three brand-new colorful kites to a surprised and delighted Charlie, bright morning light through the window, a park with white clouds visible in the distance.",
+        "sentences": [
+          {
+            "en": "One day, Grandpa said to Charlie, “Yesterday I went shopping with your sister, and we bought you three new kites.”",
+            "zh": "有一天，爺爺對查理說：「昨天我和你姊姊去買東西，我們買了三隻新風箏給你。」"
+          },
+          {
+            "en": "“Let’s go to the park and send them up high enough to touch the clouds.”",
+            "zh": "「我們去公園，把風箏放到高得能碰到雲朵吧！」"
+          },
+          {
+            "en": "What a surprise!",
+            "zh": "真是個意外的驚喜！"
+          },
+          {
+            "en": "Charlie was so excited.",
+            "zh": "查理興奮極了。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "In a green park under a big shady tree, Charlie opening a box on the grass and taking out a red diamond kite and a blue diamond kite, Grandpa smiling beside him.",
+        "sentences": [
+          {
+            "en": "Sensing Charlie’s happiness, Grandpa smiled.",
+            "zh": "爺爺感受到查理的喜悅，露出了微笑。"
+          },
+          {
+            "en": "Charlie chose two of the three kites, a red one and a blue one, put them into a box, and headed to the park with Grandpa.",
+            "zh": "查理從三隻風箏中選了紅色和藍色兩隻，把它們放進箱子裡，然後和爺爺一起前往公園。"
+          },
+          {
+            "en": "When they arrived at their favorite spot in the shade of a big tree, Charlie put the box on the ground and opened it.",
+            "zh": "他們來到大樹樹蔭下最喜歡的地方時，查理把箱子放在地上，打開箱子。"
+          },
+          {
+            "en": "Then he took out both kites.",
+            "zh": "接著，他把兩隻風箏都拿了出來。"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Charlie running fast across the park grass as the red diamond kite rises into a blue sky with white clouds; Grandpa sitting in the shade of the big tree with a drink, watching happily, the blue kite resting beside him.",
+        "sentences": [
+          {
+            "en": "“Which one should I fly first?” Charlie asked.",
+            "zh": "「我應該先放哪一隻呢？」查理問。"
+          },
+          {
+            "en": "“Either the red one or the blue one is fine,” said Grandpa.",
+            "zh": "爺爺說：「紅色的或藍色的都可以。」"
+          },
+          {
+            "en": "With one hard kick against the ground, Charlie pushed off and ran fast, and soon the red kite rose into the sky.",
+            "zh": "查理用力蹬地起步，快跑起來，不久紅色風箏就升上了天空。"
+          },
+          {
+            "en": "Grandpa took a sip of his drink, watching Charlie have so much fun.",
+            "zh": "爺爺喝了一口飲料，看著查理玩得這麼開心。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "A sudden strong wind bending the park trees; the red kite fallen in the mud by the riverbank with a bent frame, Charlie looking a little sad as Grandpa comforts him, adult geese and goslings swimming by on the river.",
+        "sentences": [
+          {
+            "en": "Suddenly, a strong wind blew, and Grandpa noticed the red kite falling from the sky.",
+            "zh": "突然，一陣強風吹來，爺爺注意到紅色風箏正從天上掉下來。"
+          },
+          {
+            "en": "When Charlie found it lying in the mud with its frame bent, he felt a little sad.",
+            "zh": "查理找到它時，它躺在泥巴裡，骨架也彎了，他覺得有點難過。"
+          },
+          {
+            "en": "Grandpa came over and said, “Don’t worry! Let’s clean it in the river.”",
+            "zh": "爺爺走過來說：「別擔心！我們去河邊把它洗乾淨。」"
+          },
+          {
+            "en": "Charlie picked the kite up, evened out its bent frame, and headed to the river, where several adult geese and their goslings swam by.",
+            "zh": "查理撿起風箏，把彎掉的骨架弄平，然後走向河邊；那裡有幾隻成年的鵝帶著小鵝游過。"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "scene": "Golden sunset in the park: a little gosling popping up from the river as Charlie laughs, the clean red kite looking as good as new in Grandpa's hands, and the blue kite dancing in the evening breeze above them as they start for home.",
+        "sentences": [
+          {
+            "en": "One little gosling ducked under and popped up again, and Charlie laughed.",
+            "zh": "一隻小鵝潛到水下，又冒了出來，查理笑了起來。"
+          },
+          {
+            "en": "Charlie cheered up, and after a good wash in the river, the red kite looked as good as new.",
+            "zh": "查理振作了起來，在河裡好好洗過之後，紅色風箏看起來就像新的一樣。"
+          },
+          {
+            "en": "Back at their favorite spot, Charlie flew the blue kite too, and it danced safely in the evening breeze.",
+            "zh": "回到他們最喜歡的地方，查理也放了藍色風箏，它在傍晚的微風中安穩地飛舞著。"
+          },
+          {
+            "en": "As the sun started to set, Charlie and Grandpa headed home happily, carrying the two kites.",
+            "zh": "太陽開始西下時，查理和爺爺帶著兩隻風箏，開開心心地回家了。"
+          }
+        ]
+      }
+    ],
+    "pdf_page": 81,
+    "title_en": "The Kite Maker’s Journey",
+    "title_zh": "風箏匠的旅程",
+    "unit": 30,
+    "vocabulary": [
+      {
+        "n": 1,
+        "pos": "adj.; n.",
+        "word": "adult",
+        "zh": "成年的；成熟的；成年人"
+      },
+      {
+        "n": 2,
+        "pos": "v.; n.",
+        "word": "blow",
+        "zh": "吹；吹氣；強風；吹牛"
+      },
+      {
+        "n": 3,
+        "pos": "n. v.",
+        "word": "box",
+        "zh": "箱；盒；匣；把…裝箱（或盒等）"
+      },
+      {
+        "n": 4,
+        "pos": "v.",
+        "word": "clean",
+        "zh": "打掃"
+      },
+      {
+        "n": 5,
+        "pos": "n.",
+        "word": "cloud",
+        "zh": "雲"
+      },
+      {
+        "n": 6,
+        "pos": "adj.",
+        "word": "cute",
+        "zh": "可愛的"
+      },
+      {
+        "n": 7,
+        "pos": "adv.",
+        "word": "deep",
+        "zh": "深深地；晚；遲"
+      },
+      {
+        "n": 8,
+        "pos": "n.",
+        "word": "drink",
+        "zh": "飲料"
+      },
+      {
+        "n": 9,
+        "pos": "conj.",
+        "word": "either",
+        "zh": "或者（和or連用）"
+      },
+      {
+        "n": 10,
+        "pos": "v.",
+        "word": "even",
+        "zh": "使平坦；弄平；使相等"
+      },
+      {
+        "n": 11,
+        "pos": "n.",
+        "word": "goose",
+        "zh": "鵝"
+      },
+      {
+        "n": 12,
+        "pos": "n.",
+        "word": "grandson",
+        "zh": "孫子；外孫"
+      },
+      {
+        "n": 13,
+        "pos": "adj.",
+        "word": "great",
+        "zh": "很棒；大的"
+      },
+      {
+        "n": 14,
+        "pos": "v.",
+        "word": "guest",
+        "zh": "款待；招待；做特邀嘉賓"
+      },
+      {
+        "n": 15,
+        "pos": "n. adj.",
+        "word": "half",
+        "zh": "一半（的）；二分之一（的）；不完整的"
+      },
+      {
+        "n": 16,
+        "pos": "n.",
+        "word": "kick",
+        "zh": "踢；反衝；後座力；刺激；快感"
+      },
+      {
+        "n": 17,
+        "pos": "n.",
+        "word": "kind",
+        "zh": "種類"
+      },
+      {
+        "n": 18,
+        "pos": "n.",
+        "word": "kite",
+        "zh": "風箏"
+      },
+      {
+        "n": 19,
+        "pos": "v.",
+        "word": "long",
+        "zh": "長久地；始終；渴望"
+      },
+      {
+        "n": 20,
+        "pos": "v.",
+        "word": "map",
+        "zh": "繪製…的地圖；詳細計劃"
+      },
+      {
+        "n": 21,
+        "pos": "n.",
+        "word": "mud",
+        "zh": "泥巴"
+      },
+      {
+        "n": 22,
+        "pos": "n.",
+        "word": "nation",
+        "zh": "國家"
+      },
+      {
+        "n": 23,
+        "pos": "v.",
+        "word": "notice",
+        "zh": "注意到；通知"
+      },
+      {
+        "n": 24,
+        "pos": "n.",
+        "word": "ocean",
+        "zh": "海洋"
+      },
+      {
+        "n": 25,
+        "pos": "n. adj.",
+        "word": "one",
+        "zh": "一（個的）"
+      },
+      {
+        "n": 26,
+        "pos": "prep.",
+        "word": "outside",
+        "zh": "在外"
+      },
+      {
+        "n": 27,
+        "pos": "n.",
+        "word": "park",
+        "zh": "公園"
+      },
+      {
+        "n": 28,
+        "pos": "n.",
+        "word": "river",
+        "zh": "河流"
+      },
+      {
+        "n": 29,
+        "pos": "n.",
+        "word": "safe",
+        "zh": "保險箱"
+      },
+      {
+        "n": 30,
+        "pos": "v.",
+        "word": "send",
+        "zh": "寄發；送"
+      },
+      {
+        "n": 31,
+        "pos": "v.",
+        "word": "sense",
+        "zh": "意識到；了解；領會"
+      },
+      {
+        "n": 32,
+        "pos": "v.",
+        "word": "shop",
+        "zh": "購物"
+      },
+      {
+        "n": 33,
+        "pos": "prep.",
+        "word": "since",
+        "zh": "由於；自從…之後"
+      },
+      {
+        "n": 34,
+        "pos": "n.",
+        "word": "sister",
+        "zh": "姊妹"
+      },
+      {
+        "n": 35,
+        "pos": "v.",
+        "word": "space",
+        "zh": "隔開"
+      },
+      {
+        "n": 36,
+        "pos": "n.",
+        "word": "surprise",
+        "zh": "意外之事物"
+      },
+      {
+        "n": 37,
+        "pos": "v.",
+        "word": "take",
+        "zh": "拿；帶；採用"
+      },
+      {
+        "n": 38,
+        "pos": "n. adj.",
+        "word": "three",
+        "zh": "三（的）"
+      },
+      {
+        "n": 39,
+        "pos": "adv.",
+        "word": "under",
+        "zh": "在下面；在下方；從屬地"
+      },
+      {
+        "n": 40,
+        "pos": "v.",
+        "word": "watch",
+        "zh": "注意看"
+      }
+    ]
+  }
+}

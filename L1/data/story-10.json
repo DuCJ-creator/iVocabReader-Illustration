@@ -1,0 +1,397 @@
+{
+  "story": {
+    "unit": 10,
+    "code": "L1U10",
+    "title_en": "A Nature Lover’s Journey",
+    "title_zh": "熱愛自然者的旅程",
+    "pdf_page": 30,
+    "character_guide": "Max: 10-year-old boy, short black hair, curious and kind expression, olive-green T-shirt, khaki shorts, brown hiking shoes, small backpack, a notebook and pen in hand, wristwatch on his left wrist. Auntie: kind, wise woman in her 50s, gray-streaked black hair in a bun, warm smile, floral blouse, long skirt, and an apron when at home. Consistent characters and outfits on every page.",
+    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small village between rolling green hills and dense forests, a pond, a swimming pool, and a cozy village house. No text, no letters, no watermark in the illustrations.",
+    "pages": [
+      {
+        "page": 1,
+        "scene": "A small village nestled between rolling green hills and dense forests; little Max running happily through the forest, singing with the birds, befriending crows among the trees, ducks on a pond, and small mice in a grassy field.",
+        "sentences": [
+          {
+            "en": "In a small village between the rolling hills and dense forests, there lived a little boy named Max.",
+            "zh": "在一個位於連綿山丘與茂密森林之間的小村莊裡，住著一個名叫麥克斯的小男孩。"
+          },
+          {
+            "en": "Max liked spending time in nature.",
+            "zh": "麥克斯喜歡待在大自然裡。"
+          },
+          {
+            "en": "He would run in the forest, sing along with the birds, and make friends with crows in the forest, ducks in the pond, and even mice in the field.",
+            "zh": "他會在森林裡奔跑，和鳥兒一起唱歌，並和森林裡的烏鴉、池塘裡的鴨子，甚至田野裡的老鼠做朋友。"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "scene": "In a quiet forest clearing, Max gently placing a stone marker with a name on a small mound, surrounded by many similar small stone markers among the trees, a respectful and tender mood.",
+        "sentences": [
+          {
+            "en": "He named each animal, giving each one a different name, and when one “friend” died, he buried its body in the ground and printed its name in clear letters on a stone.",
+            "zh": "他為每隻動物都取了名字，每隻的名字都不一樣；當一位「朋友」死去時，他會把牠的身體埋進土裡，並用清楚的字體把牠的名字寫在一塊石頭上。"
+          },
+          {
+            "en": "He already had more than twenty such “friends” buried in the forest.",
+            "zh": "森林裡已經埋著二十多位這樣的「朋友」。"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "scene": "A cozy village house where kind, wise Auntie cares for Max with food and schoolbooks; Max living upstairs and Auntie downstairs, the two sharing a warm moment that shows their house rule of treating others with love.",
+        "sentences": [
+          {
+            "en": "Max’s parents died when he was little, so Max lived upstairs, and his auntie, a kind and wise woman, lived just downstairs from him in a cozy house that its owner had priced reasonably.",
+            "zh": "麥克斯的父母在他很小的時候就過世了，所以麥克斯住在樓上；姑媽是一位親切又睿智的女士，就住在他樓下，住在一棟舒適的房子裡，屋主為這棟房子訂的價格很合理。"
+          },
+          {
+            "en": "Max’s auntie took very good care of him, providing him with both food and a school education.",
+            "zh": "麥克斯的姑媽把他照顧得很好，為他提供食物，也讓他接受學校教育。"
+          },
+          {
+            "en": "More importantly, she understood him very well and respected what he did.",
+            "zh": "更重要的是，她非常了解他，也尊重他所做的事。"
+          },
+          {
+            "en": "The one rule in the house was to treat others with love, not hate.",
+            "zh": "這個家唯一的一條規矩，就是要用愛、而不是仇恨來對待別人。"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "scene": "At a sunny lunch table at home, Max finishing a cup of sour juice and eagerly asking Auntie for permission to go for a walk in the woods after a whole week of studying.",
+        "sentences": [
+          {
+            "en": "One sunny day, as Max was lunching, he felt that after studying for a whole week, it was time to explore the woods and visit all his friends there again.",
+            "zh": "一個陽光明媚的日子，麥克斯吃午餐時覺得，在讀了整整一個星期的書之後，是時候去探索樹林，再去看看他在那裡的所有朋友了。"
+          },
+          {
+            "en": "“Auntie, may I go out for a walk in the woods today?” asked Max, finishing the sour juice in his cup.",
+            "zh": "「姑媽，我今天可以去樹林裡散步嗎？」麥克斯一邊喝完杯子裡酸酸的果汁，一邊問道。"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "scene": "Auntie returning from the small local store with snacks and drinks for Max, then giving him a big warm hug at the door as she reminds him to come back when dinner is ready.",
+        "sentences": [
+          {
+            "en": "His auntie agreed, went to the local store to buy him some snacks and drinks, and soon came back with them.",
+            "zh": "姑媽答應了，去當地的商店幫他買了一些點心和飲料，很快就帶著點心和飲料回來了。"
+          },
+          {
+            "en": "“Thank you, Auntie.”",
+            "zh": "「謝謝妳，姑媽。」"
+          },
+          {
+            "en": "After Max asked when dinner would be ready, Auntie gave him a big hug and said, “You’re always welcome, Max. Just remember to come back at six for dinner.”",
+            "zh": "麥克斯問晚餐什麼時候會準備好之後，姑媽給了他一個大大的擁抱，說道：「不用客氣，麥克斯。記得六點回來吃晚餐喔。」"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "scene": "Max heading out under the warm sun and gentle breeze, passing a swimming pool where children are taking a swimming lesson, sunlight dancing on the water, while he writes his observations in his notebook like a young scientist.",
+        "sentences": [
+          {
+            "en": "Max headed out, feeling the warm sun on his skin and the gentle breeze that made the day feel just perfect.",
+            "zh": "麥克斯出發了，感受著溫暖的陽光灑在皮膚上，還有讓這一天感覺完美無比的微風。"
+          },
+          {
+            "en": "He first passed a pool where a group of children were taking a swimming lesson.",
+            "zh": "他先經過一座游泳池，一群孩子正在那裡上游泳課。"
+          },
+          {
+            "en": "The dance of sunlight on the water made him stop and watch for a while.",
+            "zh": "陽光在水面上舞動，讓他停下腳步看了一會兒。"
+          },
+          {
+            "en": "All along the way, he wrote down his observations in his notebook, feeling a bit like a scientist on the verge of a great discovery.",
+            "zh": "一路上，他把自己的觀察寫在筆記本裡，感覺自己有點像一位即將有重大發現的科學家。"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "scene": "Under a big tree in cool shade at noon, Max resting with his notebook, toying with his pen and talking to himself about becoming a wildlife expert, then checking his watch and heading back home.",
+        "sentences": [
+          {
+            "en": "The heat of the noon sun drove Max to take a break in the cool shade under a big tree.",
+            "zh": "正午太陽的熱氣讓麥克斯在一棵大樹下涼爽的樹蔭裡休息一下。"
+          },
+          {
+            "en": "Toying with the pen in his hand and looking at his notes, Max said to himself, “I guess I can be a real wildlife expert in the future as long as I keep it up.”",
+            "zh": "麥克斯玩弄著手中的筆，看著自己的筆記，自言自語道：「我想，只要我堅持下去，將來就能成為一位真正的野生動物專家。」"
+          },
+          {
+            "en": "Max looked down at his watch and realized he had walked much farther than he intended, so he started to head back.",
+            "zh": "麥克斯低頭看了一下手錶，發現自己走得比原先打算的遠得多，於是開始往回走。"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "scene": "In the warm kitchen at six in the evening, Auntie smiling as she listens to Max share his day's adventures over a big dinner, showing her his pictures and notes; then Max asleep peacefully in bed, dreaming of nature and becoming a wildlife expert.",
+        "sentences": [
+          {
+            "en": "Finally, arriving home at six sharp, Max was greeted in the kitchen by a big dinner and his auntie’s smile.",
+            "zh": "終於在六點整回到家時，廚房裡有豐盛的晚餐，姑媽也微笑著迎接麥克斯。"
+          },
+          {
+            "en": "His auntie listened intently as he shared the day’s adventures, showing her the pictures and notes in his notebook.",
+            "zh": "姑媽專心地聽他分享這一天的冒險，他還把筆記本裡的圖畫和筆記拿給她看。"
+          },
+          {
+            "en": "She smiled, proud of her little explorer.",
+            "zh": "她微笑著，為她的小探險家感到驕傲。"
+          },
+          {
+            "en": "That night, thinking about exploring the beauty of nature and becoming a real wildlife expert, Max drifted into a peaceful sleep.",
+            "zh": "那天晚上，麥克斯想著探索大自然之美、成為一位真正的野生動物專家，漸漸進入了安穩的睡眠。"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "n": 1,
+        "word": "auntie",
+        "pos": "n.",
+        "zh": "aunt 的暱稱"
+      },
+      {
+        "n": 2,
+        "word": "between",
+        "pos": "adv.; prep.",
+        "zh": "在中間；介乎兩者之間"
+      },
+      {
+        "n": 3,
+        "word": "body",
+        "pos": "n.",
+        "zh": "身體"
+      },
+      {
+        "n": 4,
+        "word": "buy",
+        "pos": "v.; n.",
+        "zh": "買；購買；便宜貨"
+      },
+      {
+        "n": 5,
+        "word": "cool",
+        "pos": "adj.",
+        "zh": "涼快的；很棒的；酷"
+      },
+      {
+        "n": 6,
+        "word": "crow",
+        "pos": "n.",
+        "zh": "鴉；烏鴉"
+      },
+      {
+        "n": 7,
+        "word": "cup",
+        "pos": "n.",
+        "zh": "杯子"
+      },
+      {
+        "n": 8,
+        "word": "dance",
+        "pos": "n.",
+        "zh": "舞會"
+      },
+      {
+        "n": 9,
+        "word": "downstairs",
+        "pos": "n. adj. adv.",
+        "zh": "樓下（的）；在樓下"
+      },
+      {
+        "n": 10,
+        "word": "duck",
+        "pos": "n.",
+        "zh": "鴨"
+      },
+      {
+        "n": 11,
+        "word": "guess",
+        "pos": "v.",
+        "zh": "猜"
+      },
+      {
+        "n": 12,
+        "word": "hate",
+        "pos": "n.",
+        "zh": "仇恨；憎恨；厭惡"
+      },
+      {
+        "n": 13,
+        "word": "heat",
+        "pos": "n.",
+        "zh": "熱氣"
+      },
+      {
+        "n": 14,
+        "word": "keep",
+        "pos": "v.",
+        "zh": "保留；保持"
+      },
+      {
+        "n": 15,
+        "word": "kitchen",
+        "pos": "n.",
+        "zh": "廚房"
+      },
+      {
+        "n": 16,
+        "word": "lesson",
+        "pos": "n.",
+        "zh": "課；教訓"
+      },
+      {
+        "n": 17,
+        "word": "lunch",
+        "pos": "v.",
+        "zh": "吃午餐"
+      },
+      {
+        "n": 18,
+        "word": "may",
+        "pos": "v.",
+        "zh": "可能"
+      },
+      {
+        "n": 19,
+        "word": "mouse",
+        "pos": "n.",
+        "zh": "老鼠；滑鼠"
+      },
+      {
+        "n": 20,
+        "word": "name",
+        "pos": "v.",
+        "zh": "給…取名；列舉"
+      },
+      {
+        "n": 21,
+        "word": "nature",
+        "pos": "n.",
+        "zh": "自然"
+      },
+      {
+        "n": 22,
+        "word": "parent",
+        "pos": "n.",
+        "zh": "雙親之一"
+      },
+      {
+        "n": 23,
+        "word": "pool",
+        "pos": "n.",
+        "zh": "水池；美式撞球"
+      },
+      {
+        "n": 24,
+        "word": "price",
+        "pos": "v.",
+        "zh": "給…定價"
+      },
+      {
+        "n": 25,
+        "word": "print",
+        "pos": "v.",
+        "zh": "印刷；用印刷體寫"
+      },
+      {
+        "n": 26,
+        "word": "remember",
+        "pos": "v.",
+        "zh": "記得"
+      },
+      {
+        "n": 27,
+        "word": "rule",
+        "pos": "n.",
+        "zh": "規則"
+      },
+      {
+        "n": 28,
+        "word": "sharp",
+        "pos": "adv.",
+        "zh": "整（指時刻）；銳利地；機警地"
+      },
+      {
+        "n": 29,
+        "word": "sing",
+        "pos": "v.",
+        "zh": "唱歌"
+      },
+      {
+        "n": 30,
+        "word": "skin",
+        "pos": "n.",
+        "zh": "皮膚"
+      },
+      {
+        "n": 31,
+        "word": "sleep",
+        "pos": "n.",
+        "zh": "睡眠；死亡；冬眠"
+      },
+      {
+        "n": 32,
+        "word": "sour",
+        "pos": "n. adj.",
+        "zh": "酸（的）（東西）"
+      },
+      {
+        "n": 33,
+        "word": "store",
+        "pos": "n.",
+        "zh": "商店"
+      },
+      {
+        "n": 34,
+        "word": "toy",
+        "pos": "v.",
+        "zh": "玩弄；戲耍；調情；調戲"
+      },
+      {
+        "n": 35,
+        "word": "twenty",
+        "pos": "n. adj.",
+        "zh": "二十（的）"
+      },
+      {
+        "n": 36,
+        "word": "week",
+        "pos": "n.",
+        "zh": "星期"
+      },
+      {
+        "n": 37,
+        "word": "welcome",
+        "pos": "adj.",
+        "zh": "受歡迎的；令人愉快的；被允許的"
+      },
+      {
+        "n": 38,
+        "word": "when",
+        "pos": "adv.",
+        "zh": "何時"
+      },
+      {
+        "n": 39,
+        "word": "write",
+        "pos": "v.",
+        "zh": "寫"
+      }
+    ]
+  }
+}
