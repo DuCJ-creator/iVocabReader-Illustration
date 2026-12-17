@@ -49,6 +49,9 @@
   var speechActive = false;
   var waiveScroll = false;  // narration finished: flip without scroll wait
   var statusTick = 0;
+  var scrollCarry = 0;      // fractional px owed: per-frame steps are <1px
+                            // and some browsers truncate them away entirely
+  var lastMoveAt = 0;       // last time scrollY actually changed (status)
 
   function loadPrefs() {
     var p = { scroll: true, flip: true, follow: false, speed: "medium" };
@@ -128,11 +131,23 @@
     return window.scrollY + window.innerHeight >= el.scrollHeight - 3;
   }
   function isLast() { return info && info.slide >= info.last; }
+  // Instant (non-smooth) scrolling: CSS scroll-behavior:smooth would
+  // animate every tiny step and fight the teleprompter pace.
+  function scrollByInstant(dy) {
+    try { window.scrollBy({ top: dy, left: 0, behavior: "instant" }); }
+    catch (e) { try { window.scrollBy(0, dy); } catch (e2) {} }
+  }
+  function scrollTopInstant() {
+    try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }
+    catch (e) { try { window.scrollTo(0, 0); } catch (e2) {} }
+  }
 
   function schedulePage() {
     pageStart = performance.now();
     bottomSince = 0;
     waiveScroll = false;
+    scrollCarry = 0;
+    lastMoveAt = 0;
     flipAt = pageStart + estimateMs();
     if (running && prefs.flip && prefs.follow && info && info.canSpeak &&
         info.isContent && !isLast() && hooks.speakPage) {
@@ -155,7 +170,9 @@
       var dt = Math.min(0.1, (ts - lastTs) / 1000);
       lastTs = ts;
       tick(ts, dt);
-      if (running && info) rafId = requestAnimationFrame(step);
+      // pageChanged() inside tick (auto-flip) may already have scheduled
+      // the next frame via startLoop(); don't start a second loop chain.
+      if (running && info && rafId === null) rafId = requestAnimationFrame(step);
     };
     rafId = requestAnimationFrame(step);
   }
@@ -168,22 +185,45 @@
     // Teleprompter scroll (paused while narration is highlighting lines,
     // so the two never fight over the scroll position).
     if (prefs.scroll && !speechActive && scrollable() && !atBottom()) {
-      window.scrollBy(0, speed().px * dt);
+      // Accumulate fractional pixels and scroll whole pixels only:
+      // 18-58px/s is 0.3-1px per frame, which truncating browsers
+      // would otherwise discard every frame (status said 捲動中,
+      // page never moved).
+      scrollCarry += speed().px * dt;
+      var whole = Math.floor(scrollCarry);
+      if (whole >= 1) {
+        scrollCarry -= whole;
+        var beforeY = window.scrollY;
+        scrollByInstant(whole);
+        if (window.scrollY !== beforeY) lastMoveAt = now;
+      }
+    } else {
+      scrollCarry = 0;
     }
     var bottom = !scrollable() || atBottom();
     if (bottom && prefs.scroll) {
       if (!bottomSince) bottomSince = now;
     } else bottomSince = 0;
 
-    // Status readout (throttled).
+    // Status readout (throttled). 捲動中 only when the page really
+    // moved recently — never while parked at the bottom waiting to flip.
     if (now - statusTick > 250) {
       statusTick = now;
+      var actuallyScrolling = prefs.scroll && !speechActive && scrollable() &&
+        !atBottom() && lastMoveAt && now - lastMoveAt < 700;
       if (speechActive) setStatus("跟讀中…");
+      else if (actuallyScrolling) setStatus("捲動中…");
       else if (prefs.flip && !isLast()) {
-        if (prefs.scroll && scrollable() && !waiveScroll) setStatus("捲動中…");
-        else setStatus(Math.max(0, Math.ceil((flipAt - now) / 1000)) + " 秒後翻頁");
-      } else if (prefs.scroll && !bottom) setStatus("捲動中…");
-      else setStatus("");
+        if (prefs.scroll && scrollable() && !waiveScroll && !bottom) {
+          setStatus(""); // scroll intended but not moving: don't claim it is
+        } else if (prefs.scroll && scrollable() && !waiveScroll && bottom) {
+          var remain = Math.max(1200 - (now - bottomSince),
+            speed().minSec * 1000 - (now - pageStart), 0);
+          setStatus(Math.ceil(remain / 1000) + " 秒後翻頁");
+        } else {
+          setStatus(Math.max(0, Math.ceil((flipAt - now) / 1000)) + " 秒後翻頁");
+        }
+      } else setStatus("");
     }
 
     if (speechActive) return; // narration decides when to turn
@@ -242,7 +282,15 @@
     info = nextInfo;
     if (samePage) { refresh(); return; } // e.g. zh/slow toggle re-render
     speechActive = false;
-    if (running) { schedulePage(); startLoop(); }
+    if (running) {
+      // Auto-turned page: start scrolling from the top. The app's own
+      // scrollTo(0,0) can be a smooth animation (CSS scroll-behavior)
+      // that leaves scrollY near the old page's bottom, where atBottom()
+      // would block scrolling while the status claimed 捲動中.
+      scrollTopInstant();
+      schedulePage();
+      startLoop();
+    }
     refresh();
   }
   function leave() {
