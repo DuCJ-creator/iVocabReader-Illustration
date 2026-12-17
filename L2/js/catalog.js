@@ -328,55 +328,55 @@ window.IVOCAB_CATALOG = [
   "unit": 37,
   "code": "L2U37",
   "titleEn": "A Day at Education Fair",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "教育博覽會的一天",
+  "pageCount": 8,
   "vocabCount": 36,
-  "available": false
+  "available": true
  },
  {
   "unit": 38,
   "code": "L2U38",
   "titleEn": "Through the Tunnel",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "穿越隧道",
+  "pageCount": 7,
   "vocabCount": 27,
-  "available": false
+  "available": true
  },
  {
   "unit": 39,
   "code": "L2U39",
   "titleEn": "A Stormy Night",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "暴風雨之夜",
+  "pageCount": 7,
   "vocabCount": 30,
-  "available": false
+  "available": true
  },
  {
   "unit": 40,
   "code": "L2U40",
   "titleEn": "My Awesome Uncle",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "我了不起的叔叔",
+  "pageCount": 7,
   "vocabCount": 45,
-  "available": false
+  "available": true
  },
  {
   "unit": 41,
   "code": "L2U41",
   "titleEn": "Typhoon Season and the Power of Cooperation",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "颱風季與合作的力量",
+  "pageCount": 7,
   "vocabCount": 31,
-  "available": false
+  "available": true
  },
  {
   "unit": 42,
   "code": "L2U42",
   "titleEn": "A Sudden Battle at the Grassy Settlement",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "草地聚落的突發戰鬥",
+  "pageCount": 6,
   "vocabCount": 25,
-  "available": false
+  "available": true
  },
  {
   "unit": 43,
