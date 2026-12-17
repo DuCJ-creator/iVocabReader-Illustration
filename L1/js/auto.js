@@ -21,9 +21,9 @@
      is the reading pace); a page that fits the screen uses the timer.
    - Voice is opt-in only, never a side effect: scroll-only and
      flip-only are silent (hands-free silent reading). Turning 捲動 or
-     翻頁 on clears 跟讀, so a remembered follow preference can never
-     make a later scroll/flip start speaking. Only explicitly turning
-     跟讀 on (or pressing read-aloud by hand) produces sound.
+     翻頁 on clears 跟讀; 跟讀 is never persisted across sessions and
+     ▶自動 alone is always silent scroll+flip. Only explicitly turning
+     跟讀 on in this session (or pressing read-aloud by hand) speaks.
    - Follow-aloud (跟讀): each content page is read aloud automatically
      and the page turns ~0.8s after the narration finishes. Manually
      starting whole-page read-aloud while auto-flip runs also waits for
@@ -52,6 +52,7 @@
   };
 
   var prefs = loadPrefs();
+  savePrefs(); // scrub any stale stored 跟讀 from older versions at once
   var hooks = { next: null, speakPage: null };
   var info = null;          // current page info from pageChanged()
   var running = false;
@@ -71,6 +72,8 @@
                             // pauses until this timestamp, speech goes on
   var narrationByFollow = false; // current narration was started by 跟讀
                                  // mode (status 跟讀中) vs by hand (朗讀中)
+  var followArmed = false; // 跟讀 explicitly turned on THIS session;
+                           // the only state in which auto may speak
   var expectFollowSpeech = false; // speakPage hook is about to call
                                   // speechStarted() for follow mode
 
@@ -81,14 +84,20 @@
       if (raw) {
         if (typeof raw.scroll === "boolean") p.scroll = raw.scroll;
         if (typeof raw.flip === "boolean") p.flip = raw.flip;
-        if (typeof raw.follow === "boolean") p.follow = raw.follow;
+        // 跟讀 is NEVER restored from storage: voice must be opted into
+        // explicitly in this session, every session. A remembered follow
+        // made ▶自動 start speaking on its own (DU bug report).
         if (SPEEDS[raw.speed]) p.speed = raw.speed;
       }
     } catch (e) { /* private mode: defaults */ }
     return p;
   }
   function savePrefs() {
-    try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) {}
+    try {
+      var stored = { scroll: prefs.scroll, flip: prefs.flip,
+                     follow: false, speed: prefs.speed };
+      localStorage.setItem(PREF_KEY, JSON.stringify(stored));
+    } catch (e) {}
   }
   function speed() { return SPEEDS[prefs.speed] || SPEEDS.medium; }
 
@@ -177,7 +186,7 @@
     scrollCarry = 0;
     lastMoveAt = 0;
     flipAt = pageStart + estimateMs();
-    if (running && prefs.flip && prefs.follow && info && info.canSpeak &&
+    if (running && prefs.flip && prefs.follow && followArmed && info && info.canSpeak &&
         info.isContent && !isLast() && hooks.speakPage) {
       // Follow-along: narration drives the turn. Safety cap in case the
       // speech engine never fires its end event.
@@ -336,6 +345,9 @@
 
   function play() {
     if (!info) return;
+    // ▶自動 by itself is silent scroll+flip. Unless 跟讀 was explicitly
+    // turned on in this session, clear it so play can never speak.
+    if (!followArmed && prefs.follow) { prefs.follow = false; savePrefs(); }
     if (!prefs.scroll && !prefs.flip) { prefs.scroll = true; prefs.flip = true; savePrefs(); }
     if (isLast() && prefs.flip && !prefs.scroll && !speechActive) return;
     running = true;
@@ -422,13 +434,16 @@
     if (toggle) {
       var key = toggle.getAttribute("data-auto-toggle");
       prefs[key] = !prefs[key];
+      if (key === "follow") followArmed = prefs.follow;
       if (key === "follow" && prefs.follow) prefs.flip = true;
       // Silent modes never produce voice: choosing 捲動 or 翻頁 means
       // hands-free silent reading, so it clears any remembered 跟讀.
       // Sound starts only when the reader explicitly turns 跟讀 on
       // (or presses read-aloud by hand).
-      if ((key === "scroll" || key === "flip") && prefs[key]) prefs.follow = false;
-      if (key === "flip" && !prefs.flip) prefs.follow = false;
+      if ((key === "scroll" || key === "flip") && prefs[key]) {
+        prefs.follow = false; followArmed = false;
+      }
+      if (key === "flip" && !prefs.flip) { prefs.follow = false; followArmed = false; }
       savePrefs();
       if (prefs[key] && info) play();          // turning a feature on starts it
       else if (running) { schedulePage(); }    // re-time with new settings
