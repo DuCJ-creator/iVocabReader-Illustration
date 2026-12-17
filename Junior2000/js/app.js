@@ -278,6 +278,7 @@
       '<p class="facts">涵蓋單元 ' + story.unit_ids.join("、") +
       " · 本篇用到單字 " + story.marks.length + " 個（粗體，點按看詞性／中文／所屬單元）" +
       " · Tr. Shirley Du 杜老師</p>" +
+      '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' + story.id + '" target="_blank" rel="noopener">自然科學課程（' + story.id + "）</a></p>" +
       '<figure class="illus"><img data-ph="' + story.id + '" src="' +
       imgPath(story.id, "cover") + '" alt="' + esc(story.title_en) + ' 封面"></figure>';
 
@@ -318,7 +319,8 @@
       });
       html += "</div></div>";
     });
-    html += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button></p></section>';
+    html += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button></p>' +
+      '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' + story.id + '" target="_blank" rel="noopener">進入自然科學課程（' + story.id + "）</a></p></section>";
 
     var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
     var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
@@ -432,7 +434,8 @@
   /* ---------------- routing ---------------- */
   function route() {
     closePopover();
-    var m = location.hash.match(/^#\/story\/([A-Za-z0-9-]+)/);
+    var m = location.hash.match(/^#\/story\/([A-Za-z0-9-]+)/) ||
+      (function(){ var q = /[?&]unit=([A-Za-z0-9-]+)/.exec(location.search || ""); return q ? ["", q[1]] : null; })();
     if (!m || !BY_ID[m[1]]) { renderHome(); return; }
     var id = m[1];
     stopSpeech();

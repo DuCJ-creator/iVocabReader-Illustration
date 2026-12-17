@@ -116,3 +116,6 @@ footer.site p{margin:.3rem 0}
   .hero h1{font-size:1.9rem}.reader h1{font-size:1.55rem}
   .sent{font-size:1.05rem}.cards{grid-template-columns:1fr}
 }
+
+.course-link { margin: .5rem 0 0; }
+.course-link a { color: var(--accent, #4f9994); font-weight: 600; }
