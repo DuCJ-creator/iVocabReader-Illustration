@@ -214,3 +214,8 @@ footer.site a { color: inherit; }
 .toc-toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); }
 .toc-drawer { padding-bottom: 1rem; }
 .toc-drawer[hidden] { display: none; }
+
+.vocab-list .w .example { display: block; margin-top: .25rem; font-size: .875rem; }
+.vocab-list .w .example-zh { display: block; font-size: .8125rem; color: var(--dim); }
+.popover .example { margin: .35rem 0 0; font-size: .9rem; }
+.popover .example-zh { margin: .15rem 0 0; font-size: .85rem; color: var(--dim); }

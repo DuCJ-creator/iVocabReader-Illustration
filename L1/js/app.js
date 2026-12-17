@@ -206,7 +206,7 @@
   var storyCache = {};
   function loadStory(unit) {
     if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
-    var url = "data/story-" + pad2(unit) + ".json?v=7";
+    var url = "data/story-" + pad2(unit) + ".json?v=8";
     var fromFallback = function () {
       var s = (window.IVOCAB_STORIES || {})[unit];
       if (!s) throw new Error("找不到故事資料");
@@ -398,7 +398,10 @@
       '<div class="popover-wrap"><div class="popover">' +
       '<div class="info"><p class="word">' + esc(vocab.word) +
       ' <span class="pos">' + esc(vocab.pos) + "</span></p>" +
-      '<p class="zh">' + esc(vocab.zh) + "</p></div>" +
+      '<p class="zh">' + esc(vocab.zh) + "</p>" +
+      (vocab.example_en ? '<p class="example">' + esc(vocab.example_en) + "</p>" : "") +
+      (vocab.example_zh ? '<p class="example-zh">' + esc(vocab.example_zh) + "</p>" : "") +
+      "</div>" +
       (SPEECH_OK ? '<button type="button" class="round play" id="pop-speak" aria-label="播放 ' + esc(vocab.word) + ' 的發音">' + ICON_VOL + "</button>" : "") +
       '<button type="button" class="round close" id="pop-close" aria-label="關閉生詞說明">' + ICON_X + "</button>" +
       "</div></div>";
@@ -464,7 +467,10 @@
         return '<li><button type="button" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
           '<span class="n">' + v.n + '</span><span class="w">' +
           '<span class="word">' + esc(v.word) + '</span> <span class="pos">' + esc(v.pos) + "</span>" +
-          '<span class="zh">' + esc(v.zh) + "</span></span>" + ICON_VOL + "</button></li>";
+          '<span class="zh">' + esc(v.zh) + "</span>" +
+          (v.example_en ? '<span class="example">' + esc(v.example_en) + "</span>" : "") +
+          (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
+          "</span>" + ICON_VOL + "</button></li>";
       }).join("");
       body = '<section aria-label="本課生詞"><h2 style="font-family:var(--font-story);font-size:1.5rem;margin:0">本課生詞</h2>' +
         '<p style="margin:.25rem 0 0;font-size:.875rem;color:var(--dim)">Unit ' + story.unit + " · 共 " + story.vocabulary.length + " 個生詞 · 點一下聽發音</p>" +
