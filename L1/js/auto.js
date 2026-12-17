@@ -46,9 +46,9 @@
 
   var PREF_KEY = "ivocab-auto-prefs";
   var SPEEDS = {
-    slow:   { label: "慢速", px: 18, wpm: 100, minSec: 9 },
-    medium: { label: "中速", px: 34, wpm: 150, minSec: 6 },
-    fast:   { label: "快速", px: 58, wpm: 210, minSec: 4 }
+    slow:   { label: "慢速", px: 22, wpm: 100, minSec: 9, maxSec: 24 },
+    medium: { label: "中速", px: 42, wpm: 150, minSec: 6, maxSec: 16 },
+    fast:   { label: "快速", px: 68, wpm: 210, minSec: 4, maxSec: 10 }
   };
 
   var prefs = loadPrefs();
@@ -74,7 +74,8 @@
                                  // mode (status 跟讀中) vs by hand (朗讀中)
   var followArmed = false; // 跟讀 explicitly turned on THIS session;
                            // the only state in which auto may speak
-  var expectFollowSpeech = false; // speakPage hook is about to call
+  var expectFollowSpeech = false;
+  var playGraceUntil = 0; // ignore wheel/touch momentum right after ▶自動 // speakPage hook is about to call
                                   // speechStarted() for follow mode
 
   function loadPrefs() {
@@ -150,8 +151,15 @@
 
   function estimateMs() {
     var s = speed();
+    // Cover / vocab-list pages: brief dwell, then turn — a long silent
+    // wait on a page that fits the screen looks like 自動 does nothing.
+    if (info && !info.isContent) return 3500;
     var words = info ? Math.max(0, info.words || 0) : 0;
-    return Math.max(s.minSec, words / s.wpm * 60 + 2) * 1000;
+    var sec = words / s.wpm * 60 + 1.5;
+    sec = Math.max(s.minSec, Math.min(s.maxSec, sec));
+    // Page fits the screen: nothing scrolls, so don't sit still long.
+    if (!scrollable()) sec = Math.min(sec, s.minSec + 2);
+    return sec * 1000;
   }
   function scrollable() {
     return document.documentElement.scrollHeight > window.innerHeight + 4;
@@ -348,7 +356,19 @@
     // ▶自動 by itself is silent scroll+flip. Unless 跟讀 was explicitly
     // turned on in this session, clear it so play can never speak.
     if (!followArmed && prefs.follow) { prefs.follow = false; savePrefs(); }
-    if (!prefs.scroll && !prefs.flip) { prefs.scroll = true; prefs.flip = true; savePrefs(); }
+    // ▶自動 always means silent scroll+flip actually moving. A stored
+    // scroll-only / flip-only preference left it parked (scroll-only
+    // pauses at the bottom of a screen-fitting page; flip-only waits
+    // out a long timer with nothing visibly moving) — DU: 點自動根本
+    // 沒有動. Toggles can still turn one off while it runs.
+    prefs.scroll = true; prefs.flip = true; savePrefs();
+    // Stale narration flag (speech end event never fired) would block
+    // both scrolling and flipping forever; clear it if the engine is idle.
+    if (speechActive && window.speechSynthesis &&
+        !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+      speechActive = false; narrationByFollow = false;
+    }
+    playGraceUntil = performance.now() + 700;
     if (isLast() && prefs.flip && !prefs.scroll && !speechActive) return;
     running = true;
     everRan = true;
@@ -356,6 +376,9 @@
     schedulePage();       // no-op restart-wise while narration is active
     startLoop();
     refresh();
+    // Immediate feedback so pressing ▶自動 never looks like nothing happened.
+    if (!speechActive) setStatus(scrollable() && !atBottom() ? "捲動中…" :
+      Math.max(1, Math.ceil((flipAt - performance.now()) / 1000)) + " 秒後翻頁");
   }
   function pause() {
     if (!running) { refresh(); return; }
@@ -479,6 +502,7 @@
   // after a few idle seconds. Without narration, manual scrolling /
   // swiping / arrow keys pause auto mode as before.
   function manualScroll() {
+    if (performance.now() < playGraceUntil) return;
     if (speechActive) followPauseUntil = performance.now() + 4000;
     else if (running) pause();
   }
