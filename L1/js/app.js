@@ -196,7 +196,7 @@
   var storyCache = {};
   function loadStory(unit) {
     if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
-    var url = "data/story-" + pad2(unit) + ".json?v=6";
+    var url = "data/story-" + pad2(unit) + ".json?v=7";
     var fromFallback = function () {
       var s = (window.IVOCAB_STORIES || {})[unit];
       if (!s) throw new Error("找不到故事資料");
