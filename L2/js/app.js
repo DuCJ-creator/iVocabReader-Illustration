@@ -342,13 +342,21 @@
     if (!current) return;
     var LAST = lastSlideOf(current.story);
     var clamped = Math.max(0, Math.min(LAST, next));
+    if (clamped === current.slide) return;
+    var direction = clamped > current.slide ? 1 : -1;
+    var wasSpeaking = playingAll || speakingIdx !== null;
     stopSpeech();
     closePopover();
     current.slide = clamped;
     saveProgress(current.story.unit, clamped, current.alreadyFinished || clamped >= LAST);
     if (clamped >= LAST) current.alreadyFinished = true;
-    renderReader();
-    window.scrollTo(0, 0);
+    var swap = function () { renderReader(); window.scrollTo(0, 0); };
+    if (window.PageFlip) {
+      PageFlip.turn({
+        container: document.getElementById("reader-main"),
+        direction: direction, quiet: wasSpeaking, swap: swap
+      });
+    } else swap();
   }
 
   function showZh() { return localStorage.getItem("pb-show-zh") !== "0"; }
@@ -465,6 +473,7 @@
       (page && !SPEECH_OK ? '<span class="note">此裝置的瀏覽器不支援朗讀功能</span>' : "") +
       '<button type="button" class="chip ' + (zh ? "chip-on" : "chip-off") + '" id="btn-zh" aria-pressed="' + zh + '">中文翻譯' + (zh ? "：開" : "：關") + "</button>" +
       '<button type="button" class="chip ' + (slow ? "chip-on" : "chip-off") + '" id="btn-slow" aria-pressed="' + slow + '">慢速' + (slow ? "：開" : "：關") + "</button>" +
+      (window.PageFlip ? PageFlip.soundButtonHtml("chip chip-off") : "") +
       (slide !== LAST ? '<button type="button" class="chip chip-jump" id="btn-vocab">' + ICON_BOOK + "生詞表</button>" : "") +
       "</div></div>" +
       '<main class="reader-main" id="reader-main">' + body + "</main>" +

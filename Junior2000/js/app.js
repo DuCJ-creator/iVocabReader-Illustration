@@ -83,7 +83,6 @@
       var item = items[idx];
       if (item.el) {
         item.el.classList.add("speaking");
-        item.el.scrollIntoView({ block: "center", behavior: "smooth" });
       }
       var utter = new SpeechSynthesisUtterance(item.text);
       utter.lang = "en-US";
@@ -254,41 +253,44 @@
     window.scrollTo(0, 0);
   }
 
-  /* ---------------- reader ---------------- */
+  /* ---------------- reader (paged, like L1/L2) ---------------- */
   function showZhDefault() { return localStorage.getItem(ZH_KEY) !== "0"; }
 
-  function renderStory(story) {
+  // Slides: 0 = cover, 1..N = one paragraph each, N+1 = vocabulary/end.
+  function lastSlide(story) { return story.paragraphs.length + 1; }
+
+  function renderStory(story, slide) {
     var meta = BY_ID[story.id] || {};
     document.title = story.title_en + " · Junior 2000 線上繪本";
     var zhOn = showZhDefault();
-    var html =
-      '<div class="topbar"><div class="topbar-in">' +
-      '<a class="btn" href="#/">← 目錄</a>' +
-      '<button class="btn primary" id="btn-read-all">🔊 朗讀整篇</button>' +
-      '<button class="btn" id="btn-stop">⏹ 停止</button>' +
-      '<button class="btn" id="btn-slow" aria-pressed="' + isSlow() + '">🐢 慢速</button>' +
-      '<span class="spacer"></span>' +
-      '<button class="btn" id="btn-zh" aria-pressed="' + zhOn + '">中文翻譯</button>' +
-      '</div><div class="read-progress"><i id="read-bar"></i></div></div>' +
-      '<main class="reader">' +
-      '<span class="range">Book ' + story.book + " · " + story.id + " · " +
-      (meta.range || "") + "</span>" +
-      "<h1>" + esc(story.title_en) + "</h1>" +
-      '<p class="title-zh">' + esc(story.title_zh) + "</p>" +
-      '<p class="facts">涵蓋單元 ' + story.unit_ids.join("、") +
-      " · 本篇用到單字 " + story.marks.length + " 個（粗體，點按看詞性／中文／所屬單元）" +
-      " · Tr. Shirley Du 杜老師</p>" +
-      '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' + story.id + '" target="_blank" rel="noopener">自然科學課程（' + story.id + "）</a></p>" +
-      '<figure class="illus"><img data-ph="' + story.id + '" src="' +
-      imgPath(story.id, "cover") + '" alt="' + esc(story.title_en) + ' 封面"></figure>';
+    var LAST = lastSlide(story);
+    slide = Math.max(0, Math.min(LAST, slide || 0));
+    var label = slide === 0 ? "封面" : slide === LAST ? "生詞表"
+      : "第 " + slide + " 頁，共 " + story.paragraphs.length + " 頁";
+    var courseLink = '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' +
+      story.id + '" target="_blank" rel="noopener">自然科學課程（' + story.id + "）</a></p>";
 
-    story.paragraphs.forEach(function (para, pIdx) {
-      html += '<figure class="illus"><img data-ph="' + story.id + " · " +
-        (pIdx + 1) + '" src="' + imgPath(story.id, "p" + (pIdx + 1)) +
-        '" alt="插圖 ' + (pIdx + 1) + '" loading="lazy"></figure>' +
+    var body = "";
+    if (slide === 0) {
+      body = '<div class="cover-slide">' +
+        '<span class="range">Book ' + story.book + " · " + story.id + " · " +
+        (meta.range || "") + " · 初三</span>" +
+        "<h1>" + esc(story.title_en) + "</h1>" +
+        '<p class="title-zh">' + esc(story.title_zh) + "</p>" +
+        '<p class="facts">涵蓋單元 ' + story.unit_ids.join("、") +
+        " · 本篇用到單字 " + story.marks.length + " 個（粗體，點按看詞性／中文／所屬單元）" +
+        " · Tr. Shirley Du 杜老師</p>" + courseLink +
+        '<figure class="illus"><img data-ph="' + story.id + '" src="' +
+        imgPath(story.id, "cover") + '" alt="' + esc(story.title_en) + ' 封面"></figure>' +
+        '<p class="start-row"><button class="btn primary" id="btn-start">📖 開始閱讀</button></p></div>';
+    } else if (slide <= story.paragraphs.length) {
+      var pIdx = slide - 1;
+      var para = story.paragraphs[pIdx];
+      body = '<figure class="illus"><img data-ph="' + story.id + " · " + slide +
+        '" src="' + imgPath(story.id, "p" + slide) + '" alt="插圖 ' + slide + '"></figure>' +
         '<div class="para">';
       para.sentences.forEach(function (sent, sIdx) {
-        html += '<p class="sent" id="sent-' + pIdx + "-" + sIdx + '">' +
+        body += '<p class="sent" id="sent-' + pIdx + "-" + sIdx + '">' +
           '<span class="en">' + sentenceHtml(story, pIdx, sIdx, sent.en) + "</span>" +
           '<span class="sent-tools">' +
           '<button class="mini speak-one" data-p="' + pIdx + '" data-s="' + sIdx +
@@ -298,65 +300,94 @@
           '<span class="zh"' + (zhOn ? "" : " hidden") + ">" + esc(sent.zh) +
           "</span></p>";
       });
-      html += "</div>";
-    });
-
-    // Vocabulary used in this reading, grouped by unit.
-    var byUnit = {};
-    story.marks.forEach(function (mark, i) {
-      (byUnit[mark.unit_id] = byUnit[mark.unit_id] || []).push(i);
-    });
-    html += '<section class="endbox"><h2>本篇用到的單字（' + story.marks.length +
-      " 個）</h2>";
-    story.unit_ids.forEach(function (unitId) {
-      var idxs = byUnit[unitId];
-      if (!idxs || !idxs.length) return;
-      html += '<div class="vocab-group"><h3>' + esc(unitId) + "（" + idxs.length +
-        ' 個）</h3><div class="chips">';
-      idxs.forEach(function (i) {
-        html += '<button class="chip" data-mark="' + i + '">' +
-          esc(story.marks[i].word) + "</button>";
+      body += "</div>";
+    } else {
+      var byUnit = {};
+      story.marks.forEach(function (mark, i) {
+        (byUnit[mark.unit_id] = byUnit[mark.unit_id] || []).push(i);
       });
-      html += "</div></div>";
-    });
-    html += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button></p>' +
-      '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' + story.id + '" target="_blank" rel="noopener">進入自然科學課程（' + story.id + "）</a></p></section>";
+      body = '<section class="endbox"><h2>本篇用到的單字（' + story.marks.length + " 個）</h2>";
+      story.unit_ids.forEach(function (unitId) {
+        var idxs = byUnit[unitId];
+        if (!idxs || !idxs.length) return;
+        body += '<div class="vocab-group"><h3>' + esc(unitId) + "（" + idxs.length +
+          ' 個）</h3><div class="chips">';
+        idxs.forEach(function (i) {
+          body += '<button class="chip" data-mark="' + i + '">' +
+            esc(story.marks[i].word) + "</button>";
+        });
+        body += "</div></div>";
+      });
+      body += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button></p>' +
+        courseLink.replace("自然科學課程", "進入自然科學課程") + "</section>";
+      var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
+      var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
+      body += '<nav class="pager">';
+      body += prev
+        ? '<a href="#/story/' + prev.id + '"><small>← 上一篇 · ' + prev.id + " · " +
+          prev.range + "</small>" + esc(prev.titleEn) + "</a>"
+        : "<span></span>";
+      body += next
+        ? '<a class="next" href="#/story/' + next.id + '"><small>下一篇 · ' + next.id +
+          " · " + next.range + " →</small>" + esc(next.titleEn) + "</a>"
+        : "<span></span>";
+      body += "</nav>";
+    }
 
-    var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
-    var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
-    html += '<nav class="pager">';
-    html += prev
-      ? '<a href="#/story/' + prev.id + '"><small>← 上一篇 · ' + prev.id + " · " +
-        prev.range + "</small>" + esc(prev.titleEn) + "</a>"
-      : "<span></span>";
-    html += next
-      ? '<a class="next" href="#/story/' + next.id + '"><small>下一篇 · ' + next.id +
-        " · " + next.range + " →</small>" + esc(next.titleEn) + "</a>"
-      : "<span></span>";
-    html += "</nav></main>" + footerHtml();
+    var html =
+      '<div class="topbar"><div class="topbar-in">' +
+      '<a class="btn" href="#/">← 目錄</a>' +
+      (slide >= 1 && slide <= story.paragraphs.length
+        ? '<button class="btn primary" id="btn-read-page">🔊 朗讀整頁</button>' : "") +
+      '<button class="btn" id="btn-stop">⏹ 停止</button>' +
+      '<button class="btn" id="btn-slow" aria-pressed="' + isSlow() + '">🐢 慢速</button>' +
+      (window.PageFlip ? PageFlip.soundButtonHtml("btn") : "") +
+      '<span class="spacer"></span>' +
+      '<span class="page-count">' + (slide + 1) + " / " + (LAST + 1) + "</span>" +
+      '<button class="btn" id="btn-zh" aria-pressed="' + zhOn + '">中文翻譯</button>' +
+      '</div><div class="read-progress"><i id="read-bar" style="width:' +
+      Math.round((slide + 1) / (LAST + 1) * 100) + '%"></i></div></div>' +
+      '<main class="reader" id="reader-main">' + body + "</main>" +
+      '<nav class="pagenav" aria-label="翻頁"><div class="pagenav-row">' +
+      '<button class="btn" id="btn-prev"' + (slide === 0 ? " disabled" : "") + ">← 上一頁</button>" +
+      '<span class="dots">' + esc(label) + "</span>" +
+      '<button class="btn" id="btn-next"' + (slide === LAST ? " disabled" : "") + ">下一頁 →</button>" +
+      "</div></nav>" + footerHtml();
 
     var app = document.getElementById("app");
     app.innerHTML = html;
     fixImages(app);
     window.scrollTo(0, 0);
-    current = { story: story };
-    saveProgress(story.id, 0.01, false);
-    wireReader(story);
-    updateReadBar();
+    current = { story: story, slide: slide };
+    saveProgress(story.id, (slide + 1) / (LAST + 1), slide >= LAST);
+    wireReader(story, slide);
   }
 
-  function wireReader(story) {
-    document.getElementById("btn-read-all").addEventListener("click", function () {
-      var items = [];
-      story.paragraphs.forEach(function (para, pIdx) {
-        para.sentences.forEach(function (sent, sIdx) {
-          items.push({
-            text: sent.en,
-            el: document.getElementById("sent-" + pIdx + "-" + sIdx)
-          });
-        });
+  function goToSlide(next) {
+    if (!current) return;
+    var story = current.story;
+    var clamped = Math.max(0, Math.min(lastSlide(story), next));
+    if (clamped === current.slide) return;
+    var direction = clamped > current.slide ? 1 : -1;
+    var wasSpeaking = SPEECH_OK && window.speechSynthesis.speaking;
+    stopSpeech();
+    closePopover();
+    var swap = function () { renderStory(story, clamped); };
+    if (window.PageFlip) {
+      PageFlip.turn({
+        container: document.getElementById("reader-main"),
+        direction: direction, quiet: wasSpeaking, swap: swap
       });
-      speakList(items);
+    } else swap();
+  }
+
+  function wireReader(story, slide) {
+    var readPage = document.getElementById("btn-read-page");
+    if (readPage) readPage.addEventListener("click", function () {
+      var pIdx = slide - 1;
+      speakList(story.paragraphs[pIdx].sentences.map(function (sent, sIdx) {
+        return { text: sent.en, el: document.getElementById("sent-" + pIdx + "-" + sIdx) };
+      }));
     });
     document.getElementById("btn-stop").addEventListener("click", stopSpeech);
     var slowBtn = document.getElementById("btn-slow");
@@ -392,43 +423,57 @@
       });
     });
     document.querySelectorAll("[data-mark]").forEach(function (el) {
-      var open = function () {
-        showWord(story.marks[+el.getAttribute("data-mark")]);
-      };
+      var open = function () { showWord(story.marks[+el.getAttribute("data-mark")]); };
       el.addEventListener("click", open);
       el.addEventListener("keydown", function (ev) {
         if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); open(); }
       });
     });
-    document.getElementById("btn-done").addEventListener("click", function () {
+    var doneBtn = document.getElementById("btn-done");
+    if (doneBtn) doneBtn.addEventListener("click", function () {
       saveProgress(story.id, 1, true);
       this.textContent = "✓ 已記錄讀完";
-      updateReadBar();
+    });
+    var startBtn = document.getElementById("btn-start");
+    if (startBtn) startBtn.addEventListener("click", function () { goToSlide(1); });
+    document.getElementById("btn-prev").addEventListener("click", function () {
+      goToSlide(slide - 1);
+    });
+    document.getElementById("btn-next").addEventListener("click", function () {
+      goToSlide(slide + 1);
     });
     if (!SPEECH_OK) {
-      ["btn-read-all", "btn-stop", "btn-slow"].forEach(function (id) {
-        document.getElementById(id).disabled = true;
+      ["btn-read-page", "btn-stop", "btn-slow"].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.disabled = true;
       });
     }
+    // Swipe to turn pages (horizontal-dominant gestures only, so vertical
+    // scrolling on long vocabulary pages still works).
+    var main = document.getElementById("reader-main");
+    var touch = null;
+    main.addEventListener("touchstart", function (e) {
+      var t = e.touches[0];
+      touch = t ? { x: t.clientX, y: t.clientY } : null;
+    }, { passive: true });
+    main.addEventListener("touchend", function (e) {
+      if (!touch) return;
+      var t = e.changedTouches[0];
+      var startTouch = touch; touch = null;
+      if (!t) return;
+      var dx = t.clientX - startTouch.x;
+      var dy = t.clientY - startTouch.y;
+      if (Math.abs(dx) > 64 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+        goToSlide(current.slide + (dx < 0 ? 1 : -1));
+      }
+    }, { passive: true });
   }
 
-  function updateReadBar() {
-    var bar = document.getElementById("read-bar");
-    if (!bar || !current) return;
-    var doc = document.documentElement;
-    var max = doc.scrollHeight - window.innerHeight;
-    var pct = max > 0 ? Math.min(1, window.scrollY / max) : 1;
-    bar.style.width = Math.round(pct * 100) + "%";
-    saveProgress(current.story.id, pct, pct >= 0.95);
-  }
-  var scrollTick = false;
-  window.addEventListener("scroll", function () {
-    if (scrollTick) return;
-    scrollTick = true;
-    requestAnimationFrame(function () { scrollTick = false; updateReadBar(); });
-  }, { passive: true });
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape") closePopover();
+    if (!current) return;
+    if (ev.key === "ArrowRight") goToSlide(current.slide + 1);
+    if (ev.key === "ArrowLeft") goToSlide(current.slide - 1);
   });
 
   /* ---------------- routing ---------------- */

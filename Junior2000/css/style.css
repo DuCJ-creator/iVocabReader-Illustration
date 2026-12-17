@@ -119,3 +119,16 @@ footer.site p{margin:.3rem 0}
 
 .course-link { margin: .5rem 0 0; }
 .course-link a { color: var(--accent, #4f9994); font-weight: 600; }
+
+/* ---------- paged reader ---------- */
+.page-count{color:var(--muted);font-size:.9rem;font-weight:700}
+.cover-slide{text-align:center}
+.cover-slide .facts{text-align:center}
+.cover-slide .course-link{text-align:center}
+.start-row{text-align:center;margin:1.2rem 0 0}
+.start-row .btn{font-size:1.05rem;padding:.55rem 1.4rem}
+.pagenav{position:sticky;bottom:0;z-index:20;background:rgba(232,243,240,.94);
+  backdrop-filter:blur(6px);border-top:1px solid var(--line)}
+.pagenav-row{max-width:46rem;margin:0 auto;padding:.6rem 1rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem}
+.pagenav .dots{color:var(--muted);font-size:.92rem;text-align:center}
