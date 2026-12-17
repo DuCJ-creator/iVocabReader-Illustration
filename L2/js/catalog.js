@@ -274,55 +274,55 @@ window.IVOCAB_CATALOG = [
   "unit": 31,
   "code": "L2U31",
   "titleEn": "Leo’s Leadership",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "Leo 的領導",
+  "pageCount": 7,
   "vocabCount": 30,
-  "available": false
+  "available": true
  },
  {
   "unit": 32,
   "code": "L2U32",
   "titleEn": "The Magician’s Final Trick",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "魔術師的最後一招",
+  "pageCount": 7,
   "vocabCount": 32,
-  "available": false
+  "available": true
  },
  {
   "unit": 33,
   "code": "L2U33",
   "titleEn": "A Brunch to Remember",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "難忘的早午餐",
+  "pageCount": 7,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 34,
   "code": "L2U34",
   "titleEn": "The Puzzle of Choice",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "選擇的謎題",
+  "pageCount": 7,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 35,
   "code": "L2U35",
   "titleEn": "The Festival of Teamwork",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "團隊合作的慶典",
+  "pageCount": 7,
   "vocabCount": 31,
-  "available": false
+  "available": true
  },
  {
   "unit": 36,
   "code": "L2U36",
   "titleEn": "The Trust Experiment",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "信任實驗",
+  "pageCount": 6,
   "vocabCount": 19,
-  "available": false
+  "available": true
  },
  {
   "unit": 37,
