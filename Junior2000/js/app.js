@@ -434,8 +434,7 @@
   /* ---------------- routing ---------------- */
   function route() {
     closePopover();
-    var m = location.hash.match(/^#\/story\/([A-Za-z0-9-]+)/) ||
-      (function(){ var q = /[?&]unit=([A-Za-z0-9-]+)/.exec(location.search || ""); return q ? ["", q[1]] : null; })();
+    var m = location.hash.match(/^#\/story\/([A-Za-z0-9-]+)/);
     if (!m || !BY_ID[m[1]]) { renderHome(); return; }
     var id = m[1];
     stopSpeech();

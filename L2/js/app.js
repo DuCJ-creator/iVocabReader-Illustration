@@ -552,8 +552,7 @@
 
   /* ---------------- boot ---------------- */
 
-  var hashMatch = /^#story-(\d+)$/.exec(window.location.hash || "") ||
-    (function(){ var q=/[?&]unit=(\d+)/.exec(window.location.search||""); return q?["",q[1]]:null; })();
+  var hashMatch = /^#story-(\d+)$/.exec(window.location.hash || "");
   if (hashMatch && CATALOG_BY_UNIT[Number(hashMatch[1])]) {
     var unit = Number(hashMatch[1]);
     var p = loadProgress()[unit];
