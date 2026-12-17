@@ -112,55 +112,55 @@ window.IVOCAB_CATALOG = [
   "unit": 13,
   "code": "L2U13",
   "titleEn": "The Future of Fun",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "未來的樂趣",
+  "pageCount": 7,
   "vocabCount": 32,
-  "available": false
+  "available": true
  },
  {
   "unit": 14,
   "code": "L2U14",
   "titleEn": "The Underground Adventure",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "地下探險",
+  "pageCount": 7,
   "vocabCount": 39,
-  "available": false
+  "available": true
  },
  {
   "unit": 15,
   "code": "L2U15",
   "titleEn": "The Kingdom of the Environment",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "環境王國",
+  "pageCount": 6,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 16,
   "code": "L2U16",
   "titleEn": "The Forest’s Hidden Wonders",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "森林的隱藏奇蹟",
+  "pageCount": 6,
   "vocabCount": 21,
-  "available": false
+  "available": true
  },
  {
   "unit": 17,
   "code": "L2U17",
   "titleEn": "The Fox and The Choice",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "狐狸與選擇",
+  "pageCount": 6,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 18,
   "code": "L2U18",
   "titleEn": "Town Heroes",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "小鎮英雄",
+  "pageCount": 7,
   "vocabCount": 36,
-  "available": false
+  "available": true
  },
  {
   "unit": 19,
