@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft golden sunset light, a peaceful blue sea and white sandy shore in the evening, then a cozy small restaurant at night. Gentle, thoughtful, hopeful mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "John: a kind older man in his sixties, short grey hair, warm brown eyes, gentle thoughtful smile, light-blue collared shirt, beige trousers and brown shoes; a gold ticket stays in his shirt pocket at the beach. His granddaughter: a cute 5-year-old girl, long blonde hair, pink T-shirt, blue shorts and sandals. The fat little boy on the beach: short black hair, cheerful smile, olive-green T-shirt and beige shorts. A large eagle soars in the sky in the beach scenes. Consistent characters and outfits on every page.",
+    "unit": 37,
     "code": "L1U37",
+    "title_en": "Purpose of Life",
+    "title_zh": "生命的目的",
     "pages": [
       {
         "page": 1,
-        "scene": "John walking slowly along the shore in the evening with his cute 5-year-old granddaughter beside him, the sun about to set over the blue sea; John looking thoughtful and peaceful in the golden light.",
         "sentences": [
           {
             "en": "John was walking along the shore with his grandchild, a cute 5-year-old girl.",
@@ -24,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "John standing on the white sand watching his granddaughter and a fat little boy happily building a pretty sandcastle together, both children smiling; John smiling warmly as he thinks about his community speeches.",
         "sentences": [
           {
             "en": "John was well known locally for giving speeches at community events, and he liked to use examples from the hard things he had met with in everyday life.",
@@ -42,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "A large eagle soaring high in the sunset sky over the blue sea; below, John standing contentedly on sand as white as salt, one hand resting thoughtfully near the pocket holding his gold ticket, children playing nearby.",
         "sentences": [
           {
             "en": "An eagle was soaring high in the sky.",
@@ -60,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "John deep in thought on the shore at sunset, looking at the beautiful beach while his granddaughter plays nearby; a gentle, dreamlike hint of elementary-school children listening to a speech in the soft light behind him.",
         "sentences": [
           {
             "en": "He had made a deal with the school to speak there, but he had not yet decided what he would say.",
@@ -82,7 +79,6 @@
       },
       {
         "page": 5,
-        "scene": "The sky growing dark over the shore as John holds his granddaughter's hand and walks with her away from the beach toward a cozy, warmly lit small restaurant, still thinking about his speech.",
         "sentences": [
           {
             "en": "It had to answer their questions.",
@@ -104,7 +100,6 @@
       },
       {
         "page": 6,
-        "scene": "Inside the cozy restaurant at night: John's granddaughter happily taking a big bite of her food and smiling at him across the table; John smiling back with quiet understanding, the dark sea and gentle waves visible through the window, a warm hopeful ending as they prepare to head home.",
         "sentences": [
           {
             "en": "His granddaughter took a big bite of her food and smiled at him.",
@@ -125,184 +120,489 @@
         ]
       }
     ],
-    "pdf_page": 101,
-    "title_en": "Purpose of Life",
-    "title_zh": "生命的目的",
-    "unit": 37,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "v.; n.",
         "word": "answer",
-        "zh": "回答；答案"
+        "pos": "v.; n.",
+        "zh": "回答；答案",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 3,
+            "form": "answer",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "v.; n.",
         "word": "bite",
-        "zh": "咬"
+        "pos": "v.; n.",
+        "zh": "咬",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 5,
+            "form": "bite",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "deal",
-        "zh": "交易"
+        "pos": "n.",
+        "zh": "交易",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 4,
+            "form": "deal",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "eagle",
-        "zh": "老鷹"
+        "pos": "n.",
+        "zh": "老鷹",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "eagle",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "evening",
-        "zh": "傍晚"
+        "pos": "n.",
+        "zh": "傍晚",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 10,
+            "form": "evening",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "face",
-        "zh": "臉"
+        "pos": "n.",
+        "zh": "臉",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 7,
+            "form": "faces",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "adj.",
         "word": "fat",
-        "zh": "胖的"
+        "pos": "adj.",
+        "zh": "胖的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "fat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "adv.",
         "word": "fine",
-        "zh": "細微地；精巧地；很好地；妙"
+        "pos": "adv.",
+        "zh": "細微地；精巧地；很好地；妙",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 19,
+            "form": "fine",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "v.",
         "word": "foot",
-        "zh": "支付（帳單或費用）；合計為；總計"
+        "pos": "v.",
+        "zh": "支付（帳單或費用）；合計為；總計",
+        "marks": []
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "gold",
-        "zh": "金製的"
+        "pos": "adj.",
+        "zh": "金製的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "gold",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n.",
         "word": "grandchild",
-        "zh": "孫子；孫女；外孫；外孫女"
+        "pos": "n.",
+        "zh": "孫子；孫女；外孫；外孫女",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 8,
+            "form": "grandchild",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 4,
+            "form": "grandchild",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "conj.",
         "word": "if",
-        "zh": "如果"
+        "pos": "conj.",
+        "zh": "如果",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 0,
+            "form": "If",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "adj.",
         "word": "likely",
-        "zh": "有可能的"
+        "pos": "adj.",
+        "zh": "有可能的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 2,
+            "form": "likely",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "man",
-        "zh": "男人；人類"
+        "pos": "n.",
+        "zh": "男人；人類",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 22,
+            "form": "man's",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "v.",
         "word": "mean",
-        "zh": "意指"
+        "pos": "v.",
+        "zh": "意指",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 5,
+            "form": "mean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "v.",
         "word": "meet",
-        "zh": "遇見"
+        "pos": "v.",
+        "zh": "遇見",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 23,
+            "form": "met",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "adj.",
         "word": "past",
-        "zh": "過去的"
+        "pos": "adj.",
+        "zh": "過去的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 2,
+            "form": "past",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "adj.",
         "word": "pretty",
-        "zh": "漂亮的"
+        "pos": "adj.",
+        "zh": "漂亮的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 7,
+            "form": "pretty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "purpose",
-        "zh": "目的"
+        "pos": "n.",
+        "zh": "目的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 19,
+            "form": "purpose",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "quiet",
-        "zh": "安靜；寂靜；安穩；和平"
+        "pos": "n.",
+        "zh": "安靜；寂靜；安穩；和平",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "quiet",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 3,
+            "form": "quiet",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "report",
-        "zh": "報告"
+        "pos": "n.",
+        "zh": "報告",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 15,
+            "form": "report",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "rest",
-        "zh": "休息；靜止；安息；休止符；其餘"
+        "pos": "n.",
+        "zh": "休息；靜止；安息；休止符；其餘",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 11,
+            "form": "rest",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "salt",
-        "zh": "鹽"
+        "pos": "n.",
+        "zh": "鹽",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 11,
+            "form": "salt",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "shore",
-        "zh": "岸邊"
+        "pos": "n.",
+        "zh": "岸邊",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "shore",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "shore",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 13,
+            "form": "shore",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n.",
         "word": "speech",
-        "zh": "言論；演講"
+        "pos": "n.",
+        "zh": "言論；演講",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 7,
+            "form": "speeches",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 12,
+            "form": "speech",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 24,
+            "form": "speech",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 3,
+            "form": "speech",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 13,
+            "form": "speech",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "n.",
         "word": "ticket",
-        "zh": "票；罰單"
+        "pos": "n.",
+        "zh": "票；罰單",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "ticket",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "v.",
         "word": "understand",
-        "zh": "了解"
+        "pos": "v.",
+        "zh": "了解",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 10,
+            "form": "understand",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "n.",
         "word": "up",
-        "zh": "上升；走運"
+        "pos": "n.",
+        "zh": "上升；走運",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 17,
+            "form": "ups",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "while",
-        "zh": "一會兒"
+        "pos": "n.",
+        "zh": "一會兒",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 2,
+            "form": "while",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

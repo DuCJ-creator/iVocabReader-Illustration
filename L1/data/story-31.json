@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small storybook kingdom with a palace, green hill, forest, and a sunny animal shelter yard with fences and trees. Playful mood in the early pages, warm and hopeful at the end. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Prince: a lively boy about 8 years old in the first pages, growing into a kind young man of about 18 in the last pages; same face throughout — short black hair, bright dark eyes, cheerful smile; as a boy he wears a red-and-gold royal tunic with a small golden crown, as a young man the same red-and-gold royal robe and crown, taller and calmer. King: a kind man in his forties, short black hair with a little grey, neat beard, deep-blue royal robe and golden crown. Queen: a gentle woman in her forties, long black hair in an elegant bun, purple royal gown and small golden crown. Teacher: a middle-aged woman with glasses, hair in a bun, plain teal dress. Servants and shelter workers: simple cream-and-brown uniforms. Animals: small friendly dogs, cats, ducks, chicks, a spider, birds. Consistent characters and outfits on every page.",
+    "unit": 31,
     "code": "L1U31",
+    "title_en": "The Mischievous Prince",
+    "title_zh": "頑皮的王子",
     "pages": [
       {
         "page": 1,
-        "scene": "A small storybook kingdom with a palace and green hills: the king and queen in royal robes standing proudly with their young son the prince between them, palace servants bowing kindly, everyone smiling at the little prince, warm morning light.",
         "sentences": [
           {
             "en": "In a small kingdom, there was a king and a queen.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "The young prince happily racing up a green hill near a forest, books and a ball left behind on the palace steps; below, his many animal pets — ducks, chicks, birds and a spider in a jar — waiting for him, playful and mischievous mood.",
         "sentences": [
           {
             "en": "Studying did not interest him, and sports did not interest him, either.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside the palace classroom: the prince grinning mischievously at his desk while a big friendly-looking spider pops out of his teacher's open homework book; the teacher jumping back with her hands up, screaming in surprise, servants rushing in to calm things down, funny not scary.",
         "sentences": [
           {
             "en": "He also played many tricks using his “pets,” but his servants would always sugar over the trouble before he got into too much trouble.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Years later: the prince, now a kind young man, opening a sunny animal shelter at the place where two paths meet near the forest; sick and tired animals resting in clean pens while he gently feeds a small dog, hopeful warm light.",
         "sentences": [
           {
             "en": "As time went by, the little boy grew up and gradually learned to behave better.",
@@ -86,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "Inside the animal shelter: the young prince teaching workers how to care for animals, then kneeling beside a sick dog that workers have brought straight to him, examining it gently and carefully, everyone watching with trust.",
         "sentences": [
           {
             "en": "Gradually, he became very knowledgeable and skilled at caring for animals.",
@@ -104,7 +100,6 @@
       },
       {
         "page": 6,
-        "scene": "The king and queen watching proudly from the shelter gate as their son the young prince smiles and waves, surrounded by healthy happy animals — dogs, cats, ducks and chicks — in golden afternoon light, warm hopeful ending.",
         "sentences": [
           {
             "en": "The king and the queen were very happy, because they knew that their son's future as a good ruler was finally taking shape.",
@@ -117,160 +112,437 @@
         ]
       }
     ],
-    "pdf_page": 83,
-    "title_en": "The Mischievous Prince",
-    "title_zh": "頑皮的王子",
-    "unit": 31,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.; v.",
         "word": "case",
-        "zh": "盒子；案件；把...裝入箱（或容器）中"
+        "pos": "n.; v.",
+        "zh": "盒子；案件；把...裝入箱（或容器）中",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 4,
+            "form": "cases",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "chick",
-        "zh": "小雞"
+        "pos": "n.",
+        "zh": "小雞",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 12,
+            "form": "chicks",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "v.",
         "word": "cut",
-        "zh": "切割；剪"
+        "pos": "v.",
+        "zh": "切割；剪",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 17,
+            "form": "cut",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "adj.",
         "word": "dead",
-        "zh": "死的"
+        "pos": "adj.",
+        "zh": "死的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 35,
+            "form": "dead",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "adv.",
         "word": "direct",
-        "zh": "筆直地；直接地；直達地"
+        "pos": "adv.",
+        "zh": "筆直地；直接地；直達地",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 11,
+            "form": "direct",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "adv.",
         "word": "either",
-        "zh": "也（不；用於否定）"
+        "pos": "adv.",
+        "zh": "也（不；用於否定）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 11,
+            "form": "either",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "forest",
-        "zh": "森林"
+        "pos": "n.",
+        "zh": "森林",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 15,
+            "form": "forest",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 21,
+            "form": "forest",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n. adj.",
         "word": "forty",
-        "zh": "四十（的）"
+        "pos": "n. adj.",
+        "zh": "四十（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 12,
+            "form": "forty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "hill",
-        "zh": "丘陵"
+        "pos": "n.",
+        "zh": "丘陵",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 10,
+            "form": "hill",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "homework",
-        "zh": "家庭作業"
+        "pos": "n.",
+        "zh": "家庭作業",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 10,
+            "form": "homework",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "interest",
-        "zh": "使發生興趣"
+        "pos": "v.",
+        "zh": "使發生興趣",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 3,
+            "form": "interest",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "interest",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "join",
-        "zh": "接合點；接連處"
+        "pos": "n.",
+        "zh": "接合點；接連處",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 15,
+            "form": "join",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "king",
-        "zh": "國王"
+        "pos": "n.",
+        "zh": "國王",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 7,
+            "form": "king",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 7,
+            "form": "king",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 1,
+            "form": "king",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "adj.",
         "word": "last",
-        "zh": "最後的"
+        "pos": "adj.",
+        "zh": "最後的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 22,
+            "form": "last",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "adj.",
         "word": "much",
-        "zh": "很多的（修飾不可數名詞）"
+        "pos": "adj.",
+        "zh": "很多的（修飾不可數名詞）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 2,
+            "form": "much",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 22,
+            "form": "much",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "v.",
         "word": "pass",
-        "zh": "及格；經過；超過；傳遞"
+        "pos": "v.",
+        "zh": "及格；經過；超過；傳遞",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 12,
+            "form": "pass",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "v.",
         "word": "place",
-        "zh": "放置；安置；任命"
+        "pos": "v.",
+        "zh": "放置；安置；任命",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 6,
+            "form": "placed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "practice",
-        "zh": "練習；訓練（美式拼寫）"
+        "pos": "v.",
+        "zh": "練習；訓練（美式拼寫）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 2,
+            "form": "practicing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "queen",
-        "zh": "皇后"
+        "pos": "n.",
+        "zh": "皇后",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "queen",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 10,
+            "form": "queen",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 4,
+            "form": "queen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "scare",
-        "zh": "驚嚇；使恐懼"
+        "pos": "v.",
+        "zh": "驚嚇；使恐懼",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 14,
+            "form": "scared",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "shape",
-        "zh": "形狀"
+        "pos": "n.",
+        "zh": "形狀",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 22,
+            "form": "shape",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "v.",
         "word": "sugar",
-        "zh": "加糖於；粉飾"
+        "pos": "v.",
+        "zh": "加糖於；粉飾",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 13,
+            "form": "sugar",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "conj.",
         "word": "than",
-        "zh": "...就..."
+        "pos": "conj.",
+        "zh": "...就...",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 10,
+            "form": "than",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 8,
+            "form": "than",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "v.",
         "word": "top",
-        "zh": "向高處升；達到頂點；高出；超越"
+        "pos": "v.",
+        "zh": "向高處升；達到頂點；高出；超越",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 7,
+            "form": "top",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "v.",
         "word": "try",
-        "zh": "試做；努力"
+        "pos": "v.",
+        "zh": "試做；努力",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 5,
+            "form": "trying",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a cozy child's bedroom at home and a sunny neighborhood park with a playground, slide, swings, monkey bars, a big shade tree, a picnic blanket and a low wall. Gentle, tender mood with a touch of humor. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Tommy: a little boy of about seven, short sandy-blond hair, light grey T-shirt, blue denim shorts and white sneakers, with a small school backpack in the morning scene. Teddy bear: a medium-sized soft brown teddy bear with a cream muzzle, belly and paw pads, dark round eyes, and a small blue-and-white checked bow tie; on the dirty page its fur is speckled with snack crumbs. Grandma: a kind woman in her late sixties, silver hair in a bun, floral blouse and long skirt. Park service worker: a calm middle-aged man with short dark hair, wearing a green park uniform shirt, khaki trousers and a cap. Other children in the park in casual colorful clothes; a small flock of pigeons. Consistent characters and outfits on every page.",
+    "unit": 22,
     "code": "L1U22",
+    "title_en": "Tommy and the Teddy Bear",
+    "title_zh": "湯米與泰迪熊",
     "pages": [
       {
         "page": 1,
-        "scene": "Tommy, a little boy, hugging his special soft brown teddy bear with a blue-and-white checked bow tie in his cozy bedroom; a memory of his grandma tidying the room and storing the teddy bear away in a box while he is away on a school trip.",
         "sentences": [
           {
             "en": "Tommy was a little boy with a special teddy bear that he loved dearly.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Grandma quickly bringing the box out and giving the teddy bear back to a relieved Tommy; then Tommy playing with the bear in the morning before school with his backpack ready, and telling it about his day when he gets home.",
         "sentences": [
           {
             "en": "His grandma quickly brought the box out and gave the bear back to him.",
@@ -46,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "A sunny Saturday: Tommy packing an old blanket, a book, a park map, snacks and his teddy bear, then heading east to the big park near his house, where young and old alike enjoy the playground.",
         "sentences": [
           {
             "en": "One Saturday, after a week at school that had tired him out, Tommy wanted to go to the playground to ease his stress.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Tommy spreading his blanket under a big tree with the teddy bear and snacks on it, then playing on the slide, swings and monkey bars pretending to be a monkey, and giving the kids on the swings a push each.",
         "sentences": [
           {
             "en": "First he found a nice spot under a tree, spread out the blanket, and put his teddy bear and snacks on it.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "A ball in a bright shade of orange hitting the low wall beside Tommy; Tommy catching it and throwing it back, then tripping and skinning his knee as he runs to join the other kids, while a park service worker walking past stops to help.",
         "sentences": [
           {
             "en": "Suddenly, Tommy noticed a ball in a bright shade of orange hit the wall next to him.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "The park service worker kneeling and listening kindly to Tommy and checking his scratched knee; then Tommy returning to his blanket to find a flock of pigeons pigging out on his snacks and his teddy bear dirty with crumbs, though luckily not torn.",
         "sentences": [
           {
             "en": "The worker listened carefully as Tommy told him what had happened, and reassured him that nothing was wrong with his knee; it was just a scratch.",
@@ -134,7 +129,6 @@
       },
       {
         "page": 7,
-        "scene": "Tommy at home hugging his cleaned teddy bear and leaving it safely on his bed as he heads out to play, having learned to keep his treasure safe at home.",
         "sentences": [
           {
             "en": "Tommy regretted his then decision to bring his dear teddy bear along with him.",
@@ -151,220 +145,618 @@
         ]
       }
     ],
-    "pdf_page": 63,
-    "title_en": "Tommy and the Teddy Bear",
-    "title_zh": "湯米與泰迪熊",
-    "unit": 22,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "v.",
         "word": "add",
-        "zh": "添加"
+        "pos": "v.",
+        "zh": "添加",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 16,
+            "form": "added",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "bear",
-        "zh": "熊"
+        "pos": "n.",
+        "zh": "熊",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 9,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 18,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 11,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 13,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 11,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 17,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 17,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 11,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 2,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 10,
+            "form": "bear",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 9,
+            "form": "bear",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "v.; n.",
         "word": "book",
-        "zh": "預訂；預雇；預約；登記；書本"
+        "pos": "v.; n.",
+        "zh": "預訂；預雇；預約；登記；書本",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "book",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "v.",
         "word": "bear",
-        "zh": "忍受；生出"
+        "pos": "v.",
+        "zh": "忍受；生出",
+        "marks": []
       },
       {
         "n": 5,
-        "pos": "adv.",
         "word": "dear",
-        "zh": "疼愛地；高價地；昂貴地"
+        "pos": "adv.",
+        "zh": "疼愛地；高價地；昂貴地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "dear",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "adj.",
         "word": "dirty",
-        "zh": "骯髒的"
+        "pos": "adj.",
+        "zh": "骯髒的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 12,
+            "form": "dirty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "dollar",
-        "zh": "美元"
+        "pos": "n.",
+        "zh": "美元",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 12,
+            "form": "dollars",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "v.",
         "word": "ease",
-        "zh": "減輕"
+        "pos": "v.",
+        "zh": "減輕",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 20,
+            "form": "ease",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 8,
+            "form": "eased",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "adv.",
         "word": "east",
-        "zh": "向東方"
+        "pos": "adv.",
+        "zh": "向東方",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 13,
+            "form": "east",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "grandma",
-        "zh": "祖母；外祖母（=grandmother）"
+        "pos": "n.",
+        "zh": "祖母；外祖母（=grandmother）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 10,
+            "form": "grandma",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 1,
+            "form": "grandma",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "head",
-        "zh": "率領；出發；駛往"
+        "pos": "v.",
+        "zh": "率領；出發；駛往",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 13,
+            "form": "heading",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 12,
+            "form": "headed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "v.",
         "word": "listen",
-        "zh": "傾聽"
+        "pos": "v.",
+        "zh": "傾聽",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 2,
+            "form": "listened",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "map",
-        "zh": "地圖"
+        "pos": "n.",
+        "zh": "地圖",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 8,
+            "form": "map",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "monkey",
-        "zh": "猴子"
+        "pos": "n.",
+        "zh": "猴子",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 11,
+            "form": "monkey",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 17,
+            "form": "monkey",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "morning",
-        "zh": "早晨"
+        "pos": "n.",
+        "zh": "早晨",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 1,
+            "form": "morning",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "nothing",
-        "zh": "無事；無物；沒什麼"
+        "pos": "n.",
+        "zh": "無事；無物；沒什麼",
+        "marks": []
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "orange",
-        "zh": "柳橙；橙色"
+        "pos": "n.",
+        "zh": "柳橙；橙色",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 10,
+            "form": "orange",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "adv.",
         "word": "past",
-        "zh": "過；經過；越過"
+        "pos": "adv.",
+        "zh": "過；經過；越過",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 9,
+            "form": "past",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "v.",
         "word": "pig",
-        "zh": "大吃特吃"
+        "pos": "v.",
+        "zh": "大吃特吃",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 19,
+            "form": "pigging",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "playground",
-        "zh": "遊樂場；運動場"
+        "pos": "n.",
+        "zh": "遊樂場；運動場",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 18,
+            "form": "playground",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 1,
+            "form": "playground",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "push",
-        "zh": "推；推進；奮發；緊迫"
+        "pos": "n.",
+        "zh": "推；推進；奮發；緊迫",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 26,
+            "form": "push",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 15,
+            "form": "push",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "sense",
-        "zh": "感官；官能"
+        "pos": "n.",
+        "zh": "感官；官能",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 8,
+            "form": "sense",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "service",
-        "zh": "服務"
+        "pos": "n.",
+        "zh": "服務",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 5,
+            "form": "service",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "adj.",
         "word": "simple",
-        "zh": "簡單的"
+        "pos": "adj.",
+        "zh": "簡單的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 17,
+            "form": "simple",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "v.",
         "word": "skin",
-        "zh": "植皮；癒合；脫皮"
+        "pos": "v.",
+        "zh": "植皮；癒合；脫皮",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 13,
+            "form": "skinned",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "v.",
         "word": "store",
-        "zh": "貯存；收存；供應；蓄有"
+        "pos": "v.",
+        "zh": "貯存；收存；供應；蓄有",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 15,
+            "form": "stored",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "adj.",
         "word": "then",
-        "zh": "當時的"
+        "pos": "adj.",
+        "zh": "當時的",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 3,
+            "form": "then",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "adv.",
         "word": "then",
-        "zh": "當時；之後；那麼"
+        "pos": "adv.",
+        "zh": "當時；之後；那麼",
+        "marks": []
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "throw",
-        "zh": "投擲；披巾；（沙發等的）罩單"
+        "pos": "n.",
+        "zh": "投擲；披巾；（沙發等的）罩單",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "throw",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "tire",
-        "zh": "（使）疲勞"
+        "pos": "v.",
+        "zh": "（使）疲勞",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 9,
+            "form": "tired",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "n. v.",
         "word": "wall",
-        "zh": "牆；用牆圍住"
+        "pos": "n. v.",
+        "zh": "牆；用牆圍住",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 13,
+            "form": "wall",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
-        "pos": "adj.",
         "word": "wrong",
-        "zh": "錯誤的"
+        "pos": "adj.",
+        "zh": "錯誤的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 17,
+            "form": "wrong",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
-        "pos": "n.",
         "word": "young",
-        "zh": "青年們；雛"
+        "pos": "n.",
+        "zh": "青年們；雛",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 24,
+            "form": "young",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
-        "pos": "v.",
         "word": "zero",
-        "zh": "把...調整歸零"
+        "pos": "v.",
+        "zh": "把...調整歸零",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 6,
+            "form": "zeroed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
-        "pos": "n.",
         "word": "zero",
-        "zh": "零"
+        "pos": "n.",
+        "zh": "零",
+        "marks": []
       }
     ]
   }

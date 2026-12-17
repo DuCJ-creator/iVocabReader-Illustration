@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small village beside a green forest, a cozy cottage with a backyard garden and a stone well, and a warm family dining room. The hunting scenes are calm and not graphic, with no blood shown. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Jack: a sturdy hunter about 35 years old, short dark hair and a short beard, green hunting cap, brown jacket over a cream shirt, dark green trousers and brown boots, carrying a wooden bow. Jack's wife: warm smile, long dark hair tied back, rust-red dress with a cream apron. Rick: Jack's nephew, a lively boy about 9 years old, short black hair, mustard-yellow shirt, blue shorts and brown shoes. Buck: a large brown deer with branching antlers and a white tail. Consistent characters and outfits on every page.",
+    "unit": 27,
     "code": "L1U27",
+    "title_en": "The Hunter's Triumph",
+    "title_zh": "獵人的勝利",
     "pages": [
       {
         "page": 1,
-        "scene": "A small village at the edge of a green forest in the morning: Jack the hunter in his green cap and brown jacket standing proudly with his bow outside a cozy cottage, neighbors smiling in the background, his notebook tucked under one arm.",
         "sentences": [
           {
             "en": "In a small village, there lived a hunter named Jack.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Jack setting out from his cottage toward the nearby forest, wearing his hunting cap and carrying his bow, then moving quietly between tall trees as he follows animal tracks, focused and careful.",
         "sentences": [
           {
             "en": "One day, Jack decided to hunt for a buck in the nearby forest.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Deep in the forest, a large brown buck with branching antlers grazing on grass near a tree full of red fruit; Jack hidden behind bushes at a distance, calmly aiming his bow, peaceful light through the leaves, no blood shown.",
         "sentences": [
           {
             "en": "After a few hours of searching, Jack finally spotted a buck eating grass, roots and all, near a tree full of fruit.",
@@ -72,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "Jack standing beside the fallen buck in a quiet forest clearing, looking super excited and proud, then lifting the heavy buck onto his shoulder and starting the walk home along a forest path, calm and not graphic.",
         "sentences": [
           {
             "en": "With one final shot, Jack killed the buck.",
@@ -94,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "On the path back to the village, young Rick in a yellow shirt running excitedly toward Jack and calling out to him, Jack turning with the buck on his shoulder, then Rick proudly helping to carry the buck as they walk together.",
         "sentences": [
           {
             "en": "As he walked, Jack heard someone calling, \"Uncle!\"",
@@ -116,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "At the edge of the village, Rick handing the buck back to Jack and waving goodbye; then Jack arriving at his cottage doorstep with the buck on his shoulder, his wife in a rust-red dress and apron looking amazed at its weight.",
         "sentences": [
           {
             "en": "When they reached the village, Rick handed the buck back to Jack and went home.",
@@ -138,7 +133,6 @@
       },
       {
         "page": 7,
-        "scene": "Jack's wife at the cottage doorstep with her hands on her hips, playfully scolding Jack while he grins; inside, the family and Rick gathering around a warm dining table as she serves steaming bowls of stew.",
         "sentences": [
           {
             "en": "\"You just let him go home? Are you kidding?\" she said.",
@@ -156,7 +150,6 @@
       },
       {
         "page": 8,
-        "scene": "A cozy family dinner with Jack, his wife and Rick enjoying bowls of stew, smiling with delight; through the window, the stone well and backyard spice garden are visible in the soft evening light, Jack looking proud and happy.",
         "sentences": [
           {
             "en": "The stew was delicious not only because of the fresh meat, but also because of the water fetched from the well and the spices she had planted in their backyard.",
@@ -177,184 +170,524 @@
         ]
       }
     ],
-    "pdf_page": 74,
-    "title_en": "The Hunter's Triumph",
-    "title_zh": "獵人的勝利",
-    "unit": 27,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adv.",
         "word": "already",
-        "zh": "已經"
+        "pos": "adv.",
+        "zh": "已經",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "already",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 3,
+            "form": "already",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "bowl",
-        "zh": "碗"
+        "pos": "n.",
+        "zh": "碗",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 16,
+            "form": "bowl",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "buck",
-        "zh": "雄性動物（鹿羊或兔等）"
+        "pos": "n.",
+        "zh": "雄性動物（鹿羊或兔等）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 8,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 10,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 5,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 9,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 7,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 8,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 1,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 2,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 11,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 8,
+            "form": "buck",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 7,
+            "form": "buck",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.; v.",
         "word": "cap",
-        "zh": "帽子；蓋子；給...戴帽；加蓋於"
+        "pos": "n.; v.",
+        "zh": "帽子；蓋子；給...戴帽；加蓋於",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 5,
+            "form": "cap",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "adj.",
         "word": "close",
-        "zh": "近的；密切的"
+        "pos": "adj.",
+        "zh": "近的；密切的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 6,
+            "form": "close",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "deer",
-        "zh": "鹿"
+        "pos": "n.",
+        "zh": "鹿",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 9,
+            "form": "deer",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 6,
+            "form": "deer",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 21,
+            "form": "deer",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "adj.",
         "word": "easy",
-        "zh": "容易的"
+        "pos": "adj.",
+        "zh": "容易的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 3,
+            "form": "easy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "adv.",
         "word": "fast",
-        "zh": "快；迅速；緊緊地；牢固地；接近著"
+        "pos": "adv.",
+        "zh": "快；迅速；緊緊地；牢固地；接近著",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 12,
+            "form": "fast",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "adj.",
         "word": "final",
-        "zh": "最終的"
+        "pos": "adj.",
+        "zh": "最終的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 2,
+            "form": "final",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "fruit",
-        "zh": "水果"
+        "pos": "n.",
+        "zh": "水果",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 21,
+            "form": "fruit",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n.",
         "word": "house",
-        "zh": "房子"
+        "pos": "n.",
+        "zh": "房子",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 17,
+            "form": "house",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "husband",
-        "zh": "丈夫"
+        "pos": "n.",
+        "zh": "丈夫",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 6,
+            "form": "husband",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "kid",
-        "zh": "戲弄"
+        "pos": "v.",
+        "zh": "戲弄",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 8,
+            "form": "kidding",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "lamb",
-        "zh": "小羊"
+        "pos": "n.",
+        "zh": "小羊",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 23,
+            "form": "lamb",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "adj.",
         "word": "late",
-        "zh": "晚的；遲的"
+        "pos": "adj.",
+        "zh": "晚的；遲的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 9,
+            "form": "late",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "leg",
-        "zh": "腿"
+        "pos": "n.",
+        "zh": "腿",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "legs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "lip",
-        "zh": "嘴唇"
+        "pos": "n.",
+        "zh": "嘴唇",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 2,
+            "token": 14,
+            "form": "lips",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "mouth",
-        "zh": "嘴巴"
+        "pos": "n.",
+        "zh": "嘴巴",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 2,
+            "token": 18,
+            "form": "mouths",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "page",
-        "zh": "頁"
+        "pos": "n.",
+        "zh": "頁",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 1,
+            "form": "pages",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "plant",
-        "zh": "栽種；播種"
+        "pos": "v.",
+        "zh": "栽種；播種",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 26,
+            "form": "planted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "prepare",
-        "zh": "準備"
+        "pos": "v.",
+        "zh": "準備",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 10,
+            "form": "prepared",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "v.",
         "word": "raise",
-        "zh": "舉起；提高"
+        "pos": "v.",
+        "zh": "舉起；提高",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 12,
+            "form": "raise",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "return",
-        "zh": "回答；收益；利息；來回票；退貨"
+        "pos": "n.",
+        "zh": "回答；收益；利息；來回票；退貨",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 9,
+            "form": "return",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "root",
-        "zh": "根"
+        "pos": "n.",
+        "zh": "根",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 13,
+            "form": "roots",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "adv.",
         "word": "super",
-        "zh": "很；極"
+        "pos": "adv.",
+        "zh": "很；極",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 1,
+            "form": "super",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "n.",
         "word": "uncle",
-        "zh": "叔叔"
+        "pos": "n.",
+        "zh": "叔叔",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "Uncle",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "weight",
-        "zh": "重量"
+        "pos": "n.",
+        "zh": "重量",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 4,
+            "form": "weight",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "adj.",
         "word": "well",
-        "zh": "健康的"
+        "pos": "adj.",
+        "zh": "健康的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 9,
+            "form": "well",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "well",
-        "zh": "井；水井；採光井；通風井"
+        "pos": "n.",
+        "zh": "井；水井；採光井；通風井",
+        "marks": []
       }
     ]
   }

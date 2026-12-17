@@ -4,13 +4,9 @@
     "code": "L1U18",
     "title_en": "The Unbreakable Bond",
     "title_zh": "牢不可破的羈絆",
-    "pdf_page": 52,
-    "character_guide": "Jack: a curious boy about 10, short dark-brown hair, teal-green sweater over a white T-shirt, blue jeans, sneakers. Charlie: a small baby ape with soft dark fur that is graying at the tips, big gentle eyes and long arms; he grows a little bigger over sixteen months but stays much smaller than Jack, and holds things in his left hand. Jack's mommy: warm smile, shoulder-length dark hair, cream cardigan and dark trousers. Jack's father: short black hair, checked shirt and trousers. Villagers and talent-show audience: friendly adults and children in everyday clothes. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, cozy small village and home interiors, a bright animal sanctuary, a cheerful village talent-show stage. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "Jack, a curious boy, in his small village home asking his parents hopefully if he can have a pet, while his parents smile and agree.",
         "sentences": [
           {
             "en": "In a small village lived a boy named Jack, a very curious boy who always had a lot of questions.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Jack looking at a computer screen showing a small baby ape at an animal sanctuary, then meeting the little ape in person and hugging him with instant love.",
         "sentences": [
           {
             "en": "He searched online and found an animal sanctuary with a four-month-old baby ape that had just been freed from someone who had been selling animals illegally.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Jack and Charlie at home as best friends: Charlie playing happily in a bathroom turned into an open play space, eating rice with butter and fruit, and holding a spoon in his left hand.",
         "sentences": [
           {
             "en": "Jack and Charlie quickly became best friends, and they had both been born in January.",
@@ -76,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "Cozy evenings at home: Charlie curled up in Jack's bed while Jack reads him a storybook with funny voices, then gives him a good rub on the back as they play games together.",
         "sentences": [
           {
             "en": "Jack and Charlie spent many happy days together.",
@@ -98,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "Sixteen months later, a slightly older Jack and a bigger Charlie walking into town hand in hand while amazed villagers watch; a few nervous villagers keep their distance.",
         "sentences": [
           {
             "en": "Sixteen months went by, and Jack and Charlie grew up together.",
@@ -116,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "The village talent show: Charlie on stage weighing himself on a weighing machine, sailing a small boat, and wining and dining in style, while Jack proudly holds their first-place trophy and his mommy cries with joy in the audience.",
         "sentences": [
           {
             "en": "One day, Jack and Charlie decided to take part in the village talent show.",
@@ -138,7 +129,6 @@
       },
       {
         "page": 7,
-        "scene": "Jack and Charlie older now, playing and reading together at home in warm evening light, enjoying each other's company as the best of friends.",
         "sentences": [
           {
             "en": "As Jack and Charlie grew older, they went on living happily together.",
@@ -164,181 +154,486 @@
         "n": 1,
         "word": "ape",
         "pos": "v.; n.",
-        "zh": "模仿; 大猩猩"
+        "zh": "模仿; 大猩猩",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 14,
+            "form": "ape",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 1,
+            "form": "ape",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 7,
+            "form": "ape",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 6,
+            "form": "apes",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "ask",
         "pos": "v.",
-        "zh": "問"
+        "zh": "問",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "asked",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "bathroom",
         "pos": "n.",
-        "zh": "廁所;浴室"
+        "zh": "廁所;浴室",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 12,
+            "form": "bathroom",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "better",
         "pos": "adj.; adv.; v.",
-        "zh": "較佳的;更好的;更適當的; 改善;提高"
+        "zh": "較佳的;更好的;更適當的; 改善;提高",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 4,
+            "form": "better",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "butter",
         "pos": "n.; v.",
-        "zh": "奶油;塗奶油於;以花言巧語討好"
+        "zh": "奶油;塗奶油於;以花言巧語討好",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 9,
+            "form": "butter",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "cry",
         "pos": "v.",
-        "zh": "哭叫"
+        "zh": "哭叫",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 3,
+            "form": "cried",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "except",
         "pos": "prep.",
-        "zh": "除...之外"
+        "zh": "除...之外",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 24,
+            "form": "except",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "fill",
         "pos": "n.",
-        "zh": "填滿的量; 足夠...的量"
+        "zh": "填滿的量; 足夠...的量",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "fill",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "four",
         "pos": "n. adj.",
-        "zh": "四(的)"
+        "zh": "四(的)",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "four",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "free",
         "pos": "v.",
-        "zh": "使自由;解放;使解脫"
+        "zh": "使自由;解放;使解脫",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 19,
+            "form": "freed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "ghost",
         "pos": "n.",
-        "zh": "鬼"
+        "zh": "鬼",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 11,
+            "form": "ghosts",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "good",
         "pos": "adj.",
-        "zh": "好的"
+        "zh": "好的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 17,
+            "form": "good",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "gray",
         "pos": "v.",
-        "zh": "使成灰色(或灰白) (美式拼寫)"
+        "zh": "使成灰色(或灰白) (美式拼寫)",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 10,
+            "form": "graying",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "January",
         "pos": "n.",
-        "zh": "一月"
+        "zh": "一月",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "January",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "left",
         "pos": "adj.",
-        "zh": "左邊的"
+        "zh": "左邊的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 14,
+            "form": "left",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 23,
+            "form": "left",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 16,
         "word": "machine",
         "pos": "n.",
-        "zh": "機器"
+        "zh": "機器",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 12,
+            "form": "machine",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "mommy",
         "pos": "n.",
-        "zh": "媽媽 (=mom)"
+        "zh": "媽媽 (=mom)",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 1,
+            "form": "mommy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "own",
         "pos": "v.",
-        "zh": "擁有"
+        "zh": "擁有",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 9,
+            "form": "own",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "read",
         "pos": "v.",
-        "zh": "閱讀"
+        "zh": "閱讀",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 4,
+            "form": "read",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 5,
+            "form": "reading",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "rice",
         "pos": "n.",
-        "zh": "稻米;飯"
+        "zh": "稻米;飯",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 7,
+            "form": "rice",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "right",
         "pos": "n.",
-        "zh": "公理;權利"
+        "zh": "公理;權利",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 11,
+            "form": "right",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "rub",
         "pos": "n.",
-        "zh": "摩擦;擦;阻難;疑難點"
+        "zh": "摩擦;擦;阻難;疑難點",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 18,
+            "form": "rub",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "sail",
         "pos": "v.",
-        "zh": "航行"
+        "zh": "航行",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 15,
+            "form": "sail",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "sell",
         "pos": "v.",
-        "zh": "賣"
+        "zh": "賣",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 25,
+            "form": "selling",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "several",
         "pos": "adj.",
-        "zh": "幾個的"
+        "zh": "幾個的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 3,
+            "form": "several",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "sixteen",
         "pos": "n. adj.",
-        "zh": "十六(的)"
+        "zh": "十六(的)",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 0,
+            "form": "Sixteen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "smart",
         "pos": "adj.",
-        "zh": "聰明的"
+        "zh": "聰明的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 2,
+            "form": "smart",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "tone",
         "pos": "n.",
-        "zh": "音色;音調;色調"
+        "zh": "音色;音調;色調",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 11,
+            "form": "tone",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "weigh",
         "pos": "v.",
-        "zh": "稱...的重量"
+        "zh": "稱...的重量",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 7,
+            "form": "weigh",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "wine",
         "pos": "v.",
-        "zh": "喝酒"
+        "zh": "喝酒",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 22,
+            "form": "wine",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

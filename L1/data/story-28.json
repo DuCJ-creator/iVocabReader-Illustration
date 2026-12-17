@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small green island surrounded by tall trees and blue sea, one modest two-storey base building, a crowded office, a simple kitchen, supply ships on the horizon, and cheerful outdoor games by the shore. Gentle, humorous mood; the shark scene is playful and not scary. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "The soldiers: a consistent group of five young soldiers in olive-green uniforms and matching caps — a tall man with short black hair, a woman with dark hair in a low ponytail, a man with short curly brown hair and glasses, a woman with short black hair, and a broad-shouldered man with a buzz cut; friendly, playful expressions, no weapons in the game scenes. The cooks: two cooks in white aprons and caps. The sailors: crew members in navy-blue uniforms and caps aboard a grey supply ship. Consistent characters and outfits on every page.",
+    "unit": 28,
     "code": "L1U28",
+    "title_en": "Island Warriors",
+    "title_zh": "小島勇士",
     "pages": [
       {
         "page": 1,
-        "scene": "A small green island surrounded by tall trees and blue sea, with one modest two-storey military base building; the five soldiers training together on the grass in the morning light, determined but friendly.",
         "sentences": [
           {
             "en": "On a small island surrounded by tall trees, there was a military base.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Inside the single crowded office: many soldiers at shared desks, the door wide open for fresh air, people talking and laughing noisily, and only two worn sofas in the corner with soldiers waiting to rest.",
         "sentences": [
           {
             "en": "The office was usually filled with people, and the door had to be kept open for fresh air.",
@@ -46,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "A simple base kitchen: the two cooks preparing trays of eggs, dried and frozen vegetables and meat, then wrapping each meal into a neat paper packet for the soldiers to carry during training.",
         "sentences": [
           {
             "en": "Worse still, there was usually not much food, because everything had to be sent to the base by ship.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "A grey supply ship approaching the island through choppy waves under a clearing sky, sailors on deck, while the soldiers watch from the shore with hopeful, relieved smiles.",
         "sentences": [
           {
             "en": "Most of the time, the ships could not arrive on time, because bad weather or mistakes by the sailors in handling the ships would slow the ships down.",
@@ -86,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "The soldiers playing cheerful games outdoors by the shore in pairs: one pair playing with a bat and ball, others racing toward the sea for a swim, everyone laughing under tall trees.",
         "sentences": [
           {
             "en": "All the hardship and the boring life gave birth to many creative ideas, and the soldiers found ways to enjoy themselves.",
@@ -108,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "The winning team cheering proudly while the losing team cheerfully runs upstairs in the base building, rows a small boat, rides in a motorboat, and ducks under gentle waves as a small friendly shark fin passes at a safe distance; warm sunset light.",
         "sentences": [
           {
             "en": "The winning team would mouth victory slogans like proud champions, then set some hard tasks for the losing team to do.",
@@ -125,202 +120,533 @@
         ]
       }
     ],
-    "pdf_page": 76,
-    "title_en": "Island Warriors",
-    "title_zh": "小島勇士",
-    "unit": 28,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.",
         "word": "area",
-        "zh": "地區；面積"
+        "pos": "n.",
+        "zh": "地區；面積",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 9,
+            "form": "area",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n. v.",
         "word": "base",
-        "zh": "基；底；基部；以…為基地"
+        "pos": "n. v.",
+        "zh": "基；底；基部；以…為基地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 12,
+            "form": "base",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 1,
+            "form": "base",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 4,
+            "form": "base",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 16,
+            "form": "base",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "v.; n.",
         "word": "bat",
-        "zh": "揮打；眨（眼）；球棒；蝙蝠"
+        "pos": "v.; n.",
+        "zh": "揮打；眨（眼）；球棒；蝙蝠",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 4,
+            "form": "bat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "birth",
-        "zh": "出生；起源"
+        "pos": "n.",
+        "zh": "出生；起源",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 8,
+            "form": "birth",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "v.; n.",
         "word": "break",
-        "zh": "斷裂；中斷；打破（記錄）；暫停"
+        "pos": "v.; n.",
+        "zh": "斷裂；中斷；打破（記錄）；暫停",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 17,
+            "form": "break",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "v.",
         "word": "cause",
-        "zh": "導致；使發生；引起"
+        "pos": "v.",
+        "zh": "導致；使發生；引起",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "caused",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "door",
-        "zh": "門"
+        "pos": "n.",
+        "zh": "門",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "door",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "v.",
         "word": "duck",
-        "zh": "躲避；迴避"
+        "pos": "v.",
+        "zh": "躲避；迴避",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 18,
+            "form": "duck",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "egg",
-        "zh": "蛋"
+        "pos": "n.",
+        "zh": "蛋",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 0,
+            "form": "Eggs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "v.",
         "word": "fill",
-        "zh": "充滿；填充"
+        "pos": "v.",
+        "zh": "充滿；填充",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 4,
+            "form": "filled",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "heat",
-        "zh": "把…加熱；使暖；使激動；刺激"
+        "pos": "v.",
+        "zh": "把…加熱；使暖；使激動；刺激",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 12,
+            "form": "heat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "adj.",
         "word": "light",
-        "zh": "輕的"
+        "pos": "adj.",
+        "zh": "輕的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 17,
+            "form": "lighter",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "mouth",
-        "zh": "誇大地說話"
+        "pos": "v.",
+        "zh": "誇大地說話",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 4,
+            "form": "mouth",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "adj.",
         "word": "noisy",
-        "zh": "喧鬧的"
+        "pos": "adj.",
+        "zh": "喧鬧的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 2,
+            "form": "noisy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "adv.",
         "word": "now",
-        "zh": "現在"
+        "pos": "adv.",
+        "zh": "現在",
+        "marks": []
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "office",
-        "zh": "辦公室"
+        "pos": "n.",
+        "zh": "辦公室",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 23,
+            "form": "office",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 1,
+            "form": "office",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 7,
+            "form": "office",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "pair",
-        "zh": "一副"
+        "pos": "n.",
+        "zh": "一副",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 6,
+            "form": "pairs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "paper",
-        "zh": "用紙包；掩蓋；粉飾"
+        "pos": "v.",
+        "zh": "用紙包；掩蓋；粉飾",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 10,
+            "form": "papered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "adj.",
         "word": "real",
-        "zh": "真實的"
+        "pos": "adj.",
+        "zh": "真實的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 11,
+            "form": "real",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "ride",
-        "zh": "騎；乘"
+        "pos": "v.",
+        "zh": "騎；乘",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 13,
+            "form": "ride",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "row",
-        "zh": "划船"
+        "pos": "v.",
+        "zh": "划船",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 10,
+            "form": "row",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "sight",
-        "zh": "視力；景象"
+        "pos": "n.",
+        "zh": "視力；景象",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 5,
+            "form": "sight",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "slow",
-        "zh": "使慢；放慢"
+        "pos": "v.",
+        "zh": "使慢；放慢",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 24,
+            "form": "slow",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "sofa",
-        "zh": "沙發"
+        "pos": "n.",
+        "zh": "沙發",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 4,
+            "form": "sofas",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n.",
         "word": "swim",
-        "zh": "游泳；暈眩；眼花；潮流"
+        "pos": "n.",
+        "zh": "游泳；暈眩；眼花；潮流",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 13,
+            "form": "swim",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "adv.",
         "word": "there",
-        "zh": "在那裡"
+        "pos": "adv.",
+        "zh": "在那裡",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 8,
+            "form": "there",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 11,
+            "form": "there",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 0,
+            "form": "There",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 2,
+            "form": "there",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 0,
+            "form": "There",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "today",
-        "zh": "今天"
+        "pos": "n.",
+        "zh": "今天",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 8,
+            "form": "today",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "n.",
         "word": "trouble",
-        "zh": "麻煩"
+        "pos": "n.",
+        "zh": "麻煩",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 10,
+            "form": "trouble",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n. adj. adv.",
         "word": "upstairs",
-        "zh": "樓上（的）；在樓上"
+        "pos": "n. adj. adv.",
+        "zh": "樓上（的）；在樓上",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 6,
+            "form": "upstairs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "war",
-        "zh": "戰爭；打仗；鬥爭；對"
+        "pos": "v.",
+        "zh": "戰爭；打仗；鬥爭；對",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "warred",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "n.",
         "word": "war",
-        "zh": "戰爭"
+        "pos": "n.",
+        "zh": "戰爭",
+        "marks": []
       },
       {
         "n": 32,
-        "pos": "n.",
         "word": "wrong",
-        "zh": "錯誤；不道德；違法；犯罪；壞事"
+        "pos": "n.",
+        "zh": "錯誤；不道德；違法；犯罪；壞事",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 8,
+            "form": "wrong",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

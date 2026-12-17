@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small island pig farm with a red barn, white fences, pens, muddy pools, a river path, and changing seasons from late autumn to winter to spring. Gentle, bittersweet mood; the truck scene is calm and not graphic. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Johnny: a cheerful farm boy about 9 years old, short light-brown hair, straw hat, red-and-white plaid shirt under blue denim overalls, brown boots. Mother: warm smile, dark hair in a ponytail, cream sweater, long skirt and apron. Father: tall, short dark hair, green work shirt, brown trousers and boots. Buyer: a middle-aged man in a brown coat and flat cap, holding a plain clipboard. Pigs: pink farm pigs, some with grey-black spots, curly tails; piglets smaller and rounder. Consistent characters and outfits on every page.",
+    "unit": 26,
     "code": "L1U26",
+    "title_en": "The Tale of Oinks",
+    "title_zh": "哼哼豬的故事",
     "pages": [
       {
         "page": 1,
-        "scene": "A small pig farm on North Island in late autumn: Johnny with his mother and father beside a white fence and red barn, pink pigs in a pen behind them, bare trees and a grey winter sky approaching in the distance, the family looking calm and hopeful.",
         "sentences": [
           {
             "en": "On North Island, Johnny lived with his parents, who raised pigs on their farm.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Johnny counting a group of pink pigs in his head with a thoughtful smile, no pencil in his hand; nearby some muddy pigs calming down as he gently herds them down a path toward a small river for a wash, the pigs relaxed and trusting around him.",
         "sentences": [
           {
             "en": "Johnny was only a child, but he was a good helper to his parents.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "A bright morning on the farm: Johnny waving a cheerful hello to his pigs, some pigs lying freely on the grass, others following him happily as he shows them around the farmyard, warm and friendly mood.",
         "sentences": [
           {
             "en": "To Johnny, the pigs were equal to his human friends, and he loved them very much.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "A sunny midday scene with pigs happily eating at their feeding stands while Johnny watches with delight; the same farm at sunset, the sun low and orange light fading as the pigs walk into their pens in a peaceful line.",
         "sentences": [
           {
             "en": "Lunch time on a sunny day was especially fun, as Johnny watched all the pigs enjoying their food at their feeding stands.",
@@ -86,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "Winter on the farm with light snow: a buyer in a brown coat talking with Johnny's parents by the fence, grown pigs being gently loaded onto a farm truck in the background, Johnny waving goodbye with a sad but trusting expression, his parents kneeling beside him comfortingly.",
         "sentences": [
           {
             "en": "The pigs grew, and winter came.",
@@ -108,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "Early spring on the farm with fresh green grass and blossoms: Johnny smiling hopefully at a new group of cute pink piglets in a clean pen, reaching out a gentle hand to greet his new friends, soft hopeful light.",
         "sentences": [
           {
             "en": "Were they lying? Maybe!",
@@ -125,196 +120,538 @@
         ]
       }
     ],
-    "pdf_page": 71,
-    "title_en": "The Tale of Oinks",
-    "title_zh": "哼哼豬的故事",
-    "unit": 26,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.",
         "word": "child",
-        "zh": "小孩"
+        "pos": "n.",
+        "zh": "小孩",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 4,
+            "form": "child",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "cold",
-        "zh": "感冒；寒冷"
+        "pos": "n.",
+        "zh": "感冒；寒冷",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 14,
+            "form": "cold",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "count",
-        "zh": "計數；計算"
+        "pos": "n.",
+        "zh": "計數；計算",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 6,
+            "form": "count",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "prep.",
         "word": "down",
-        "zh": "向下"
+        "pos": "prep.",
+        "zh": "向下",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 14,
+            "form": "down",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "v.",
         "word": "drive",
-        "zh": "開車"
+        "pos": "v.",
+        "zh": "開車",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 12,
+            "form": "drive",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "adj.",
         "word": "equal",
-        "zh": "相等的；平等的"
+        "pos": "adj.",
+        "zh": "相等的；平等的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 5,
+            "form": "equal",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "adj.",
         "word": "fine",
-        "zh": "好的"
+        "pos": "adj.",
+        "zh": "好的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 8,
+            "form": "fine",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "hello",
-        "zh": "（表示問候的）你好；哈囉"
+        "pos": "n.",
+        "zh": "（表示問候的）你好；哈囉",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 7,
+            "form": "hello",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "adj.",
         "word": "human",
-        "zh": "人類的"
+        "pos": "adj.",
+        "zh": "人類的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 8,
+            "form": "human",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "in",
-        "zh": "在裡面的"
+        "pos": "adj.",
+        "zh": "在裡面的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 9,
+            "form": "in",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "jump",
-        "zh": "跳躍"
+        "pos": "v.",
+        "zh": "跳躍",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 3,
+            "form": "jumped",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "jump",
-        "zh": "跳躍；暴漲"
+        "pos": "n.",
+        "zh": "跳躍；暴漲",
+        "marks": []
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "let",
-        "zh": "讓"
+        "pos": "v.",
+        "zh": "讓",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 2,
+            "form": "let",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "lie",
-        "zh": "說謊；躺"
+        "pos": "v.",
+        "zh": "說謊；躺",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 4,
+            "form": "lie",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 2,
+            "form": "lying",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "adv.",
         "word": "low",
-        "zh": "低；向下地；低聲地；低價地"
+        "pos": "adv.",
+        "zh": "低；向下地；低聲地；低價地",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 4,
+            "form": "low",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "lunch",
-        "zh": "午餐"
+        "pos": "n.",
+        "zh": "午餐",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 0,
+            "form": "Lunch",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "adv.",
         "word": "much",
-        "zh": "非常；很；差不多；幾乎"
+        "pos": "adv.",
+        "zh": "非常；很；差不多；幾乎",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 15,
+            "form": "much",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "near",
-        "zh": "近；接近；幾乎；差不多"
+        "pos": "v.",
+        "zh": "近；接近；幾乎；差不多",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 10,
+            "form": "neared",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "adj.",
         "word": "north",
-        "zh": "北方的"
+        "pos": "adj.",
+        "zh": "北方的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 1,
+            "form": "North",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "adv.",
         "word": "not",
-        "zh": "不（構成助動詞的否定形式）"
+        "pos": "adv.",
+        "zh": "不（構成助動詞的否定形式）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "not",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 9,
+            "form": "not",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "adj.",
         "word": "orange",
-        "zh": "橙色的"
+        "pos": "adj.",
+        "zh": "橙色的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 7,
+            "form": "orange",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "order",
-        "zh": "定單"
+        "pos": "n.",
+        "zh": "定單",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 11,
+            "form": "order",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "pencil",
-        "zh": "鉛筆"
+        "pos": "n.",
+        "zh": "鉛筆",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 18,
+            "form": "pencil",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "pig",
-        "zh": "豬"
+        "pos": "n.",
+        "zh": "豬",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 22,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 2,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 1,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 3,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 10,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 14,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 15,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 1,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 17,
+            "form": "pigs",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 7,
+            "form": "pigs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "v.",
         "word": "quiet",
-        "zh": "使安靜；撫慰；安慰"
+        "pos": "v.",
+        "zh": "使安靜；撫慰；安慰",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 9,
+            "form": "quiet",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "adj.",
         "word": "safe",
-        "zh": "安全的"
+        "pos": "adj.",
+        "zh": "安全的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 9,
+            "form": "safe",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "adv.",
         "word": "second",
-        "zh": "居第二位；第二；其次"
+        "pos": "adv.",
+        "zh": "居第二位；第二；其次",
+        "marks": []
       },
       {
         "n": 28,
-        "pos": "v.",
         "word": "show",
-        "zh": "表演；顯示"
+        "pos": "v.",
+        "zh": "表演；顯示",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 10,
+            "form": "show",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "stand",
-        "zh": "攤子；停止；站立；立場；態度"
+        "pos": "n.",
+        "zh": "攤子；停止；站立；立場；態度",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 21,
+            "form": "stands",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "tell",
-        "zh": "告訴"
+        "pos": "v.",
+        "zh": "告訴",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 2,
+            "form": "told",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "adv.",
         "word": "yes",
-        "zh": "是"
+        "pos": "adv.",
+        "zh": "是",
+        "marks": []
       }
     ]
   }

@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, an airport arrivals hall, a family car on a raised highway above a modern city, a fancy restaurant, city sights and a cozy living room with board games. Joyful, affectionate mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Jenny: a cheerful 12-year-old girl with long black hair in a ponytail, wearing a mustard-yellow sweater and blue jeans. Jenny's father: a man in his early 40s with short black hair and glasses, wearing a navy shirt. Jenny's mother: a woman in her early 40s with shoulder-length black hair, wearing a teal blouse. The guests: two old family friends, a middle-aged couple — the man with grey-streaked hair in a brown jacket, the woman with curly dark hair in a burgundy cardigan — carrying small suitcases. Consistent characters and outfits on every page.",
+    "unit": 24,
     "code": "L1U24",
+    "title_en": "Family and Friendship",
+    "title_zh": "家庭與友情",
     "pages": [
       {
         "page": 1,
-        "scene": "Jenny and her parents at home, excitedly preparing a warm welcome for visiting old friends; Jenny happily skipping her dance class, a calendar and packed welcome gifts nearby, anticipation in the air.",
         "sentences": [
           {
             "en": "Jenny's family was eagerly looking forward to a visit from some old friends from the city where Jenny was born.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "An airport arrivals hall with rows of wide windows and planes parked at gates outside, planes taking off and landing in the distance; Jenny and her parents hugging the arriving middle-aged couple tightly, everyone smiling with relief and joy.",
         "sentences": [
           {
             "en": "During their wait at the airport, Jenny heard the noise of planes taking off and landing and saw rows of planes parked at the gates.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "The family and their two guests in a seven-seater car inching through rush-hour traffic on a raised highway, with a clear wide view across a modern city of tall buildings; Jenny pointing out landmarks to the amazed guests.",
         "sentences": [
           {
             "en": "On the way home in their seven-seater car, Jenny's father drove while everyone else chatted excitedly.",
@@ -72,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "A luncheon in a fancy restaurant, the family and guests laughing and sharing stories around a table; afterward the guests present gifts, and Jenny touches the soft ears of a stuffed toy with delight.",
         "sentences": [
           {
             "en": "At a luncheon in a fancy restaurant, they laughed, shared stories, and enjoyed themselves.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "A joyful week in the city: Jenny's family showing their guests the best city sights by day, then everyone playing board games together in a cozy living room in the evening, laughing over wins and losses.",
         "sentences": [
           {
             "en": "The rest of the week was filled with fun and laughter.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "A heartfelt farewell as the guests' visit comes to a close, Jenny and her parents waving and promising to visit them in their city someday, hopeful smiles and warm hugs.",
         "sentences": [
           {
             "en": "At last, the trip came to a close.",
@@ -129,172 +124,487 @@
         ]
       }
     ],
-    "pdf_page": 67,
-    "title_en": "Family and Friendship",
-    "title_zh": "家庭與友情",
-    "unit": 24,
     "vocabulary": [
       {
         "n": 1,
         "word": "airport",
         "pos": "n.",
-        "zh": "飛機場"
+        "zh": "飛機場",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 5,
+            "form": "airport",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "become",
         "pos": "v.",
-        "zh": "變成"
+        "zh": "變成",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "became",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 14,
+            "form": "became",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "best",
         "pos": "adj.; adv.",
-        "zh": "最好的；最熟練的；最適當的"
+        "zh": "最好的；最熟練的；最適當的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 23,
+            "form": "best",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "best",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "car",
         "pos": "n.",
-        "zh": "汽車"
+        "zh": "汽車",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 8,
+            "form": "car",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 12,
+            "form": "car",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "class",
         "pos": "n.",
-        "zh": "階級；班級；上課"
+        "zh": "階級；班級；上課",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 11,
+            "form": "class",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "clear",
         "pos": "adv.",
-        "zh": "清晰地；明瞭地"
+        "zh": "清晰地；明瞭地",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "clear",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "close",
         "pos": "n.",
-        "zh": "結束；終止；（金融）收盤價"
+        "zh": "結束；終止；（金融）收盤價",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 7,
+            "form": "close",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "family",
         "pos": "n.",
-        "zh": "家庭"
+        "zh": "家庭",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 1,
+            "form": "family",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 1,
+            "form": "family",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "fast",
         "pos": "adj.",
-        "zh": "快的"
+        "zh": "快的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 6,
+            "form": "fast",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "finish",
         "pos": "v.",
-        "zh": "完成"
+        "zh": "完成",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 3,
+            "form": "finished",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "from",
         "pos": "prep.",
-        "zh": "從"
+        "zh": "從",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 9,
+            "form": "from",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 13,
+            "form": "from",
+            "occurrence": 2
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 4,
+            "form": "from",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "gift",
         "pos": "n.",
-        "zh": "禮物"
+        "zh": "禮物",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 10,
+            "form": "gifts",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "guest",
         "pos": "n.",
-        "zh": "客人"
+        "zh": "客人",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 20,
+            "form": "guests",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 3,
+            "form": "guests",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 1,
+            "form": "guests",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 6,
+            "form": "guests",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "guests",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "luncheon",
         "pos": "n.",
-        "zh": "午餐；（正式的）午餐會"
+        "zh": "午餐；（正式的）午餐會",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 2,
+            "form": "luncheon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "noise",
         "pos": "n.",
-        "zh": "噪音"
+        "zh": "噪音",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "noise",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 1,
+            "form": "noise",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "row",
         "pos": "n.",
-        "zh": "行列"
+        "zh": "行列",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 18,
+            "form": "rows",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "sick",
         "pos": "adj.",
-        "zh": "生病的"
+        "zh": "生病的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 7,
+            "form": "sick",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "sound",
         "pos": "adj.",
-        "zh": "完好的；堅固的；合理的；明智的；殷實的"
+        "zh": "完好的；堅固的；合理的；明智的；殷實的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 17,
+            "form": "sound",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "touch",
         "pos": "v.",
-        "zh": "觸摸"
+        "zh": "觸摸",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 7,
+            "form": "touched",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "toy",
         "pos": "n.",
-        "zh": "玩具"
+        "zh": "玩具",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 5,
+            "form": "toy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "wait",
         "pos": "n.",
-        "zh": "等待；等待的時間"
+        "zh": "等待；等待的時間",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 2,
+            "form": "wait",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "warm",
         "pos": "adj.",
-        "zh": "溫暖的"
+        "zh": "溫暖的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 3,
+            "form": "warm",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 7,
+            "form": "warm",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "way",
         "pos": "n.",
-        "zh": "方法；路"
+        "zh": "方法；路",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 2,
+            "form": "way",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "where",
         "pos": "conj.",
-        "zh": "在…處；到…的地方；…的地方"
+        "zh": "在…處；到…的地方；…的地方",
+        "marks": []
       },
       {
         "n": 25,
         "word": "win",
         "pos": "n.",
-        "zh": "獲勝；成功；贏；贏得物"
+        "zh": "獲勝；成功；贏；贏得物",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 2,
+            "form": "wins",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "worm",
         "pos": "n.",
-        "zh": "蠕蟲"
+        "zh": "蠕蟲",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 19,
+            "form": "worm",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "yet",
         "pos": "conj.",
-        "zh": "然而"
+        "zh": "然而",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 5,
+            "form": "yet",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

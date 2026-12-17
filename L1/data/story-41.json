@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a beautiful public lake with clear water, green trees, ducks and white swans, a sunny picnic and boat ride, and a cozy home in the evening. Cheerful, gentle mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Narrator: a cheerful 13-year-old boy, short black hair, bright eyes; he wears a teal T-shirt, khaki shorts, and white sneakers all day. His brother: a kind 17-year-old boy, taller, short dark-brown hair and a warm smile; he wears a white T-shirt, denim shorts, sneakers, and a light-blue cap at the lake (cap off indoors in the evening). The white swans, ducks, picnic blanket, and small solar-powered boat look the same wherever they appear. Consistent characters and outfits on every page.",
+    "unit": 41,
     "code": "L1U41",
+    "title_en": "A Fun Day by the Lake",
+    "title_zh": "湖邊的快樂一天",
     "pages": [
       {
         "page": 1,
-        "scene": "Saturday morning at home and setting out: the younger brother and his older brother happily packing sandwiches and drinks into a picnic basket together, excited for a day out, bright morning light through the window.",
         "sentences": [
           {
             "en": "Last weekend, after a long week at school, my brother and I were excited to spend some quality time together.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Arrival at a beautiful public lake with clear water and many green trees; the two brothers spreading a picnic blanket out in the open on the grass with a great view of the lake, then enjoying chicken sandwiches together.",
         "sentences": [
           {
             "en": "The lake was beautiful, with clear water and a lot of green trees around it.",
@@ -46,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "The two brothers playing silly games by the lake: digging a little hole in the dirt and finding only leaves, then shaking a small apple tree together as a few leaves flutter down, both laughing.",
         "sentences": [
           {
             "en": "We dug a little hole in the dirt to see if we could find anything interesting, but there were only some leaves and more dirt.",
@@ -64,7 +62,6 @@
       },
       {
         "page": 4,
-        "scene": "A walk around the lake: the two brothers watching many ducks and a line of seven white swans swimming on the water, the older, slower swan at the front and the others following patiently behind it, a sweet peaceful scene.",
         "sentences": [
           {
             "en": "Next, we went for a walk around the lake and saw a lot of ducks and some white swans swimming on the water.",
@@ -86,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "The two brothers in a small boat on the calm lake, paddling easily and looking surprised and delighted as they discover the boat is solar-powered, sunlight sparkling on the water, swans and green trees in the distance.",
         "sentences": [
           {
             "en": "Then we spotted some boats on the lake and decided to take a boat ride.",
@@ -108,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "Evening at home: the tired but happy brothers playing video games together on the sofa, then the younger brother suddenly remembering his school project with a worried look while his kind older brother smiles and offers to help, warm lamplight.",
         "sentences": [
           {
             "en": "After our boat ride, we returned to our picnic spot, packed up our things, and headed home, tired but happy.",
@@ -129,172 +124,487 @@
         ]
       }
     ],
-    "pdf_page": 110,
-    "title_en": "A Fun Day by the Lake",
-    "title_zh": "湖邊的快樂一天",
-    "unit": 41,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adv.; prep.; conj.",
         "word": "after",
-        "zh": "以後；之後；在後面；隨後；在...之後"
+        "pos": "adv.; prep.; conj.",
+        "zh": "以後；之後；在後面；隨後；在...之後",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 2,
+            "form": "after",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 0,
+            "form": "After",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 0,
+            "form": "After",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "v.",
         "word": "age",
-        "zh": "使變老；使（酒之）味道變醇；使成熟"
+        "pos": "v.",
+        "zh": "使變老；使（酒之）味道變醇；使成熟",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 6,
+            "form": "aging",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "age",
-        "zh": "年齡"
+        "pos": "n.",
+        "zh": "年齡",
+        "marks": []
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "apple",
-        "zh": "蘋果"
+        "pos": "n.",
+        "zh": "蘋果",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 4,
+            "form": "apple",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 10,
+            "form": "apples",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "chicken",
-        "zh": "雞；雞肉"
+        "pos": "n.",
+        "zh": "雞；雞肉",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 4,
+            "form": "chicken",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "v.",
         "word": "count",
-        "zh": "計算；數"
+        "pos": "v.",
+        "zh": "計算；數",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 2,
+            "form": "counted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "v.",
         "word": "deal",
-        "zh": "處理；對付；對待[(+with)]"
+        "pos": "v.",
+        "zh": "處理；對付；對待[(+with)]",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 34,
+            "form": "deal",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "v.",
         "word": "dig",
-        "zh": "挖掘"
+        "pos": "v.",
+        "zh": "挖掘",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "dug",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "food",
-        "zh": "食物"
+        "pos": "n.",
+        "zh": "食物",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 6,
+            "form": "food",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "front",
-        "zh": "前面的；正面的"
+        "pos": "adj.",
+        "zh": "前面的；正面的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 1,
+            "form": "front",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n. adj.",
         "word": "fun",
-        "zh": "樂趣（的）"
+        "pos": "n. adj.",
+        "zh": "樂趣（的）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 13,
+            "form": "fun",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "fun",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "lake",
-        "zh": "湖"
+        "pos": "n.",
+        "zh": "湖",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 7,
+            "form": "lake",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 1,
+            "form": "lake",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 8,
+            "form": "lake",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "lake",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "leaf",
-        "zh": "樹葉"
+        "pos": "n.",
+        "zh": "樹葉",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 21,
+            "form": "leaves",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 17,
+            "form": "leaves",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "lot",
-        "zh": "很多；多數；一批；一塊地"
+        "pos": "n.",
+        "zh": "很多；多數；一批；一塊地",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "lot",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 9,
+            "form": "lot",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 12,
+            "form": "lot",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "v.",
         "word": "milk",
-        "zh": "擠（奶）；榨取；偷聽電訊"
+        "pos": "v.",
+        "zh": "擠（奶）；榨取；偷聽電訊",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 4,
+            "form": "milked",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "mistake",
-        "zh": "錯誤"
+        "pos": "n.",
+        "zh": "錯誤",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 26,
+            "form": "mistake",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "open",
-        "zh": "戶外；野外；曠野；空地；公開賽"
+        "pos": "n.",
+        "zh": "戶外；野外；曠野；空地；公開賽",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 17,
+            "form": "open",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "out",
-        "zh": "出現；問世；顯露"
+        "pos": "v.",
+        "zh": "出現；問世；顯露",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 7,
+            "form": "out",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "v.",
         "word": "power",
-        "zh": "給...提供動力；快速前進"
+        "pos": "v.",
+        "zh": "給...提供動力；快速前進",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 18,
+            "form": "powered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "adj.",
         "word": "public",
-        "zh": "公開的；公立的"
+        "pos": "adj.",
+        "zh": "公開的；公立的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 6,
+            "form": "public",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "seem",
-        "zh": "似乎是"
+        "pos": "v.",
+        "zh": "似乎是",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 3,
+            "form": "seemed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n. adj.",
         "word": "seven",
-        "zh": "七（的）"
+        "pos": "n. adj.",
+        "zh": "七（的）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 7,
+            "form": "seven",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "shake",
-        "zh": "搖動；握（手）"
+        "pos": "v.",
+        "zh": "搖動；握（手）",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 2,
+            "form": "shook",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "adv.",
         "word": "so",
-        "zh": "這麼；也如此"
+        "pos": "adv.",
+        "zh": "這麼；也如此",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 12,
+            "form": "so",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 4,
+            "form": "so",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "adj.",
         "word": "useful",
-        "zh": "有用的"
+        "pos": "adj.",
+        "zh": "有用的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 7,
+            "form": "useful",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "n.",
         "word": "view",
-        "zh": "視力；視野；看法"
+        "pos": "n.",
+        "zh": "視力；視野；看法",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 8,
+            "form": "view",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "water",
-        "zh": "水"
+        "pos": "n.",
+        "zh": "水",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 6,
+            "form": "water",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 22,
+            "form": "water",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

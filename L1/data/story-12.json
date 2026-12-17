@@ -4,13 +4,9 @@
     "code": "L1U12",
     "title_en": "Rising Up High in the Sky",
     "title_zh": "升上高空",
-    "pdf_page": 35,
-    "character_guide": "Jack: brave but shy boy about 10 years old, short brown hair, blue jacket, jeans, white sneakers, wide-eyed excited expression. Parents: kind mother with long dark hair in a green cardigan and father with short black hair in a brown sweater, both staying close to Jack in the balloon basket. Pilot: friendly middle-aged man with a gray-streaked beard, wearing a navy cap and khaki flight jacket, holding an iron knife in a belt sheath. Main balloon: large rainbow-striped hot air balloon with a wicker basket. Small balloon in trouble: small cream-colored balloon with a long red tail streamer. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, small town in autumn with a large grassy festival field, colorful hot air balloons rising into a clear sky, autumn trees and rooftops below, distant power lines in the rescue scene. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A small town's yearly hot air balloon festival in autumn: families gathering on a large grassy field, colorful balloons like giant lanterns high up in the sky, people arriving from all around to enjoy rides and make memories.",
         "sentences": [
           {
             "en": "In a small town, a hot air balloon festival was held every year, sometimes in summer and sometimes in autumn.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "The festival field where balloons lift off into the air; brave young Jack arriving with his parents, gazing up in fascination at the balloons, his parents smiling and allowing him to give a balloon ride a try.",
         "sentences": [
           {
             "en": "The festival took place in a large field where the balloons would lift off into the air.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Jack and his parents climbing into the wicker basket of the rainbow-striped balloon, its great envelope billowing above them like a colorful sail; shy Jack noticing the pilot's iron knife and bravely asking about it, the pilot smiling reassuringly.",
         "sentences": [
           {
             "en": "As they climbed into the balloon, its great envelope billowed above them like a colorful sail, and Jack couldn't help but take notice of the iron knife that the pilot had.",
@@ -72,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "The rainbow balloon slowly lifting off the ground with Jack, his parents and the pilot in the basket, rising higher and higher; breathtaking view from the top of their climb over the entire town and beautiful autumn landscape below.",
         "sentences": [
           {
             "en": "The balloon slowly lifted off the ground.",
@@ -94,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "More than thirty colorful balloons high in the sky, no two the same; in the distance a small cream balloon with a red tail drifting in a different direction, looking in trouble, while the pilot rings a warning bell and calls its pilot on the radio with no answer.",
         "sentences": [
           {
             "en": "More than thirty balloons were high in the sky, but no two were the same.",
@@ -116,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Jack's balloon flying toward the small red-tailed balloon caught in power lines; the pilot working carefully to bring the small balloon to safety while Jack and his parents watch anxiously, then everyone cheering the successful rescue.",
         "sentences": [
           {
             "en": "They then flew toward the other balloon and saw that it had become caught in some power lines.",
@@ -134,7 +125,6 @@
       },
       {
         "page": 7,
-        "scene": "The festival continuing for the rest of the day with more balloons taking flight and spreading joy; Jack and his family watching together, holding the cherished tale of the ride and the brave rescue as a warm memory of community and adventure.",
         "sentences": [
           {
             "en": "The festival continued for the rest of the day, with more balloons taking flight and spreading joy to everyone who attended.",
@@ -160,181 +150,597 @@
         "n": 1,
         "word": "autumn",
         "pos": "n.",
-        "zh": "秋季"
+        "zh": "秋季",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 19,
+            "form": "autumn",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 9,
+            "form": "autumn",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "balloon",
         "pos": "n.; v.",
-        "zh": "氣球；像氣球般鼓起（或膨脹）；乘氣球上升；激增"
+        "zh": "氣球；像氣球般鼓起（或膨脹）；乘氣球上升；激增",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 7,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 17,
+            "form": "balloons",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "balloons",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 8,
+            "form": "balloons",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 5,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 1,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 3,
+            "form": "balloons",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 4,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 10,
+            "form": "balloon's",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 6,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 10,
+            "form": "balloon",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 11,
+            "form": "balloons",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 11,
+            "form": "balloon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "bring",
         "pos": "v.",
-        "zh": "帶來"
+        "zh": "帶來",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 8,
+            "form": "bring",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 7,
+            "form": "bring",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "danger",
         "pos": "n.",
-        "zh": "危險"
+        "zh": "危險",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 35,
+            "form": "danger",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "high",
         "pos": "adj.",
-        "zh": "高的"
+        "zh": "高的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 5,
+            "form": "high",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "hit",
         "pos": "v.",
-        "zh": "打；擊"
+        "zh": "打；擊",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 28,
+            "form": "hit",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "into",
         "pos": "prep.",
-        "zh": "進入"
+        "zh": "進入",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 14,
+            "form": "into",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 3,
+            "form": "into",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 11,
+            "form": "into",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "iron",
         "pos": "adj.",
-        "zh": "鐵的；剛強的；殘酷的"
+        "zh": "鐵的；剛強的；殘酷的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 25,
+            "form": "iron",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "knife",
         "pos": "n.",
-        "zh": "刀子"
+        "zh": "刀子",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 26,
+            "form": "knife",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "law",
         "pos": "n.",
-        "zh": "法律"
+        "zh": "法律",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 14,
+            "form": "law",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "lift",
         "pos": "v.",
-        "zh": "舉起"
+        "zh": "舉起",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 12,
+            "form": "lift",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 3,
+            "form": "lifted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "like",
         "pos": "prep.",
-        "zh": "像；如"
+        "zh": "像；如",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 12,
+            "form": "like",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "notice",
         "pos": "n.",
-        "zh": "注意；通知"
+        "zh": "注意；通知",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 22,
+            "form": "notice",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "red",
         "pos": "n.; adj.",
-        "zh": "紅色（的）"
+        "zh": "紅色（的）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 7,
+            "form": "red",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "ride",
         "pos": "n.",
-        "zh": "搭乘；兜風"
+        "zh": "搭乘；兜風",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 9,
+            "form": "rides",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 8,
+            "form": "ride",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "ring",
         "pos": "v.",
-        "zh": "（鐘；鈴等）鳴；響"
+        "zh": "（鐘；鈴等）鳴；響",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 2,
+            "form": "rang",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "sail",
         "pos": "n.",
-        "zh": "帆；篷；帆狀物；船隻"
+        "zh": "帆；篷；帆狀物；船隻",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 15,
+            "form": "sail",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "same",
         "pos": "adj.",
-        "zh": "相同的"
+        "zh": "相同的",
+        "marks": []
       },
       {
         "n": 19,
         "word": "show",
         "pos": "n.",
-        "zh": "展覽；電影"
+        "zh": "展覽；電影",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 5,
+            "form": "show",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "shy",
         "pos": "adj.",
-        "zh": "害羞的"
+        "zh": "害羞的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 3,
+            "form": "shy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "small",
         "pos": "adj.",
-        "zh": "小的"
+        "zh": "小的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 2,
+            "form": "small",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 3,
+            "form": "small",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 9,
+            "form": "small",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "summer",
         "pos": "n.",
-        "zh": "夏天"
+        "zh": "夏天",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 15,
+            "form": "summer",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "tail",
         "pos": "n.",
-        "zh": "尾巴"
+        "zh": "尾巴",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 8,
+            "form": "tail",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "tale",
         "pos": "n.",
-        "zh": "故事；傳說；謊話"
+        "zh": "故事；傳說；謊話",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 6,
+            "form": "tale",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "thirty",
         "pos": "n.; adj.",
-        "zh": "三十（的）"
+        "zh": "三十（的）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 2,
+            "form": "thirty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "top",
         "pos": "n.",
-        "zh": "頂部；陀螺"
+        "zh": "頂部；陀螺",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 2,
+            "form": "top",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "try",
         "pos": "n.",
-        "zh": "嘗試；努力"
+        "zh": "嘗試；努力",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 11,
+            "form": "try",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "up",
         "pos": "adv.; adj.",
-        "zh": "向上（的）；上行（的）"
+        "zh": "向上（的）；上行（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 19,
+            "form": "up",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "will",
         "pos": "v.",
-        "zh": "將"
+        "zh": "將",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 7,
+            "form": "will",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "wish",
         "pos": "v.",
-        "zh": "祝福"
+        "zh": "祝福",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 12,
+            "form": "wished",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 1,
+            "form": "wish",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

@@ -4,13 +4,9 @@
     "code": "L1U9",
     "title_en": "From Peaks to Pastries",
     "title_zh": "從山峰到糕點",
-    "pdf_page": 27,
-    "character_guide": "John: Taiwanese man in his early 30s, athletic build, short black hair, warm determined smile; as a climber he wears a red climbing jacket, harness and backpack, and in town scenes a navy-blue sweater and khaki trousers, with a cream apron over them in the bakery. Helen: Taiwanese woman in her early 30s, graceful former dancer, long dark-brown hair in a low ponytail, gentle smile, soft rose-pink cardigan, cream blouse and long beige skirt, with a matching cream apron in the bakery. Soldiers (page 2 only): two kind Taiwanese soldiers in green uniforms. Consistent characters, faces and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, majestic snow-capped mountain peaks and a cozy small-town Taiwan bakery interior with wooden shelves, cakes and pastries. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "John the skilled climber in a red climbing jacket with harness and backpack, searching far and wide among majestic challenging mountain peaks under a bright sky; then a dramatic moment as he falls from a snowy mountain peak.",
         "sentences": [
           {
             "en": "John was a skilled climber.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Two kind soldiers rescuing the injured John on the mountainside; then time passing, John in town clothes walking hopefully toward a cozy local bakery on a Saturday morning.",
         "sentences": [
           {
             "en": "He survived after being saved by soldiers stationed there, but his life as a mountain climber came to an end.",
@@ -46,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside the warm bakery, John in a cream apron learning to bake cakes and proudly building a tall cream mountain like a snowy peak; through the bakery window, a beautiful woman outside greets him with a charming laugh, admiring his cake.",
         "sentences": [
           {
             "en": "There, beside shelves made of wood, he learned how to bake cakes.",
@@ -64,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "John and Helen as baking classmates side by side in matching aprons, Helen gracefully remembering her days as a professional dancer on stage; the two sharing their stories with sympathy, then happily dating and marrying.",
         "sentences": [
           {
             "en": "Then they became classmates.",
@@ -86,7 +79,6 @@
       },
       {
         "page": 5,
-        "scene": "John and Helen baking happily together in the bakery, then running slowly side by side through green woods, a well-matched couple sharing the same hopes and letting go of sorrow.",
         "sentences": [
           {
             "en": "They were such a good match indeed — not just because of their shared experiences, but also because of their shared hope for the future.",
@@ -104,7 +96,6 @@
       },
       {
         "page": 6,
-        "scene": "Seasons changing around John and Helen through spring blossoms, summer green, autumn leaves and winter snow; the couple supporting each other, symbolically climbing the mountain of life and dancing on the stage of life together, neither fighting alone.",
         "sentences": [
           {
             "en": "Time went by, and the seasons came and went.",
@@ -126,139 +117,381 @@
         "n": 1,
         "word": "cake",
         "pos": "n.",
-        "zh": "蛋糕"
+        "zh": "蛋糕",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 11,
+            "form": "cakes",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 24,
+            "form": "cake",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "climb",
         "pos": "v. n.",
-        "zh": "爬；攀登"
+        "zh": "爬；攀登",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 13,
+            "form": "climb",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 7,
+            "form": "climbing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "dancer",
         "pos": "n.",
-        "zh": "舞蹈演員；舞蹈家"
+        "zh": "舞蹈演員；舞蹈家",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 12,
+            "form": "dancer",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 27,
+            "form": "dancer",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 4,
         "word": "date",
         "pos": "v.",
-        "zh": "約會；註明日期"
+        "zh": "約會；註明日期",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 4,
+            "form": "date",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "direct",
         "pos": "adj.",
-        "zh": "直接的"
+        "zh": "直接的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 12,
+            "form": "direct",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "end",
         "pos": "n.",
-        "zh": "盡頭；結局"
+        "zh": "盡頭；結局",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 19,
+            "form": "end",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "inside",
         "pos": "n.",
-        "zh": "內部；裡面；內幕"
+        "zh": "內部；裡面；內幕",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 25,
+            "form": "inside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "laugh",
         "pos": "n.",
-        "zh": "笑；笑聲"
+        "zh": "笑；笑聲",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 18,
+            "form": "laugh",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "outside",
         "pos": "adv.",
-        "zh": "外面地"
+        "zh": "外面地",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "outside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "run",
         "pos": "v.",
-        "zh": "跑"
+        "zh": "跑",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "run",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "season",
         "pos": "n.",
-        "zh": "季節"
+        "zh": "季節",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 5,
+            "form": "seasons",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "short",
         "pos": "adj.",
-        "zh": "矮的；短的"
+        "zh": "矮的；短的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 6,
+            "form": "short",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "silver",
         "pos": "n.",
-        "zh": "銀"
+        "zh": "銀",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 12,
+            "form": "silver",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "sorry",
         "pos": "adj.",
-        "zh": "抱歉；遺憾的"
+        "zh": "抱歉；遺憾的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 2,
+            "form": "sorry",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "station",
         "pos": "v.",
-        "zh": "駐紮；部署；配置"
+        "zh": "駐紮；部署；配置",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 7,
+            "form": "stationed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "stop",
         "pos": "n.",
-        "zh": "車站"
+        "zh": "車站",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 9,
+            "form": "stop",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 21,
+            "form": "stop",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "such",
         "pos": "adj.",
-        "zh": "如此的"
+        "zh": "如此的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 2,
+            "form": "such",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "third",
         "pos": "adj.",
-        "zh": "第三"
+        "zh": "第三",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 14,
+            "form": "third",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "want",
         "pos": "n.",
-        "zh": "需要的東西；必需品；缺乏；匱乏"
+        "zh": "需要的東西；必需品；缺乏；匱乏",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 14,
+            "form": "wants",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "waste",
         "pos": "n.",
-        "zh": "浪費"
+        "zh": "浪費",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 17,
+            "form": "waste",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "wide",
         "pos": "adv.",
-        "zh": "張得（或開得）很大地；充分地"
+        "zh": "張得（或開得）很大地；充分地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "wide",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "wife",
         "pos": "n.",
-        "zh": "妻子"
+        "zh": "妻子",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 10,
+            "form": "wife",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "wood",
         "pos": "n.",
-        "zh": "木材"
+        "zh": "木材",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 5,
+            "form": "wood",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "woods",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

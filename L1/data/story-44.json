@@ -4,13 +4,9 @@
     "code": "L1U44",
     "title_en": "A Day at the Beach",
     "title_zh": "海邊的一天",
-    "pdf_page": 117,
-    "character_guide": "Laura: a kind 68-year-old grandmother, short white hair and a warm smile; she wears a blue blouse, beige cropped pants, and sandals all day. Emma, her granddaughter: a cheerful 9-year-old girl, light-brown hair in a ponytail; she wears a red-and-white striped T-shirt, denim shorts, and sandals, and carries a small bucket for shells. The picnic basket, pink picnic blanket, white beach umbrella, and Emma's bucket look the same wherever they appear. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a sunny sandy beach with a calm light-blue sea, gentle waves, seashells and a starfish in the shallow water, and a cozy home at sunset. Cheerful, gentle mood. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A sunny Saturday morning at home: grandmother Laura and her granddaughter Emma happily packing light for the beach, with just a picnic basket of snacks and a folded pink picnic blanket, bright morning light through the window.",
         "sentences": [
           {
             "en": "One sunny Saturday, Laura decided to take her granddaughter, Emma, to the beach.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Arrival at a lively beach with families and children playing in the sand; Laura and Emma spreading their pink blanket on top of a small sand hill near the edge of the water, with a white umbrella for shade and a view over the light-blue sea.",
         "sentences": [
           {
             "en": "When they arrived, the beach was already bustling with families and children playing in the sand.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Emma playing happily in the sand, building sandcastles and collecting seashells, while Laura watches her with a smile from the picnic blanket under the umbrella, a light breeze and gentle waves at the shore.",
         "sentences": [
           {
             "en": "Emma immediately ran off to play, building sandcastles and collecting seashells.",
@@ -76,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "Emma coming back to the blanket holding a starfish about five inches across that she found in the shallow water, showing it to Laura, who tells her about starfish while Emma listens with wonder.",
         "sentences": [
           {
             "en": "After a while, Emma came back holding a starfish, about five inches across, that she had found in the shallow water.",
@@ -98,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "Laura and Emma walking along the beach together collecting interesting stones and seashells into Emma's bucket, Emma playfully pairing up shells that look alike and talking excitedly about making an artwork for her dad.",
         "sentences": [
           {
             "en": "As the day went on, they took a walk along the beach, collecting interesting stones and seashells, and Emma playfully paired up the shells that looked alike.",
@@ -120,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "Late afternoon into sunset and then home in the evening: Laura smiling as she picks up more beautiful stones and seashells and puts them into Emma's bucket, the two packing up as the sun sets, then Emma at home noticing a small cut on her left foot while Laura comforts her, both tired but happy after their day together.",
         "sentences": [
           {
             "en": "Laura smiled and picked up more beautiful stones and seashells and put them into Emma's bucket.",
@@ -146,127 +137,372 @@
         "n": 1,
         "word": "airmail",
         "pos": "n.",
-        "zh": "航空郵件"
+        "zh": "航空郵件",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 17,
+            "form": "airmail",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "beach",
         "pos": "n.; v.",
-        "zh": "海灘；將（船等）拖上岸"
+        "zh": "海灘；將（船等）拖上岸",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 12,
+            "form": "beach",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 4,
+            "form": "beach",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 18,
+            "form": "beach",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 11,
+            "form": "beach",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 14,
+            "form": "beach",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "beauty",
         "pos": "n.",
-        "zh": "美貌；美人"
+        "zh": "美貌；美人",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 15,
+            "form": "beauty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "bone",
         "pos": "n.",
-        "zh": "骨頭"
+        "zh": "骨頭",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 8,
+            "form": "bones",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 9,
+            "form": "bones",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "both",
         "pos": "adj.; adv.",
-        "zh": "兩者；兩者都"
+        "zh": "兩者；兩者都",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 11,
+            "form": "both",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "cocoa",
         "pos": "n.",
-        "zh": "可可粉；可可樹；可可色"
+        "zh": "可可粉；可可樹；可可色",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 16,
+            "form": "cocoa",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "cut",
         "pos": "n.",
-        "zh": "傷口；刻痕；削減；近路；曠課"
+        "zh": "傷口；刻痕；削減；近路；曠課",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 20,
+            "form": "cut",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 27,
+            "form": "cut",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "edge",
         "pos": "n.",
-        "zh": "邊緣；優勢"
+        "zh": "邊緣；優勢",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 9,
+            "form": "edge",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "granddaughter",
         "pos": "n.",
-        "zh": "孫女；外孫女"
+        "zh": "孫女；外孫女",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 8,
+            "form": "granddaughter",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "inch",
         "pos": "n.",
-        "zh": "英吋"
+        "zh": "英吋",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 11,
+            "form": "inches",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "learn",
         "pos": "v.",
-        "zh": "學習"
+        "zh": "學習",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 1,
+            "form": "learned",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "light",
         "pos": "adv.",
-        "zh": "輕地；淡地"
+        "zh": "輕地；淡地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "light",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "likely",
         "pos": "adv.",
-        "zh": "很可能"
+        "zh": "很可能",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 3,
+            "form": "likely",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 3,
+            "form": "likely",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "money",
         "pos": "n.",
-        "zh": "錢"
+        "zh": "錢",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 7,
+            "form": "money",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "pair",
         "pos": "v.",
-        "zh": "成對；配對"
+        "zh": "成對；配對",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 20,
+            "form": "paired",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "play",
         "pos": "v.",
-        "zh": "玩"
+        "zh": "玩",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 12,
+            "form": "playing",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 5,
+            "form": "play",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "police",
         "pos": "n.",
-        "zh": "警察（總稱）"
+        "zh": "警察（總稱）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 5,
+            "form": "police",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "position",
         "pos": "n.",
-        "zh": "位置"
+        "zh": "位置",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 2,
+            "form": "position",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "seed",
         "pos": "v.",
-        "zh": "（植物）結實；結子；播種；定為種子選手"
+        "zh": "（植物）結實；結子；播種；定為種子選手",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 30,
+            "form": "seeds",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "star",
         "pos": "n.",
-        "zh": "星星；明星"
+        "zh": "星星；明星",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 5,
+            "form": "star",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "sugar",
         "pos": "n.",
-        "zh": "糖"
+        "zh": "糖",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 18,
+            "form": "sugar",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a chilly December morning, a cozy local café, a sunny public green space with flower beds, and a family backyard with holiday decorations in the late afternoon. Gentle, heartwarming mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "The narrator: a 14-year-old student with short black hair and a cheerful smile, wearing a mustard-yellow winter coat, a red scarf, jeans, and white sneakers all day. The older brother: a friendly man in his late twenties with short black hair, wearing a dark-green winter coat over a navy sweater, dark trousers, and brown shoes. The waiter: a kind young man in a white shirt and brown apron. The gardener: a warm older man with grey hair, wearing a brown work jacket, gloves, and holding pruning shears. The brother's small silver car looks the same whenever it appears. Consistent characters and outfits on every page.",
+    "unit": 40,
     "code": "L1U40",
+    "title_en": "A Saturday with Brother",
+    "title_zh": "與哥哥共度的星期六",
     "pages": [
       {
         "page": 1,
-        "scene": "A dark, chilly December morning outside a cozy local café: the young narrator in a mustard-yellow coat and red scarf walking beside the older brother in a dark-green coat, both dressed warmly and smiling despite the cold grey sky, warm light glowing in the café windows.",
         "sentences": [
           {
             "en": "My brother and I had been spending less time together than usual, so we decided to spend a whole Saturday together and enjoy ourselves.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "The brother parking his small silver car on the street across from the café after driving around the block, the narrator beside him; inside the café doorway, many early customers already seated at wooden tables, the brother laughing and hurrying the narrator in.",
         "sentences": [
           {
             "en": "After driving around the block, my brother finally sighted an open spot and parked the car on the street across from the café.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside the warm café: the waiter setting up a small table for the narrator and brother, then the two of them seated with a sandwich and a steaming hot chocolate in front of the narrator, and a fish burger and a cup of tea in front of the brother, other customers chatting around them.",
         "sentences": [
           {
             "en": "We waited about 20 minutes before the waiter set up a table for us.",
@@ -72,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "The narrator and brother talking happily over breakfast at the café table, the brother gesturing as he tells stories; then the two of them walking in a huge sunny public green space with flower beds, noticing some wilting flowers and speaking to the gardener.",
         "sentences": [
           {
             "en": "Over breakfast, I told him about my school life, and he told me a lot about his work, especially his business trips to foreign countries.",
@@ -94,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "The friendly grey-haired gardener chatting with the narrator and brother beside the flower beds in the sunny green space, showing them how to care for plants; then the two siblings heading home with a new idea, and later working together in their family backyard after lunch.",
         "sentences": [
           {
             "en": "The gardener thanked us for letting him know.",
@@ -116,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "Late-afternoon December light in the family backyard: the narrator and brother putting up colorful holiday decorations and string lights on a fence and small tree, then sitting together warmly as the day ends, smiling and promising each other more weekends like this.",
         "sentences": [
           {
             "en": "Best of all, we put up some holiday decorations, since it was already December, a time to look forward to Christmas and the New Year, when the whole family would gather together.",
@@ -137,130 +132,313 @@
         ]
       }
     ],
-    "pdf_page": 107,
-    "title_en": "A Saturday with Brother",
-    "title_zh": "與哥哥共度的星期六",
-    "unit": 40,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adv.; prep.",
         "word": "across",
-        "zh": "橫過；寬；在對面；向對面"
+        "pos": "adv.; prep.",
+        "zh": "橫過；寬；在對面；向對面",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 19,
+            "form": "across",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "adj.",
         "word": "dark",
-        "zh": "黑暗的"
+        "pos": "adj.",
+        "zh": "黑暗的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 8,
+            "form": "dark",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "December",
-        "zh": "十二月"
+        "pos": "n.",
+        "zh": "十二月",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 13,
+            "form": "December",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "v.",
         "word": "drink",
-        "zh": "喝"
+        "pos": "v.",
+        "zh": "喝",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 2,
+            "form": "drink",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "fish",
-        "zh": "魚"
+        "pos": "n.",
+        "zh": "魚",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 13,
+            "form": "fish",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "adj.",
         "word": "foreign",
-        "zh": "外國的；陌生的；外來的"
+        "pos": "adj.",
+        "zh": "外國的；陌生的；外來的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 23,
+            "form": "foreign",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "v.",
         "word": "garden",
-        "zh": "從事園藝；在園中種植"
+        "pos": "v.",
+        "zh": "從事園藝；在園中種植",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 17,
+            "form": "garden",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 7,
+            "form": "garden",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "adj.",
         "word": "huge",
-        "zh": "巨大的"
+        "pos": "adj.",
+        "zh": "巨大的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 4,
+            "form": "huge",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "adj.",
         "word": "important",
-        "zh": "重要的"
+        "pos": "adj.",
+        "zh": "重要的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 15,
+            "form": "important",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "less",
-        "zh": "較少的"
+        "pos": "adj.",
+        "zh": "較少的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 7,
+            "form": "less",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "mistake",
-        "zh": "弄錯；誤解；弄錯；搞錯"
+        "pos": "v.",
+        "zh": "弄錯；誤解；弄錯；搞錯",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 7,
+            "form": "mistake",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "conj.",
         "word": "nor",
-        "zh": "亦不"
+        "pos": "conj.",
+        "zh": "亦不",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 6,
+            "form": "nor",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "park",
-        "zh": "停放車輛；放置"
+        "pos": "v.",
+        "zh": "停放車輛；放置",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 13,
+            "form": "parked",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "put",
-        "zh": "放置"
+        "pos": "v.",
+        "zh": "放置",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 4,
+            "form": "put",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "v.",
         "word": "report",
-        "zh": "報告；報導"
+        "pos": "v.",
+        "zh": "報告；報導",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 15,
+            "form": "reported",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "v.",
         "word": "set",
-        "zh": "安放；沒入"
+        "pos": "v.",
+        "zh": "安放；沒入",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "set",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "v.",
         "word": "sight",
-        "zh": "看見；發現；瞄準；察看"
+        "pos": "v.",
+        "zh": "看見；發現；瞄準；察看",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 8,
+            "form": "sighted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "adj.",
         "word": "silly",
-        "zh": "傻的；無聊的"
+        "pos": "adj.",
+        "zh": "傻的；無聊的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 3,
+            "form": "silly",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "street",
-        "zh": "街道"
+        "pos": "n.",
+        "zh": "街道",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 18,
+            "form": "street",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "prep.",
         "word": "than",
-        "zh": "比；超過"
+        "pos": "prep.",
+        "zh": "比；超過",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "than",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

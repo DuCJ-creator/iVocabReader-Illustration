@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, city streets in rain and snow, a cozy home in the evening, Sunday art and piano lessons, and a quiet piano contest hall. Tender, hopeful mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Jack: a kind cab driver in his late thirties, short dark-brown hair, warm brown eyes, gentle smile; he wears a blue denim shirt and dark trousers, with a brown jacket outdoors. Lily: Jack's daughter — a baby wrapped in a pale-yellow blanket on page 1, then the same girl at about ten years old from page 2 onward, long dark-brown hair, warm brown eyes; she wears a pale-yellow dress with a white cardigan at home and on Sundays, and a light-blue dress at the piano contest. Jack's cab is the same warm-yellow cab on every page. A vase of white lilies appears in their cozy home. Consistent characters and outfits on every page.",
+    "unit": 39,
     "code": "L1U39",
+    "title_en": "A Father’s Love",
+    "title_zh": "父親的愛",
     "pages": [
       {
         "page": 1,
-        "scene": "Jack driving his warm-yellow cab through a rainy, snowy city street; then at home in soft window light, Jack tenderly holding baby Lily wrapped in a pale-yellow blanket, a vase of white lilies beside them.",
         "sentences": [
           {
             "en": "Jack was a hard-working cab driver.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "A cozy home in the evening after supper: Jack and ten-year-old Lily at a small table under warm lamplight, reading a book together, writing in a notebook, and drawing a simple chart, a vase of white lilies nearby.",
         "sentences": [
           {
             "en": "Although Jack worked hard all day, he always made time for Lily in the evening.",
@@ -46,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "A bright Sunday outdoors: Jack and Lily walking hand in hand through a sunny street, Lily carrying a watercolor painting; nearby, Lily at a piano lesson while Jack watches proudly and supportively.",
         "sentences": [
           {
             "en": "On Sundays, Jack did not work.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "At home, Lily handing Jack a plain piece of paper with no writing on it; Jack looking surprised and thoughtful, a piano behind them, Lily watching him hopefully.",
         "sentences": [
           {
             "en": "One day, Lily handed Jack a piece of paper, and what he saw surprised him.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "A piano contest hall: Lily in a light-blue dress playing the grand piano beautifully; then the other players and audience leaving, Lily still sitting alone in her seat, looking down sadly in the quiet hall.",
         "sentences": [
           {
             "en": "On the day of the contest, Lily played “Set Fire to the Rain” on the piano.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Jack kneeling beside Lily's seat in the empty contest hall, gently touching her cheek and comforting her, Lily smiling again; then Jack giving her a gentle kiss on the head as they hold hands and walk happily to his warm-yellow cab outside.",
         "sentences": [
           {
             "en": "She said, “I’m sorry, Dad. Have I troubled you?”",
@@ -133,148 +128,434 @@
         ]
       }
     ],
-    "pdf_page": 105,
-    "title_en": "A Father’s Love",
-    "title_zh": "父親的愛",
-    "unit": 39,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.",
         "word": "cab",
-        "zh": "計程車；出租馬車"
+        "pos": "n.",
+        "zh": "計程車；出租馬車",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "cab",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 18,
+            "form": "cab",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "chart",
-        "zh": "圖表"
+        "pos": "n.",
+        "zh": "圖表",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 7,
+            "form": "charts",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "adv.",
         "word": "clean",
-        "zh": "完全地；全然地；乾淨地"
+        "pos": "adv.",
+        "zh": "完全地；全然地；乾淨地",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 10,
+            "form": "clean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "v.",
         "word": "decide",
-        "zh": "決定"
+        "pos": "v.",
+        "zh": "決定",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 10,
+            "form": "decided",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 23,
+            "form": "decide",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "fire",
-        "zh": "火"
+        "pos": "n.",
+        "zh": "火",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 9,
+            "form": "Fire",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "kiss",
-        "zh": "吻"
+        "pos": "n.",
+        "zh": "吻",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 6,
+            "form": "kiss",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "lady",
-        "zh": "淑女"
+        "pos": "n.",
+        "zh": "淑女",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 27,
+            "form": "lady",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "lily",
-        "zh": "百合花"
+        "pos": "n.",
+        "zh": "百合花",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 14,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 20,
+            "form": "lilies",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 7,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 11,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 3,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 3,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 2,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 22,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 13,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 6,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 16,
+            "form": "Lily",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 0,
+            "form": "Lily",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "v.",
         "word": "nurse",
-        "zh": "看護；護理；給...餵奶；培育；當奶媽"
+        "pos": "v.",
+        "zh": "看護；護理；給...餵奶；培育；當奶媽",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 4,
+            "form": "nursed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "outside",
-        "zh": "外邊的；外部的"
+        "pos": "adj.",
+        "zh": "外邊的；外部的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 17,
+            "form": "outside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n.",
         "word": "pass",
-        "zh": "通行證；護照；及格；傳球動作；山隘"
+        "pos": "n.",
+        "zh": "通行證；護照；及格；傳球動作；山隘",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 4,
+            "form": "pass",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "practice",
-        "zh": "練習"
+        "pos": "n.",
+        "zh": "練習",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 15,
+            "form": "practice",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "rain",
-        "zh": "下雨"
+        "pos": "v.",
+        "zh": "下雨",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 2,
+            "form": "rained",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "rub",
-        "zh": "磨擦"
+        "pos": "v.",
+        "zh": "磨擦",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 2,
+            "form": "rubbed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "v.",
         "word": "sentence",
-        "zh": "宣判；判決"
+        "pos": "v.",
+        "zh": "宣判；判決",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 7,
+            "form": "sentenced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "sentence",
-        "zh": "句子；判決"
+        "pos": "n.",
+        "zh": "句子；判決",
+        "marks": []
       },
       {
         "n": 17,
-        "pos": "v.",
         "word": "snow",
-        "zh": "下雪"
+        "pos": "v.",
+        "zh": "下雪",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "snowed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "state",
-        "zh": "狀態；美國的州"
+        "pos": "n.",
+        "zh": "狀態；美國的州",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 12,
+            "form": "state",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "Sunday",
-        "zh": "星期日"
+        "pos": "n.",
+        "zh": "星期日",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "Sundays",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "supper",
-        "zh": "晚餐"
+        "pos": "n.",
+        "zh": "晚餐",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 1,
+            "form": "supper",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "surprise",
-        "zh": "使驚奇"
+        "pos": "v.",
+        "zh": "使驚奇",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 13,
+            "form": "surprised",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n. adj.",
         "word": "thousand",
-        "zh": "千（的）"
+        "pos": "n. adj.",
+        "zh": "千（的）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 10,
+            "form": "thousand",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "trouble",
-        "zh": "麻煩；煩惱；費心"
+        "pos": "v.",
+        "zh": "麻煩；煩惱；費心",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 7,
+            "form": "troubled",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

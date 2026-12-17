@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a cozy small home with an armchair, rug and window, a small animal clinic, and a garden view with rainbow, sunset and clouds. Tender, quiet mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Maria: a kind old lady in her mid-70s, silver-white hair in a neat bun, gentle smile, cream blouse under a soft rose-pink cardigan, long dark skirt, flat shoes; at home she sometimes holds a small glass of wine. Rich: an adult grey cat with short smooth grey fur and beautiful green eyes, no collar. Vet: a calm middle-aged woman with dark hair tied back, wearing a white coat over teal scrubs, in a small animal clinic. Consistent characters and outfits on every page.",
+    "unit": 21,
     "code": "L1U21",
+    "title_en": "A Lady and a Cat",
+    "title_zh": "一位女士與一隻貓",
     "pages": [
       {
         "page": 1,
-        "scene": "Rich the grey cat with beautiful green eyes shrinking away from loud noises and a crowd of people at a distance, then staying close beside Maria, the kind old lady, the only person he allows near him, in their cozy home.",
         "sentences": [
           {
             "en": "Once upon a time, there was a cat named Rich.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Maria lovingly cupping Rich's face in her hands and patting his head while he purrs with closed eyes; beside them two small dishes, one with dried fish and one with dried beef, Rich happily eating from either dish.",
         "sentences": [
           {
             "en": "Maria loved Rich so much, and she often called him “dear” or “baby.”",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "A parcel of special dried fish arriving from a faraway city; Rich eagerly eating spoonfuls of fish and licking the spoon clean, while Maria spends a whole quiet day with him at home, a small glass of wine and soft music nearby.",
         "sentences": [
           {
             "en": "The fish was the more special of the two because it had to be shipped in from a faraway city; the beef did not.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "A cold February day: Rich lying listlessly beside his untouched food bowl, looking unwell; worried Maria carrying him to the vet, who examines him on a clinic table with a serious expression.",
         "sentences": [
           {
             "en": "One day in February, Maria noticed that Rich had been acting strangely.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "Maria at a small table writing a list of things she can sell, her jewelry box open with gold pieces inside, looking determined despite her sadness; household belongings and jewelry being sold to raise money for Rich's treatment.",
         "sentences": [
           {
             "en": "The vet suggested a treatment plan, but it was expensive, and Maria did not have enough money to pay for it.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Rich recovering at the vet's office and walking out alive and well beside an overjoyed Maria; back home, Maria feeding him, washing his paws and talking with him, keeping him close.",
         "sentences": [
           {
             "en": "Rich underwent the treatment.",
@@ -134,7 +129,6 @@
       },
       {
         "page": 7,
-        "scene": "Rich curled up on Maria's lap by a window at sunset, a rainbow after the rain and soft clouds in the sky, the old lady and her grey cat sharing a quiet, unbreakable bond.",
         "sentences": [
           {
             "en": "Rich would often curl up on Maria's lap, and together they would watch the rainbow after the rain, the sunset, and the clouds.",
@@ -151,232 +145,589 @@
         ]
       }
     ],
-    "pdf_page": 60,
-    "title_en": "A Lady and a Cat",
-    "title_zh": "一位女士與一隻貓",
-    "unit": 21,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adj.",
         "word": "afraid",
-        "zh": "害怕"
+        "pos": "adj.",
+        "zh": "害怕",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "afraid",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "v.",
         "word": "allow",
-        "zh": "允許"
+        "pos": "v.",
+        "zh": "允許",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 22,
+            "form": "allowed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "adv.",
         "word": "away",
-        "zh": "離開"
+        "pos": "adv.",
+        "zh": "離開",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "away",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "baby",
-        "zh": "嬰兒"
+        "pos": "n.",
+        "zh": "嬰兒",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 12,
+            "form": "baby",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "v.;n.",
         "word": "call",
-        "zh": "喊；打電話；呼叫；請求"
+        "pos": "v.;n.",
+        "zh": "喊；打電話；呼叫；請求",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 8,
+            "form": "called",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "cat",
-        "zh": "貓"
+        "pos": "n.",
+        "zh": "貓",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 7,
+            "form": "cat",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "cat",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 8,
+            "form": "cat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "color",
-        "zh": "顏色（美式拼寫）"
+        "pos": "n.",
+        "zh": "顏色（美式拼寫）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 11,
+            "form": "color",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "v.",
         "word": "cup",
-        "zh": "使（手掌）成杯狀；把...放入杯內"
+        "pos": "v.",
+        "zh": "使（手掌）成杯狀；把...放入杯內",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 2,
+            "form": "cup",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "dear",
-        "zh": "（常作稱呼）親愛的（人）（近darling）"
+        "pos": "n.",
+        "zh": "（常作稱呼）親愛的（人）（近darling）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "dear",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "v.",
         "word": "die",
-        "zh": "死"
+        "pos": "v.",
+        "zh": "死",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 21,
+            "form": "die",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "dry",
-        "zh": "曬乾；風乾"
+        "pos": "v.",
+        "zh": "曬乾；風乾",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 7,
+            "form": "dried",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 17,
+            "form": "dried",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n. adj.",
         "word": "eight",
-        "zh": "八（的）"
+        "pos": "n. adj.",
+        "zh": "八（的）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 24,
+            "form": "eight",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "adj.",
         "word": "either",
-        "zh": "兩者之一"
+        "pos": "adj.",
+        "zh": "兩者之一",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 24,
+            "form": "either",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "equal",
-        "zh": "相等的事物；相等的數量"
+        "pos": "n.",
+        "zh": "相等的事物；相等的數量",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 13,
+            "form": "equal",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "February",
-        "zh": "二月"
+        "pos": "n.",
+        "zh": "二月",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 3,
+            "form": "February",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "v.",
         "word": "force",
-        "zh": "強迫"
+        "pos": "v.",
+        "zh": "強迫",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 5,
+            "form": "forced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "gold",
-        "zh": "黃金"
+        "pos": "n.",
+        "zh": "黃金",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 13,
+            "form": "gold",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n. adj.",
         "word": "grey",
-        "zh": "灰色（的）；暗淡的光線（英式拼寫）"
+        "pos": "n. adj.",
+        "zh": "灰色（的）；暗淡的光線（英式拼寫）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "grey",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "v.",
         "word": "hate",
-        "zh": "憎恨"
+        "pos": "v.",
+        "zh": "憎恨",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 3,
+            "form": "hated",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "head",
-        "zh": "頭；首長"
+        "pos": "n.",
+        "zh": "頭；首長",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 14,
+            "form": "head",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "like",
-        "zh": "喜歡"
+        "pos": "v.",
+        "zh": "喜歡",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 1,
+            "form": "liked",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "v.",
         "word": "list",
-        "zh": "列成表"
+        "pos": "v.",
+        "zh": "列成表",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 1,
+            "form": "listed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "live",
-        "zh": "居住"
+        "pos": "v.",
+        "zh": "居住",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 7,
+            "form": "lived",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "adv.",
         "word": "long",
-        "zh": "長久地；始終"
+        "pos": "adv.",
+        "zh": "長久地；始終",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 8,
+            "form": "long",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n.",
         "word": "music",
-        "zh": "音樂"
+        "pos": "n.",
+        "zh": "音樂",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 26,
+            "form": "music",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "adv.",
         "word": "on",
-        "zh": "繼續；向前；開著；在進行中"
+        "pos": "adv.",
+        "zh": "繼續；向前；開著；在進行中",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 3,
+            "form": "on",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "prep.",
         "word": "over",
-        "zh": "在…之上；結束"
+        "pos": "prep.",
+        "zh": "在…之上；結束",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 18,
+            "form": "over",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "v.",
         "word": "point",
-        "zh": "瞄準；指出；強調；對準"
+        "pos": "v.",
+        "zh": "瞄準；指出；強調；對準",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 5,
+            "form": "pointed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "v.",
         "word": "prove",
-        "zh": "證明；證實"
+        "pos": "v.",
+        "zh": "證明；證實",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 5,
+            "form": "proves",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "push",
-        "zh": "推開"
+        "pos": "v.",
+        "zh": "推開",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 9,
+            "form": "push",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "n.",
         "word": "rainbow",
-        "zh": "彩虹"
+        "pos": "n.",
+        "zh": "彩虹",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 14,
+            "form": "rainbow",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
-        "pos": "v.",
         "word": "ship",
-        "zh": "用船運；郵寄；解雇；上船；乘船"
+        "pos": "v.",
+        "zh": "用船運；郵寄；解雇；上船；乘船",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "shipped",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
-        "pos": "n.",
         "word": "spoon",
-        "zh": "湯匙"
+        "pos": "n.",
+        "zh": "湯匙",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 13,
+            "form": "spoon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
-        "pos": "v.",
         "word": "talk",
-        "zh": "講話"
+        "pos": "v.",
+        "zh": "講話",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 14,
+            "form": "talking",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 7,
+            "form": "talk",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
-        "pos": "v.",
         "word": "wash",
-        "zh": "洗"
+        "pos": "v.",
+        "zh": "洗",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 4,
+            "form": "wash",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
-        "pos": "adj.",
         "word": "whole",
-        "zh": "完整的"
+        "pos": "adj.",
+        "zh": "完整的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 10,
+            "form": "whole",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 37,
-        "pos": "n.",
         "word": "wine",
-        "zh": "葡萄酒"
+        "pos": "n.",
+        "zh": "葡萄酒",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 22,
+            "form": "wine",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

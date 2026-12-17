@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a grand museum with tall columns, ancient Egyptian mummy cases and artifacts, a small historic airplane, a cozy museum café, a friendly police chief talking with children, a warm bookstore, and a family dinner at home in the evening. Cheerful, gentle, curious mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Sam: a thoughtful 18-year-old boy, short black hair, bright curious eyes; he wears a blue button-up shirt, khaki pants, and white sneakers all day. Lily: Sam's cheerful 10-year-old younger sister, long black hair in a ponytail with a red hair tie; she wears a yellow striped T-shirt, denim shorts, and pink sneakers. Mother: a kind woman in her mid-40s, shoulder-length dark-brown hair; she wears a soft green blouse and beige pants. Father: a friendly man in his late 40s, short black hair with a little gray; he wears a gray polo shirt and dark-blue pants. The museum guide: a knowledgeable woman in her 30s with her hair in a bun, wearing a navy blazer. The police chief: a friendly man in his 50s in a neat dark-blue police uniform and cap. The mummy cases, the small historic airplane, and Sam's new book about ancient civilizations look the same wherever they appear. Consistent characters and outfits on every page.",
+    "unit": 45,
     "code": "L1U45",
+    "title_en": "A Special Birthday Gift",
+    "title_zh": "特別的生日禮物",
     "pages": [
       {
         "page": 1,
-        "scene": "Sam's eighteenth birthday: Sam smiling with his mother, father, and younger sister Lily at home, the family getting ready to go out together to celebrate, bright morning light.",
         "sentences": [
           {
             "en": "Today was a special day for Sam, as he turned eighteen.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Inside the grand museum entrance hall with tall columns: little Lily tugging at the sleeve of Sam's blue shirt and pointing eagerly, the family following signs up toward the top floor, other visitors around them, ancient Egyptian statues in the background.",
         "sentences": [
           {
             "en": "As they entered the museum, Sam felt a pull on his shirt.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "The guide explaining beside glass cases with mummies and ancient Egyptian artifacts while Sam listens eagerly and asks questions; nearby, to one side, the aviation section with a small historic airplane that Sam gazes at with wonder.",
         "sentences": [
           {
             "en": "The guide knew a great deal and did an excellent job of explaining how the mummies were preserved.",
@@ -72,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "The family resting at a cozy museum café table with bowls of soup and sandwiches, father joking and pretending to be tired while everyone laughs, warm light and museum visitors in the background.",
         "sentences": [
           {
             "en": "Feeling hungry, the family decided to take a break at the museum café.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "Near the museum entrance, a friendly police chief in uniform talking with a group of children and showing them his equipment, a few policemen standing nearby, Sam and his family watching with interest.",
         "sentences": [
           {
             "en": "As they were leaving the museum, they noticed a group of policemen near the entrance.",
@@ -108,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "A warm bookstore where Sam happily holds his new book about ancient civilizations beside his father, then the family sitting down together for dinner at home in the evening, Sam thanking them with a happy, hopeful smile, warm lamplight.",
         "sentences": [
           {
             "en": "On their way home, they stopped at a bookstore, where Sam's parents had promised to buy him a book as a birthday gift.",
@@ -129,136 +124,348 @@
         ]
       }
     ],
-    "pdf_page": 119,
-    "title_en": "A Special Birthday Gift",
-    "title_zh": "特別的生日禮物",
-    "unit": 45,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.",
         "word": "chief",
-        "zh": "首領；長官"
+        "pos": "n.",
+        "zh": "首領；長官",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 2,
+            "form": "chief",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "adv.",
         "word": "down",
-        "zh": "向下；下降；（境況）變差；減少；減弱"
+        "pos": "adv.",
+        "zh": "向下；下降；（境況）變差；減少；減弱",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 5,
+            "form": "down",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n. adj.",
         "word": "eighteen",
-        "zh": "十八（的）"
+        "pos": "n. adj.",
+        "zh": "十八（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "eighteen",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 4,
+            "form": "eighteen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "v.",
         "word": "fly",
-        "zh": "飛"
+        "pos": "v.",
+        "zh": "飛",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 7,
+            "form": "fly",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "v.",
         "word": "follow",
-        "zh": "遵循；跟隨"
+        "pos": "v.",
+        "zh": "遵循；跟隨",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 10,
+            "form": "followed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "v.",
         "word": "get",
-        "zh": "得到；拿到"
+        "pos": "v.",
+        "zh": "得到；拿到",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 8,
+            "form": "get",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "v.",
         "word": "go",
-        "zh": "去；走"
+        "pos": "v.",
+        "zh": "去；走",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 6,
+            "form": "go",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "guide",
-        "zh": "嚮導"
+        "pos": "n.",
+        "zh": "嚮導",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 13,
+            "form": "guide",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "guide",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "adj.",
         "word": "just",
-        "zh": "正直的；公平的；應得的；正確的"
+        "pos": "adj.",
+        "zh": "正直的；公平的；應得的；正確的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 19,
+            "form": "just",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "left",
-        "zh": "左；左邊；激進分子們"
+        "pos": "n.",
+        "zh": "左；左邊；激進分子們",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 10,
+            "form": "left",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n.",
         "word": "mummy",
-        "zh": "木乃伊；（兒語）媽媽"
+        "pos": "n.",
+        "zh": "木乃伊；（兒語）媽媽",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "mummies",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 1,
+            "form": "mummy",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 15,
+            "form": "mummies",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 13,
+            "form": "mummy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "policeman",
-        "zh": "警察；警員"
+        "pos": "n.",
+        "zh": "警察；警員",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 11,
+            "form": "policemen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "adj.",
         "word": "possible",
-        "zh": "可能的"
+        "pos": "adj.",
+        "zh": "可能的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 7,
+            "form": "possible",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "adv.",
         "word": "pretty",
-        "zh": "十分地"
+        "pos": "adv.",
+        "zh": "十分地",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 3,
+            "form": "pretty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "pull",
-        "zh": "拉；拖；吸引（力）"
+        "pos": "n.",
+        "zh": "拉；拖；吸引（力）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 8,
+            "form": "pull",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "shirt",
-        "zh": "襯衫"
+        "pos": "n.",
+        "zh": "襯衫",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 11,
+            "form": "shirt",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "soup",
-        "zh": "湯"
+        "pos": "n.",
+        "zh": "湯",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 3,
+            "form": "soup",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "teach",
-        "zh": "教"
+        "pos": "v.",
+        "zh": "教",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 8,
+            "form": "teach",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "adv.",
         "word": "today",
-        "zh": "今天；當代"
+        "pos": "adv.",
+        "zh": "今天；當代",
+        "marks": []
       },
       {
         "n": 20,
-        "pos": "adj.",
         "word": "top",
-        "zh": "最高的"
+        "pos": "adj.",
+        "zh": "最高的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 6,
+            "form": "top",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "adj.",
         "word": "weak",
-        "zh": "虛弱的"
+        "pos": "adj.",
+        "zh": "虛弱的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 22,
+            "form": "weak",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

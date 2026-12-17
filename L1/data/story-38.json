@@ -4,13 +4,9 @@
     "code": "L1U38",
     "title_en": "A Home-made Food Market",
     "title_zh": "自製美食市集",
-    "pdf_page": 103,
-    "character_guide": "Mr. Smith: a tall, friendly father in his forties, short black hair and a warm smile; he wears a teal shirt, dark trousers, and a cream apron when cooking or working at the market stall, with a wristwatch on his left wrist. Mrs. Smith: a cheerful mother in her forties, long dark-brown hair tied back; she wears a rust-red blouse, a long skirt, and a cream apron when cooking or working at the stall. Their teenage daughter: long dark hair in a ponytail, mustard-yellow top, jeans, and a cream apron in the kitchen and at the stall. Their young son: short dark hair, blue T-shirt, shorts, and a cream apron in the kitchen and at the stall. The kitty: a small orange tabby cat with a white chest and big curious eyes, the same on every page. Neighbors and market visitors: friendly adults and children in casual clothes. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a cozy family kitchen and dining room, and a lively outdoor neighborhood food market from a bright morning to late afternoon. Cheerful, homey mood. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A cozy family kitchen and dining room in the evening: Mr. and Mrs. Smith, their teenage daughter, and their young son happily cooking together in cream aprons, then gathering around the dinner table to enjoy a delicious meal, recipe cards beside the dishes.",
         "sentences": [
           {
             "en": "All the Smiths loved to cook.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "The warm kitchen: a small orange tabby kitty with a white chest hopefully tailing a family member who is cooking at the stove, looking up for a treat, while the Smith family smiles down at the cute kitty.",
         "sentences": [
           {
             "en": "The family also had a little kitty who always wanted more food.",
@@ -46,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "The Smith family in their kitchen reading a note from the neighbors with excited expressions, then baking together: bowls of sweet corn, trays of golden cookies and cakes on the counter, and cups of tea beside them.",
         "sentences": [
           {
             "en": "One day, the family received a note from their neighbors.",
@@ -64,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "A bright morning at an outdoor neighborhood food market under a beautiful sunrise and clear sky: Mr. and Mrs. Smith in cream aprons at their stall piled with cookies and cakes, a growing crowd of neighbors tasting the food with delighted, speechless expressions.",
         "sentences": [
           {
             "en": "The next day, a beautiful sunrise promised good weather.",
@@ -86,7 +79,6 @@
       },
       {
         "page": 5,
-        "scene": "The lively outdoor market: children nearby playing catch and kicking a ball around in a small grassy area, market stalls and happy visitors behind them, and the little orange kitty playfully chasing after a ball.",
         "sentences": [
           {
             "en": "There were also outdoor sports going on nearby.",
@@ -104,7 +96,6 @@
       },
       {
         "page": 6,
-        "scene": "Late afternoon at the market: the Smith family's stall nearly sold out with only a few cookies and cakes left, Mr. Smith looking at his wristwatch, the whole family happily packing up together, Mrs. Smith laughing over the money they earned, the orange kitty sitting nearby.",
         "sentences": [
           {
             "en": "Near the end of the day, most of the cookies and cakes had sold out, so Mr. Smith looked at his watch and decided it was time to pack up the stall.",
@@ -130,121 +121,357 @@
         "n": 1,
         "word": "all",
         "pos": "adj.; adv.; n.",
-        "zh": "所有的；全部；一切"
+        "zh": "所有的；全部；一切",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 0,
+            "form": "All",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 0,
+            "form": "All",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "cook",
         "pos": "v.",
-        "zh": "煮"
+        "zh": "煮",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "cook",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 12,
+            "form": "cooking",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 13,
+            "form": "cook",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "corn",
         "pos": "n.",
-        "zh": "玉米"
+        "zh": "玉米",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 13,
+            "form": "corn",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "dinner",
         "pos": "n.",
-        "zh": "晚餐"
+        "zh": "晚餐",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "dinner",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "hit",
         "pos": "n.",
-        "zh": "打擊；成功而風行一時的事物；安打"
+        "zh": "打擊；成功而風行一時的事物；安打",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 17,
+            "form": "hit",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "kitty",
         "pos": "n.",
-        "zh": "小貓"
+        "zh": "小貓",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 6,
+            "form": "kitty",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 14,
+            "form": "kitty",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 8,
+            "form": "kitty",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 1,
+            "form": "kitty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "more",
         "pos": "adj.",
-        "zh": "更多的"
+        "zh": "更多的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "more",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 14,
+            "form": "more",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "movement",
         "pos": "n.",
-        "zh": "動作"
+        "zh": "動作",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 3,
+            "form": "movement",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "next",
         "pos": "adj.",
-        "zh": "下一個"
+        "zh": "下一個",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 11,
+            "form": "next",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 1,
+            "form": "next",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "note",
         "pos": "n.",
-        "zh": "筆記；音符；記錄；便條"
+        "zh": "筆記；音符；記錄；便條",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 6,
+            "form": "note",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "raise",
         "pos": "n.",
-        "zh": "加薪；賭注加碼"
+        "zh": "加薪；賭注加碼",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 15,
+            "form": "raise",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "rise",
         "pos": "n.",
-        "zh": "（數量；程度等）增加；上漲；上升"
+        "zh": "（數量；程度等）增加；上漲；上升",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 20,
+            "form": "rise",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "smile",
         "pos": "n.",
-        "zh": "微笑"
+        "zh": "微笑",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 13,
+            "form": "smiles",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "sport",
         "pos": "n.",
-        "zh": "消遣；運動；突變"
+        "zh": "消遣；運動；突變",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 4,
+            "form": "sports",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "tail",
         "pos": "v.",
-        "zh": "尾隨；盯梢；變少；縮小"
+        "zh": "尾隨；盯梢；變少；縮小",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 16,
+            "form": "tail",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "tea",
         "pos": "n.",
-        "zh": "茶"
+        "zh": "茶",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 20,
+            "form": "tea",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "watch",
         "pos": "n.",
-        "zh": "手錶"
+        "zh": "手錶",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 21,
+            "form": "watch",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "weather",
         "pos": "n.",
-        "zh": "天氣"
+        "zh": "天氣",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 8,
+            "form": "weather",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "what",
         "pos": "adj.",
-        "zh": "什麼；多麼；何等"
+        "zh": "什麼；多麼；何等",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 9,
+            "form": "what",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "word",
         "pos": "v.",
-        "zh": "用言詞表達"
+        "zh": "用言詞表達",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 12,
+            "form": "word",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

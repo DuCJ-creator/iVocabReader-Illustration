@@ -4,13 +4,9 @@
     "code": "L1U10",
     "title_en": "A Nature Lover’s Journey",
     "title_zh": "熱愛自然者的旅程",
-    "pdf_page": 30,
-    "character_guide": "Max: 10-year-old boy, short black hair, curious and kind expression, olive-green T-shirt, khaki shorts, brown hiking shoes, small backpack, a notebook and pen in hand, wristwatch on his left wrist. Auntie: kind, wise woman in her 50s, gray-streaked black hair in a bun, warm smile, floral blouse, long skirt, and an apron when at home. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small village between rolling green hills and dense forests, a pond, a swimming pool, and a cozy village house. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A small village nestled between rolling green hills and dense forests; little Max running happily through the forest, singing with the birds, befriending crows among the trees, ducks on a pond, and small mice in a grassy field.",
         "sentences": [
           {
             "en": "In a small village between the rolling hills and dense forests, there lived a little boy named Max.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "In a quiet forest clearing, Max gently placing a stone marker with a name on a small mound, surrounded by many similar small stone markers among the trees, a respectful and tender mood.",
         "sentences": [
           {
             "en": "He named each animal, giving each one a different name, and when one “friend” died, he buried its body in the ground and printed its name in clear letters on a stone.",
@@ -42,7 +37,6 @@
       },
       {
         "page": 3,
-        "scene": "A cozy village house where kind, wise Auntie cares for Max with food and schoolbooks; Max living upstairs and Auntie downstairs, the two sharing a warm moment that shows their house rule of treating others with love.",
         "sentences": [
           {
             "en": "Max’s parents died when he was little, so Max lived upstairs, and his auntie, a kind and wise woman, lived just downstairs from him in a cozy house that its owner had priced reasonably.",
@@ -64,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "At a sunny lunch table at home, Max finishing a cup of sour juice and eagerly asking Auntie for permission to go for a walk in the woods after a whole week of studying.",
         "sentences": [
           {
             "en": "One sunny day, as Max was lunching, he felt that after studying for a whole week, it was time to explore the woods and visit all his friends there again.",
@@ -78,7 +71,6 @@
       },
       {
         "page": 5,
-        "scene": "Auntie returning from the small local store with snacks and drinks for Max, then giving him a big warm hug at the door as she reminds him to come back when dinner is ready.",
         "sentences": [
           {
             "en": "His auntie agreed, went to the local store to buy him some snacks and drinks, and soon came back with them.",
@@ -96,7 +88,6 @@
       },
       {
         "page": 6,
-        "scene": "Max heading out under the warm sun and gentle breeze, passing a swimming pool where children are taking a swimming lesson, sunlight dancing on the water, while he writes his observations in his notebook like a young scientist.",
         "sentences": [
           {
             "en": "Max headed out, feeling the warm sun on his skin and the gentle breeze that made the day feel just perfect.",
@@ -118,7 +109,6 @@
       },
       {
         "page": 7,
-        "scene": "Under a big tree in cool shade at noon, Max resting with his notebook, toying with his pen and talking to himself about becoming a wildlife expert, then checking his watch and heading back home.",
         "sentences": [
           {
             "en": "The heat of the noon sun drove Max to take a break in the cool shade under a big tree.",
@@ -136,7 +126,6 @@
       },
       {
         "page": 8,
-        "scene": "In the warm kitchen at six in the evening, Auntie smiling as she listens to Max share his day's adventures over a big dinner, showing her his pictures and notes; then Max asleep peacefully in bed, dreaming of nature and becoming a wildlife expert.",
         "sentences": [
           {
             "en": "Finally, arriving home at six sharp, Max was greeted in the kitchen by a big dinner and his auntie’s smile.",
@@ -162,235 +151,649 @@
         "n": 1,
         "word": "auntie",
         "pos": "n.",
-        "zh": "aunt 的暱稱"
+        "zh": "aunt 的暱稱",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 13,
+            "form": "auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 1,
+            "form": "auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 0,
+            "form": "Auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 1,
+            "form": "auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 2,
+            "form": "Auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 8,
+            "form": "Auntie",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 18,
+            "form": "auntie's",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 1,
+            "token": 1,
+            "form": "auntie",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "between",
         "pos": "adv.; prep.",
-        "zh": "在中間；介乎兩者之間"
+        "zh": "在中間；介乎兩者之間",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 4,
+            "form": "between",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "body",
         "pos": "n.",
-        "zh": "身體"
+        "zh": "身體",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 18,
+            "form": "body",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "buy",
         "pos": "v.; n.",
-        "zh": "買；購買；便宜貨"
+        "zh": "買；購買；便宜貨",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 9,
+            "form": "buy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "cool",
         "pos": "adj.",
-        "zh": "涼快的；很棒的；酷"
+        "zh": "涼快的；很棒的；酷",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 14,
+            "form": "cool",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "crow",
         "pos": "n.",
-        "zh": "鴉；烏鴉"
+        "zh": "鴉；烏鴉",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 15,
+            "form": "crows",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "cup",
         "pos": "n.",
-        "zh": "杯子"
+        "zh": "杯子",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 20,
+            "form": "cup",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "dance",
         "pos": "n.",
-        "zh": "舞會"
+        "zh": "舞會",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 1,
+            "form": "dance",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "downstairs",
         "pos": "n. adj. adv.",
-        "zh": "樓下（的）；在樓下"
+        "zh": "樓下（的）；在樓下",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 21,
+            "form": "downstairs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "duck",
         "pos": "n.",
-        "zh": "鴨"
+        "zh": "鴨",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 19,
+            "form": "ducks",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "guess",
         "pos": "v.",
-        "zh": "猜"
+        "zh": "猜",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 17,
+            "form": "guess",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "hate",
         "pos": "n.",
-        "zh": "仇恨；憎恨；厭惡"
+        "zh": "仇恨；憎恨；厭惡",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 13,
+            "form": "hate",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "heat",
         "pos": "n.",
-        "zh": "熱氣"
+        "zh": "熱氣",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 1,
+            "form": "heat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "keep",
         "pos": "v.",
-        "zh": "保留；保持"
+        "zh": "保留；保持",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 32,
+            "form": "keep",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "kitchen",
         "pos": "n.",
-        "zh": "廚房"
+        "zh": "廚房",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 11,
+            "form": "kitchen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "lesson",
         "pos": "n.",
-        "zh": "課；教訓"
+        "zh": "課；教訓",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 14,
+            "form": "lesson",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "lunch",
         "pos": "v.",
-        "zh": "吃午餐"
+        "zh": "吃午餐",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 6,
+            "form": "lunching",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "may",
         "pos": "v.",
-        "zh": "可能"
+        "zh": "可能",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 1,
+            "form": "may",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "mouse",
         "pos": "n.",
-        "zh": "老鼠；滑鼠"
+        "zh": "老鼠；滑鼠",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 25,
+            "form": "mice",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "name",
         "pos": "v.",
-        "zh": "給…取名；列舉"
+        "zh": "給…取名；列舉",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 16,
+            "form": "named",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 1,
+            "form": "named",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "nature",
         "pos": "n.",
-        "zh": "自然"
+        "zh": "自然",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "nature",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 3,
+            "token": 8,
+            "form": "nature",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "parent",
         "pos": "n.",
-        "zh": "雙親之一"
+        "zh": "雙親之一",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "parents",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "pool",
         "pos": "n.",
-        "zh": "水池；美式撞球"
+        "zh": "水池；美式撞球",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 4,
+            "form": "pool",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "price",
         "pos": "v.",
-        "zh": "給…定價"
+        "zh": "給…定價",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 32,
+            "form": "priced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "print",
         "pos": "v.",
-        "zh": "印刷；用印刷體寫"
+        "zh": "印刷；用印刷體寫",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 23,
+            "form": "printed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "remember",
         "pos": "v.",
-        "zh": "記得"
+        "zh": "記得",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 21,
+            "form": "remember",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "rule",
         "pos": "n.",
-        "zh": "規則"
+        "zh": "規則",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 2,
+            "form": "rule",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "sharp",
         "pos": "adv.",
-        "zh": "整（指時刻）；銳利地；機警地"
+        "zh": "整（指時刻）；銳利地；機警地",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 5,
+            "form": "sharp",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "sing",
         "pos": "v.",
-        "zh": "唱歌"
+        "zh": "唱歌",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 6,
+            "form": "sing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "skin",
         "pos": "n.",
-        "zh": "皮膚"
+        "zh": "皮膚",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 9,
+            "form": "skin",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "sleep",
         "pos": "n.",
-        "zh": "睡眠；死亡；冬眠"
+        "zh": "睡眠；死亡；冬眠",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 3,
+            "token": 20,
+            "form": "sleep",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "sour",
         "pos": "n. adj.",
-        "zh": "酸（的）（東西）"
+        "zh": "酸（的）（東西）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 16,
+            "form": "sour",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
         "word": "store",
         "pos": "n.",
-        "zh": "商店"
+        "zh": "商店",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "store",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
         "word": "toy",
         "pos": "v.",
-        "zh": "玩弄；戲耍；調情；調戲"
+        "zh": "玩弄；戲耍；調情；調戲",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 0,
+            "form": "Toying",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
         "word": "twenty",
         "pos": "n. adj.",
-        "zh": "二十（的）"
+        "zh": "二十（的）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 5,
+            "form": "twenty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
         "word": "week",
         "pos": "n.",
-        "zh": "星期"
+        "zh": "星期",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 15,
+            "form": "week",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 37,
         "word": "welcome",
         "pos": "adj.",
-        "zh": "受歡迎的；令人愉快的；被允許的"
+        "zh": "受歡迎的；令人愉快的；被允許的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 18,
+            "form": "welcome",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 38,
         "word": "when",
         "pos": "adv.",
-        "zh": "何時"
+        "zh": "何時",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 3,
+            "form": "when",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 39,
         "word": "write",
         "pos": "v.",
-        "zh": "寫"
+        "zh": "寫",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 5,
+            "form": "wrote",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

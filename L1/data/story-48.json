@@ -4,13 +4,9 @@
     "code": "L1U48",
     "title_en": "A Piece of Friendship Memory",
     "title_zh": "一段友誼的回憶",
-    "pdf_page": 129,
-    "character_guide": "The narrator: a cheerful 15-year-old boy, short black hair, green T-shirt, khaki shorts, white sneakers, and a small grey backpack (his hand saw is tucked in the backpack on page 2). Jake: his close friend, also 15, curly brown hair, orange T-shirt, navy shorts, and white sneakers, with a small blue backpack. Both ride the same bicycles all day (the narrator's is red, Jake's is blue). Consistent characters, outfits, and bicycles on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft October afternoon light turning golden at sunset, a quiet green forest with winding trails, a crystal-clear hidden pond, and an old wildflower garden with butterflies. Nostalgic, gentle mood of friendship. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A bright October Friday at the edge of a green forest: the narrator and Jake with their bicycles, ready to explore, the narrator holding a long list of things to do, autumn leaves on the trees.",
         "sentences": [
           {
             "en": "Last October, during the school holidays, I had an adventure I will never forget.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "The two boys riding their bicycles along a country road under the warm noon sun, the narrator's hand saw tucked in his grey backpack, then parking the bikes and walking into the quiet, peaceful forest.",
         "sentences": [
           {
             "en": "We ran a bit late because I had to oil my bike chain and fetch my hand saw, in case fallen branches blocked our way.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside the forest: birds flying through the trees above a winding trail, then the boys swimming and splashing in a small hidden pond with crystal-clear water and fish near the surface, and afterward lying on the grass in the warm afternoon sun.",
         "sentences": [
           {
             "en": "As we followed the winding trails, we saw birds flying through the trees and heard their cheerful songs.",
@@ -76,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "A picnic on the grass by the pond: the boys sharing a sandwich split into two even halves, Jake pointing at a small bug worming through the dirt nearby, both laughing with relief, then heading home along a different route as the sun begins to set.",
         "sentences": [
           {
             "en": "Feeling hungry, we sat down for a picnic and split the last sandwich into two even halves.",
@@ -98,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "An old garden open to everyone at golden sunset: wildflowers growing everywhere, butterflies flying about, the two boys walking through it and talking about their dreams for the future.",
         "sentences": [
           {
             "en": "To our surprise, we found an old garden that was open to the public, with no price to pay to enter.",
@@ -120,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "The two friends walking home together in the warm sunset light, smiling and talking, imagining themselves grown up one day piecing their memories together into a memory book for their future children.",
         "sentences": [
           {
             "en": "I told him my dream was to become a wildlife photographer, because I had always had a deep interest in nature.",
@@ -142,211 +133,547 @@
         "n": 1,
         "word": "bird",
         "pos": "n.",
-        "zh": "鳥"
+        "zh": "鳥",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 8,
+            "form": "birds",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "bug",
         "pos": "v.; n.",
-        "zh": "在...安裝竊聽器；煩擾；激怒；小蟲"
+        "zh": "在...安裝竊聽器；煩擾；激怒；小蟲",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 22,
+            "form": "bug",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "chance",
         "pos": "n.",
-        "zh": "機會"
+        "zh": "機會",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 12,
+            "form": "chance",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "common",
         "pos": "adj.",
-        "zh": "常見的"
+        "zh": "常見的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 3,
+            "form": "common",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "cost",
         "pos": "n.",
-        "zh": "費用；成本"
+        "zh": "費用；成本",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 14,
+            "form": "cost",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "dream",
         "pos": "n.",
-        "zh": "夢"
+        "zh": "夢",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 10,
+            "form": "dreams",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 4,
+            "form": "dream",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "English",
         "pos": "n.",
-        "zh": "英語"
+        "zh": "英語",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 10,
+            "form": "English",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "even",
         "pos": "adj.",
-        "zh": "均勻的；偶數的；平手的"
+        "zh": "均勻的；偶數的；平手的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 15,
+            "form": "even",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "Friday",
         "pos": "n.",
-        "zh": "星期五"
+        "zh": "星期五",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "Friday",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "hard",
         "pos": "adv.",
-        "zh": "辛苦地；猛烈地；牢固地"
+        "zh": "辛苦地；猛烈地；牢固地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "hard",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "holiday",
         "pos": "n.",
-        "zh": "假日"
+        "zh": "假日",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "holidays",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "interest",
         "pos": "n.",
-        "zh": "興趣"
+        "zh": "興趣",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 18,
+            "form": "interest",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "kiss",
         "pos": "v.",
-        "zh": "親吻"
+        "zh": "親吻",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 10,
+            "form": "kissing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "late",
         "pos": "adv.",
-        "zh": "遲到；來不及；晚"
+        "zh": "遲到；來不及；晚",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 4,
+            "form": "late",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "list",
         "pos": "n.",
-        "zh": "單子"
+        "zh": "單子",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 16,
+            "form": "list",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "lucky",
         "pos": "adj.",
-        "zh": "幸運的"
+        "zh": "幸運的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 3,
+            "form": "lucky",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "meet",
         "pos": "n.",
-        "zh": "集會；競賽大會"
+        "zh": "集會；競賽大會",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 10,
+            "form": "meet",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "new",
         "pos": "adj.",
-        "zh": "新的"
+        "zh": "新的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 17,
+            "form": "new",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "noon",
         "pos": "n.",
-        "zh": "中午"
+        "zh": "中午",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 8,
+            "form": "noon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "October",
         "pos": "n.",
-        "zh": "十月"
+        "zh": "十月",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 1,
+            "form": "October",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "oil",
         "pos": "v.",
-        "zh": "給...加潤滑油；賄賂"
+        "zh": "給...加潤滑油；賄賂",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "oil",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "piece",
         "pos": "v.",
-        "zh": "拼湊；拼合；修理；修補"
+        "zh": "拼湊；拼合；修理；修補",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 8,
+            "form": "piece",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "place",
         "pos": "n.",
-        "zh": "地方"
+        "zh": "地方",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 20,
+            "form": "place",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "price",
         "pos": "n.",
-        "zh": "價錢"
+        "zh": "價錢",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 16,
+            "form": "price",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "public",
         "pos": "n.",
-        "zh": "公眾；民眾"
+        "zh": "公眾；民眾",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 13,
+            "form": "public",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "quiet",
         "pos": "adj.",
-        "zh": "安靜的"
+        "zh": "安靜的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 3,
+            "form": "quiet",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "saw",
         "pos": "n.",
-        "zh": "鋸子；鋸條"
+        "zh": "鋸子；鋸條",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 17,
+            "form": "saw",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "scare",
         "pos": "n.",
-        "zh": "驚恐；驚嚇"
+        "zh": "驚恐；驚嚇",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 5,
+            "form": "scare",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "sleep",
         "pos": "v.",
-        "zh": "睡覺"
+        "zh": "睡覺",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 31,
+            "form": "sleep",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "soil",
         "pos": "v.",
-        "zh": "弄髒"
+        "zh": "弄髒",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 17,
+            "form": "soil",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "strange",
         "pos": "adj.",
-        "zh": "奇怪的"
+        "zh": "奇怪的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 6,
+            "form": "strange",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "swim",
         "pos": "v.",
-        "zh": "游泳"
+        "zh": "游泳",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 14,
+            "form": "swimming",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "swim",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
         "word": "walk",
         "pos": "v.",
-        "zh": "走路"
+        "zh": "走路",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 5,
+            "form": "walked",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 2,
+            "form": "walked",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
         "word": "while",
         "pos": "v.",
-        "zh": "消磨（時光）；輕鬆地度過"
+        "zh": "消磨（時光）；輕鬆地度過",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 8,
+            "form": "while",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
         "word": "worm",
         "pos": "v.",
-        "zh": "蠕動；潛行；鑽入"
+        "zh": "蠕動；潛行；鑽入",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 7,
+            "form": "worming",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

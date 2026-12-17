@@ -4,13 +4,9 @@
     "code": "L1U5",
     "title_en": "The Blossom Guardians",
     "title_zh": "花朵的守護者",
-    "pdf_page": 17,
-    "character_guide": "John: 16-year-old Taiwanese boy, short black hair, cheerful and hardworking, green work shirt with rolled-up sleeves, brown work pants, straw hat, gardening gloves tucked in his pocket. Eric (John's papa): kind Taiwanese man in his late 40s, short black hair with a little gray, gentle smile, blue plaid work shirt, dark work pants, straw hat. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small family-owned flower farm in Taiwan with flowering plants and cherry blossom trees in different seasons, green fields and gentle hills. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A small family-owned farm of about thirteen acres: John and his papa Eric standing together in front of their farmhouse and flowering fields, ready to work side by side as they do every day.",
         "sentences": [
           {
             "en": "On a small family-owned farm lived John and his papa, Eric.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "John working happily as a farmer alongside his father among rows of beautiful flowering plants that bloom all year round, a rich and lovely scene different from other farms.",
         "sentences": [
           {
             "en": "John loved working as a farmer alongside his father, as it gave him a sense of joy and a feeling of being part of something important.",
@@ -46,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "Thousands of visitors admiring blossoms of many kinds in different seasons; John and Eric digging holes, planting and watering trees, and coating trunks in winter with their tool sets, smiling at the shining faces of the visitors.",
         "sentences": [
           {
             "en": "In different seasons, the farm would welcome visits from thousands of people eager to view various types of blossoms.",
@@ -64,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "Early spring under blooming cherry blossom trees after the tourists have left: John doing his daily thorough check of the farm, then stopping in surprise at many twigs lying on the ground.",
         "sentences": [
           {
             "en": "One day in early spring, when the cherry blossoms were blooming, after all the tourists had left, John gave the farm a thorough check.",
@@ -82,7 +75,6 @@
       },
       {
         "page": 5,
-        "scene": "Close view of snapped cherry twigs still carrying buds on the ground beneath trees grouped by blooming time; John cleaning up all the mess, upset, and telling his papa he will not open the farm again.",
         "sentences": [
           {
             "en": "Many of the twigs still had buds on them (John and his father had classed the cherry trees by their different blooming times).",
@@ -100,7 +92,6 @@
       },
       {
         "page": 6,
-        "scene": "Eric gently comforting John among the cherry blossoms in soft evening light, both looking out over the beautiful farm that most people respect and enjoy.",
         "sentences": [
           {
             "en": "Eric said, “We shall not stop doing what is right just because of something unpleasant along the way.",
@@ -118,151 +109,365 @@
         "n": 1,
         "word": "again",
         "pos": "adv.",
-        "zh": "再一次"
+        "zh": "再一次",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 21,
+            "form": "again",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "agreement",
         "pos": "n.",
-        "zh": "同意"
+        "zh": "同意",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 7,
+            "form": "agreement",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "class",
         "pos": "v.",
-        "zh": "把…分類；把…分等級"
+        "zh": "把…分類；把…分等級",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 14,
+            "form": "classed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "clean",
         "pos": "n.",
-        "zh": "打掃；去垢"
+        "zh": "打掃；去垢",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 3,
+            "form": "clean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "coat",
         "pos": "v.",
-        "zh": "塗在…上；給…穿上外套"
+        "zh": "塗在…上；給…穿上外套",
+        "marks": []
       },
       {
         "n": 6,
         "word": "farmer",
         "pos": "n.",
-        "zh": "農夫"
+        "zh": "農夫",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 5,
+            "form": "farmer",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "flower",
         "pos": "v.",
-        "zh": "開花；發育；成熟；繁榮"
+        "zh": "開花；發育；成熟；繁榮",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 17,
+            "form": "flower",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "history",
         "pos": "n.",
-        "zh": "歷史"
+        "zh": "歷史",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 1,
+            "form": "history",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "hole",
         "pos": "v.",
-        "zh": "鑿洞於；穿孔於；進入洞中"
+        "zh": "鑿洞於；穿孔於；進入洞中",
+        "marks": []
       },
       {
         "n": 10,
         "word": "job",
         "pos": "n.",
-        "zh": "職業；工作"
+        "zh": "職業；工作",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 17,
+            "form": "job",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "joy",
         "pos": "n.",
-        "zh": "歡喜；樂趣"
+        "zh": "歡喜；樂趣",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 16,
+            "form": "joy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "other",
         "pos": "adj.",
-        "zh": "其他的"
+        "zh": "其他的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 10,
+            "form": "other",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "papa",
         "pos": "n.",
-        "zh": "爸爸"
+        "zh": "爸爸",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "papa",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 4,
+            "form": "papa",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 11,
+            "form": "papa",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "scene",
         "pos": "n.",
-        "zh": "景色；場面"
+        "zh": "景色；場面",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 22,
+            "form": "scene",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 4,
+            "form": "scene",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "selfish",
         "pos": "adj.",
-        "zh": "自私的"
+        "zh": "自私的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 2,
+            "form": "selfish",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "set",
         "pos": "n.",
-        "zh": "套；組"
+        "zh": "套；組",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 41,
+            "form": "sets",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "shine",
         "pos": "n.",
-        "zh": "光；光亮；光澤；擦亮；陽光；晴天"
+        "zh": "光；光亮；光澤；擦亮；陽光；晴天",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "shine",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "something",
         "pos": "n.",
-        "zh": "某人；某事；重要的人（或事物）"
+        "zh": "某人；某事；重要的人（或事物）",
+        "marks": []
       },
       {
         "n": 19,
         "word": "special",
         "pos": "adj.",
-        "zh": "特別的"
+        "zh": "特別的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 3,
+            "form": "special",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "thirteen",
         "pos": "n.; adj.",
-        "zh": "十三（的）"
+        "zh": "十三（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "thirteen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "view",
         "pos": "v.",
-        "zh": "察看；將…看成是"
+        "zh": "察看；將…看成是",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "view",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "visit",
         "pos": "n.",
-        "zh": "訪問"
+        "zh": "訪問",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "visits",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "welcome",
         "pos": "v.",
-        "zh": "歡迎"
+        "zh": "歡迎",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 6,
+            "form": "welcome",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "whole",
         "pos": "n.",
-        "zh": "全部；全體；整體"
+        "zh": "全部；全體；整體",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 2,
+            "form": "whole",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "yet",
         "pos": "adv.",
-        "zh": "尚未；但是"
+        "zh": "尚未；但是",
+        "marks": []
       }
     ]
   }

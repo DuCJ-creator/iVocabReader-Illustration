@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, green mountains, open fields, low hills, a peaceful pond with ducks, and a cozy study in the evening. Cheerful, gentle mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Anna: a brave young woman in her late twenties, long dark-brown hair in a ponytail, warm smile; she wears a rust-red T-shirt, blue jeans, and hiking shoes all day, with a large backpack over her shoulders outdoors (backpack off at the pond and at home) and a camera on a strap. Tom: her friendly artist friend in his late twenties, short brown hair; he wears a light-green shirt, khaki trousers, and carries an easel and paint tubes by the pond. The pond, ducks, picnic basket, and framed nature photos look the same wherever they appear. Consistent characters and outfits on every page.",
+    "unit": 42,
     "code": "L1U42",
+    "title_en": "A Day in Nature",
+    "title_zh": "大自然中的一天",
     "pages": [
       {
         "page": 1,
-        "scene": "Anna at home near green mountains on a sunny November morning, camera in hand, deciding to go on a small adventure; clean air and pleasant sunshine outside her window.",
         "sentences": [
           {
             "en": "Anna, a young and brave woman, lived near the mountains.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Anna setting out with her backpack over her shoulders, walking past wide open fields and low green hills under a blue sky, then arriving at a small pond where a few ducks swim peacefully in a line; Anna pausing to take in the beauty around her.",
         "sentences": [
           {
             "en": "With her backpack over her shoulders, Anna set out.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Anna by the pond looking up at the beautiful earth and sky in wonder, then enjoying a picnic lunch with a sandwich, a small salad, and a fork, lost in memories of climbing the nearby mountain and the view from its top.",
         "sentences": [
           {
             "en": "She wondered whether God had created this beautiful earth.",
@@ -72,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "Anna reflecting peacefully by the pond, then turning in surprise as her friend Tom, an artist with his easel, shouts her name from a distance and joins her, showing her his empty paint tubes.",
         "sentences": [
           {
             "en": "Anna believed that every experience was a chance to learn and grow.",
@@ -94,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "Anna teasing Tom with a mischievous smile while holding up her camera, Tom thanking her warmly, both bursting out laughing by the pond, then walking home together in lovely afternoon light after taking many photos.",
         "sentences": [
           {
             "en": "“Don't worry — I have my camera. But you'll have to pay me for the photos!” Anna said with a mischievous smile.",
@@ -116,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "Evening at home: Anna hanging framed prints of her nature photos on her study wall, then shutting the study door and going to bed tired but happy, dreaming of another adventure and beautiful moments waiting to be captured.",
         "sentences": [
           {
             "en": "At home, Anna chose some of her best photos, had prints made of them, sized each print to fit its frame, and hung them on the wall of her study; each picture reminded her of the wonderful time she had spent outdoors.",
@@ -137,208 +132,557 @@
         ]
       }
     ],
-    "pdf_page": 113,
-    "title_en": "A Day in Nature",
-    "title_zh": "大自然中的一天",
-    "unit": 42,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adj.",
         "word": "another",
-        "zh": "另一個"
+        "pos": "adj.",
+        "zh": "另一個",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 13,
+            "form": "another",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "camera",
-        "zh": "照相機"
+        "pos": "n.",
+        "zh": "照相機",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 14,
+            "form": "camera",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 5,
+            "form": "camera",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 15,
+            "form": "camera",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "adj.",
         "word": "clean",
-        "zh": "乾淨的"
+        "pos": "adj.",
+        "zh": "乾淨的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 8,
+            "form": "clean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "adj.",
         "word": "dear",
-        "zh": "親愛的"
+        "pos": "adj.",
+        "zh": "親愛的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "dear",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "adj.",
         "word": "few",
-        "zh": "少數的；一些"
+        "pos": "adj.",
+        "zh": "少數的；一些",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 8,
+            "form": "few",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "fork",
-        "zh": "叉子"
+        "pos": "n.",
+        "zh": "叉子",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 24,
+            "form": "fork",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "go",
-        "zh": "輪到的機會；嘗試"
+        "pos": "n.",
+        "zh": "輪到的機會；嘗試",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 14,
+            "form": "go",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "god",
-        "zh": "上帝"
+        "pos": "n.",
+        "zh": "上帝",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 3,
+            "form": "God",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "guess",
-        "zh": "猜測"
+        "pos": "n.",
+        "zh": "猜測",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 8,
+            "form": "guess",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "line",
-        "zh": "線；隊伍"
+        "pos": "n.",
+        "zh": "線；隊伍",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 15,
+            "form": "line",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "love",
-        "zh": "愛好；喜歡"
+        "pos": "v.",
+        "zh": "愛好；喜歡",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "loved",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 8,
+            "form": "loved",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "adj.",
         "word": "low",
-        "zh": "低的；矮的"
+        "pos": "adj.",
+        "zh": "低的；矮的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 8,
+            "form": "low",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "mountain",
-        "zh": "山"
+        "pos": "n.",
+        "zh": "山",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 9,
+            "form": "mountains",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 17,
+            "form": "mountain",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "movie",
-        "zh": "電影"
+        "pos": "n.",
+        "zh": "電影",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 18,
+            "form": "movie",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "November",
-        "zh": "十一月"
+        "pos": "n.",
+        "zh": "十一月",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "November",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "adv.",
         "word": "once",
-        "zh": "一次"
+        "pos": "adv.",
+        "zh": "一次",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 0,
+            "form": "Once",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "adj.",
         "word": "open",
-        "zh": "打開的；空曠的；未定的；營業的；公開的"
+        "pos": "adj.",
+        "zh": "打開的；空曠的；未定的；營業的；公開的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 5,
+            "form": "open",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "paint",
-        "zh": "油漆；塗料"
+        "pos": "n.",
+        "zh": "油漆；塗料",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 9,
+            "form": "painting",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 8,
+            "form": "paint",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "prep.",
         "word": "past",
-        "zh": "走過；晚於"
+        "pos": "prep.",
+        "zh": "走過；晚於",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 3,
+            "form": "past",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "pay",
-        "zh": "付錢"
+        "pos": "v.",
+        "zh": "付錢",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 10,
+            "form": "pay",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "pond",
-        "zh": "池塘"
+        "pos": "n.",
+        "zh": "池塘",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 5,
+            "form": "pond",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 18,
+            "form": "pond",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "print",
-        "zh": "圖片印刷品；出版物；印刷字體"
+        "pos": "n.",
+        "zh": "圖片印刷品；出版物；印刷字體",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 10,
+            "form": "prints",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 16,
+            "form": "print",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "adv.",
         "word": "quite",
-        "zh": "完全地；相當"
+        "pos": "adv.",
+        "zh": "完全地；相當",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 13,
+            "form": "quite",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "reach",
-        "zh": "可及之範圍"
+        "pos": "n.",
+        "zh": "可及之範圍",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 10,
+            "form": "reach",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n.",
         "word": "shoulder",
-        "zh": "肩膀"
+        "pos": "n.",
+        "zh": "肩膀",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 5,
+            "form": "shoulders",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "v.",
         "word": "shout",
-        "zh": "呼叫"
+        "pos": "v.",
+        "zh": "呼叫",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 4,
+            "form": "shouting",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "v.",
         "word": "shut",
-        "zh": "關閉"
+        "pos": "v.",
+        "zh": "關閉",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 5,
+            "form": "shut",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "v.",
         "word": "size",
-        "zh": "按一定尺寸製作；估算"
+        "pos": "v.",
+        "zh": "按一定尺寸製作；估算",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 14,
+            "form": "sized",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "v.",
         "word": "thank",
-        "zh": "感謝"
+        "pos": "v.",
+        "zh": "感謝",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 1,
+            "form": "thank",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "think",
-        "zh": "想"
+        "pos": "v.",
+        "zh": "想",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 3,
+            "form": "think",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "n.",
         "word": "time",
-        "zh": "時間；次數"
+        "pos": "n.",
+        "zh": "時間；次數",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "time",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 37,
+            "form": "time",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
-        "pos": "n.",
         "word": "woman",
-        "zh": "女人"
+        "pos": "n.",
+        "zh": "女人",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "woman",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
-        "pos": "adj.",
         "word": "true",
-        "zh": "真實的；正確的"
+        "pos": "adj.",
+        "zh": "真實的；正確的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 8,
+            "form": "true",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

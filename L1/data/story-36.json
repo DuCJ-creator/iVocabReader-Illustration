@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a bright school classroom and schoolyard, a quiet park at dusk, and a cozy home birthday party in the evening. Hopeful, gentle mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Jake: a kind 17-year-old boy, short dark-brown hair, warm brown eyes, gentle smile; he wears a grey sweater over a white collared shirt and dark trousers at school, and puts on a black coat in the evening park scene. Adam: Jake's best friend, also 17, curly black hair, cheerful grin, navy-blue hoodie and jeans. Classmates: friendly teenagers in casual school clothes. Jake's family and friends at the birthday party: warm, casually dressed adults and teenagers. The white paper airplane looks the same on every page. Consistent characters and outfits on every page.",
+    "unit": 36,
     "code": "L1U36",
+    "title_en": "A “Flight”",
+    "title_zh": "一次「飛行」",
     "pages": [
       {
         "page": 1,
-        "scene": "A bright school classroom: kind Jake smiling and helping a classmate, friends gathered warmly around him; then Jake holding a white paper airplane by an open window during a school contest, the airplane flying out toward the school roof, classmates watching in amazement.",
         "sentences": [
           {
             "en": "Jake was a kind-hearted person who was always ready to help others.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "The white paper airplane gliding smoothly through the air outside the school, curving gracefully like a snake over the schoolyard toward the roof; below, Jake and his best friend Adam looking up in amazement and joy, classmates cheering.",
         "sentences": [
           {
             "en": "It glided smoothly through the air, curving like a snake, and flew farther than he had expected.",
@@ -46,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "The final round in the schoolyard: Jake throwing his paper airplane with all his power, but the airplane soon falling to the ground; Jake down on his knees picking it up while concerned friends and classmates gather around him kindly.",
         "sentences": [
           {
             "en": "In the final round, Jake threw his paper airplane into the air with all his power.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Jake smiling bravely at his worried friends in the schoolyard, then parting from them with a disappointed look; later, Jake walking home alone and stopping in a quiet, empty park in the late afternoon light.",
         "sentences": [
           {
             "en": "Jake smiled and said, “Well, failure happens to everyone; it is not the worst. Don't worry; I'm fine.”",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "Jake sitting quietly alone in the empty park at dusk, looking down at his paper airplane and thinking, then feeling calmer; he puts on his black coat and walks home under the soft evening sky.",
         "sentences": [
           {
             "en": "Though he knew that he could not rule everything that happened in his life, and that there would always be things he could not control, Jake still felt a bit down.",
@@ -108,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "A cozy home birthday party in the evening: Jake opening the door in surprise, his family and friends gathered around smiling, a table full of dishes and a plate of his favorite cookies, warm golden light, joyful ending.",
         "sentences": [
           {
             "en": "When he got home, he was surprised to find a party waiting for him.",
@@ -129,190 +124,512 @@
         ]
       }
     ],
-    "pdf_page": 98,
-    "title_en": "A “Flight”",
-    "title_zh": "一次「飛行」",
-    "unit": 36,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adv.",
         "word": "about",
-        "zh": "在四周；在附近；大約"
+        "pos": "adv.",
+        "zh": "在四周；在附近；大約",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 11,
+            "form": "about",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "airplane",
-        "zh": "飛機"
+        "pos": "n.",
+        "zh": "飛機",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 6,
+            "form": "airplane",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 9,
+            "form": "airplane",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 8,
+            "form": "airplane",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 4,
+            "form": "airplane",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "prep.",
         "word": "among",
-        "zh": "在...之中"
+        "pos": "prep.",
+        "zh": "在...之中",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "among",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "adj.; n.",
         "word": "black",
-        "zh": "黑色的；黑色"
+        "pos": "adj.; n.",
+        "zh": "黑色的；黑色",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 9,
+            "form": "black",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "coat",
-        "zh": "外套"
+        "pos": "n.",
+        "zh": "外套",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 10,
+            "form": "coat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "v.",
         "word": "continue",
-        "zh": "繼續"
+        "pos": "v.",
+        "zh": "繼續",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 14,
+            "form": "continue",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "n.",
         "word": "cookie",
-        "zh": "餅乾"
+        "pos": "n.",
+        "zh": "餅乾",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 13,
+            "form": "cookies",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "dish",
-        "zh": "盤子；一盤菜"
+        "pos": "n.",
+        "zh": "盤子；一盤菜",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 6,
+            "form": "dishes",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "knee",
-        "zh": "膝蓋"
+        "pos": "n.",
+        "zh": "膝蓋",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "knees",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "love",
-        "zh": "愛"
+        "pos": "n.",
+        "zh": "愛",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 17,
+            "form": "love",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "adv.",
         "word": "more",
-        "zh": "更多；另外；再"
+        "pos": "adv.",
+        "zh": "更多；另外；再",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 13,
+            "form": "more",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "prep.",
         "word": "of",
-        "zh": "...的"
+        "pos": "prep.",
+        "zh": "...的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 7,
+            "form": "of",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 3,
+            "form": "of",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 10,
+            "form": "of",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "paper",
-        "zh": "紙張"
+        "pos": "n.",
+        "zh": "紙張",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 5,
+            "form": "paper",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "paper",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "part",
-        "zh": "使分開；使分離；斷裂；告別"
+        "pos": "v.",
+        "zh": "使分開；使分離；斷裂；告別",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 3,
+            "form": "parted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "party",
-        "zh": "派對；黨派；當事人；一方"
+        "pos": "n.",
+        "zh": "派對；黨派；當事人；一方",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 10,
+            "form": "party",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "past",
-        "zh": "過去；昔日；往事；經歷；過去式"
+        "pos": "n.",
+        "zh": "過去；昔日；往事；經歷；過去式",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 11,
+            "form": "past",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "person",
-        "zh": "人"
+        "pos": "n.",
+        "zh": "人",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "person",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "power",
-        "zh": "權力；動力"
+        "pos": "n.",
+        "zh": "權力；動力",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 15,
+            "form": "power",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "roof",
-        "zh": "屋頂"
+        "pos": "n.",
+        "zh": "屋頂",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 22,
+            "form": "roof",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "rule",
-        "zh": "統治；裁決"
+        "pos": "v.",
+        "zh": "統治；裁決",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "rule",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "school",
-        "zh": "學校"
+        "pos": "n.",
+        "zh": "學校",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "school",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 1,
+            "form": "school",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n. adj.",
         "word": "seventeen",
-        "zh": "十七（的）"
+        "pos": "n. adj.",
+        "zh": "十七（的）",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 17,
+            "form": "seventeen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "snake",
-        "zh": "蛇"
+        "pos": "n.",
+        "zh": "蛇",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "snake",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "adj.",
         "word": "sweet",
-        "zh": "甜的"
+        "pos": "adj.",
+        "zh": "甜的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 8,
+            "form": "sweet",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n.",
         "word": "table",
-        "zh": "桌子；表；目錄"
+        "pos": "n.",
+        "zh": "桌子；表；目錄",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 2,
+            "form": "table",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "adv.",
         "word": "this",
-        "zh": "這麼；這樣地"
+        "pos": "adv.",
+        "zh": "這麼；這樣地",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 12,
+            "form": "this",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 15,
+            "form": "this",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "conj.",
         "word": "though",
-        "zh": "雖然"
+        "pos": "conj.",
+        "zh": "雖然",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 0,
+            "form": "Though",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "n.",
         "word": "total",
-        "zh": "總額"
+        "pos": "n.",
+        "zh": "總額",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 2,
+            "form": "total",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "conj.",
         "word": "whether",
-        "zh": "是否"
+        "pos": "conj.",
+        "zh": "是否",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 8,
+            "form": "whether",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "n.",
         "word": "worst",
-        "zh": "最壞者；最壞的部分；最壞的情況"
+        "pos": "n.",
+        "zh": "最壞者；最壞的部分；最壞的情況",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 13,
+            "form": "worst",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

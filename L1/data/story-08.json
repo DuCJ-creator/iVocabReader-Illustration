@@ -4,13 +4,9 @@
     "code": "L1U8",
     "title_en": "The White-Haired Girl",
     "title_zh": "白髮女孩",
-    "pdf_page": 25,
-    "character_guide": "Crystal: 11-year-old girl, long wavy snow-white hair, blue-green eyes, fair skin, gentle shy smile; everyday outfit a soft sage-green dress with a cream cardigan and brown shoes, and on the final page her favorite purple dress with a beautiful bow tied in her hair. Mum: warm Taiwanese mother in her late 30s, dark brown hair in a bun, kind smile, light blouse and long skirt (simple cook's apron only when arriving from the restaurant). Dream meeting people: friendly ordinary villagers of mixed ages; the man chairing the meeting is in his 40s with glasses, a light shirt, holding a pen. The old tall oak tree in the backyard is the same great gnarled tree on every page. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, quiet small-village backyard with a great old oak tree, cozy house and garden, golden sunset and gentle dream-meeting-room scenes. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "In a small village, a little girl with long, snow-white hair feels different from everyone else and prefers to be alone, even though her mother has cared for her with love since birth; a quiet village backyard in soft morning light.",
         "sentences": [
           {
             "en": "In a small village, a little girl was born with hair as white as snow, and her name was Crystal.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Crystal sitting on a wooden chair below the great oak tree in the backyard, sunning herself with a storybook and a small radio, watching the sun rise in the east and set in the west, feeling warm and at home; then sitting under the tree as usual one day, enjoying herself.",
         "sentences": [
           {
             "en": "On a sunny day, she would sit on a chair below the branches of the tree, watch the sun rise in the east, sun herself, listen to some live music on the radio, read stories about grand adventures, and also watch the sun set in the west.",
@@ -46,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "Crystal asleep in her chair under the oak tree as a darker shade of gray clouds the sky before rain; in her dream she finds herself among many friendly people in a meeting room, with bottles of cola and plates of pies served on a big table, wondering why she is there while everyone treats her as a key part of the group.",
         "sentences": [
           {
             "en": "Then she fell asleep, and didn't notice that the sky had clouded over with a darker shade of gray, a sign that rain was soon to come.",
@@ -68,7 +62,6 @@
       },
       {
         "page": 4,
-        "scene": "In the dream meeting room, no one pays special attention to Crystal or her white hair; a kind man with a pen in hand chairs a meeting about an adventure to the west, and Crystal, excited, joins the discussion, drinking cola, eating pie, and laughing loudly with everyone.",
         "sentences": [
           {
             "en": "No one seemed to pay any special attention to her or her hair.",
@@ -90,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "Crystal secretly pocketing a pie in the dream for her mum, then a bell rings and she wakes up under the oak tree realizing it was just a dream, her heart light and free, wondering if the world outside might not be so bad after all.",
         "sentences": [
           {
             "en": "Secretly, she pocketed a pie, thinking, \"Mum would love it.\"",
@@ -112,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "Golden sunset at the end of the day, fresh air after the rain sign has gone; Crystal's mum, just finished her work as a cook at the local restaurant, comes to the backyard to pick her up, and Crystal asks if she can come to town with her tomorrow.",
         "sentences": [
           {
             "en": "Near the end of the day, the sun set, painting the sky gold.",
@@ -134,7 +125,6 @@
       },
       {
         "page": 7,
-        "scene": "Mum surprised and happy at Crystal's change; the next morning Mum has her car serviced early and gets ready, since car-pooling with others no longer works now that her daughter is willing to step out together with her.",
         "sentences": [
           {
             "en": "\"Wow, sure, my dear!\" Mum was so surprised.",
@@ -156,7 +146,6 @@
       },
       {
         "page": 8,
-        "scene": "Crystal coming out of the house with a beautiful bow tied in her white hair, wearing her favorite purple dress, as Mum opens the car door for her, both smiling, knowing it is going to be a great day.",
         "sentences": [
           {
             "en": "When Crystal came out of the house, Mum opened the door for her.",
@@ -178,223 +167,591 @@
         "n": 1,
         "word": "also",
         "pos": "adv.",
-        "zh": "也"
+        "zh": "也",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 39,
+            "form": "also",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "bell",
         "pos": "n.",
-        "zh": "鈴；鐘"
+        "zh": "鈴；鐘",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "bell",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "below",
         "pos": "adv.; prep.",
-        "zh": "在下面；到下面"
+        "zh": "在下面；到下面",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "below",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "blood",
         "pos": "n.",
-        "zh": "血"
+        "zh": "血",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 20,
+            "form": "blood",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "chair",
         "pos": "n.",
-        "zh": "椅子"
+        "zh": "椅子",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "chair",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "chance",
         "pos": "v.",
-        "zh": "冒…的險；賭（錢）；碰巧"
+        "zh": "冒…的險；賭（錢）；碰巧",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 26,
+            "form": "chanced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "cloud",
         "pos": "v.",
-        "zh": "陰雲密佈；變暗；變模糊；變混濁"
+        "zh": "陰雲密佈；變暗；變模糊；變混濁",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 11,
+            "form": "clouded",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "cola",
         "pos": "n.",
-        "zh": "可樂"
+        "zh": "可樂",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 15,
+            "form": "cola",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 6,
+            "form": "cola",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "cook",
         "pos": "n.",
-        "zh": "廚師"
+        "zh": "廚師",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 10,
+            "form": "cook",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "early",
         "pos": "adv.",
-        "zh": "早；提早"
+        "zh": "早；提早",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 8,
+            "form": "early",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "east",
         "pos": "n.; adj.",
-        "zh": "東方（的）"
+        "zh": "東方（的）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 22,
+            "form": "east",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "gray",
         "pos": "n.; adj.",
-        "zh": "灰色（的）（美式拼寫）"
+        "zh": "灰色（的）（美式拼寫）",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 18,
+            "form": "gray",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "home",
         "pos": "adj.",
-        "zh": "家庭的；國內的"
+        "zh": "家庭的；國內的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 17,
+            "form": "home",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "key",
         "pos": "adj.",
-        "zh": "重要的；基本的；關鍵的"
+        "zh": "重要的；基本的；關鍵的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 9,
+            "form": "key",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "little",
         "pos": "adj.",
-        "zh": "很少的；小的"
+        "zh": "很少的；小的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 5,
+            "form": "little",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "live",
         "pos": "adj.",
-        "zh": "活的；有生命的；燃著的；實況播送的"
+        "zh": "活的；有生命的；燃著的；實況播送的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 28,
+            "form": "live",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "mother",
         "pos": "v.",
-        "zh": "生下；產生出；像母親般照顧"
+        "zh": "生下；產生出；像母親般照顧",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "mothered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "open",
         "pos": "v.",
-        "zh": "打開"
+        "zh": "打開",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 8,
+            "form": "opened",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "out",
         "pos": "adv.; prep.",
-        "zh": "在外地"
+        "zh": "在外地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 28,
+            "form": "out",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 18,
+            "form": "out",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 3,
+            "form": "out",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "pen",
         "pos": "n.",
-        "zh": "原子筆；墨水筆；畜欄"
+        "zh": "原子筆；墨水筆；畜欄",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 4,
+            "form": "pen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "pie",
         "pos": "n.",
-        "zh": "派（食品）"
+        "zh": "派（食品）",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 19,
+            "form": "pies",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 8,
+            "form": "pies",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 4,
+            "form": "pie",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "pocket",
         "pos": "v.",
-        "zh": "侵吞；擊（球）落袋；忍受"
+        "zh": "侵吞；擊（球）落袋；忍受",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 2,
+            "form": "pocketed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "pool",
         "pos": "v.",
-        "zh": "合辦；聯營"
+        "zh": "合辦；聯營",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 4,
+            "form": "pool",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "purple",
         "pos": "n.; adj.",
-        "zh": "紫色（的）"
+        "zh": "紫色（的）",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 1,
+            "token": 17,
+            "form": "purple",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "reason",
         "pos": "v.",
-        "zh": "推論；推理"
+        "zh": "推論；推理",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 2,
+            "form": "reason",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "serve",
         "pos": "v.",
-        "zh": "服務"
+        "zh": "服務",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 20,
+            "form": "served",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "service",
         "pos": "v.",
-        "zh": "維修；保養"
+        "zh": "維修；保養",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 7,
+            "form": "serviced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "size",
         "pos": "n.",
-        "zh": "大小；尺寸"
+        "zh": "大小；尺寸",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 26,
+            "form": "size",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "smell",
         "pos": "v.",
-        "zh": "聞"
+        "zh": "聞",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 2,
+            "form": "smelled",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "soon",
         "pos": "adv.",
-        "zh": "即刻；不久"
+        "zh": "即刻；不久",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 24,
+            "form": "soon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "soul",
         "pos": "n.",
-        "zh": "靈魂"
+        "zh": "靈魂",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 16,
+            "form": "soul",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "sun",
         "pos": "v.",
-        "zh": "曬；曝；曬太陽"
+        "zh": "曬；曝；曬太陽",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 23,
+            "form": "sun",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 33,
         "word": "tall",
         "pos": "adj.",
-        "zh": "高的"
+        "zh": "高的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 7,
+            "form": "tall",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
         "word": "tie",
         "pos": "v.",
-        "zh": "綁；繫"
+        "zh": "綁；繫",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 1,
+            "token": 5,
+            "form": "tied",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
         "word": "weather",
         "pos": "v.",
-        "zh": "經受到；使風化；褪色；損壞"
+        "zh": "經受到；使風化；褪色；損壞",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 13,
+            "form": "weathered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
         "word": "west",
         "pos": "adv.",
-        "zh": "向西方"
+        "zh": "向西方",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 18,
+            "form": "west",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 37,
         "word": "white",
         "pos": "n.; adj.",
-        "zh": "白色（的）"
+        "zh": "白色（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 12,
+            "form": "white",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

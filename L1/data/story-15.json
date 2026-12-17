@@ -4,13 +4,9 @@
     "code": "L1U15",
     "title_en": "Grandmothers' Hat Factory",
     "title_zh": "奶奶們的帽子工廠",
-    "pdf_page": 42,
-    "character_guide": "The grandmothers: a large group of kind elderly women with silver or white hair in buns, glasses, colorful cardigans and floral aprons, knitting and sewing at long wooden tables; keep the same few faces in the foreground on every page, especially the lead grandmother with a silver bun, round glasses, a teal cardigan and a floral apron. Jerry's father: a man in his late 30s with short dark hair and a tired, gentle face, wearing a brown jacket, a plain shirt and dusty gray pants. Jerry (seen only in the photo on the last page): a young boy with no hair, smiling weakly but happily, wearing the finished deep-blue knitted hat with a pompom, a knitted picture of a little spaceman standing on the moon, and a scarf-like part covering his neck, holding a beautiful glass planet. Townspeople: friendly small-town factory workers in simple everyday clothes. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a cozy small factory town on the South Island with small workshops, and the warm interior of the grandmothers' hat factory with long wooden tables, balls of yarn, sewing tools and colorful hats. Gentle, hopeful mood even in the sad ending. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A cozy small town on the South Island where neighbours live close together; small factories along one street, including a glass factory, a hat factory, a lamp factory and a rubber factory, with townspeople walking proudly to work in the morning.",
         "sentences": [
           {
             "en": "In a small town on the South Island, the people lived close together, and most of them made a living by working in one of its many factories: a glass factory, a hat factory, a lamp factory, a rubber factory, and so on.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Inside the warm hat factory: a large group of ninety elderly grandmothers with silver buns, glasses, cardigans and floral aprons, skillfully knitting, sewing and coloring hats at long wooden tables covered with yarn and colorful hats.",
         "sentences": [
           {
             "en": "Perhaps the most special group of all was the ninety grandmothers who worked in the hat factory.",
@@ -50,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "A foggy Thursday afternoon outside the hat factory, thick fog covering the small town; inside, the grandmothers work and chat happily together until a nervous man in dusty gray pants appears at the door.",
         "sentences": [
           {
             "en": "One Thursday afternoon, the weather turned bad, and a thick fog covered the town.",
@@ -72,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Inside the hat factory, several kind grandmothers lead Jerry's father in and listen with concern as he tells them about his sick son Jerry; balls of yarn and colorful hats on the tables around them, a gentle and serious mood.",
         "sentences": [
           {
             "en": "Some of the old ladies led the man inside and asked, \"How may we help you, mister?\"",
@@ -94,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "The lead grandmother with a silver bun and round glasses shares her idea with Jerry's father: a deep-blue knitted hat with a pompom, a knitted picture of a little spaceman standing on the moon, and a scarf-like part to cover Jerry's neck; yarn and knitting needles on the table.",
         "sentences": [
           {
             "en": "Hearing that the boy had always dreamed of being a spaceman, one grandmother had an idea: she would knit a picture of a little boy in a spacesuit standing on the moon.",
@@ -116,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "The grandmothers welcome Jerry's father to stay in town, serving him yummy home-cooked meals at a warm table; other townspeople come to show their support, and a glass-factory worker brings a beautiful glass planet as a gift for Jerry.",
         "sentences": [
           {
             "en": "The kind ladies then offered the father a two-day stay in town while he waited for the hat to be ready.",
@@ -138,7 +129,6 @@
       },
       {
         "page": 7,
-        "scene": "One month later in the hat factory, the grandmothers quietly read a letter from Jerry's father; beside it lies a photo of Jerry smiling weakly but happily, wearing his deep-blue spaceman hat and holding the glass planet, soft gentle light and a tender, hopeful mood.",
         "sentences": [
           {
             "en": "One month later, a letter arrived from the father, saying that Jerry had passed away.",
@@ -160,241 +150,796 @@
         "n": 1,
         "word": "bit",
         "pos": "n.",
-        "zh": "小片；少量；一點點；片刻；位元"
+        "zh": "小片；少量；一點點；片刻；位元",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 3,
+            "form": "bit",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "close",
         "pos": "adv.",
-        "zh": "接近；靠近地；緊密地；緊緊地"
+        "zh": "接近；靠近地；緊密地；緊緊地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 11,
+            "form": "close",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "color",
         "pos": "v.",
-        "zh": "著色；渲染；文飾；歪曲；影響（美式拼寫）"
+        "zh": "著色；渲染；文飾；歪曲；影響（美式拼寫）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 12,
+            "form": "color",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "day",
         "pos": "n.",
-        "zh": "白天；日"
+        "zh": "白天；日",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 1,
+            "form": "day",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 9,
+            "form": "day",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 19,
+            "form": "days",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "each",
         "pos": "adj.",
-        "zh": "每個"
+        "zh": "每個",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 0,
+            "form": "Each",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "ever",
         "pos": "adv.",
-        "zh": "從來；曾經"
+        "zh": "從來；曾經",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 18,
+            "form": "ever",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 31,
+            "form": "ever",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 7,
         "word": "factory",
         "pos": "n.",
-        "zh": "工廠"
+        "zh": "工廠",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 27,
+            "form": "factories",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 30,
+            "form": "factory",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 33,
+            "form": "factory",
+            "occurrence": 2
+          },
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 36,
+            "form": "factory",
+            "occurrence": 3
+          },
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 39,
+            "form": "factory",
+            "occurrence": 4
+          },
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 8,
+            "form": "factories",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 16,
+            "form": "factory",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 23,
+            "form": "factory",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 5,
+            "form": "factory",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "fog",
         "pos": "n.",
-        "zh": "霧"
+        "zh": "霧",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 10,
+            "form": "fog",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "gas",
         "pos": "v.",
-        "zh": "放出氣體；加油；空談；吹牛"
+        "zh": "放出氣體；加油；空談；吹牛",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 6,
+            "form": "gassing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "glass",
         "pos": "n.",
-        "zh": "玻璃杯；玻璃"
+        "zh": "玻璃杯；玻璃",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 29,
+            "form": "glass",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 4,
+            "form": "glass",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 13,
+            "form": "glass",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 11,
         "word": "grandmother",
         "pos": "n.",
-        "zh": "祖母；外祖母（=grandma）"
+        "zh": "祖母；外祖母（=grandma）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "grandmothers",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 1,
+            "form": "grandmothers",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 2,
+            "form": "grandmothers",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 20,
+            "form": "grandmothers",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 12,
+            "form": "grandmother",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "group",
         "pos": "n.",
-        "zh": "一群"
+        "zh": "一群",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 4,
+            "form": "group",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "hard",
         "pos": "adj.",
-        "zh": "硬的；難的"
+        "zh": "硬的；難的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 5,
+            "form": "hard",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "hat",
         "pos": "n.",
-        "zh": "帽子"
+        "zh": "帽子",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 32,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 15,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 13,
+            "form": "hats",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 5,
+            "form": "hats",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 16,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 3,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 27,
+            "form": "hats",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 18,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 10,
+            "form": "hat",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 5,
+            "form": "hat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "home",
         "pos": "n.",
-        "zh": "家"
+        "zh": "家",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 15,
+            "form": "home",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "how",
         "pos": "adv.",
-        "zh": "如何"
+        "zh": "如何",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 7,
+            "form": "how",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 11,
+            "form": "How",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "lamp",
         "pos": "n.",
-        "zh": "燈"
+        "zh": "燈",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 35,
+            "form": "lamp",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "life",
         "pos": "n.",
-        "zh": "人生；生命"
+        "zh": "人生；生命",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 16,
+            "form": "life",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "lift",
         "pos": "n.",
-        "zh": "提；吊；升；鼓舞；電梯"
+        "zh": "提；吊；升；鼓舞；電梯",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 11,
+            "form": "lift",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "mister",
         "pos": "n.",
-        "zh": "先生（=Mr.）"
+        "zh": "先生（=Mr.）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 16,
+            "form": "mister",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "moon",
         "pos": "n.",
-        "zh": "月亮"
+        "zh": "月亮",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 31,
+            "form": "moon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "neck",
         "pos": "n.",
-        "zh": "脖子"
+        "zh": "脖子",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 18,
+            "form": "neck",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "need",
         "pos": "v.",
-        "zh": "（用於疑問句和否定句）需要；必須"
+        "zh": "（用於疑問句和否定句）需要；必須",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 1,
+            "form": "needn't",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "ninety",
         "pos": "n. adj.",
-        "zh": "九十（的）"
+        "zh": "九十（的）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "ninety",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "pants",
         "pos": "n.",
-        "zh": "褲子"
+        "zh": "褲子",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 10,
+            "form": "pants",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "rubber",
         "pos": "n.",
-        "zh": "橡膠"
+        "zh": "橡膠",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 38,
+            "form": "rubber",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "say",
         "pos": "v.",
-        "zh": "說"
+        "zh": "說",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 9,
+            "form": "saying",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "someone",
         "pos": "n.",
-        "zh": "某人；有名氣的人"
+        "zh": "某人；有名氣的人",
+        "marks": []
       },
       {
         "n": 29,
         "word": "south",
         "pos": "adj.",
-        "zh": "南方的"
+        "zh": "南方的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 6,
+            "form": "South",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "sport",
         "pos": "v.",
-        "zh": "炫耀；誇示；遊戲；開玩笑；嘲弄；突變"
+        "zh": "炫耀；誇示；遊戲；開玩笑；嘲弄；突變",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 2,
+            "form": "sporting",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "stay",
         "pos": "n.",
-        "zh": "停留；逗留；停止；延後；持續力"
+        "zh": "停留；逗留；停止；延後；持續力",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 10,
+            "form": "stay",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "Thursday",
         "pos": "n.",
-        "zh": "星期四"
+        "zh": "星期四",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "Thursday",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
         "word": "until",
         "pos": "prep.",
-        "zh": "直到"
+        "zh": "直到",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 15,
+            "form": "until",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
         "word": "voice",
         "pos": "n.",
-        "zh": "（人的）聲音"
+        "zh": "（人的）聲音",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 15,
+            "form": "voice",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
         "word": "warm",
         "pos": "v.",
-        "zh": "使暖和"
+        "zh": "使暖和",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 5,
+            "form": "warm",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 1,
+            "form": "warm",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
         "word": "weekend",
         "pos": "n.",
-        "zh": "周末"
+        "zh": "周末",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 9,
+            "form": "weekend",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 37,
         "word": "worse",
         "pos": "adv.",
-        "zh": "更壞；更糟；更厲害地"
+        "zh": "更壞；更糟；更厲害地",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 29,
+            "form": "worse",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 38,
         "word": "worst",
         "pos": "adj.",
-        "zh": "最壞的；最差的"
+        "zh": "最壞的；最差的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 25,
+            "form": "worst",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 39,
         "word": "yummy",
         "pos": "adj.",
-        "zh": "好吃的"
+        "zh": "好吃的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 4,
+            "form": "yummy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 40,
         "word": "false",
         "pos": "adj.",
-        "zh": "假的"
+        "zh": "假的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 5,
+            "form": "false",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a theater stage with red curtains in the early pages and a simple house, vegetable garden, kitchen, and study in the later pages. Moving and hopeful mood on stage, quiet and peaceful at home. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "John: a warm, calm man in his thirties, short black hair, kind dark eyes, gentle smile; on stage he wears a dark navy suit with a white shirt, at home the same man wears a plain green T-shirt, blue jeans, and sandals. Audience and fans: a diverse group of adults in everyday clothes, some with tears in their eyes at the theater, curious but not unkind outside it. Settings: a warm theater stage with red curtains and soft spotlights, and John's simple house with a small vegetable garden beside it, a cozy kitchen, and a quiet study with a wooden desk and bookshelves. Consistent characters and outfits on every page.",
+    "unit": 35,
     "code": "L1U35",
+    "title_en": "A Journey from the Stage to Simplicity",
+    "title_zh": "從舞台走向簡樸",
     "pages": [
       {
         "page": 1,
-        "scene": "On a warm theater stage with red curtains and soft spotlights, John the actor in a dark navy suit performing with deep feeling, one hand over his heart; in the front rows, audience members watching with moved expressions and tears in their eyes.",
         "sentences": [
           {
             "en": "John was an actor, known for his ability to touch the audience's hearts and stir a wide range of feelings.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "John on stage looking out warmly at the audience's faces, many of them with tears in their eyes; beside the stage, fellow performers listening as John speaks to them with a sincere, encouraging expression.",
         "sentences": [
           {
             "en": "During shows, he loved to look at the audience's faces, eyeing the many people who had tears in their eyes.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Outside the theater, curious fans following John and peering toward his simple house, a few whispering unkindly; through the garden gate, John in his green T-shirt and jeans is seen living quietly and simply, watering vegetables, unaware of the attention.",
         "sentences": [
           {
             "en": "Some of John's fans wanted to pry into his personal life, and a few even made little digs at him when he kept it private.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Early morning beside John's simple house: John in a green T-shirt, jeans, and sandals stretching his arms in the sunlight, then carrying a woven basket and turning left toward the small piece of land beside the house, full of green vegetable rows after rain.",
         "sentences": [
           {
             "en": "In the morning, after getting up, he would stretch his arms and flex his fingers to get ready for the day.",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "In John's cozy kitchen, a basket of freshly picked vegetables on the wooden table; John spooning fish from an open can into a big mug of vegetable soup, steam rising, a simple peaceful breakfast.",
         "sentences": [
           {
             "en": "After gathering some fresh vegetables, he would go back to the house and make breakfast.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "John in his quiet study in the late afternoon, writing stories at a wooden desk beside bookshelves, soft light through the window; he pauses, touches his stomach hungrily, and stands up to walk out of the study toward the kitchen.",
         "sentences": [
           {
             "en": "On days when he did not need to work at the theater, he enjoyed staying in his study, penning stories.",
@@ -129,208 +124,521 @@
         ]
       }
     ],
-    "pdf_page": 95,
-    "title_en": "A Journey from the Stage to Simplicity",
-    "title_zh": "從舞台走向簡樸",
-    "unit": 35,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adj.; adv.; prep.",
         "word": "above",
-        "zh": "上文的；前述的；在上面"
+        "pos": "adj.; adv.; prep.",
+        "zh": "上文的；前述的；在上面",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 0,
+            "form": "Above",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "actor",
-        "zh": "男演員"
+        "pos": "n.",
+        "zh": "男演員",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 3,
+            "form": "actor",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "prep.",
         "word": "against",
-        "zh": "反對"
+        "pos": "prep.",
+        "zh": "反對",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 5,
+            "form": "against",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "arm",
-        "zh": "手臂"
+        "pos": "n.",
+        "zh": "手臂",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 10,
+            "form": "arms",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "basket",
-        "zh": "籃子"
+        "pos": "n.",
+        "zh": "籃子",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 5,
+            "form": "basket",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.; v.",
         "word": "breakfast",
-        "zh": "早餐；吃早餐；為...供應早餐"
+        "pos": "n.; v.",
+        "zh": "早餐；吃早餐；為...供應早餐",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 14,
+            "form": "breakfast",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "v.",
         "word": "can",
-        "zh": "能；會；可能；可以；必須"
+        "pos": "v.",
+        "zh": "能；會；可能；可以；必須",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 4,
+            "form": "can",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "can",
-        "zh": "金屬罐"
+        "pos": "n.",
+        "zh": "金屬罐",
+        "marks": []
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "chase",
-        "zh": "追逐；追擊；角逐"
+        "pos": "n.",
+        "zh": "追逐；追擊；角逐",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 9,
+            "form": "chase",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "n.",
         "word": "dig",
-        "zh": "刺；戳；碰；挖苦"
+        "pos": "n.",
+        "zh": "刺；戳；碰；挖苦",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 17,
+            "form": "digs",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "prep.",
         "word": "during",
-        "zh": "在...期間"
+        "pos": "prep.",
+        "zh": "在...期間",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 11,
+            "form": "during",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 0,
+            "form": "During",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "v.",
         "word": "eye",
-        "zh": "看；注視；審視"
+        "pos": "v.",
+        "zh": "看；注視；審視",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "eyeing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "n.",
         "word": "feelings",
-        "zh": "感覺；觸覺"
+        "pos": "n.",
+        "zh": "感覺；觸覺",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 19,
+            "form": "feelings",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "n.",
         "word": "finger",
-        "zh": "手指"
+        "pos": "n.",
+        "zh": "手指",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 14,
+            "form": "fingers",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "v.",
         "word": "green",
-        "zh": "使成為綠色"
+        "pos": "v.",
+        "zh": "使成為綠色",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 6,
+            "form": "green",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "v.",
         "word": "hear",
-        "zh": "聽見；聽審"
+        "pos": "v.",
+        "zh": "聽見；聽審",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 2,
+            "form": "heard",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "heart",
-        "zh": "心臟"
+        "pos": "n.",
+        "zh": "心臟",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 12,
+            "form": "hearts",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 10,
+            "form": "hearts",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "adv.",
         "word": "here",
-        "zh": "在這裡"
+        "pos": "adv.",
+        "zh": "在這裡",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "here",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "n.",
         "word": "hold",
-        "zh": "抓住；握住；延遲；延期；耽擱"
+        "pos": "n.",
+        "zh": "抓住；握住；延遲；延期；耽擱",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 6,
+            "form": "hold",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "human",
-        "zh": "人"
+        "pos": "n.",
+        "zh": "人",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 20,
+            "form": "human",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "land",
-        "zh": "陸地"
+        "pos": "n.",
+        "zh": "陸地",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 14,
+            "form": "land",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "adv.",
         "word": "left",
-        "zh": "在左邊；向左"
+        "pos": "adv.",
+        "zh": "在左邊；向左",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 8,
+            "form": "left",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "mug",
-        "zh": "（有柄）大杯子"
+        "pos": "n.",
+        "zh": "（有柄）大杯子",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 14,
+            "form": "mug",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "adv.",
         "word": "only",
-        "zh": "只；僅僅；才；不料；反而"
+        "pos": "adv.",
+        "zh": "只；僅僅；才；不料；反而",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 0,
+            "form": "Only",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 4,
+            "form": "only",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "v.",
         "word": "pen",
-        "zh": "寫；寫作；囚禁"
+        "pos": "v.",
+        "zh": "寫；寫作；囚禁",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 18,
+            "form": "penning",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "n.",
         "word": "rain",
-        "zh": "雨"
+        "pos": "n.",
+        "zh": "雨",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 8,
+            "form": "rain",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "reason",
-        "zh": "理由"
+        "pos": "n.",
+        "zh": "理由",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 14,
+            "form": "reason",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "v.",
         "word": "spoon",
-        "zh": "用匙舀；舀取"
+        "pos": "v.",
+        "zh": "用匙舀；舀取",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 2,
+            "form": "spoon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "adv.",
         "word": "tonight",
-        "zh": "今夜；今晚"
+        "pos": "adv.",
+        "zh": "今夜；今晚",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 13,
+            "form": "tonight",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "total",
-        "zh": "總計；合計"
+        "pos": "v.",
+        "zh": "總計；合計",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "totaled",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "v.",
         "word": "want",
-        "zh": "想要"
+        "pos": "v.",
+        "zh": "想要",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 16,
+            "form": "want",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 4,
+            "form": "wanted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
-        "pos": "v.",
         "word": "work",
-        "zh": "工作；運轉"
+        "pos": "v.",
+        "zh": "工作；運轉",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 8,
+            "form": "work",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
-        "pos": "v.",
         "word": "wrong",
-        "zh": "冤枉；委屈；無禮地對待"
+        "pos": "v.",
+        "zh": "冤枉；委屈；無禮地對待",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 15,
+            "form": "wronged",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

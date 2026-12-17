@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a small riverside village in winter at Christmas time, rowing boats on a calm river, festive but gentle holiday mood. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Lily: 12-year-old girl with long straight black hair in a ponytail, bright determined eyes, deep-red team jacket over a white top, dark-blue pants and white sneakers; at home she wears the same deep-red sweater. Father: kind man in his late 30s, short black hair, navy winter coat and grey scarf, carrying a travel bag. Team members: four diverse village teenagers in matching deep-red team jackets. Consistent characters and outfits on every page.",
+    "unit": 6,
     "code": "L1U6",
+    "title_en": "A Christmas Victory",
+    "title_zh": "聖誕節的勝利",
     "pages": [
       {
         "page": 1,
-        "scene": "A small riverside village in winter; inside a cozy home, Lily reading a letter from her father, daydreaming of a distant desert with camels under a hot sun, so different from her quiet village.",
         "sentences": [
           {
             "en": "In a small village, there lived a little girl named Lily.",
@@ -24,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Lily gazing out the window at Christmas lights, wishing to see her father; then Lily practicing rowing on the river with her team in matching deep-red jackets, determined to win the year-end boat race as a gift for her father's return.",
         "sentences": [
           {
             "en": "It would be better to hear those stories in person, so every year, Lily’s greatest wish was to see her father on Christmas.",
@@ -42,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "A bitterly cold early morning by the river, breath visible in the air; Lily and her teammates straining together to pull their grounded rowing boat off the muddy shallows back to the river bank.",
         "sentences": [
           {
             "en": "One early morning, it was very cold; Lily felt the cold air biting her nose.",
@@ -60,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "The relieved but tired team resting beside their rescued boat, still determined; then race day in the excited village, crowds gathering along the river bank, Lily nervous yet confident at the starting line.",
         "sentences": [
           {
             "en": "They were saved — the boat could race again.",
@@ -82,7 +79,6 @@
       },
       {
         "page": 5,
-        "scene": "The race in full swing: Lily and her teammates rowing as one with splashing oars, passing rival boats one after another, eyes fixed on the finish line, then crossing it first ahead of all the other boats.",
         "sentences": [
           {
             "en": "As the race began, with their hearts beating fast, Lily and her team members worked as one.",
@@ -100,7 +96,6 @@
       },
       {
         "page": 6,
-        "scene": "Celebration on the river bank: Lily and her team cheering their victory, then Lily spotting her father in his navy coat and grey scarf among the cheering crowd, tears of joy on her proud face as they reunite.",
         "sentences": [
           {
             "en": "Lily won the race, not just for herself but for her team.",
@@ -122,7 +117,6 @@
       },
       {
         "page": 7,
-        "scene": "That night at home, Lily sitting at her desk writing in a notebook by warm lamplight, Christmas decorations glowing nearby, her family together again in the background, a peaceful and joyful ending.",
         "sentences": [
           {
             "en": "That night, sitting behind her desk, Lily noted in her diary that the true taste of victory wasn’t just about winning, but about winning as a team and sharing the victory with family.",
@@ -147,178 +141,524 @@
         ]
       }
     ],
-    "pdf_page": 20,
-    "title_en": "A Christmas Victory",
-    "title_zh": "聖誕節的勝利",
-    "unit": 6,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adj.",
         "word": "angry",
-        "zh": "生氣的"
+        "pos": "adj.",
+        "zh": "生氣的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 5,
+            "form": "angry",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "v.; n.",
         "word": "beat",
-        "zh": "擊敗；敲擊；心跳聲；滴答聲；拍子"
+        "pos": "v.; n.",
+        "zh": "擊敗；敲擊；心跳聲；滴答聲；拍子",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "beating",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "adv.; prep.",
         "word": "behind",
-        "zh": "在背後；向背後；遲；落後"
+        "pos": "adv.; prep.",
+        "zh": "在背後；向背後；遲；落後",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 21,
+            "form": "behind",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 3,
+            "form": "behind",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "adj.",
         "word": "brave",
-        "zh": "勇敢的"
+        "pos": "adj.",
+        "zh": "勇敢的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 0,
+            "form": "Brave",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "camel",
-        "zh": "駱駝"
+        "pos": "n.",
+        "zh": "駱駝",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 17,
+            "form": "camels",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "Christmas",
-        "zh": "耶誕節"
+        "pos": "n.",
+        "zh": "耶誕節",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 22,
+            "form": "Christmas",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 2,
+            "form": "Christmas",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 4,
+            "token": 4,
+            "form": "Christmas",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "adj.",
         "word": "cold",
-        "zh": "寒冷的"
+        "pos": "adj.",
+        "zh": "寒冷的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 6,
+            "form": "cold",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 10,
+            "form": "cold",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "daughter",
-        "zh": "女兒"
+        "pos": "n.",
+        "zh": "女兒",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 20,
+            "form": "daughter's",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.",
         "word": "desk",
-        "zh": "書桌"
+        "pos": "n.",
+        "zh": "書桌",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 5,
+            "form": "desk",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adj.",
         "word": "early",
-        "zh": "早的；提早的"
+        "pos": "adj.",
+        "zh": "早的；提早的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 1,
+            "form": "early",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "adj.",
         "word": "English",
-        "zh": "英格蘭的；英國的；英國人的；英語的"
+        "pos": "adj.",
+        "zh": "英格蘭的；英國的；英國人的；英語的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 10,
+            "form": "English",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "prep.",
         "word": "for",
-        "zh": "為…做的；給"
+        "pos": "prep.",
+        "zh": "為…做的；給",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "for",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 22,
+            "form": "for",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 6,
+            "form": "for",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 9,
+            "form": "for",
+            "occurrence": 2
+          },
+          {
+            "page": 7,
+            "sentence": 4,
+            "token": 16,
+            "form": "for",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "v.",
         "word": "ground",
-        "zh": "使擱淺；使停飛；依靠；根據；基於"
+        "pos": "v.",
+        "zh": "使擱淺；使停飛；依靠；根據；基於",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 5,
+            "form": "grounded",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "land",
-        "zh": "登陸"
+        "pos": "v.",
+        "zh": "登陸",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 2,
+            "form": "landed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n.",
         "word": "last",
-        "zh": "最後的人（或東西）；最後；上回"
+        "pos": "n.",
+        "zh": "最後的人（或東西）；最後；上回",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 8,
+            "form": "last",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "letter",
-        "zh": "信；字母"
+        "pos": "n.",
+        "zh": "信；字母",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 4,
+            "form": "letters",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 11,
+            "form": "letters",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "v.",
         "word": "light",
-        "zh": "點（火）；點燃；照亮"
+        "pos": "v.",
+        "zh": "點（火）；點燃；照亮",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 4,
+            "token": 11,
+            "form": "light",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "look",
-        "zh": "看；瞥；臉色；眼神；表情"
+        "pos": "n.",
+        "zh": "看；瞥；臉色；眼神；表情",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 7,
+            "form": "look",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "adj.",
         "word": "no",
-        "zh": "沒有；不"
+        "pos": "adj.",
+        "zh": "沒有；不",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 6,
+            "form": "no",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "n.",
         "word": "nose",
-        "zh": "鼻子"
+        "pos": "n.",
+        "zh": "鼻子",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "nose",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "v.",
         "word": "note",
-        "zh": "注意；記下"
+        "pos": "v.",
+        "zh": "注意；記下",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 7,
+            "form": "noted",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "v.",
         "word": "number",
-        "zh": "編號；總數達到；共計"
+        "pos": "v.",
+        "zh": "編號；總數達到；共計",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 3,
+            "form": "numbered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "pull",
-        "zh": "拉"
+        "pos": "v.",
+        "zh": "拉",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 4,
+            "form": "pulled",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "pulled",
+            "occurrence": 2
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "pulled",
+            "occurrence": 3
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "v.",
         "word": "race",
-        "zh": "與…賽跑"
+        "pos": "v.",
+        "zh": "與…賽跑",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 6,
+            "form": "race",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 1,
+            "form": "raced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "adj.",
         "word": "sad",
-        "zh": "難過的"
+        "pos": "adj.",
+        "zh": "難過的",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 3,
+            "form": "sad",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 7,
+            "form": "sad",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "v.",
         "word": "save",
-        "zh": "救；省；存錢"
+        "pos": "v.",
+        "zh": "救；省；存錢",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 2,
+            "form": "saved",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "taste",
-        "zh": "味道；滋味；體驗；風雅；得體；興趣"
+        "pos": "n.",
+        "zh": "味道；滋味；體驗；風雅；得體；興趣",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 14,
+            "form": "taste",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "n.",
         "word": "wish",
-        "zh": "希望；願望；祝福；祈頌"
+        "pos": "n.",
+        "zh": "希望；願望；祝福；祈頌",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 15,
+            "form": "wish",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 3,
+            "form": "wish",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

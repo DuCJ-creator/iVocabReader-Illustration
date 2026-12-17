@@ -4,13 +4,9 @@
     "code": "L1U23",
     "title_en": "Harvest of Hope",
     "title_zh": "希望的收穫",
-    "pdf_page": 65,
-    "character_guide": "Grandpa Lee: a farmer in his early 70s, short white hair, a short white beard, glasses, a plaid shirt under faded blue denim overalls, and work boots. John: Grandpa Lee's grandson, a doctor in his late 20s, short dark-brown hair, clean-shaven, a plain T-shirt under dark work overalls when he is on the farm. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a rural farm with cornfields, a tractor, a new glass greenhouse, and a cozy farmhouse kitchen. Hopeful, tender mood. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "Grandpa Lee driving his tractor beside a cornfield in June, the young corn still short and sparse; he looks at the poor crop with anger and worry under a bright summer sky.",
         "sentences": [
           {
             "en": "Grandpa Lee farmed his land to make a living.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "John arriving at the farm after a long drive and greeting Grandpa Lee; a memory-like glimpse of little John standing apart from his grandpa, contrasted with the grown-up John now returning warmly to spend time with him.",
         "sentences": [
           {
             "en": "One day, after a three-hour drive, Grandpa Lee's grandson John came to visit him.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "John looking at the poor crops with Grandpa Lee and gesturing toward an empty patch of land where a new greenhouse could stand, Grandpa's face lighting up with joy at the offer.",
         "sentences": [
           {
             "en": "Seeing that his grandpa's crops were growing less well this year, John offered to build him a new greenhouse.",
@@ -72,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Grandpa Lee and John building the glass greenhouse together from scratch, measuring the frame carefully; Grandpa telling stories of plowing with horses in his younger days while John listens with respect.",
         "sentences": [
           {
             "en": "Together, Grandpa and John worked tirelessly, measuring carefully and constructing the greenhouse from scratch.",
@@ -94,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "The finished glass greenhouse gleaming in the sunlight; Grandpa Lee and John standing side by side admiring it, John handing Grandpa a key to the greenhouse door as Grandpa beams with joy.",
         "sentences": [
           {
             "en": "After weeks of hard work, the greenhouse was finally complete.",
@@ -112,7 +104,6 @@
       },
       {
         "page": 6,
-        "scene": "Grandpa Lee and John sharing a big home-cooked meal with meat dishes at the farmhouse kitchen table, the new greenhouse visible through the window, both looking hopeful as they talk about the harvest to come.",
         "sentences": [
           {
             "en": "Grandpa could not afford to pay John for building the greenhouse, but John did not want any payment.",
@@ -138,145 +129,494 @@
         "n": 1,
         "word": "anger",
         "pos": "n.",
-        "zh": "生氣"
+        "zh": "生氣",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 21,
+            "form": "anger",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "build",
         "pos": "v.",
-        "zh": "建造；蓋"
+        "zh": "建造；蓋",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "build",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "cent",
         "pos": "n.",
-        "zh": "分（錢幣）"
+        "zh": "分（錢幣）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 23,
+            "form": "cent",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "cover",
         "pos": "v.",
-        "zh": "蓋住"
+        "zh": "蓋住",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 8,
+            "form": "covered",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 13,
+            "form": "cover",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "drive",
         "pos": "n.",
-        "zh": "兜風；車程；幹勁；比賽"
+        "zh": "兜風；車程；幹勁；比賽",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 6,
+            "form": "drive",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "farm",
         "pos": "v.",
-        "zh": "耕作；養殖；經營農場；從事畜牧業"
+        "zh": "耕作；養殖；經營農場；從事畜牧業",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 2,
+            "form": "farmed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "feel",
         "pos": "v.",
-        "zh": "感覺"
+        "zh": "感覺",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 2,
+            "form": "feeling",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 13,
+            "form": "felt",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "grandpa",
         "pos": "n.",
-        "zh": "祖父；外祖父（=grandfather）"
+        "zh": "祖父；外祖父（=grandfather）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 0,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 7,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 14,
+            "form": "grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 17,
+            "form": "grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 29,
+            "form": "grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 3,
+            "form": "grandpa's",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 2,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 15,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 1,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 3,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 8,
+            "form": "grandpa's",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 12,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 0,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 4,
+            "form": "grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 12,
+            "form": "Grandpa",
+            "occurrence": 2
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 0,
+            "form": "Grandpa",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 2,
+            "form": "Grandpa",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "inch",
         "pos": "v.",
-        "zh": "使緩慢地移動"
+        "zh": "使緩慢地移動",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 16,
+            "form": "inched",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "June",
         "pos": "n.",
-        "zh": "六月"
+        "zh": "六月",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 3,
+            "form": "June",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "key",
         "pos": "n.",
-        "zh": "鑰匙"
+        "zh": "鑰匙",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 6,
+            "form": "key",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "lazy",
         "pos": "adj.",
-        "zh": "懶惰的"
+        "zh": "懶惰的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "lazy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "less",
         "pos": "adv.",
-        "zh": "較小地；較少地；不如"
+        "zh": "較小地；較少地；不如",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "less",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "mean",
         "pos": "adj.",
-        "zh": "兇的；吝嗇的"
+        "zh": "兇的；吝嗇的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 16,
+            "form": "mean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "meat",
         "pos": "n.",
-        "zh": "肉類"
+        "zh": "肉類",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 11,
+            "form": "meat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "month",
         "pos": "n.",
-        "zh": "月份"
+        "zh": "月份",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 5,
+            "form": "month",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "off",
         "pos": "adj. adv. prep.",
-        "zh": "離去；偏離；休假；關著；壞了"
+        "zh": "離去；偏離；休假；關著；壞了",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 16,
+            "form": "off",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "payment",
         "pos": "n.",
-        "zh": "支付；付款"
+        "zh": "支付；付款",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 17,
+            "form": "payment",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "return",
         "pos": "v.",
-        "zh": "回；還"
+        "zh": "回；還",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 20,
+            "form": "return",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "side",
         "pos": "n.",
-        "zh": "邊"
+        "zh": "邊",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 4,
+            "form": "side",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 6,
+            "form": "side",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 21,
         "word": "since",
         "pos": "adv.",
-        "zh": "此後；之前；以前"
+        "zh": "此後；之前；以前",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 12,
+            "form": "since",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "towards",
         "pos": "prep.",
-        "zh": "向；朝；面對；將近；大約"
+        "zh": "向；朝；面對；將近；大約",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 21,
+            "form": "towards",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "use",
         "pos": "n.",
-        "zh": "用途"
+        "zh": "用途",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 13,
+            "form": "use",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "doctor",
         "pos": "n.",
-        "zh": "醫生"
+        "zh": "醫生",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 9,
+            "form": "doctor",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

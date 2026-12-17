@@ -1,12 +1,12 @@
 {
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, a beautiful wooden house by a river flowing through green hills toward the ocean, a cozy kite-making workshop, and a green park with a big shady tree, from festive holiday skies to golden sunset. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Grandpa: a gentle elderly kite maker with white hair and a short white beard, kind eyes, cream shirt under a brown vest, grey trousers and comfortable shoes. Charlie: his cute grandson, about 9 years old, short black hair, green-and-white striped T-shirt, blue shorts and sneakers. Kites: diamond-shaped kites with long ribbon tails; Charlie's two new kites are one red and one blue, the same on every page. Geese: white-and-grey adult geese with small fluffy yellow-grey goslings. Consistent characters, outfits and kite colors on every page.",
+    "unit": 30,
     "code": "L1U30",
+    "title_en": "The Kite Maker’s Journey",
+    "title_zh": "風箏匠的旅程",
     "pages": [
       {
         "page": 1,
-        "scene": "A festive holiday sky filled with hundreds of colorful kites above a beautiful wooden house by a river; a gentle white-haired grandfather and his young grandson Charlie looking up together in wonder, warm celebration mood.",
         "sentences": [
           {
             "en": "There was a gentle old grandfather who was known for honoring his nation on every holiday, when he filled the sky with hundreds of kites.",
@@ -28,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Inside the wooden house, Grandpa's great kite collection displayed on the walls; three especially fine kites beside a small locked safe, and through the open door visitors from far away flying kites outside by the river, with green hills and the distant ocean beyond.",
         "sentences": [
           {
             "en": "Grandpa had a great collection of kites, and more than half of them were expensive and hard to find.",
@@ -50,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "A cozy kite-making workshop: Grandpa guiding Charlie at a wooden table with bamboo sticks, colored paper, string and a half-finished diamond kite laid out in a careful plan, a finished kite soaring like a bird outside the window.",
         "sentences": [
           {
             "en": "His grandfather taught Charlie how to make kites of his own.",
@@ -68,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "At home, Grandpa smiling as he presents three brand-new colorful kites to a surprised and delighted Charlie, bright morning light through the window, a park with white clouds visible in the distance.",
         "sentences": [
           {
             "en": "One day, Grandpa said to Charlie, “Yesterday I went shopping with your sister, and we bought you three new kites.”",
@@ -90,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "In a green park under a big shady tree, Charlie opening a box on the grass and taking out a red diamond kite and a blue diamond kite, Grandpa smiling beside him.",
         "sentences": [
           {
             "en": "Sensing Charlie’s happiness, Grandpa smiled.",
@@ -112,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Charlie running fast across the park grass as the red diamond kite rises into a blue sky with white clouds; Grandpa sitting in the shade of the big tree with a drink, watching happily, the blue kite resting beside him.",
         "sentences": [
           {
             "en": "“Which one should I fly first?” Charlie asked.",
@@ -134,7 +129,6 @@
       },
       {
         "page": 7,
-        "scene": "A sudden strong wind bending the park trees; the red kite fallen in the mud by the riverbank with a bent frame, Charlie looking a little sad as Grandpa comforts him, adult geese and goslings swimming by on the river.",
         "sentences": [
           {
             "en": "Suddenly, a strong wind blew, and Grandpa noticed the red kite falling from the sky.",
@@ -156,7 +150,6 @@
       },
       {
         "page": 8,
-        "scene": "Golden sunset in the park: a little gosling popping up from the river as Charlie laughs, the clean red kite looking as good as new in Grandpa's hands, and the blue kite dancing in the evening breeze above them as they start for home.",
         "sentences": [
           {
             "en": "One little gosling ducked under and popped up again, and Charlie laughed.",
@@ -177,250 +170,837 @@
         ]
       }
     ],
-    "pdf_page": 81,
-    "title_en": "The Kite Maker’s Journey",
-    "title_zh": "風箏匠的旅程",
-    "unit": 30,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "adj.; n.",
         "word": "adult",
-        "zh": "成年的；成熟的；成年人"
+        "pos": "adj.; n.",
+        "zh": "成年的；成熟的；成年人",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 17,
+            "form": "adult",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "v.; n.",
         "word": "blow",
-        "zh": "吹；吹氣；強風；吹牛"
+        "pos": "v.; n.",
+        "zh": "吹；吹氣；強風；吹牛",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 22,
+            "form": "blown",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 4,
+            "form": "blew",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n. v.",
         "word": "box",
-        "zh": "箱；盒；匣；把…裝箱（或盒等）"
+        "pos": "n. v.",
+        "zh": "箱；盒；匣；把…裝箱（或盒等）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 18,
+            "form": "box",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 17,
+            "form": "box",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "v.",
         "word": "clean",
-        "zh": "打掃"
+        "pos": "v.",
+        "zh": "打掃",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 8,
+            "form": "clean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "n.",
         "word": "cloud",
-        "zh": "雲"
+        "pos": "n.",
+        "zh": "雲",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 14,
+            "form": "clouds",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "adj.",
         "word": "cute",
-        "zh": "可愛的"
+        "pos": "adj.",
+        "zh": "可愛的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "cute",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "adv.",
         "word": "deep",
-        "zh": "深深地；晚；遲"
+        "pos": "adv.",
+        "zh": "深深地；晚；遲",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 15,
+            "form": "deep",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "drink",
-        "zh": "飲料"
+        "pos": "n.",
+        "zh": "飲料",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 6,
+            "form": "drink",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "conj.",
         "word": "either",
-        "zh": "或者（和or連用）"
+        "pos": "conj.",
+        "zh": "或者（和or連用）",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 0,
+            "form": "Either",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "v.",
         "word": "even",
-        "zh": "使平坦；弄平；使相等"
+        "pos": "v.",
+        "zh": "使平坦；弄平；使相等",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 5,
+            "form": "evened",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "n.",
         "word": "goose",
-        "zh": "鵝"
+        "pos": "n.",
+        "zh": "鵝",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 18,
+            "form": "geese",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "grandson",
-        "zh": "孫子；外孫"
+        "pos": "n.",
+        "zh": "孫子；外孫",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "grandson",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "adj.",
         "word": "great",
-        "zh": "很棒；大的"
+        "pos": "adj.",
+        "zh": "很棒；大的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 3,
+            "form": "great",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "guest",
-        "zh": "款待；招待；做特邀嘉賓"
+        "pos": "v.",
+        "zh": "款待；招待；做特邀嘉賓",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 21,
+            "form": "guested",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "n. adj.",
         "word": "half",
-        "zh": "一半（的）；二分之一（的）；不完整的"
+        "pos": "n. adj.",
+        "zh": "一半（的）；二分之一（的）；不完整的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 10,
+            "form": "half",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "kick",
-        "zh": "踢；反衝；後座力；刺激；快感"
+        "pos": "n.",
+        "zh": "踢；反衝；後座力；刺激；快感",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 3,
+            "form": "kick",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "kind",
-        "zh": "種類"
+        "pos": "n.",
+        "zh": "種類",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 19,
+            "form": "kind",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "n.",
         "word": "kite",
-        "zh": "風箏"
+        "pos": "n.",
+        "zh": "風箏",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 24,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 7,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 6,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 6,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 6,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 4,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 7,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 6,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 19,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 6,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 5,
+            "form": "kites",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 17,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 10,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 3,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 1,
+            "token": 13,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 2,
+            "token": 9,
+            "form": "kite",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 3,
+            "token": 15,
+            "form": "kites",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "v.",
         "word": "long",
-        "zh": "長久地；始終；渴望"
+        "pos": "v.",
+        "zh": "長久地；始終；渴望",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 1,
+            "form": "longed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "map",
-        "zh": "繪製…的地圖；詳細計劃"
+        "pos": "v.",
+        "zh": "繪製…的地圖；詳細計劃",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 3,
+            "form": "map",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.",
         "word": "mud",
-        "zh": "泥巴"
+        "pos": "n.",
+        "zh": "泥巴",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 7,
+            "form": "mud",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "n.",
         "word": "nation",
-        "zh": "國家"
+        "pos": "n.",
+        "zh": "國家",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 12,
+            "form": "nation",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "v.",
         "word": "notice",
-        "zh": "注意到；通知"
+        "pos": "v.",
+        "zh": "注意到；通知",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 7,
+            "form": "noticed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "ocean",
-        "zh": "海洋"
+        "pos": "n.",
+        "zh": "海洋",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 21,
+            "form": "ocean",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "n. adj.",
         "word": "one",
-        "zh": "一（個的）"
+        "pos": "n. adj.",
+        "zh": "一（個的）",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 0,
+            "form": "One",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 9,
+            "form": "one",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 13,
+            "form": "one",
+            "occurrence": 2
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 1,
+            "form": "one",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 3,
+            "form": "one",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 7,
+            "form": "one",
+            "occurrence": 2
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 1,
+            "form": "one",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 0,
+            "form": "One",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "prep.",
         "word": "outside",
-        "zh": "在外"
+        "pos": "prep.",
+        "zh": "在外",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 5,
+            "form": "outside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "n.",
         "word": "park",
-        "zh": "公園"
+        "pos": "n.",
+        "zh": "公園",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 4,
+            "form": "park",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 23,
+            "form": "park",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "n.",
         "word": "river",
-        "zh": "河流"
+        "pos": "n.",
+        "zh": "河流",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 12,
+            "form": "river",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 12,
+            "form": "river",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 14,
+            "form": "river",
+            "occurrence": 1
+          },
+          {
+            "page": 8,
+            "sentence": 1,
+            "token": 10,
+            "form": "river",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "safe",
-        "zh": "保險箱"
+        "pos": "n.",
+        "zh": "保險箱",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 10,
+            "form": "safe",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "v.",
         "word": "send",
-        "zh": "寄發；送"
+        "pos": "v.",
+        "zh": "寄發；送",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 6,
+            "form": "send",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
-        "pos": "v.",
         "word": "sense",
-        "zh": "意識到；了解；領會"
+        "pos": "v.",
+        "zh": "意識到；了解；領會",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 0,
+            "form": "Sensing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
-        "pos": "v.",
         "word": "shop",
-        "zh": "購物"
+        "pos": "v.",
+        "zh": "購物",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 9,
+            "form": "shopping",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
-        "pos": "prep.",
         "word": "since",
-        "zh": "由於；自從…之後"
+        "pos": "prep.",
+        "zh": "由於；自從…之後",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "since",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
-        "pos": "n.",
         "word": "sister",
-        "zh": "姊妹"
+        "pos": "n.",
+        "zh": "姊妹",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 12,
+            "form": "sister",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
-        "pos": "v.",
         "word": "space",
-        "zh": "隔開"
+        "pos": "v.",
+        "zh": "隔開",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 12,
+            "form": "space",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
-        "pos": "n.",
         "word": "surprise",
-        "zh": "意外之事物"
+        "pos": "n.",
+        "zh": "意外之事物",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 2,
+            "form": "surprise",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 37,
-        "pos": "v.",
         "word": "take",
-        "zh": "拿；帶；採用"
+        "pos": "v.",
+        "zh": "拿；帶；採用",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 2,
+            "form": "took",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 1,
+            "form": "took",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 38,
-        "pos": "n. adj.",
         "word": "three",
-        "zh": "三（的）"
+        "pos": "n. adj.",
+        "zh": "三（的）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 3,
+            "form": "three",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 17,
+            "form": "three",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 5,
+            "form": "three",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 39,
-        "pos": "adv.",
         "word": "under",
-        "zh": "在下面；在下方；從屬地"
+        "pos": "adv.",
+        "zh": "在下面；在下方；從屬地",
+        "marks": [
+          {
+            "page": 8,
+            "sentence": 0,
+            "token": 4,
+            "form": "under",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 40,
-        "pos": "v.",
         "word": "watch",
-        "zh": "注意看"
+        "pos": "v.",
+        "zh": "注意看",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 7,
+            "form": "watching",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

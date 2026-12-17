@@ -4,13 +4,9 @@
     "code": "L1U50",
     "title_en": "A Day at the Zoo",
     "title_zh": "動物園一日遊",
-    "pdf_page": 135,
-    "character_guide": "The narrator: a cheerful 16-year-old boy, short black hair, wearing a green T-shirt, khaki shorts, white sneakers, and a small grey backpack all day. His two friends stay the same on every page: a 16-year-old girl with a black ponytail, wearing a yellow blouse, blue jeans, and white sneakers; and a 16-year-old boy with round glasses and short dark hair, wearing a striped blue-and-white T-shirt, navy shorts, and sneakers. The rooster, colorful birds, snakes and lizards, monkeys, lions, and tigers look the same wherever they appear. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), a green city zoo from early morning to sunset, bird and reptile exhibits, a monkey enclosure beside a flower garden, a shady picnic tree, and a big-cat enclosure in golden afternoon light. Joyful yet thoughtful mood. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A sunny Saturday morning outside a city zoo entrance with green trees and a city skyline behind: the narrator and his two friends arriving with backpacks, smiling and eager, warm morning light.",
         "sentences": [
           {
             "en": "Last Saturday, my friends and I decided to visit the zoo in the city.",
@@ -32,7 +28,6 @@
       },
       {
         "page": 2,
-        "scene": "Early morning at the zoo gates as the sun rises: visitors waiting in line, a proud rooster crowing near the entrance, then colorful birds with bright feathers perched in trees beside a path while the three friends take pictures.",
         "sentences": [
           {
             "en": "We arrived early in the morning, just as the sun was starting to rise and the zoo gates were opening.",
@@ -54,7 +49,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside a reptile house floored with flat stones and a rock path: snakes and lizards lying still on warm rocks in glass enclosures, the three friends watching quietly with slightly worried expressions.",
         "sentences": [
           {
             "en": "Next, we made our way to the reptile house, which was floored with flat stones, with a rock path running through it.",
@@ -76,7 +70,6 @@
       },
       {
         "page": 4,
-        "scene": "A lively monkey enclosure with monkeys jumping between trees and munching leaves, the three friends smiling; beside the enclosure a beautiful flower garden in full bloom with a quiet bench.",
         "sentences": [
           {
             "en": "Then we stopped to watch the playful monkeys jumping from tree to tree and munching on pieces of leaves.",
@@ -98,7 +91,6 @@
       },
       {
         "page": 5,
-        "scene": "Noon picnic under a big shady tree: the three friends sitting on a bench with popcorn and drinks, chatting and laughing, then turning thoughtful as they discuss how to help wildlife.",
         "sentences": [
           {
             "en": "By noon we were hungry, so we bought some popcorn and drinks.",
@@ -120,7 +112,6 @@
       },
       {
         "page": 6,
-        "scene": "Afternoon at the big-cat enclosure: majestic lions and tigers moving gracefully behind a railing, the three friends edging closer in awe, with a thoughtful, slightly troubled mood.",
         "sentences": [
           {
             "en": "In the afternoon, we visited the big cats.",
@@ -142,7 +133,6 @@
       },
       {
         "page": 7,
-        "scene": "Sunset at the zoo entrance: the three friends walking back toward the gates under an orange sky as night falls, animals resting in enclosures behind them, thoughtful and hopeful expressions.",
         "sentences": [
           {
             "en": "As the day drew to a close, we glanced at the clock and saw that closing time was near, and the sun was beginning to set.",
@@ -168,217 +158,666 @@
         "n": 1,
         "word": "beside",
         "pos": "prep.",
-        "zh": "在...旁側"
+        "zh": "在...旁側",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 14,
+            "form": "beside",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 0,
+            "form": "Beside",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 5,
+            "form": "beside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "busy",
         "pos": "adj.",
-        "zh": "忙碌的"
+        "zh": "忙碌的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 5,
+            "form": "busy",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "city",
         "pos": "n.",
-        "zh": "都市"
+        "zh": "都市",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 13,
+            "form": "city",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "clock",
         "pos": "n.",
-        "zh": "鐘"
+        "zh": "鐘",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 11,
+            "form": "clock",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "each",
         "pos": "adv.",
-        "zh": "各個（地）；各自（地）；每一個"
+        "zh": "各個（地）；各自（地）；每一個",
+        "marks": []
       },
       {
         "n": 6,
         "word": "edge",
         "pos": "v.",
-        "zh": "使鋒利；使漸進"
+        "zh": "使鋒利；使漸進",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 1,
+            "form": "edged",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "eye",
         "pos": "n.",
-        "zh": "眼睛"
+        "zh": "眼睛",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 23,
+            "form": "eyes",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "face",
         "pos": "v.",
-        "zh": "面向；正對；正視；朝；向"
+        "zh": "面向；正對；正視；朝；向",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 28,
+            "form": "face",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "final",
         "pos": "n.",
-        "zh": "決賽；期末考；（當日報紙的）末版"
+        "zh": "決賽；期末考；（當日報紙的）末版",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 8,
+            "form": "final",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "floor",
         "pos": "v.",
-        "zh": "在...鋪設地板；使大為震驚"
+        "zh": "在...鋪設地板；使大為震驚",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 11,
+            "form": "floored",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "flower",
         "pos": "n.",
-        "zh": "花"
+        "zh": "花",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 10,
+            "form": "flowers",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 3,
+            "token": 1,
+            "form": "flowers",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "help",
         "pos": "n.",
-        "zh": "幫助；幫手；助手"
+        "zh": "幫助；幫手；助手",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 18,
+            "form": "help",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "lie",
         "pos": "n.",
-        "zh": "謊言"
+        "zh": "謊言",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 4,
+            "form": "lie",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "loud",
         "pos": "adv.",
-        "zh": "大聲地；響亮地"
+        "zh": "大聲地；響亮地",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 10,
+            "form": "loud",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "mind",
         "pos": "n.",
-        "zh": "心智"
+        "zh": "心智",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 9,
+            "form": "mind",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "minute",
         "pos": "n.",
-        "zh": "分鐘；簡短紀錄"
+        "zh": "分鐘；簡短紀錄",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 7,
+            "form": "minutes",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "miss",
         "pos": "v.",
-        "zh": "想念；惦記；未達到"
+        "zh": "想念；惦記；未達到",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 14,
+            "form": "miss",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "night",
         "pos": "n.",
-        "zh": "夜晚"
+        "zh": "夜晚",
+        "marks": [
+          {
+            "page": 7,
+            "sentence": 1,
+            "token": 8,
+            "form": "night",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "okay",
         "pos": "adj. adv.",
-        "zh": "對（的）；可以（的）；不錯（的）"
+        "zh": "對（的）；可以（的）；不錯（的）",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 13,
+            "form": "okay",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "piece",
         "pos": "n.",
-        "zh": "件；片"
+        "zh": "件；片",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 16,
+            "form": "pieces",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "player",
         "pos": "n.",
-        "zh": "遊戲者；運動者；表演者"
+        "zh": "遊戲者；運動者；表演者",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 17,
+            "form": "Player",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "popcorn",
         "pos": "n.",
-        "zh": "爆米花"
+        "zh": "爆米花",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 9,
+            "form": "popcorn",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "question",
         "pos": "n.",
-        "zh": "問題"
+        "zh": "問題",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 11,
+            "form": "question",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "rooster",
         "pos": "n.",
-        "zh": "雄雞；狂妄自負的人"
+        "zh": "雄雞；狂妄自負的人",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 6,
+            "form": "rooster",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "smile",
         "pos": "v.",
-        "zh": "微笑"
+        "zh": "微笑",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 5,
+            "form": "smile",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "some",
         "pos": "adj.",
-        "zh": "一些的"
+        "zh": "一些的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 0,
+            "form": "Some",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 8,
+            "form": "some",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "still",
         "pos": "adv.",
-        "zh": "仍然；還是"
+        "zh": "仍然；還是",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 6,
+            "form": "still",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 3,
+            "form": "still",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "story",
         "pos": "n.",
-        "zh": "故事；樓層（Ar.E）"
+        "zh": "故事；樓層（Ar.E）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 12,
+            "form": "stories",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "sun",
         "pos": "n.",
-        "zh": "太陽"
+        "zh": "太陽",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 9,
+            "form": "sun",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 0,
+            "token": 21,
+            "form": "sun",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "these",
         "pos": "adj.",
-        "zh": "這些"
+        "zh": "這些",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 7,
+            "form": "these",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 11,
+            "form": "these",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "tree",
         "pos": "n.",
-        "zh": "樹木"
+        "zh": "樹木",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 13,
+            "form": "trees",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 10,
+            "form": "tree",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 12,
+            "form": "tree",
+            "occurrence": 2
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "tree",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "turn",
         "pos": "n.",
-        "zh": "輪到"
+        "zh": "輪到",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 14,
+            "form": "turn",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
         "word": "very",
         "pos": "adv.",
-        "zh": "很；非常"
+        "zh": "很；非常",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 4,
+            "form": "very",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 5,
+            "form": "very",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 34,
         "word": "wait",
         "pos": "v.",
-        "zh": "等候"
+        "zh": "等候",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "wait",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 1,
+            "form": "waited",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 35,
         "word": "worry",
         "pos": "v.",
-        "zh": "擔心"
+        "zh": "擔心",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 15,
+            "form": "worry",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 36,
         "word": "zoo",
         "pos": "n.",
-        "zh": "動物園"
+        "zh": "動物園",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 3,
+            "token": 17,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 16,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 1,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 15,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 10,
+            "form": "zoo",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 2,
+            "token": 16,
+            "form": "zoos",
+            "occurrence": 1
+          },
+          {
+            "page": 7,
+            "sentence": 3,
+            "token": 1,
+            "form": "zoo",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

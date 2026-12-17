@@ -4,13 +4,9 @@
     "code": "L1U3",
     "title_en": "A Journey to Health and Happiness",
     "title_zh": "通往健康與幸福的旅程",
-    "pdf_page": 13,
-    "character_guide": "Narrator (first person): Taiwanese woman in her early 30s, shoulder-length straight black hair, gentle tired expression that brightens later, favorite mustard-yellow sweater, cream scarf, dark gray trousers, brown flat shoes, small shoulder bag. Nurse: kind Taiwanese woman in her 40s, hair in a neat bun, light blue nurse uniform. Doctor: friendly Taiwanese man in his 50s, short graying hair, glasses, white coat over a shirt and tie. Little girl at the piano: about 6 years old, black hair in two small pigtails, pink dress. Other children in the play area: diverse Taiwanese kids aged 4-8 in colorful casual clothes. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, cozy small Taiwanese clinic interior with a waiting room and a children's play corner, gentle everyday-life atmosphere. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "A chilly Wednesday at home: the narrator feeling unwell, wrapped in her favorite yellow sweater and cream scarf, heading out the door toward the doctor's office, relieved to have an appointment.",
         "sentences": [
           {
             "en": "Yesterday was Wednesday, and I had to go to the doctor's office for an examination.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Inside the clinic: the nurse taking the narrator's temperature and penciling notes on a piece of paper, then the narrator seated in the waiting room watching TV to pass the time.",
         "sentences": [
           {
             "en": "When I arrived at the office, the nurse took my temperature and penciled down some information on a piece of paper.",
@@ -46,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "The waiting-room TV showing a documentary with lions, elephants and cowboys from different countries; the narrator looking bored, then laughing in surprise at a small green frog on the floor while the nurse gently picks it up to take it outside.",
         "sentences": [
           {
             "en": "On the TV was a documentary about people and animals in different countries, including lions, elephants, and cowboys.",
@@ -68,7 +62,6 @@
       },
       {
         "page": 4,
-        "scene": "A small children's play area outside the waiting room: some kids painting, some playing with sand, others on a seesaw, and a little girl in a pink dress playing the piano in the corner; the narrator sitting still nearby, smiling as she listens to the music.",
         "sentences": [
           {
             "en": "Outside the waiting room, there was a small area for kids to have fun.",
@@ -90,7 +83,6 @@
       },
       {
         "page": 5,
-        "scene": "In the examination room, the doctor kindly handing the narrator a small bag of medicine and advising her to rest at home for a few days and come back next week.",
         "sentences": [
           {
             "en": "After the examination, the doctor gave me some medicine and told me to except myself from work for the next few days and rest at home.",
@@ -104,7 +96,6 @@
       },
       {
         "page": 6,
-        "scene": "The narrator waving goodbye as she leaves the clinic and walks home in soft afternoon light, thoughtful and peaceful, resolving to stop working so hard and take care of her health.",
         "sentences": [
           {
             "en": "Saying goodbye, I left the doctor’s office and headed back home.",
@@ -126,175 +117,433 @@
         "n": 1,
         "word": "come",
         "pos": "v.",
-        "zh": "到來"
+        "zh": "到來",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 14,
+            "form": "come",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "country",
         "pos": "n.",
-        "zh": "國家；鄉下"
+        "zh": "國家；鄉下",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 12,
+            "form": "countries",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "cowboy",
         "pos": "n.",
-        "zh": "牛仔"
+        "zh": "牛仔",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 17,
+            "form": "cowboys",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "every",
         "pos": "adj.",
-        "zh": "每一個的"
+        "zh": "每一個的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 10,
+            "form": "every",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "examination",
         "pos": "n.",
-        "zh": "檢查；調查；考試（=exam）"
+        "zh": "檢查；調查；考試（=exam）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 14,
+            "form": "examination",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 2,
+            "form": "examination",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 19,
+            "form": "examination",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "except",
         "pos": "v.",
-        "zh": "把…除外；反對"
+        "zh": "把…除外；反對",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 13,
+            "form": "except",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "frog",
         "pos": "n.",
-        "zh": "青蛙"
+        "zh": "青蛙",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 4,
+            "form": "frog",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 19,
+            "form": "frog",
+            "occurrence": 2
+          }
+        ]
       },
       {
         "n": 8,
         "word": "glad",
         "pos": "adj.",
-        "zh": "高興的"
+        "zh": "高興的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "glad",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "goodbye",
         "pos": "n.",
-        "zh": "告別"
+        "zh": "告別",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 1,
+            "form": "goodbye",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "inside",
         "pos": "prep.",
-        "zh": "在…裡面"
+        "zh": "在…裡面",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 6,
+            "form": "inside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "laugh",
         "pos": "v.",
-        "zh": "笑"
+        "zh": "笑",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "laugh",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "lion",
         "pos": "n.",
-        "zh": "獅子"
+        "zh": "獅子",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 14,
+            "form": "lions",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "never",
         "pos": "adv.",
-        "zh": "永不"
+        "zh": "永不",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 14,
+            "form": "never",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "paint",
         "pos": "v.",
-        "zh": "畫圖；油漆"
+        "zh": "畫圖；油漆",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 2,
+            "form": "painting",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "pencil",
         "pos": "v.",
-        "zh": "草擬；起草"
+        "zh": "草擬；起草",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 12,
+            "form": "penciled",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "piano",
         "pos": "n.",
-        "zh": "鋼琴"
+        "zh": "鋼琴",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 10,
+            "form": "piano",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "right",
         "pos": "adv.",
-        "zh": "向右地；馬上；正好"
+        "zh": "向右地；馬上；正好",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 0,
+            "form": "Right",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "sand",
         "pos": "n.",
-        "zh": "沙"
+        "zh": "沙",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 7,
+            "form": "sand",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "second",
         "pos": "adj.",
-        "zh": "第二的；次要的；副的；從屬的"
+        "zh": "第二的；次要的；副的；從屬的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 18,
+            "form": "second",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "seesaw",
         "pos": "n.; v.",
-        "zh": "（玩）蹺蹺板"
+        "zh": "（玩）蹺蹺板",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 14,
+            "form": "seesaw",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "sometimes",
         "pos": "adv.",
-        "zh": "有時候"
+        "zh": "有時候",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 3,
+            "form": "sometimes",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "still",
         "pos": "adj.",
-        "zh": "靜止的"
+        "zh": "靜止的",
+        "marks": []
       },
       {
         "n": 23,
         "word": "stop",
         "pos": "v.",
-        "zh": "停止"
+        "zh": "停止",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 7,
+            "form": "stop",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "wear",
         "pos": "v.",
-        "zh": "穿著；磨損；使力竭"
+        "zh": "穿著；磨損；使力竭",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 5,
+            "form": "wore",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "Wednesday",
         "pos": "n.",
-        "zh": "星期三"
+        "zh": "星期三",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 2,
+            "form": "Wednesday",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "well",
         "pos": "adv.",
-        "zh": "很好地；充分地"
+        "zh": "很好地；充分地",
+        "marks": []
       },
       {
         "n": 27,
         "word": "will",
         "pos": "n.",
-        "zh": "意志；決心；遺囑"
+        "zh": "意志；決心；遺囑",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 4,
+            "form": "will",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "yellow",
         "pos": "n.; adj.",
-        "zh": "黃色（的）"
+        "zh": "黃色（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 8,
+            "form": "yellow",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "yesterday",
         "pos": "adv.",
-        "zh": "昨天"
+        "zh": "昨天",
+        "marks": []
       }
     ]
   }

@@ -1,70 +1,12 @@
 {
-  "all_story_titles": [
-    "A Visit to the La Tree Farm",
-    "A Story behind a Haircut",
-    "A Journey to Health and Happiness",
-    "Never Too Late to Start Again",
-    "The Blossom Guardians",
-    "A Christmas Victory",
-    "The Village Fair",
-    "The White-Haired Girl",
-    "From Peaks to Pastries",
-    "A Nature Lover’s Journey",
-    "The Poetic Journey of a Young Boy",
-    "Rising up High in the Sky",
-    "Acts of Kindness by a Mother and Son",
-    "A Cop and a Boy",
-    "Grandmothers’ Hat Factory",
-    "The Forest’s Hidden Wonders",
-    "A Summer of Joy",
-    "The Unbreakable Bond",
-    "Buddy",
-    "A Girl and A Duckling",
-    "A Lady and A Cat",
-    "Tommy and the Teddy Bear",
-    "Harvest of Hope",
-    "Family and Friendship",
-    "Actress Judy and “Designer” Sarah",
-    "The Tale of Oinks",
-    "The Hunter’s Triumph",
-    "Island Warriors",
-    "A Joyful Wedding",
-    "The Kite Maker’s Journey",
-    "The Mischievous Prince",
-    "A Tale of Moving",
-    "A Surprise Birthday Party",
-    "The Dove’s Call",
-    "A Journey from the Stage to Simplicity",
-    "A “Flight”",
-    "Purpose of Life",
-    "A Home-made Food Market",
-    "A Father’s Love",
-    "A Saturday with Brother",
-    "A Fun Day by the Lake",
-    "A Day in Nature",
-    "A Bright Saturday",
-    "A Day at the Beach",
-    "A Special Birthday Gift",
-    "A Spring Day of Dreams",
-    "An Adventure with Aunt Jane",
-    "A Piece of Friendship Memory",
-    "A Day Along the River",
-    "A Day at the Zoo"
-  ],
-  "book": {
-    "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
-    "title_en": "iVocab Reader Level 1",
-    "title_zh": "初一英文繪本",
-    "total_stories": 50
-  },
   "story": {
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, lush Taiwan east-coast farm scenery, banana trees, green fields, sea in the distance. No text, no letters, no watermark in the illustrations.",
-    "character_guide": "Lily: 15-year-old Taiwanese girl, long straight black hair in a ponytail, warm smile, mustard-yellow T-shirt, denim shorts, white sneakers, small camera on a strap. Parents: friendly Taiwanese couple in casual travel clothes. Guide: kind Taiwanese man in his 30s, green polo shirt and cap. Consistent characters and outfits on every page.",
+    "unit": 1,
     "code": "L1U1",
+    "title_en": "A Visit to the La Tree Farm",
+    "title_zh": "參觀 La Tree Farm",
     "pages": [
       {
         "page": 1,
-        "scene": "Arrival at a beautiful tree farm in Donghe, Taitung on a sunny May afternoon: Lily and her parents checking in at a small wooden farm lodge, Lily running outside into the sunshine, sea breeze, banana trees and green hills, ocean glinting in the distance.",
         "sentences": [
           {
             "en": "One sunny afternoon in May, at the beautiful La Tree Farm in Donghe, Taitung, the air was filled with the salty scent of the sea.",
@@ -82,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Busy farm field with workers tending rows of young trees in rich brown soil; Lily amazed, taking many photos with her camera, surrounded by a large number of different trees.",
         "sentences": [
           {
             "en": "The farm was bustling with action as workers were busy working in the field.",
@@ -100,7 +41,6 @@
       },
       {
         "page": 3,
-        "scene": "Lily having an idea, eager to explore; then Lily and her family entering a lush banana grove where the guide warmly welcomes them and hands them a card with a farm map.",
         "sentences": [
           {
             "en": "She then had an idea — she wanted to explore every corner of the farm and study more about so many different types of trees.",
@@ -118,7 +58,6 @@
       },
       {
         "page": 4,
-        "scene": "In the banana grove, the guide inviting Lily to eat a freshly picked banana; Lily tasting it with delight and asking for another; the guide gladly handing her a second banana.",
         "sentences": [
           {
             "en": "Then, he invited them to eat a freshly-picked banana.",
@@ -136,7 +75,6 @@
       },
       {
         "page": 5,
-        "scene": "Golden late-afternoon light: Lily curiously asking the guide questions beside tall trees reaching toward the sky; then Lily turning to her smiling, nodding parents as the day ends.",
         "sentences": [
           {
             "en": "As they continued their journey through the farm, Lily's curiosity grew, and she started questioning how the trees on the farm were planted, how they grew and reached toward the sky, and what was required to take good care of a farm.",
@@ -154,7 +92,6 @@
       },
       {
         "page": 6,
-        "scene": "Next morning, Lily and her family leaving the farm lodge satisfied, then driving home toward Hsinchu in the family car with music playing, Lily happy by the window looking back at the green farm and sea.",
         "sentences": [
           {
             "en": "\"Then I can start timing the days until we come back!\" said Lily.",
@@ -171,190 +108,553 @@
         ]
       }
     ],
-    "pdf_page": 8,
-    "title_en": "A Visit to the La Tree Farm",
-    "title_zh": "參觀 La Tree Farm",
-    "unit": 1,
     "vocabulary": [
       {
         "n": 1,
-        "pos": "n.",
         "word": "action",
-        "zh": "動作"
+        "pos": "n.",
+        "zh": "動作",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 5,
+            "form": "action",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
-        "pos": "n.",
         "word": "afternoon",
-        "zh": "下午；午後"
+        "pos": "n.",
+        "zh": "下午；午後",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 2,
+            "form": "afternoon",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 25,
+            "form": "afternoon",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
-        "pos": "n.",
         "word": "air",
-        "zh": "空氣"
+        "pos": "n.",
+        "zh": "空氣",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 15,
+            "form": "air",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
-        "pos": "n.",
         "word": "banana",
-        "zh": "香蕉"
+        "pos": "n.",
+        "zh": "香蕉",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 11,
+            "form": "banana",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 9,
+            "form": "banana",
+            "occurrence": 1
+          },
+          {
+            "page": 4,
+            "sentence": 1,
+            "token": 9,
+            "form": "banana",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
-        "pos": "adj.; n.",
         "word": "brown",
-        "zh": "褐色的；棕色的；棕色"
+        "pos": "adj.; n.",
+        "zh": "褐色的；棕色的；棕色",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 1,
+            "form": "brown",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
-        "pos": "n.",
         "word": "card",
-        "zh": "卡片"
+        "pos": "n.",
+        "zh": "卡片",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 11,
+            "form": "card",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
-        "pos": "v.",
         "word": "eat",
-        "zh": "吃"
+        "pos": "v.",
+        "zh": "吃",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 5,
+            "form": "eat",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
-        "pos": "n.",
         "word": "farm",
-        "zh": "農場"
+        "pos": "n.",
+        "zh": "農場",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 10,
+            "form": "Farm",
+            "occurrence": 1
+          },
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 7,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 0,
+            "token": 1,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 13,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 6,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 17,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 7,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 20,
+            "form": "farm",
+            "occurrence": 2
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 41,
+            "form": "farm",
+            "occurrence": 3
+          },
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 21,
+            "form": "farm",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 16,
+            "form": "Farm",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
-        "pos": "n.; adj.",
         "word": "fifteen",
-        "zh": "十五（的）"
+        "pos": "n.; adj.",
+        "zh": "十五（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 0,
+            "form": "Fifteen",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
-        "pos": "adv.",
         "word": "first",
-        "zh": "先；首先；第一；首次"
+        "pos": "adv.",
+        "zh": "先；首先；第一；首次",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 2,
+            "form": "first",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
-        "pos": "v.",
         "word": "hand",
-        "zh": "面交；給；傳遞"
+        "pos": "v.",
+        "zh": "面交；給；傳遞",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 3,
+            "form": "handed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
-        "pos": "n.",
         "word": "idea",
-        "zh": "主意"
+        "pos": "n.",
+        "zh": "主意",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 4,
+            "form": "idea",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
-        "pos": "adj.",
         "word": "large",
-        "zh": "大的"
+        "pos": "adj.",
+        "zh": "大的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 5,
+            "form": "large",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
-        "pos": "v.",
         "word": "make",
-        "zh": "製造；使得"
+        "pos": "v.",
+        "zh": "製造；使得",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 7,
+            "form": "making",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
-        "pos": "adj.",
         "word": "many",
-        "zh": "很多的"
+        "pos": "adj.",
+        "zh": "很多的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 16,
+            "form": "many",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 19,
+            "form": "many",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
-        "pos": "n.",
         "word": "May",
-        "zh": "五月"
+        "pos": "n.",
+        "zh": "五月",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 4,
+            "form": "May",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
-        "pos": "n.",
         "word": "outside",
-        "zh": "外面；外部；外側；外表"
+        "pos": "n.",
+        "zh": "外面；外部；外側；外表",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 14,
+            "form": "outside",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
-        "pos": "v.",
         "word": "please",
-        "zh": "請；取悅"
+        "pos": "v.",
+        "zh": "請；取悅",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 20,
+            "form": "please",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
-        "pos": "v.",
         "word": "question",
-        "zh": "詢問"
+        "pos": "v.",
+        "zh": "詢問",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 14,
+            "form": "questioning",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
-        "pos": "v.",
         "word": "radio",
-        "zh": "用無線電傳送"
+        "pos": "v.",
+        "zh": "用無線電傳送",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 10,
+            "form": "radioed",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
-        "pos": "n.; v.",
         "word": "room",
-        "zh": "房間；居住；為…提供住處"
+        "pos": "n.; v.",
+        "zh": "房間；居住；為…提供住處",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 11,
+            "form": "room",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
-        "pos": "v.",
         "word": "shall",
-        "zh": "將；應該"
+        "pos": "v.",
+        "zh": "將；應該",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 14,
+            "form": "Shall",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
-        "pos": "n.",
         "word": "shot",
-        "zh": "射擊；開槍；投籃；拍攝"
+        "pos": "n.",
+        "zh": "射擊；開槍；投籃；拍攝",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 17,
+            "form": "shots",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 22,
+            "form": "shot",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
-        "pos": "n.",
         "word": "soil",
-        "zh": "土；泥土；土壤"
+        "pos": "n.",
+        "zh": "土；泥土；土壤",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 2,
+            "form": "soil",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
-        "pos": "v.",
         "word": "study",
-        "zh": "學習；讀書"
+        "pos": "v.",
+        "zh": "學習；讀書",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 15,
+            "form": "study",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
-        "pos": "v.",
         "word": "time",
-        "zh": "記錄…的時間；使合拍子"
+        "pos": "v.",
+        "zh": "記錄…的時間；使合拍子",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 4,
+            "form": "timing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
-        "pos": "adv.",
         "word": "too",
-        "zh": "也是；過於"
+        "pos": "adv.",
+        "zh": "也是；過於",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 14,
+            "form": "too",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
-        "pos": "prep.",
         "word": "toward",
-        "zh": "向；對"
+        "pos": "prep.",
+        "zh": "向；對",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 28,
+            "form": "toward",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
-        "pos": "n.",
         "word": "welcome",
-        "zh": "歡迎；款待；歡迎辭"
+        "pos": "n.",
+        "zh": "歡迎；款待；歡迎辭",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 7,
+            "form": "welcome",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
-        "pos": "n.",
         "word": "yes",
-        "zh": "肯定的回答；同意；贊成票"
+        "pos": "n.",
+        "zh": "肯定的回答；同意；贊成票",
+        "marks": []
       }
     ]
   }

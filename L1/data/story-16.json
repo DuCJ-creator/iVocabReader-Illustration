@@ -4,13 +4,9 @@
     "code": "L1U16",
     "title_en": "The Forest's Hidden Wonders",
     "title_zh": "森林裡隱藏的奇妙事物",
-    "pdf_page": 46,
-    "character_guide": "Jake: older brother, about 12, short dark-brown hair, green hooded jacket over a white T-shirt, blue jeans, brown hiking shoes. Ben: younger brother, about 10, slightly wavy black hair, orange-red sweater, khaki shorts, sneakers. Mom: warm smile, shoulder-length dark hair, cream cardigan and dark trousers, a schoolteacher. Workers: two adults in work jackets and caps with woodworking machinery and stacked timber at the forest edge. Taxi driver: friendly adult in a cap. Animals: bright orange butterflies, a small brown squirrel, and an injured young red fox cub. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, lush green forest with tall trees, ferns and a dirt path near a small town, golden afternoon light turning to dusk, cozy home interior at night. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "Jake and Ben at the edge of their small town surrounded by a beautiful green forest, watching tiny ants and flies and imagining big bears, happily spending their weekend among the forest animals.",
         "sentences": [
           {
             "en": "Two brothers, Jake and Ben, lived in a small town surrounded by a beautiful forest.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "A sunny afternoon in the forest: Jake and Ben walking along a path while two bright orange butterflies fly beside them like old friends, their colorful wings dancing in the breeze, and a third butterfly with beautiful patterned wings flying by.",
         "sentences": [
           {
             "en": "One sunny afternoon, as usual, they went to explore the forest.",
@@ -50,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "Farther into the forest, Jake and Ben leaning over a deep hole in the ground and peering in, as a little squirrel pops its head out with a surprised expression and the boys burst into loud laughter.",
         "sentences": [
           {
             "en": "Farther into the forest, they came across a deep hole in the ground.",
@@ -72,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "At dusk, Jake and Ben heading back along the forest path, turning around at a strange sound to find an injured fox cub standing still in the middle of the path, unable to move.",
         "sentences": [
           {
             "en": "Knowing it was getting dark, they made their way back.",
@@ -94,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "Jake and Ben asking nearby workers who are machining timber for firewood for help; a taxi arriving on the forest road, and the boys gently putting the injured fox cub into the taxi so the driver can take it to an animal hospital.",
         "sentences": [
           {
             "en": "Jake and Ben knew little about how to help the injured fox, but they noticed some workers nearby machining timber for firewood and asked them for help.",
@@ -116,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Back home at night, Jake and Ben excitedly telling their teacher mom about their adventure as she smiles proudly; then the boys asleep in their beds late at night, ready for the next adventure.",
         "sentences": [
           {
             "en": "Back home, their happiness reached a new high, and they could not wait to share their exciting tale with their mom, who was a teacher.",
@@ -142,199 +133,538 @@
         "n": 1,
         "word": "ant",
         "pos": "n.",
-        "zh": "螞蟻"
+        "zh": "螞蟻",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 12,
+            "form": "ants",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "art",
         "pos": "n.",
-        "zh": "藝術"
+        "zh": "藝術",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 27,
+            "form": "art",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "bright",
         "pos": "adj.; adv.",
-        "zh": "光亮的；明亮地，歡快地"
+        "zh": "光亮的；明亮地，歡快地",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 4,
+            "form": "bright",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "brother",
         "pos": "n.",
-        "zh": "兄；弟"
+        "zh": "兄；弟",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 1,
+            "form": "brothers",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 3,
+            "form": "brothers",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "cub",
         "pos": "n.",
-        "zh": "幼鯨；牛棚"
+        "zh": "幼鯨；牛棚",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 7,
+            "form": "cub",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "dance",
         "pos": "v.",
-        "zh": "跳舞"
+        "zh": "跳舞",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 3,
+            "form": "danced",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "deep",
         "pos": "adj.",
-        "zh": "深的"
+        "zh": "深的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 8,
+            "form": "deep",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 6,
+            "form": "deep",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "different",
         "pos": "adj.",
-        "zh": "不同的"
+        "zh": "不同的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 11,
+            "form": "different",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "fly",
         "pos": "n.",
-        "zh": "蒼蠅"
+        "zh": "蒼蠅",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 10,
+            "form": "flies",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "for",
         "pos": "conj.",
-        "zh": "因為；由於"
+        "zh": "因為；由於",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 4,
+            "form": "for",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "full",
         "pos": "adj.",
-        "zh": "飽的；滿的"
+        "zh": "飽的；滿的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 14,
+            "form": "full",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "high",
         "pos": "n.",
-        "zh": "高水準；高峰；天空"
+        "zh": "高水準；高峰；天空",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 7,
+            "form": "high",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "hole",
         "pos": "n.",
-        "zh": "洞"
+        "zh": "洞",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 9,
+            "form": "hole",
+            "occurrence": 1
+          },
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 10,
+            "form": "hole",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "in",
         "pos": "adv.",
-        "zh": "進；在裡頭；在家"
+        "zh": "進；在裡頭；在家",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 1,
+            "token": 11,
+            "form": "in",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "know",
         "pos": "v.",
-        "zh": "知道"
+        "zh": "知道",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 0,
+            "token": 0,
+            "form": "Knowing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "little",
         "pos": "adv.",
-        "zh": "一點點"
+        "zh": "一點點",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 4,
+            "form": "little",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "loud",
         "pos": "adj.",
-        "zh": "大聲的"
+        "zh": "大聲的",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 5,
+            "form": "loud",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "machine",
         "pos": "v.",
-        "zh": "用機器做"
+        "zh": "用機器做",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 18,
+            "form": "machining",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "middle",
         "pos": "n.",
-        "zh": "中央"
+        "zh": "中央",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 11,
+            "form": "middle",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "o'clock",
         "pos": "n.",
-        "zh": "點鐘"
+        "zh": "點鐘",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 2,
+            "form": "o'clock",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 21,
         "word": "old",
         "pos": "adj.",
-        "zh": "年老的"
+        "zh": "年老的",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 11,
+            "form": "old",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "ready",
         "pos": "adj.",
-        "zh": "準備好的"
+        "zh": "準備好的",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 3,
+            "token": 10,
+            "form": "ready",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "same",
         "pos": "adv.",
-        "zh": "同樣地"
+        "zh": "同樣地",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 24,
+            "form": "same",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "shape",
         "pos": "v.",
-        "zh": "使成形；塑造；製作"
+        "zh": "使成形；塑造；製作",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 1,
+            "token": 16,
+            "form": "shape",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 25,
         "word": "stand",
         "pos": "v.",
-        "zh": "站住；堅持；面對；承擔...任務"
+        "zh": "站住；堅持；面對；承擔...任務",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 8,
+            "form": "standing",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 26,
         "word": "taxi",
         "pos": "n.",
-        "zh": "計程車"
+        "zh": "計程車",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 6,
+            "form": "taxi",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 1,
+            "form": "taxi",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 3,
+            "token": 7,
+            "form": "taxi",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 27,
         "word": "teacher",
         "pos": "n.",
-        "zh": "老師"
+        "zh": "老師",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 24,
+            "form": "teacher",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 28,
         "word": "third",
         "pos": "n.",
-        "zh": "第三；三分之一"
+        "zh": "第三；三分之一",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 18,
+            "form": "third",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 29,
         "word": "tire",
         "pos": "n.",
-        "zh": "輪胎（美式拼寫）"
+        "zh": "輪胎（美式拼寫）",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 10,
+            "form": "tire",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 30,
         "word": "turn",
         "pos": "v.",
-        "zh": "轉"
+        "zh": "轉",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 1,
+            "form": "turned",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 31,
         "word": "twelve",
         "pos": "adj.; n.",
-        "zh": "十二（的）"
+        "zh": "十二（的）",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 1,
+            "form": "twelve",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 32,
         "word": "weekend",
         "pos": "v.",
-        "zh": "度週末"
+        "zh": "度週末",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "weekending",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 33,
         "word": "with",
         "pos": "prep.",
-        "zh": "跟...在一起；有"
+        "zh": "跟...在一起；有",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 8,
+            "form": "with",
+            "occurrence": 1
+          },
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 18,
+            "form": "with",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }

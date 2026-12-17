@@ -4,13 +4,9 @@
     "code": "L1U14",
     "title_en": "A Cop and a Boy",
     "title_zh": "一位警察和一個男孩",
-    "pdf_page": 39,
-    "character_guide": "Jack: a kind, sturdy police officer almost eighty years old, short white hair, weathered friendly face, navy-blue police uniform with cap and badge, dark trousers, black shoes. The boy: about eight years old, short blond hair, light-blue shirt under a brown vest, dark trousers, sneakers. Townspeople: concerned small-town adults in everyday casual clothes. A navy-and-white police car. Consistent characters and outfits on every page.",
-    "art_style": "Warm watercolor picture-book illustration for junior-high students (not babyish), soft natural light, small town and a deserted old factory building outside town, late-afternoon light fading toward dusk. No text, no letters, no watermark in the illustrations.",
     "pages": [
       {
         "page": 1,
-        "scene": "In a small town, elderly police officer Jack in his navy uniform standing proudly outside the small police department; he is almost eighty but fit and cheerful, respected by the police leaders who let him keep working.",
         "sentences": [
           {
             "en": "In a small town, there was an old cop named Jack.",
@@ -28,7 +24,6 @@
       },
       {
         "page": 2,
-        "scene": "Jack on patrol receiving a call, then arriving in his police car at a deserted old factory building outside town; townspeople rounding the building looking for another way in while others line up by the door, none daring to enter past the warning sign, as Jack steps out and goes in through the half-open door.",
         "sentences": [
           {
             "en": "One day, while on patrol, Jack received a call about an incident at an old building outside town.",
@@ -50,7 +45,6 @@
       },
       {
         "page": 3,
-        "scene": "Inside the dim, deserted former factory: rocks scattered across the floor, dusty air, fading light; Jack following a faint cry to the far corner, where a little boy sits alone and terrified on a stair in the shadows.",
         "sentences": [
           {
             "en": "Inside, the room was dimly lit, with rocks scattered across the floor, and the air smelled of oil because the place used to be a factory.",
@@ -72,7 +66,6 @@
       },
       {
         "page": 4,
-        "scene": "Jack approaching the tearful boy slowly and speaking softly to comfort him, then tossing him a piece of candy which the boy catches with a smile, before the boy explains he had been playing hide-and-seek and hid in the corner.",
         "sentences": [
           {
             "en": "Jack approached him slowly. “It’s okay, little one,” he said softly. “I’m here to help.”",
@@ -94,7 +87,6 @@
       },
       {
         "page": 5,
-        "scene": "The boy remembering being left alone as the other children ran off, walking round and round the darkening empty building in fear; then Jack warning him gently and guiding him out of the dangerous building into the evening light.",
         "sentences": [
           {
             "en": "The other children, like most playful boys, had run off and left him all alone.",
@@ -116,7 +108,6 @@
       },
       {
         "page": 6,
-        "scene": "Outside the building, relieved townspeople taking the boy to a safe place and giving him food and water; then Jack driving the boy back to town in the police car at dusk, kindly reminding him to stay safe.",
         "sentences": [
           {
             "en": "Once they got out of the building, the townspeople waiting there helped take the boy to a safe place and gave him some food and water.",
@@ -138,145 +129,367 @@
         "n": 1,
         "word": "alone",
         "pos": "adj.; adv.",
-        "zh": "單獨的；孤單的；獨自地"
+        "zh": "單獨的；孤單的；獨自地",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 15,
+            "form": "alone",
+            "occurrence": 1
+          },
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 14,
+            "form": "alone",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 2,
         "word": "appear",
         "pos": "v.",
-        "zh": "出現"
+        "zh": "出現",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 1,
+            "token": 8,
+            "form": "appeared",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 3,
         "word": "catch",
         "pos": "n.",
-        "zh": "抓住；捕捉；接球；把手；圈套"
+        "zh": "抓住；捕捉；接球；把手；圈套",
+        "marks": [
+          {
+            "page": 4,
+            "sentence": 2,
+            "token": 29,
+            "form": "catch",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 4,
         "word": "cause",
         "pos": "n.",
-        "zh": "原因；理由"
+        "zh": "原因；理由",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 9,
+            "form": "cause",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 5,
         "word": "cop",
         "pos": "n.",
-        "zh": "警察"
+        "zh": "警察",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 0,
+            "token": 8,
+            "form": "cop",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 6,
         "word": "cry",
         "pos": "n.",
-        "zh": "叫喊；呼叫；（一陣）哭"
+        "zh": "叫喊；呼叫；（一陣）哭",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 2,
+            "token": 4,
+            "form": "cry",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 7,
         "word": "eighty",
         "pos": "n. adj.",
-        "zh": "八十（的）"
+        "zh": "八十（的）",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 3,
+            "form": "eighty",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 8,
         "word": "enter",
         "pos": "v.",
-        "zh": "輸入；進入"
+        "zh": "輸入；進入",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 2,
+            "token": 4,
+            "form": "enter",
+            "occurrence": 1
+          },
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 2,
+            "form": "entered",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 9,
         "word": "fact",
         "pos": "n.",
-        "zh": "事實"
+        "zh": "事實",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 3,
+            "form": "fact",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 10,
         "word": "fear",
         "pos": "v.",
-        "zh": "畏懼"
+        "zh": "畏懼",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 2,
+            "token": 6,
+            "form": "feared",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 11,
         "word": "forget",
         "pos": "v.",
-        "zh": "忘記"
+        "zh": "忘記",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 2,
+            "token": 1,
+            "form": "forget",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 12,
         "word": "half",
         "pos": "adv.",
-        "zh": "部分地；相當地；一半地；幾乎"
+        "zh": "部分地；相當地；一半地；幾乎",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 3,
+            "token": 8,
+            "form": "half",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 13,
         "word": "leader",
         "pos": "n.",
-        "zh": "領袖"
+        "zh": "領袖",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 2,
+            "token": 2,
+            "form": "leaders",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 14,
         "word": "line",
         "pos": "v.",
-        "zh": "排隊"
+        "zh": "排隊",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 30,
+            "form": "lining",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 15,
         "word": "most",
         "pos": "adj.",
-        "zh": "最多的；大部分的"
+        "zh": "最多的；大部分的",
+        "marks": [
+          {
+            "page": 5,
+            "sentence": 0,
+            "token": 4,
+            "form": "most",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 16,
         "word": "oil",
         "pos": "n.",
-        "zh": "油"
+        "zh": "油",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 17,
+            "form": "oil",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 17,
         "word": "once",
         "pos": "conj.",
-        "zh": "一旦；一經…便"
+        "zh": "一旦；一經…便",
+        "marks": [
+          {
+            "page": 6,
+            "sentence": 0,
+            "token": 0,
+            "form": "Once",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 18,
         "word": "rock",
         "pos": "n.",
-        "zh": "岩石；搖滾樂"
+        "zh": "岩石；搖滾樂",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 0,
+            "token": 7,
+            "form": "rocks",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 19,
         "word": "round",
         "pos": "v.",
-        "zh": "變圓；發胖；兜圈子；環行"
+        "zh": "變圓；發胖；兜圈子；環行",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 18,
+            "form": "rounding",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 20,
         "word": "round",
         "pos": "adv.",
-        "zh": "環繞地；循環地；在附近；逐一；挨次"
+        "zh": "環繞地；循環地；在附近；逐一；挨次",
+        "marks": []
       },
       {
         "n": 21,
         "word": "sit",
         "pos": "v.",
-        "zh": "坐"
+        "zh": "坐",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 8,
+            "form": "sitting",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 22,
         "word": "stair",
         "pos": "n.",
-        "zh": "梯級；樓梯"
+        "zh": "梯級；樓梯",
+        "marks": [
+          {
+            "page": 3,
+            "sentence": 3,
+            "token": 11,
+            "form": "stair",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 23,
         "word": "step",
         "pos": "v.",
-        "zh": "跨（步）；踏（腳）"
+        "zh": "跨（步）；踏（腳）",
+        "marks": [
+          {
+            "page": 2,
+            "sentence": 1,
+            "token": 8,
+            "form": "stepped",
+            "occurrence": 1
+          }
+        ]
       },
       {
         "n": 24,
         "word": "total",
         "pos": "adj.",
-        "zh": "總的"
+        "zh": "總的",
+        "marks": [
+          {
+            "page": 1,
+            "sentence": 1,
+            "token": 8,
+            "form": "total",
+            "occurrence": 1
+          }
+        ]
       }
     ]
   }
