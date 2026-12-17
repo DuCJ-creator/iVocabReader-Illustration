@@ -121,9 +121,13 @@
     sheet.style.top = top + "px";
     sheet.style.width = rect.width + "px";
     sheet.style.height = height + "px";
-    // Match the page background so the sheet reads as paper, not glass.
-    var bg = window.getComputedStyle(document.body).backgroundColor;
-    if (bg && bg !== "rgba(0, 0, 0, 0)") sheet.style.background = bg;
+    // Match the page background (parchment layers included) so the sheet
+    // reads as the same paper, not glass.
+    var cs = window.getComputedStyle(el);
+    sheet.style.backgroundColor = cs.backgroundColor;
+    sheet.style.backgroundImage = cs.backgroundImage;
+    sheet.style.color = cs.color;
+    inner.style.padding = cs.padding;
     return sheet;
   }
 

@@ -1,0 +1,339 @@
+/* Auto-read for the three iVocab picture-book sites (L1, L2, Junior 2000):
+   teleprompter auto-scroll + auto page-turn + follow-along read-aloud.
+   Shared verbatim by the three sites, like flip.js.
+
+   App integration:
+     AutoRead.setHooks({ next: fn, speakPage: fn })   once at boot
+     AutoRead.controlsHtml("chip chip-off")           in the control bar
+     AutoRead.pageChanged({key, slide, last, words, canSpeak, isContent})
+                                                      at the end of each render
+     AutoRead.speechStarted() / speechEnded()         whole-page read-aloud
+     AutoRead.leave()                                 back to the shelf
+
+   Behaviour:
+   - Play/pause master button; toggles for scroll / flip / follow-aloud;
+     one speed setting (slow/medium/fast) drives both scroll px/s and the
+     reading-time estimate for auto-flip. Preferences (toggles + speed) are
+     shared across the three sites via localStorage.
+   - Auto-flip timing is estimated from the page's English word count.
+     When auto-scroll is also on and the page can scroll, the flip happens
+     shortly after the scroll reaches the bottom instead (the scroll pace
+     is the reading pace); a page that fits the screen uses the timer.
+   - Follow-aloud (跟讀): each content page is read aloud automatically
+     and the page turns ~0.8s after the narration finishes. Manually
+     starting whole-page read-aloud while auto-flip runs also waits for
+     the narration before turning.
+   - Any manual interaction pauses auto mode (wheel, touch-drag, arrow
+     keys, tapping text/vocabulary, manual prev/next): the play button
+     becomes "▶ 繼續" and nothing fights the reader. */
+(function () {
+  "use strict";
+
+  var PREF_KEY = "ivocab-auto-prefs";
+  var SPEEDS = {
+    slow:   { label: "慢速", px: 18, wpm: 100, minSec: 9 },
+    medium: { label: "中速", px: 34, wpm: 150, minSec: 6 },
+    fast:   { label: "快速", px: 58, wpm: 210, minSec: 4 }
+  };
+
+  var prefs = loadPrefs();
+  var hooks = { next: null, speakPage: null };
+  var info = null;          // current page info from pageChanged()
+  var running = false;
+  var everRan = false;
+  var rafId = null;
+  var lastTs = 0;
+  var pageStart = 0;
+  var flipAt = 0;           // timestamp when timer-mode flip is due
+  var bottomSince = 0;      // when scroll first reached the bottom
+  var speechActive = false;
+  var waiveScroll = false;  // narration finished: flip without scroll wait
+  var statusTick = 0;
+
+  function loadPrefs() {
+    var p = { scroll: true, flip: true, follow: false, speed: "medium" };
+    try {
+      var raw = JSON.parse(localStorage.getItem(PREF_KEY) || "null");
+      if (raw) {
+        if (typeof raw.scroll === "boolean") p.scroll = raw.scroll;
+        if (typeof raw.flip === "boolean") p.flip = raw.flip;
+        if (typeof raw.follow === "boolean") p.follow = raw.follow;
+        if (SPEEDS[raw.speed]) p.speed = raw.speed;
+      }
+    } catch (e) { /* private mode: defaults */ }
+    return p;
+  }
+  function savePrefs() {
+    try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) {}
+  }
+  function speed() { return SPEEDS[prefs.speed] || SPEEDS.medium; }
+
+  /* ---------------- controls markup ---------------- */
+
+  function controlsHtml(cls) {
+    cls = cls || "btn";
+    return '<span class="auto-controls" role="group" aria-label="自動閱讀">' +
+      '<button type="button" class="' + cls + ' auto-play" data-auto-play ' +
+        'aria-pressed="false" title="自動捲動／自動翻頁播放或暫停">▶ 自動</button>' +
+      '<button type="button" class="' + cls + '" data-auto-toggle="scroll" ' +
+        'aria-pressed="' + prefs.scroll + '" title="提詞器式自動往下捲">⬇ 捲動</button>' +
+      '<button type="button" class="' + cls + '" data-auto-toggle="flip" ' +
+        'aria-pressed="' + prefs.flip + '" title="依閱讀時間自動翻到下一頁">📖 翻頁</button>' +
+      '<button type="button" class="' + cls + '" data-auto-toggle="follow" ' +
+        'aria-pressed="' + prefs.follow + '" title="自動朗讀整頁，唸完才翻頁">🔊 跟讀</button>' +
+      '<select class="auto-speed" data-auto-speed aria-label="自動速度">' +
+        Object.keys(SPEEDS).map(function (k) {
+          return '<option value="' + k + '"' +
+            (prefs.speed === k ? " selected" : "") + ">" + SPEEDS[k].label + "</option>";
+        }).join("") +
+      "</select>" +
+      '<span class="auto-status" data-auto-status aria-live="off"></span>' +
+      "</span>";
+  }
+
+  function refresh() {
+    document.querySelectorAll("[data-auto-play]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(running));
+      btn.classList.toggle("auto-on", running);
+      btn.textContent = running ? "⏸ 暫停" : (everRan ? "▶ 繼續" : "▶ 自動");
+    });
+    document.querySelectorAll("[data-auto-toggle]").forEach(function (btn) {
+      var on = !!prefs[btn.getAttribute("data-auto-toggle")];
+      btn.setAttribute("aria-pressed", String(on));
+      btn.classList.toggle("auto-on", on);
+    });
+    document.querySelectorAll("[data-auto-speed]").forEach(function (sel) {
+      if (sel.value !== prefs.speed) sel.value = prefs.speed;
+    });
+    if (!running) setStatus("");
+  }
+  function setStatus(text) {
+    document.querySelectorAll("[data-auto-status]").forEach(function (el) {
+      if (el.textContent !== text) el.textContent = text;
+    });
+  }
+
+  /* ---------------- core loop ---------------- */
+
+  function estimateMs() {
+    var s = speed();
+    var words = info ? Math.max(0, info.words || 0) : 0;
+    return Math.max(s.minSec, words / s.wpm * 60 + 2) * 1000;
+  }
+  function scrollable() {
+    return document.documentElement.scrollHeight > window.innerHeight + 4;
+  }
+  function atBottom() {
+    var el = document.documentElement;
+    return window.scrollY + window.innerHeight >= el.scrollHeight - 3;
+  }
+  function isLast() { return info && info.slide >= info.last; }
+
+  function schedulePage() {
+    pageStart = performance.now();
+    bottomSince = 0;
+    waiveScroll = false;
+    flipAt = pageStart + estimateMs();
+    if (running && prefs.flip && prefs.follow && info && info.canSpeak &&
+        info.isContent && !isLast() && hooks.speakPage) {
+      // Follow-along: narration drives the turn. Safety cap in case the
+      // speech engine never fires its end event.
+      flipAt = pageStart + Math.max(estimateMs() * 2.5, 60000);
+      var started = false;
+      try { started = hooks.speakPage() !== false; } catch (e) { started = false; }
+      if (started) speechActive = true;
+      else flipAt = pageStart + estimateMs();
+    }
+  }
+
+  function startLoop() {
+    if (rafId !== null) return;
+    lastTs = performance.now();
+    var step = function (ts) {
+      rafId = null;
+      if (!running || !info) return;
+      var dt = Math.min(0.1, (ts - lastTs) / 1000);
+      lastTs = ts;
+      tick(ts, dt);
+      if (running && info) rafId = requestAnimationFrame(step);
+    };
+    rafId = requestAnimationFrame(step);
+  }
+  function stopLoop() {
+    if (rafId !== null) cancelAnimationFrame(rafId);
+    rafId = null;
+  }
+
+  function tick(now, dt) {
+    // Teleprompter scroll (paused while narration is highlighting lines,
+    // so the two never fight over the scroll position).
+    if (prefs.scroll && !speechActive && scrollable() && !atBottom()) {
+      window.scrollBy(0, speed().px * dt);
+    }
+    var bottom = !scrollable() || atBottom();
+    if (bottom && prefs.scroll) {
+      if (!bottomSince) bottomSince = now;
+    } else bottomSince = 0;
+
+    // Status readout (throttled).
+    if (now - statusTick > 250) {
+      statusTick = now;
+      if (speechActive) setStatus("跟讀中…");
+      else if (prefs.flip && !isLast()) {
+        if (prefs.scroll && scrollable() && !waiveScroll) setStatus("捲動中…");
+        else setStatus(Math.max(0, Math.ceil((flipAt - now) / 1000)) + " 秒後翻頁");
+      } else if (prefs.scroll && !bottom) setStatus("捲動中…");
+      else setStatus("");
+    }
+
+    if (speechActive) return; // narration decides when to turn
+
+    if (prefs.flip && !isLast()) {
+      var due;
+      if (waiveScroll || !prefs.scroll || !scrollable()) {
+        due = now >= flipAt;
+      } else {
+        // Scroll pace is the reading pace: turn shortly after the bottom,
+        // but never sooner than a short minimum dwell.
+        due = bottomSince && now - bottomSince >= 1200 &&
+          now - pageStart >= speed().minSec * 1000;
+      }
+      if (due) { doNext(); return; }
+    } else {
+      // Scroll-only, or already on the last page: stop at the bottom
+      // (or after the dwell timer when the page fits the screen).
+      var done = prefs.scroll
+        ? (bottomSince && now - bottomSince >= 800)
+        : now >= flipAt;
+      if (done) pause();
+    }
+  }
+
+  function doNext() {
+    if (!hooks.next || isLast()) { pause(); return; }
+    var beforeKey = info && info.key;
+    hooks.next();
+    // pageChanged() normally fires synchronously inside the render. If the
+    // slide did not actually change, stop rather than spin.
+    if (running && info && info.key === beforeKey) pause();
+  }
+
+  function play() {
+    if (!info) return;
+    if (!prefs.scroll && !prefs.flip) { prefs.scroll = true; prefs.flip = true; savePrefs(); }
+    if (isLast() && prefs.flip && !prefs.scroll) return;
+    running = true;
+    everRan = true;
+    schedulePage();
+    startLoop();
+    refresh();
+  }
+  function pause() {
+    if (!running) { refresh(); return; }
+    running = false;
+    stopLoop();
+    refresh();
+  }
+
+  /* ---------------- app-facing API ---------------- */
+
+  function pageChanged(nextInfo) {
+    var samePage = info && nextInfo && info.key === nextInfo.key;
+    info = nextInfo;
+    if (samePage) { refresh(); return; } // e.g. zh/slow toggle re-render
+    speechActive = false;
+    if (running) { schedulePage(); startLoop(); }
+    refresh();
+  }
+  function leave() {
+    running = false;
+    info = null;
+    speechActive = false;
+    stopLoop();
+    refresh();
+  }
+  function speechStarted() {
+    speechActive = true;
+    if (running && prefs.flip) flipAt = performance.now() + 3600000; // wait for end
+  }
+  function speechEnded() {
+    var wasActive = speechActive;
+    speechActive = false;
+    if (running && prefs.flip && wasActive && !isLast()) {
+      waiveScroll = true;
+      flipAt = performance.now() + 800;
+      startLoop();
+    }
+  }
+  function speechStoppedManual() {
+    speechActive = false;
+    if (running) pause();
+  }
+
+  /* ---------------- user controls + manual-interaction pause ---------------- */
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t.closest) return;
+    var playBtn = t.closest("[data-auto-play]");
+    if (playBtn) { running ? pause() : play(); return; }
+    var toggle = t.closest("[data-auto-toggle]");
+    if (toggle) {
+      var key = toggle.getAttribute("data-auto-toggle");
+      prefs[key] = !prefs[key];
+      if (key === "follow" && prefs.follow) prefs.flip = true;
+      if (key === "flip" && !prefs.flip) prefs.follow = false;
+      savePrefs();
+      if (prefs[key] && info) play();          // turning a feature on starts it
+      else if (running) { schedulePage(); }    // re-time with new settings
+      refresh();
+      return;
+    }
+    if (t.closest(".auto-controls")) return;
+    // Starting whole-page read-aloud by hand: let auto-flip wait for it
+    // (speechStarted/speechEnded handle the turn) instead of pausing.
+    if (t.closest("#btn-play-all, #btn-read-page")) return;
+    if (running && t.closest("#reader-main, .pagenav, #btn-prev, #btn-next, " +
+        "#btn-start, #btn-vocab, #btn-again, #btn-back, #btn-shelf, #btn-stop, " +
+        "#popover-root, a[href=\"#/\"]")) {
+      pause();
+    }
+  }, true);
+
+  document.addEventListener("change", function (e) {
+    var sel = e.target.closest && e.target.closest("[data-auto-speed]");
+    if (!sel) return;
+    prefs.speed = sel.value;
+    savePrefs();
+    if (running && !speechActive) {
+      // Keep elapsed progress, re-time the remainder at the new pace.
+      flipAt = pageStart + estimateMs();
+      if (flipAt < performance.now() + 600) flipAt = performance.now() + 600;
+    }
+    refresh();
+  });
+
+  // Manual scrolling / swiping / arrow keys pause auto mode.
+  window.addEventListener("wheel", function () { if (running) pause(); },
+    { passive: true });
+  window.addEventListener("touchmove", function () { if (running) pause(); },
+    { passive: true });
+  document.addEventListener("keydown", function (e) {
+    if (running && (e.key === "ArrowRight" || e.key === "ArrowLeft" ||
+        e.key === "PageDown" || e.key === "PageUp" || e.key === " ")) pause();
+  }, true);
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden && running) pause();
+  });
+
+  window.AutoRead = {
+    controlsHtml: controlsHtml,
+    setHooks: function (h) { hooks = h || hooks; },
+    pageChanged: pageChanged,
+    leave: leave,
+    pause: pause,
+    speechStarted: speechStarted,
+    speechEnded: speechEnded,
+    speechStoppedManual: speechStoppedManual
+  };
+})();

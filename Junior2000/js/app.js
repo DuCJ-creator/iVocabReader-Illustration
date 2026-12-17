@@ -71,15 +71,20 @@
     clearSpeaking();
   }
   // items: [{text, el}] read in order; only the English sentence text is
-  // spoken, never the vocabulary markings.
-  function speakList(items) {
+  // spoken, never the vocabulary markings. all=true marks whole-page
+  // read-aloud so AutoRead can turn the page when narration finishes.
+  function speakList(items, all) {
     if (!SPEECH_OK || !items.length) return;
     var session = ++speechSession;
     window.speechSynthesis.cancel();
+    if (all && window.AutoRead) AutoRead.speechStarted();
     var step = function (idx) {
       if (speechSession !== session) return;
       clearSpeaking();
-      if (idx >= items.length) return;
+      if (idx >= items.length) {
+        if (all && window.AutoRead) AutoRead.speechEnded();
+        return;
+      }
       var item = items[idx];
       if (item.el) {
         item.el.classList.add("speaking");
@@ -208,6 +213,7 @@
 
   /* ---------------- home / catalog ---------------- */
   function renderHome() {
+    if (window.AutoRead) AutoRead.leave();
     stopSpeech();
     current = null;
     document.title = "Junior 2000 線上繪本 · 共舞科學園 To Dance with Science";
@@ -342,6 +348,7 @@
       '<button class="btn" id="btn-stop">⏹ 停止</button>' +
       '<button class="btn" id="btn-slow" aria-pressed="' + isSlow() + '">🐢 慢速</button>' +
       (window.PageFlip ? PageFlip.soundButtonHtml("btn") : "") +
+      (window.AutoRead ? AutoRead.controlsHtml("btn") : "") +
       '<span class="spacer"></span>' +
       '<span class="page-count">' + (slide + 1) + " / " + (LAST + 1) + "</span>" +
       '<button class="btn" id="btn-zh" aria-pressed="' + zhOn + '">中文翻譯</button>' +
@@ -361,6 +368,17 @@
     current = { story: story, slide: slide };
     saveProgress(story.id, (slide + 1) / (LAST + 1), slide >= LAST);
     wireReader(story, slide);
+    if (window.AutoRead) {
+      var isContent = slide >= 1 && slide <= story.paragraphs.length;
+      var words = isContent
+        ? story.paragraphs[slide - 1].sentences.reduce(function (n, s) {
+            return n + s.en.split(/\s+/).filter(Boolean).length; }, 0)
+        : (slide === 0 ? story.title_en.split(/\s+/).length : story.marks.length);
+      AutoRead.pageChanged({
+        key: story.id + "-" + slide, slide: slide, last: LAST,
+        words: words, canSpeak: isContent && SPEECH_OK, isContent: isContent
+      });
+    }
   }
 
   function goToSlide(next) {
@@ -385,11 +403,12 @@
     var readPage = document.getElementById("btn-read-page");
     if (readPage) readPage.addEventListener("click", function () {
       var pIdx = slide - 1;
-      speakList(story.paragraphs[pIdx].sentences.map(function (sent, sIdx) {
-        return { text: sent.en, el: document.getElementById("sent-" + pIdx + "-" + sIdx) };
-      }));
+      speakPageAloud(story, slide);
     });
-    document.getElementById("btn-stop").addEventListener("click", stopSpeech);
+    document.getElementById("btn-stop").addEventListener("click", function () {
+      if (window.AutoRead) AutoRead.speechStoppedManual();
+      stopSpeech();
+    });
     var slowBtn = document.getElementById("btn-slow");
     slowBtn.addEventListener("click", function () {
       var next = !isSlow();
@@ -475,6 +494,23 @@
     if (ev.key === "ArrowRight") goToSlide(current.slide + 1);
     if (ev.key === "ArrowLeft") goToSlide(current.slide - 1);
   });
+
+  function speakPageAloud(story, slide) {
+    var pIdx = slide - 1;
+    if (!SPEECH_OK || !story.paragraphs[pIdx]) return false;
+    speakList(story.paragraphs[pIdx].sentences.map(function (sent, sIdx) {
+      return { text: sent.en, el: document.getElementById("sent-" + pIdx + "-" + sIdx) };
+    }), true);
+    return true;
+  }
+  if (window.AutoRead) {
+    AutoRead.setHooks({
+      next: function () { if (current) goToSlide(current.slide + 1); },
+      speakPage: function () {
+        return current ? speakPageAloud(current.story, current.slide) : false;
+      }
+    });
+  }
 
   /* ---------------- routing ---------------- */
   function route() {

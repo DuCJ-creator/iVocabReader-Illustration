@@ -108,11 +108,14 @@
     var session = ++speechSession;
     window.speechSynthesis.cancel();
     playingAll = all;
+    if (all && window.AutoRead) AutoRead.speechStarted();
     var rate = isSlow() ? 0.75 : 1;
     var step = function (idx) {
       if (speechSession !== session) return;
       if (idx >= texts.length) {
-        speakingIdx = null; playingAll = false; refreshSpeechUI(); return;
+        speakingIdx = null; playingAll = false; refreshSpeechUI();
+        if (all && window.AutoRead) AutoRead.speechEnded();
+        return;
       }
       speakingIdx = highlightFrom + idx;
       refreshSpeechUI();
@@ -125,6 +128,7 @@
       utter.onerror = function () {
         if (speechSession === session) {
           speakingIdx = null; playingAll = false; refreshSpeechUI();
+          if (all && window.AutoRead) AutoRead.speechEnded();
         }
       };
       window.speechSynthesis.speak(utter);
@@ -322,6 +326,7 @@
   }
 
   function exitReader() {
+    if (window.AutoRead) AutoRead.leave();
     stopSpeech();
     closePopover();
     current = null;
@@ -464,6 +469,7 @@
       '<button type="button" class="chip ' + (zh ? "chip-on" : "chip-off") + '" id="btn-zh" aria-pressed="' + zh + '">中文翻譯' + (zh ? "：開" : "：關") + "</button>" +
       '<button type="button" class="chip ' + (slow ? "chip-on" : "chip-off") + '" id="btn-slow" aria-pressed="' + slow + '">慢速' + (slow ? "：開" : "：關") + "</button>" +
       (window.PageFlip ? PageFlip.soundButtonHtml("chip chip-off") : "") +
+      (window.AutoRead ? AutoRead.controlsHtml("chip chip-off") : "") +
       (slide !== LAST ? '<button type="button" class="chip chip-jump" id="btn-vocab">' + ICON_BOOK + "生詞表</button>" : "") +
       "</div></div>" +
       '<main class="reader-main" id="reader-main">' + body + "</main>" +
@@ -490,7 +496,7 @@
     if (vocabBtn) vocabBtn.addEventListener("click", function () { goTo(LAST); });
     var playAll = document.getElementById("btn-play-all");
     if (playAll && page) playAll.addEventListener("click", function () {
-      if (playingAll) stopSpeech();
+      if (playingAll) { if (window.AutoRead) AutoRead.speechStoppedManual(); stopSpeech(); }
       else speakList(page.sentences.map(function (s) { return s.en; }), 0, true);
     });
     var start = document.getElementById("btn-start");
@@ -537,6 +543,17 @@
         goTo(current.slide + (dx < 0 ? 1 : -1));
       }
     }, { passive: true });
+
+    if (window.AutoRead) {
+      var words = page
+        ? page.sentences.reduce(function (n, s) {
+            return n + s.en.split(/\s+/).filter(Boolean).length; }, 0)
+        : (slide === 0 ? story.titleEn.split(/\s+/).length : story.vocabulary.length);
+      AutoRead.pageChanged({
+        key: story.unit + "-" + slide, slide: slide, last: LAST,
+        words: words, canSpeak: !!page && SPEECH_OK, isContent: !!page
+      });
+    }
   }
 
   // arrow-key paging
@@ -548,6 +565,19 @@
   window.addEventListener("beforeunload", function () {
     if (SPEECH_OK) window.speechSynthesis.cancel();
   });
+
+  if (window.AutoRead) {
+    AutoRead.setHooks({
+      next: function () { if (current) goTo(current.slide + 1); },
+      speakPage: function () {
+        if (!current || !SPEECH_OK) return false;
+        var pg = current.story.pages[current.slide - 1];
+        if (!pg) return false;
+        speakList(pg.sentences.map(function (s) { return s.en; }), 0, true);
+        return true;
+      }
+    });
+  }
 
   /* ---------------- boot ---------------- */
 
