@@ -200,8 +200,6 @@
   function footerHtml() {
     return '<footer class="site">' +
       "<p>提問、觀察、發現。Ask. Observe. Discover.</p>" +
-      '<p><a href="https://ducj-creator.github.io/gaoyou-FRP/projects/science/">' +
-      "共舞科學園 · To Dance with Science</a></p>" +
       "<p>線上閱讀，尊重版權 · © Tr. Shirley Du 杜老師，保留所有權利</p>" +
       "</footer>";
   }
@@ -329,7 +327,8 @@
         });
         body += "</div></div>";
       });
-      body += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button></p>' +
+      body += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button> ' +
+        '<button class="btn" id="btn-storychart">📝 Story Chart 故事圖表</button></p>' +
         courseLink.replace("自然科學課程", "進入自然科學課程") + "</section>";
       var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
       var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
@@ -451,6 +450,14 @@
       el.addEventListener("click", open);
       el.addEventListener("keydown", function (ev) {
         if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); open(); }
+      });
+    });
+    var chartBtn = document.getElementById("btn-storychart");
+    if (chartBtn) chartBtn.addEventListener("click", function () {
+      if (window.StoryChart) StoryChart.open({
+        book: "Junior2000", level: "Junior 2000 · Book " + story.book,
+        unit: story.id + "（" + story.unit_ids.join("、") + "）",
+        unitKey: story.id, title: story.title_en
       });
     });
     var doneBtn = document.getElementById("btn-done");

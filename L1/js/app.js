@@ -290,7 +290,7 @@
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
       '<section aria-label="故事封面"><div class="card-grid">' + cards + "</div></section>" +
-      '<footer class="site">每個故事都會留下一條路徑。Every story leaves a trail.<br>iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權 · <a href="https://ducj-creator.github.io/gaoyou-FRP/projects/stories/" target="_blank" rel="noopener">漫遊故事林專案頁</a></footer>' +
+      '<footer class="site">每個故事都會留下一條路徑。Every story leaves a trail.<br>iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
       "</main>";
     var input = document.getElementById("search");
     input.addEventListener("input", function () {
@@ -472,7 +472,7 @@
         '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
         '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
-        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p></div></section>";
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p><p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
     }
 
     app.innerHTML =
@@ -524,6 +524,13 @@
     if (start) start.addEventListener("click", function () { goTo(1); });
     var again = document.getElementById("btn-again");
     if (again) again.addEventListener("click", function () { goTo(0); });
+    var chartBtn = document.getElementById("btn-storychart");
+    if (chartBtn) chartBtn.addEventListener("click", function () {
+      if (window.StoryChart) StoryChart.open({
+        book: "L1", level: "Level 1", unit: "Unit " + story.unit,
+        unitKey: String(story.unit), title: story.titleEn
+      });
+    });
     var shelf = document.getElementById("btn-shelf");
     if (shelf) shelf.addEventListener("click", exitReader);
 
