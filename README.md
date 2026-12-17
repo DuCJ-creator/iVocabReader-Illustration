@@ -7,7 +7,7 @@
 | Level | 內容 | 網址 |
 |---|---|---|
 | Level 1 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L1/ |
-| Level 2 | 製作中 | — |
+| Level 2 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L2/ |
 
 ## 功能
 

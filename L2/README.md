@@ -7,4 +7,4 @@
 - 閱讀理解測驗：https://ducj-creator.github.io/iVocab-Readers/L2.html
 - 專案頁：https://ducj-creator.github.io/gaoyou-FRP/projects/world/
 
-目前完成 Unit 1–6，Unit 7–50 製作中。
+Unit 1–50 全部完成，50 個故事皆可閱讀。

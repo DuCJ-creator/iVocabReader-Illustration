@@ -400,7 +400,7 @@ window.IVOCAB_CATALOG = [
   "unit": 45,
   "code": "L2U45",
   "titleEn": "On the International Stage",
-  "titleZh": "在國際舞台上",
+  "titleZh": "登上國際舞台",
   "pageCount": 7,
   "vocabCount": 32,
   "available": true
@@ -418,7 +418,7 @@ window.IVOCAB_CATALOG = [
   "unit": 47,
   "code": "L2U47",
   "titleEn": "From Textbooks to Real Life",
-  "titleZh": "從教科書到真實生活",
+  "titleZh": "從課本走進真實生活",
   "pageCount": 6,
   "vocabCount": 18,
   "available": true
@@ -436,18 +436,18 @@ window.IVOCAB_CATALOG = [
   "unit": 49,
   "code": "L2U49",
   "titleEn": "The Tower of Hobbies: A Global Youth Exchange",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "愛好之塔：全球青少年交流",
+  "pageCount": 7,
   "vocabCount": 31,
-  "available": false
+  "available": true
  },
  {
   "unit": 50,
   "code": "L2U50",
   "titleEn": "Forward Together: A Community Emergency Experience",
-  "titleZh": "",
-  "pageCount": 0,
-  "vocabCount": 36,
-  "available": false
+  "titleZh": "攜手向前：一次社區緊急經歷",
+  "pageCount": 7,
+  "vocabCount": 37,
+  "available": true
  }
 ];
