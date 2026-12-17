@@ -1,0 +1,453 @@
+/* Generated from data/story-*.json — bookshelf metadata. */
+window.IVOCAB_CATALOG = [
+ {
+  "unit": 1,
+  "code": "L2U1",
+  "titleEn": "Balancing Tradition and Modernization in a Rural Village",
+  "titleZh": "鄉村裡平衡傳統與現代化",
+  "pageCount": 7,
+  "vocabCount": 41,
+  "available": true
+ },
+ {
+  "unit": 2,
+  "code": "L2U2",
+  "titleEn": "Balancing Life Between the City and the Countryside",
+  "titleZh": "在城市與鄉村之間平衡生活",
+  "pageCount": 6,
+  "vocabCount": 22,
+  "available": true
+ },
+ {
+  "unit": 3,
+  "code": "L2U3",
+  "titleEn": "A Day of Discovery in the Village of Harmony",
+  "titleZh": "和諧村的發現之日",
+  "pageCount": 7,
+  "vocabCount": 23,
+  "available": true
+ },
+ {
+  "unit": 4,
+  "code": "L2U4",
+  "titleEn": "The Festival of Pinewood Village",
+  "titleZh": "松木村的節慶",
+  "pageCount": 7,
+  "vocabCount": 36,
+  "available": true
+ },
+ {
+  "unit": 5,
+  "code": "L2U5",
+  "titleEn": "The Social Impact of Seasonal Changes",
+  "titleZh": "季節變化的社會影響",
+  "pageCount": 7,
+  "vocabCount": 33,
+  "available": true
+ },
+ {
+  "unit": 6,
+  "code": "L2U6",
+  "titleEn": "The Challenges of Winter in a Small Town",
+  "titleZh": "小鎮的冬天挑戰",
+  "pageCount": 7,
+  "vocabCount": 20,
+  "available": true
+ },
+ {
+  "unit": 7,
+  "code": "L2U7",
+  "titleEn": "The Vibrant Life of a Small Town Community",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 33,
+  "available": false
+ },
+ {
+  "unit": 8,
+  "code": "L2U8",
+  "titleEn": "The Humble Community of Rivertown",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 20,
+  "available": false
+ },
+ {
+  "unit": 9,
+  "code": "L2U9",
+  "titleEn": "A Rare Community Spirit",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 31,
+  "available": false
+ },
+ {
+  "unit": 10,
+  "code": "L2U10",
+  "titleEn": "The Circle of Influence",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 30,
+  "available": false
+ },
+ {
+  "unit": 11,
+  "code": "L2U11",
+  "titleEn": "Seeds of Change",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 22,
+  "available": false
+ },
+ {
+  "unit": 12,
+  "code": "L2U12",
+  "titleEn": "The Power of Opinions",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 30,
+  "available": false
+ },
+ {
+  "unit": 13,
+  "code": "L2U13",
+  "titleEn": "The Future of Fun",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 32,
+  "available": false
+ },
+ {
+  "unit": 14,
+  "code": "L2U14",
+  "titleEn": "The Underground Adventure",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 39,
+  "available": false
+ },
+ {
+  "unit": 15,
+  "code": "L2U15",
+  "titleEn": "The Kingdom of the Environment",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 16,
+  "code": "L2U16",
+  "titleEn": "The Forest’s Hidden Wonders",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 21,
+  "available": false
+ },
+ {
+  "unit": 17,
+  "code": "L2U17",
+  "titleEn": "The Fox and The Choice",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 18,
+  "code": "L2U18",
+  "titleEn": "Town Heroes",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 36,
+  "available": false
+ },
+ {
+  "unit": 19,
+  "code": "L2U19",
+  "titleEn": "The Hidden Treasure of River Valley",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 27,
+  "available": false
+ },
+ {
+  "unit": 20,
+  "code": "L2U20",
+  "titleEn": "The Curious Case of a Lone Whale",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 29,
+  "available": false
+ },
+ {
+  "unit": 21,
+  "code": "L2U21",
+  "titleEn": "The Hero of Rebuilding",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 27,
+  "available": false
+ },
+ {
+  "unit": 22,
+  "code": "L2U22",
+  "titleEn": "The Job-Hopping Journey",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 35,
+  "available": false
+ },
+ {
+  "unit": 23,
+  "code": "L2U23",
+  "titleEn": "A Day of Running",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 29,
+  "available": false
+ },
+ {
+  "unit": 24,
+  "code": "L2U24",
+  "titleEn": "The Hidden Talent",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 24,
+  "available": false
+ },
+ {
+  "unit": 25,
+  "code": "L2U25",
+  "titleEn": "Breaking the Standard",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 31,
+  "available": false
+ },
+ {
+  "unit": 26,
+  "code": "L2U26",
+  "titleEn": "The Melody of Time",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 29,
+  "available": false
+ },
+ {
+  "unit": 27,
+  "code": "L2U27",
+  "titleEn": "The Price of Independence",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 28,
+  "code": "L2U28",
+  "titleEn": "The Dentist with a Dream",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 21,
+  "available": false
+ },
+ {
+  "unit": 29,
+  "code": "L2U29",
+  "titleEn": "The Branded Beginning",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 30,
+  "code": "L2U30",
+  "titleEn": "Noah’s Invention",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 28,
+  "available": false
+ },
+ {
+  "unit": 31,
+  "code": "L2U31",
+  "titleEn": "Leo’s Leadership",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 30,
+  "available": false
+ },
+ {
+  "unit": 32,
+  "code": "L2U32",
+  "titleEn": "The Magician’s Final Trick",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 32,
+  "available": false
+ },
+ {
+  "unit": 33,
+  "code": "L2U33",
+  "titleEn": "A Brunch to Remember",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 34,
+  "code": "L2U34",
+  "titleEn": "The Puzzle of Choice",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 35,
+  "code": "L2U35",
+  "titleEn": "The Festival of Teamwork",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 31,
+  "available": false
+ },
+ {
+  "unit": 36,
+  "code": "L2U36",
+  "titleEn": "The Trust Experiment",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 19,
+  "available": false
+ },
+ {
+  "unit": 37,
+  "code": "L2U37",
+  "titleEn": "A Day at Education Fair",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 36,
+  "available": false
+ },
+ {
+  "unit": 38,
+  "code": "L2U38",
+  "titleEn": "Through the Tunnel",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 27,
+  "available": false
+ },
+ {
+  "unit": 39,
+  "code": "L2U39",
+  "titleEn": "A Stormy Night",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 30,
+  "available": false
+ },
+ {
+  "unit": 40,
+  "code": "L2U40",
+  "titleEn": "My Awesome Uncle",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 45,
+  "available": false
+ },
+ {
+  "unit": 41,
+  "code": "L2U41",
+  "titleEn": "Typhoon Season and the Power of Cooperation",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 31,
+  "available": false
+ },
+ {
+  "unit": 42,
+  "code": "L2U42",
+  "titleEn": "A Sudden Battle at the Grassy Settlement",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 25,
+  "available": false
+ },
+ {
+  "unit": 43,
+  "code": "L2U43",
+  "titleEn": "Debate Under the Storm",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 25,
+  "available": false
+ },
+ {
+  "unit": 44,
+  "code": "L2U44",
+  "titleEn": "Youth Projects and Global Sharing",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 24,
+  "available": false
+ },
+ {
+  "unit": 45,
+  "code": "L2U45",
+  "titleEn": "On the International Stage",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 32,
+  "available": false
+ },
+ {
+  "unit": 46,
+  "code": "L2U46",
+  "titleEn": "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 26,
+  "available": false
+ },
+ {
+  "unit": 47,
+  "code": "L2U47",
+  "titleEn": "From Textbooks to Real Life",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 18,
+  "available": false
+ },
+ {
+  "unit": 48,
+  "code": "L2U48",
+  "titleEn": "Barbecue and Beyond",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 27,
+  "available": false
+ },
+ {
+  "unit": 49,
+  "code": "L2U49",
+  "titleEn": "The Tower of Hobbies: A Global Youth Exchange",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 31,
+  "available": false
+ },
+ {
+  "unit": 50,
+  "code": "L2U50",
+  "titleEn": "Forward Together: A Community Emergency Experience",
+  "titleZh": "",
+  "pageCount": 0,
+  "vocabCount": 36,
+  "available": false
+ }
+];

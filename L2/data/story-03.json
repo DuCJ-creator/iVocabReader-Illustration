@@ -1,0 +1,351 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L2U3",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the small village of Harmony, life moved at a gentle pace.",
+      "zh": "在小村莊「和諧村」裡，生活步調悠緩。"
+     },
+     {
+      "en": "The villagers were known for their generous hearts and for the beautiful landscapes that surrounded their homes.",
+      "zh": "村民們以慷慨的心腸聞名，家園四周的風景也十分美麗。"
+     },
+     {
+      "en": "One sunny morning, a visitor named Sarah arrived in Harmony, eager to explore its charm.",
+      "zh": "一個陽光明媚的早晨，一位名叫莎拉的訪客來到和諧村，迫不及待想探索它的魅力。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Sarah began her day with a visit to the village's small museum.",
+      "zh": "莎拉從參觀村裡的小博物館開始她的一天。"
+     },
+     {
+      "en": "She was fascinated by the various used objects on display, each telling a story of the village's rich history.",
+      "zh": "她被展出的各式舊物件深深吸引，每一件都在述說這個村莊豐富的歷史。"
+     },
+     {
+      "en": "From ancient tools to a dusty old cassette and the player that once played it, the museum was a treasure box of memories.",
+      "zh": "從古代工具，到一捲布滿灰塵的舊卡式磁帶和曾經播放它的播放機，這座博物館就像一盒裝滿回憶的寶箱。"
+     },
+     {
+      "en": "Sarah felt a connection to the past as she wandered through the exhibits.",
+      "zh": "莎拉漫步在展品之間，感受到自己與過去的連結。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "After leaving the museum, Sarah strolled toward the village square.",
+      "zh": "離開博物館後，莎拉漫步走向村莊廣場。"
+     },
+     {
+      "en": "There, she found a lovely scene: children playing on swings, vendors selling delicious burgers and sandwiches, and a man skillfully carving a dolphin out of wood.",
+      "zh": "在那裡，她看到一幅動人的景象：孩子們在鞦韆上玩耍，小販賣著美味的漢堡和三明治，一名男子正熟練地用木頭雕刻一隻海豚。"
+     },
+     {
+      "en": "The air was filled with the hum of laughter and conversation, creating a warm atmosphere.",
+      "zh": "空氣中充滿了笑聲與談話的嗡嗡聲，營造出溫暖的氛圍。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Feeling a bit hungry, Sarah decided to try one of the burgers.",
+      "zh": "莎拉覺得有點餓，決定嚐嚐其中一個漢堡。"
+     },
+     {
+      "en": "She sat down on a bench near the square, savoring the flavors while watching the bustling activity around her.",
+      "zh": "她在廣場旁的長椅坐下，一邊品嚐美味，一邊看著周圍熱鬧的景象。"
+     },
+     {
+      "en": "Nearby, the oldest male in the village was sorting through a collection of old, ugly items.",
+      "zh": "附近，村裡年紀最大的男性正在整理一堆老舊難看的物品。"
+     },
+     {
+      "en": "The collection puzzled Sarah a little, but she still enjoyed the scene, because the man seemed so happy.",
+      "zh": "這堆物品讓莎拉有點困惑，但她依然喜歡這幅景象，因為那位老人看起來非常快樂。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As she continued her exploration, Sarah came across a grand castle at the edge of the village.",
+      "zh": "莎拉繼續探索時，在村莊邊緣遇見了一座宏偉的城堡。"
+     },
+     {
+      "en": "The castle, with its towering walls and majestic presence, seemed like something out of a fairy tale.",
+      "zh": "這座城堡有著高聳的城牆，氣勢莊嚴，彷彿來自童話故事。"
+     },
+     {
+      "en": "She learned that a few years ago, the villagers had voted and made a decision to preserve the castle.",
+      "zh": "她得知，幾年前村民們投票並做出了保存這座城堡的決定。"
+     },
+     {
+      "en": "They felt they could not do without this piece of their history, and the work was finished with little damage to the old building.",
+      "zh": "他們覺得不能沒有這段屬於他們的歷史，而修復工程完成時，這座老建築幾乎沒有受到損傷。"
+     },
+     {
+      "en": "The castle's halls echoed with history, and Sarah could almost hear the footsteps of those who had walked there long ago.",
+      "zh": "城堡的大廳迴盪著歷史的氣息，莎拉幾乎能聽見很久以前在那裡走過的人們的腳步聲。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Later, Sarah visited a local artisan's workshop.",
+      "zh": "後來，莎拉參觀了一位當地工匠的工作坊。"
+     },
+     {
+      "en": "The artisan was busy creating stunning carpets, each with intricate designs that told stories of Harmony's past.",
+      "zh": "工匠正忙著製作令人驚嘆的地毯，每一張都有精緻的圖案，述說著和諧村的過去。"
+     },
+     {
+      "en": "She watched in awe as the artisan's hands moved quickly, weaving threads into patterns, and now and then stepping backward to check the whole design.",
+      "zh": "她敬畏地看著工匠的雙手快速移動，將線織成圖案，偶爾向後退一步，查看整體設計。"
+     },
+     {
+      "en": "It was a true reminder of the village's rich cultural heritage.",
+      "zh": "這真切地提醒人們，這個村莊擁有豐富的文化遺產。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Before leaving Harmony, Sarah bought a few souvenirs: a candle, a small carpet, and homemade jam bottled by the villagers.",
+      "zh": "離開和諧村之前，莎拉買了幾樣紀念品：一根蠟燭、一張小地毯，還有村民裝瓶的自製果醬。"
+     },
+     {
+      "en": "She felt grateful for the generous villagers and the lovely experiences she had throughout the day.",
+      "zh": "她很感謝慷慨的村民，以及一整天美好的經歷。"
+     },
+     {
+      "en": "Harmony had shown Sarah that even in a world that often moves too fast, there are places where time slows down and people still value the simple joys of life.",
+      "zh": "和諧村讓莎拉明白，即使在這個常常走得太快的世界裡，仍有一些地方，時間慢了下來，人們依然珍惜生活中簡單的快樂。"
+     },
+     {
+      "en": "As she walked toward her car, she knew she would carry the memories of this lovely village with her, as well as the spirit of community and the beauty of tradition.",
+      "zh": "她走向自己的車時知道，她會把這個可愛村莊的回憶、社區的精神和傳統之美，一起帶在心裡。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day of Discovery in the Village of Harmony",
+  "title_zh": "和諧村的發現之日",
+  "unit": 3,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "generous",
+    "zh": "慷慨的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "lovely",
+    "zh": "動人的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "ugly",
+    "zh": "醜的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "used",
+    "zh": "習慣於；舊的；用舊了的"
+   },
+   {
+    "n": 5,
+    "pos": "v.",
+    "word": "bottle",
+    "zh": "把……裝入瓶中；約束"
+   },
+   {
+    "n": 6,
+    "pos": "v.",
+    "word": "puzzle",
+    "zh": "使迷惑"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "sort",
+    "zh": "把……分類"
+   },
+   {
+    "n": 8,
+    "pos": "adv.",
+    "word": "backward",
+    "zh": "向後地；落後地"
+   },
+   {
+    "n": 9,
+    "pos": "adv.",
+    "word": "without",
+    "zh": "在沒有（或缺少）的情況下"
+   },
+   {
+    "n": 10,
+    "pos": "n.",
+    "word": "burger",
+    "zh": "漢堡牛肉餅"
+   },
+   {
+    "n": 11,
+    "pos": "n.",
+    "word": "candle",
+    "zh": "蠟燭"
+   },
+   {
+    "n": 12,
+    "pos": "n.",
+    "word": "carpet",
+    "zh": "地毯"
+   },
+   {
+    "n": 13,
+    "pos": "n.",
+    "word": "cassette",
+    "zh": "卡式磁帶"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "castle",
+    "zh": "城堡"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "decision",
+    "zh": "決定"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "dolphin",
+    "zh": "海豚"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "hum",
+    "zh": "嗡嗡聲"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "male",
+    "zh": "男性；雄性動物"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "museum",
+    "zh": "博物館"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "object",
+    "zh": "物件"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "sandwich",
+    "zh": "三明治"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "swing",
+    "zh": "鞦韆；搖擺音樂"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "visitor",
+    "zh": "訪客"
+   }
+  ]
+ }
+}

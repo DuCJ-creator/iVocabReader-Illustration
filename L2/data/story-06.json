@@ -1,0 +1,317 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L2U6",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small town during the winter months, the streets can often feel lonely.",
+      "zh": "在冬天的小鎮裡，街道常常讓人感到寂寞。"
+     },
+     {
+      "en": "Thick snow blankets the streets, and the temperature often drops to negative numbers, sometimes as low as minus fifteen degrees Celsius.",
+      "zh": "厚厚的雪覆蓋著街道，氣溫常降到負數，有時甚至低到攝氏零下十五度。"
+     },
+     {
+      "en": "The cold keeps most people indoors, but the community spirit remains strong.",
+      "zh": "寒冷讓大多數人待在室內，但社區精神依然堅強。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One of the popular activities during this season is the community jog, in which residents come together to stay active and enjoy one another's company.",
+      "zh": "這個季節受歡迎的活動之一是社區慢跑，居民聚在一起保持活力，也享受彼此的陪伴。"
+     },
+     {
+      "en": "The champion must win fair and square.",
+      "zh": "冠軍必須贏得公平公正。"
+     },
+     {
+      "en": "The event is organized to boost everyone's energy and spirits and to help fight off the winter blues.",
+      "zh": "舉辦這項活動是為了提升大家的精力和士氣，並幫助驅散冬日的憂鬱。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Winter also brings extra duties for the townsfolk.",
+      "zh": "冬天也為鎮民帶來額外的責任。"
+     },
+     {
+      "en": "Keeping the streets clear of snow and making sure elderly and vulnerable people are safe becomes a shared effort.",
+      "zh": "清除街道積雪，並確保年長者和弱勢者的安全，成為大家共同的努力。"
+     },
+     {
+      "en": "The town council protects its citizens by providing regular updates and support.",
+      "zh": "鎮公所透過定期提供最新消息和支援來保護居民。"
+     },
+     {
+      "en": "Thick snow can sometimes cause power outages, so the town's emergency services are always ready, equipped with various instruments and tools to handle such situations efficiently.",
+      "zh": "厚雪有時會造成停電，因此鎮上的緊急服務隨時待命，備有各種儀器和工具，能有效處理這類情況。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Some people find comfort in hobbies and crafts at home.",
+      "zh": "有些人在家中的嗜好和手工藝中找到安慰。"
+     },
+     {
+      "en": "Shelves are filled with books and other items, and many people turn to creative activities to pass the time.",
+      "zh": "架子上擺滿了書和其他物品，許多人投入創作活動來打發時間。"
+     },
+     {
+      "en": "The sound of a musical instrument being played, or a pigeon flying over the roof, can often be heard.",
+      "zh": "人們常能聽到樂器演奏的聲音，或鴿子飛過屋頂的聲音。"
+     },
+     {
+      "en": "In the kitchen, the smell of dishes seasoned with soy sauce brings warmth and cheer to the household.",
+      "zh": "在廚房裡，用醬油調味的菜餚香氣為全家帶來溫暖與歡樂。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Despite the cold, community gatherings at the local hall are frequent.",
+      "zh": "儘管天氣寒冷，當地會堂的社區聚會仍然頻繁。"
+     },
+     {
+      "en": "Events include storytelling sessions in which popular myths and legends are shared.",
+      "zh": "活動包括說故事時間，大家會分享受歡迎的神話與傳說。"
+     },
+     {
+      "en": "Some tales tell of a hero who shoots an arrow to save his town, or of a small dragonfly or roach being transformed into somebody important overnight.",
+      "zh": "有些故事講述一位射箭拯救小鎮的英雄，或一隻小蜻蜓、蟑螂在一夜之間變成有名氣的人物。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Townsfolk treat one another with great respect, even in the darkest times.",
+      "zh": "即使在最黑暗的時刻，鎮民也以極大的尊敬彼此相待。"
+     },
+     {
+      "en": "They support one another, knowing that winter is only a season and will eventually pass.",
+      "zh": "他們互相支持，因為他們知道冬天只是一個季節，終究會過去。"
+     },
+     {
+      "en": "Thunder may rumble and snow may fall heavily outside, but inside, the warmth of the community prevails.",
+      "zh": "外面可能雷聲隆隆、大雪紛飛，但室內社區的溫暖依然勝出。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The resilience and unity of this small town are clear in the way its people face the challenges of winter.",
+      "zh": "這個小鎮的韌性與團結，從居民面對冬天挑戰的方式中清楚可見。"
+     },
+     {
+      "en": "It is a time that tests their strength, but it also brings them closer together.",
+      "zh": "這是一段考驗他們力量的時光，但也讓他們彼此更親近。"
+     },
+     {
+      "en": "Above all, it reminds them of the value of community and mutual support.",
+      "zh": "最重要的是，它提醒他們社區與互相支持的價值。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Challenges of Winter in a Small Town",
+  "title_zh": "小鎮的冬天挑戰",
+  "unit": 6,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "lonely",
+    "zh": "寂寞的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "minus",
+    "zh": "負的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "negative",
+    "zh": "否定的；負面的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "popular",
+    "zh": "流行的；受歡迎的"
+   },
+   {
+    "n": 5,
+    "pos": "adj.",
+    "word": "thick",
+    "zh": "粗的；厚的"
+   },
+   {
+    "n": 6,
+    "pos": "v.",
+    "word": "protect",
+    "zh": "保護"
+   },
+   {
+    "n": 7,
+    "pos": "adv.",
+    "word": "fair",
+    "zh": "公平地"
+   },
+   {
+    "n": 8,
+    "pos": "n.",
+    "word": "arrow",
+    "zh": "箭；箭號"
+   },
+   {
+    "n": 9,
+    "pos": "n.",
+    "word": "dragonfly",
+    "zh": "蜻蜓"
+   },
+   {
+    "n": 10,
+    "pos": "n.",
+    "word": "duty",
+    "zh": "義務；關稅"
+   },
+   {
+    "n": 11,
+    "pos": "n.",
+    "word": "energy",
+    "zh": "精力；能量"
+   },
+   {
+    "n": 12,
+    "pos": "n.",
+    "word": "instrument",
+    "zh": "儀器；樂器"
+   },
+   {
+    "n": 13,
+    "pos": "n.",
+    "word": "jog",
+    "zh": "輕推；輕撞；慢跑；緩行；暗示"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "pigeon",
+    "zh": "鴿子"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "respect",
+    "zh": "尊敬"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "roach",
+    "zh": "蟑螂（亦作 cockroach）"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "shelf",
+    "zh": "架子"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "somebody",
+    "zh": "某人；有名氣的人"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "soy",
+    "zh": "醬油；大豆"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "thunder",
+    "zh": "雷"
+   }
+  ]
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L2U5",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the southern regions of the country, winter brings a unique atmosphere.",
+      "zh": "在這個國家的南方地區，冬天帶來一種獨特的氛圍。"
+     },
+     {
+      "en": "The snowy landscapes create a peaceful scene that many people look forward to during the recent holiday season.",
+      "zh": "多雪的景色營造出寧靜的畫面，是許多人在最近的假期季節裡所期待的。"
+     },
+     {
+      "en": "The arrival of winter also revives a former tradition of community gatherings and celebrations, often decorated with lanterns and necklaces made by local artisans.",
+      "zh": "冬天的到來也讓過去社區聚會與慶祝的傳統重新活了起來，活動常以在地工匠製作的燈籠和項鍊來裝飾。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The local population enjoys many different activities during this season.",
+      "zh": "當地居民在這個季節享受許多不同的活動。"
+     },
+     {
+      "en": "For instance, cooking traditional meals becomes a shared community event.",
+      "zh": "舉例來說，烹調傳統餐點成為大家共同參與的社區活動。"
+     },
+     {
+      "en": "One popular dish includes onions, flour, and turkey, and the recipe has been passed down for generations.",
+      "zh": "一道受歡迎的菜包含洋蔥、麵粉和火雞，這份食譜已經代代相傳。"
+     },
+     {
+      "en": "People often prepare it with old-fashioned methods, such as using a wooden hammer to tenderize the meat and separate it from the bones.",
+      "zh": "人們常用老式的方法來準備這道菜，例如用木鎚把肉敲嫩，並把肉和骨頭分開。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Winter also affects local wildlife.",
+      "zh": "冬天也會影響當地的野生動物。"
+     },
+     {
+      "en": "The squirrel and the crab are two creatures that behave very differently during this season.",
+      "zh": "松鼠和螃蟹是兩種在這個季節行為很不相同的生物。"
+     },
+     {
+      "en": "While squirrels gather and store food to survive the cold months, crabs burrow into the sand to avoid the freezing temperatures.",
+      "zh": "松鼠會收集並儲存食物以度過寒冷的月份，螃蟹則會鑽進沙裡，躲避冰冷的低溫。"
+     },
+     {
+      "en": "These adaptations show their remarkable ability to endure harsh conditions.",
+      "zh": "這些適應方式展現了牠們忍受嚴酷環境的非凡能力。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Despite the beauty of winter, it is not without challenges.",
+      "zh": "儘管冬天很美，它也並非沒有挑戰。"
+     },
+     {
+      "en": "The cold weather can sometimes feel like a battle for survival, in which no one wants to be a loser.",
+      "zh": "寒冷的天氣有時就像一場生存之戰，沒有人想成為輸家。"
+     },
+     {
+      "en": "Doctors and nurses work hard to cure illnesses that spread more easily in the cold.",
+      "zh": "醫生和護理師努力治癒在寒冷天氣中更容易傳播的疾病。"
+     },
+     {
+      "en": "Snowstorms can also lock people in their homes for days.",
+      "zh": "暴風雪也可能把人們困在家中好幾天。"
+     },
+     {
+      "en": "However, these challenges also create a sense of unity and peace, as community members come together to support one another.",
+      "zh": "然而，這些挑戰也帶來團結與平和的感覺，因為社區成員會聚在一起互相支持。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Local schools often use this season as a teaching moment.",
+      "zh": "當地的學校常把這個季節當作教學的好時機。"
+     },
+     {
+      "en": "On weekdays, schools hire experts to discuss important topics, such as how climate change affects the length of the winter season.",
+      "zh": "在工作日，學校會聘請專家來討論重要話題，例如氣候變遷如何影響冬季的長度。"
+     },
+     {
+      "en": "They also talk about the importance of protecting wildlife.",
+      "zh": "他們也會談到保護野生動物的重要性。"
+     },
+     {
+      "en": "These discussions aim to inspire students to think carefully and take action for a more sustainable way of life.",
+      "zh": "這些討論希望激勵學生仔細思考，並為更永續的生活方式採取行動。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Winter activities are not limited to the outdoors.",
+      "zh": "冬天的活動並不限於戶外。"
+     },
+     {
+      "en": "Indoors, families may sit around the fire, take storybooks from their bookcase, enjoy sweet treats, or play games together.",
+      "zh": "在室內，家人可能圍坐在火爐旁，從書架上拿故事書、享用甜點，或一起玩遊戲。"
+     },
+     {
+      "en": "These simple moments are good for people's emotions and bring instant comfort and joy.",
+      "zh": "這些簡單的時刻對人們的情緒有益，並帶來即時的安慰與喜悅。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Interestingly, as modern society changes, some traditions seem to reach backwards into the past.",
+      "zh": "有趣的是，隨著現代社會改變，有些傳統似乎又伸手回到過去。"
+     },
+     {
+      "en": "The use of royal symbols in winter festivals, for example, has seen a recent return, reminding people of the grand celebrations of earlier times.",
+      "zh": "舉例來說，冬季節慶中使用皇家象徵最近又重新流行，讓人想起從前盛大的慶典。"
+     },
+     {
+      "en": "Besides, community groups often set a target for charity drives and community feasts during the winter season.",
+      "zh": "此外，社區團體常為冬季的慈善募捐和社區宴席訂下目標。"
+     },
+     {
+      "en": "These events aim to bring people together and strengthen the bonds between them.",
+      "zh": "這些活動希望把人們聚在一起，並加強彼此之間的連結。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Social Impact of Seasonal Changes",
+  "title_zh": "季節變化的社會影響",
+  "unit": 5,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "former",
+    "zh": "前者的；以前的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "instant",
+    "zh": "即時的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "recent",
+    "zh": "最近的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "royal",
+    "zh": "皇家的"
+   },
+   {
+    "n": 5,
+    "pos": "adj.",
+    "word": "snowy",
+    "zh": "似雪的；多雪的"
+   },
+   {
+    "n": 6,
+    "pos": "adj.",
+    "word": "southern",
+    "zh": "南方的；向南方的"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "cure",
+    "zh": "治癒"
+   },
+   {
+    "n": 8,
+    "pos": "v.",
+    "word": "hire",
+    "zh": "雇用"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "include",
+    "zh": "包含"
+   },
+   {
+    "n": 10,
+    "pos": "v.",
+    "word": "lock",
+    "zh": "鎖住"
+   },
+   {
+    "n": 11,
+    "pos": "v.",
+    "word": "separate",
+    "zh": "分隔；分開"
+   },
+   {
+    "n": 12,
+    "pos": "adv.",
+    "word": "backwards",
+    "zh": "向後；倒向原處"
+   },
+   {
+    "n": 13,
+    "pos": "adv.",
+    "word": "besides",
+    "zh": "並且；況且"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "ability",
+    "zh": "能力；專門技能"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "bookcase",
+    "zh": "書架"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "crab",
+    "zh": "螃蟹"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "emotion",
+    "zh": "情緒"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "flour",
+    "zh": "麵粉"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "hammer",
+    "zh": "鎚"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "lantern",
+    "zh": "燈籠"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "length",
+    "zh": "距離；長度"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "loser",
+    "zh": "輸家"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "method",
+    "zh": "方法"
+   },
+   {
+    "n": 24,
+    "pos": "n.",
+    "word": "necklace",
+    "zh": "項鍊"
+   },
+   {
+    "n": 25,
+    "pos": "n.",
+    "word": "onion",
+    "zh": "洋蔥"
+   },
+   {
+    "n": 26,
+    "pos": "n.",
+    "word": "peace",
+    "zh": "和平"
+   },
+   {
+    "n": 27,
+    "pos": "n.",
+    "word": "population",
+    "zh": "人口"
+   },
+   {
+    "n": 28,
+    "pos": "n.",
+    "word": "squirrel",
+    "zh": "松鼠"
+   },
+   {
+    "n": 29,
+    "pos": "n.",
+    "word": "target",
+    "zh": "目標"
+   },
+   {
+    "n": 30,
+    "pos": "n.",
+    "word": "topic",
+    "zh": "論題；話題"
+   },
+   {
+    "n": 31,
+    "pos": "n.",
+    "word": "treat",
+    "zh": "款待"
+   },
+   {
+    "n": 32,
+    "pos": "n.",
+    "word": "turkey",
+    "zh": "火雞"
+   },
+   {
+    "n": 33,
+    "pos": "n.",
+    "word": "weekday",
+    "zh": "工作日"
+   }
+  ]
+ }
+}

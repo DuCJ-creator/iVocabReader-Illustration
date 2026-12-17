@@ -1,0 +1,475 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L2U1",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small village named Evergreen, people had guarded their traditional ways for a long period.",
+      "zh": "在一個名叫 Evergreen（長青村）的小村落裡，人們長久以來一直守護著傳統的生活方式。"
+     },
+     {
+      "en": "Life there was simple and slow, moving like a snail.",
+      "zh": "那裡的生活簡單而緩慢，像蝸牛一樣慢慢前進。"
+     },
+     {
+      "en": "Besides their fields, their old houses, and one another, the villagers had little — and they liked it that way.",
+      "zh": "除了田地、老房子和彼此之外，村民擁有的不多——而他們喜歡這樣的生活。"
+     },
+     {
+      "en": "Who needed change when everything was fine?",
+      "zh": "一切都很好時，誰需要改變呢？"
+     },
+     {
+      "en": "Mr. Lee, one of the village leaders, claimed that modernization could bring improvement, but it should not destroy their traditional values.",
+      "zh": "村裡的領袖之一李先生聲稱，現代化可以帶來改進，但不應該摧毀他們的傳統價值。"
+     },
+     {
+      "en": "Instead of bossing the villagers around or needling them about what to do, he depended on the wisdom of the elders and the enthusiasm of the young to find a balance.",
+      "zh": "他沒有對村民指手畫腳，也沒有用言語刺激他們該怎麼做，而是依賴長輩的智慧和年輕人的熱情來尋找平衡。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Increasingly, however, the village was introduced to modern advancements.",
+      "zh": "然而，村子越來越常接觸到現代的新發展。"
+     },
+     {
+      "en": "The development of new roads, and the occasional aircraft passing overhead, made it easier for villagers to travel to nearby towns.",
+      "zh": "新道路的發展，加上偶爾從頭頂飛過的飛機，讓村民更容易前往附近的城鎮。"
+     },
+     {
+      "en": "Mr. Lee flagged the new opportunities in trade and income that these connections brought, but he also saw the challenges.",
+      "zh": "李先生特別標示出這些連結帶來的貿易與收入新機會，但他也看見了挑戰。"
+     },
+     {
+      "en": "Change was coming, whether Evergreen was ready or not.",
+      "zh": "無論長青村準備好了沒有，改變都正在到來。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, Mr. Lee expressed his idea of hosting a festival that combined the old and the new.",
+      "zh": "有一天，李先生表達了他想舉辦一場結合新與舊的節慶的想法。"
+     },
+     {
+      "en": "There would be a cooking show, with delicious food made in both traditional and modern ways.",
+      "zh": "節慶裡會有烹飪比賽，有用傳統和現代方式做出的美味食物。"
+     },
+     {
+      "en": "Traditional music would be played on the trumpet, and local artists would show their modern art.",
+      "zh": "現場會有小喇叭演奏的傳統音樂，當地藝術家也會展出現代藝術作品。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The villagers prepared eagerly.",
+      "zh": "村民們熱切地準備著。"
+     },
+     {
+      "en": "The local blacksmith helped set up booths covered with big umbrellas.",
+      "zh": "當地鐵匠幫忙搭起覆蓋著大雨傘的攤位。"
+     },
+     {
+      "en": "The electrician helped wire the lights, and women decorated the grounds with handmade crafts.",
+      "zh": "電工幫忙接通燈光的電線，婦女們用手工藝品裝飾場地。"
+     },
+     {
+      "en": "A sign asked visitors not to picnic on the grass before the festival, so the ground would stay clean and green.",
+      "zh": "一塊告示牌請遊客在節慶前不要在草地上野餐，讓地面保持乾淨翠綠。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "On the festival day, to everyone's surprise, the celebration began with an outdoor basketball match.",
+      "zh": "節慶當天，出乎所有人意料，慶祝活動以一場戶外籃球賽揭開序幕。"
+     },
+     {
+      "en": "The match excited many people, especially the children, who had just finished a semester of study.",
+      "zh": "這場比賽讓許多人興奮不已，尤其是剛結束一學期課業的孩子們。"
+     },
+     {
+      "en": "Some of the players were good enough to play at an upper level.",
+      "zh": "有些球員的水準好到可以打更高層級的比賽。"
+     },
+     {
+      "en": "When their favorite power forward appeared, all the children waved flags happily; not one of them was sleepy — they were as wide awake as owls at night.",
+      "zh": "當他們最喜歡的大前鋒出現時，所有孩子都開心地揮著旗子；沒有一個孩子想睡——他們像夜晚的貓頭鷹一樣精神奕奕。"
+     },
+     {
+      "en": "With a beep, the game ended, and many children ran to the forward to take photos.",
+      "zh": "隨著嗶的一聲，比賽結束，許多孩子跑向那位前鋒合照。"
+     },
+     {
+      "en": "Most of the children only came up to the forward's waist, which was funny and exciting.",
+      "zh": "大多數孩子只到那位前鋒的腰部，看起來又好笑又令人興奮。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Local officials attended the festival as a favor to the city mayor, who had invited them.",
+      "zh": "當地官員應市長的邀請出席了節慶，算是幫市長一個忙。"
+     },
+     {
+      "en": "First, they judged the cooking show.",
+      "zh": "首先，他們擔任烹飪比賽的評審。"
+     },
+     {
+      "en": "When they announced the result, the traditional pumpkin pie was the winner.",
+      "zh": "當他們宣布結果時，傳統南瓜派獲勝了。"
+     },
+     {
+      "en": "They told the other contestants that, even though they had not won, their dishes were excellent and none of them was a failure.",
+      "zh": "他們告訴其他參賽者，即使沒有獲勝，他們的菜餚依然非常出色，沒有一道是失敗之作。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Evergreen became a model village, tearing off its old label as a place that never changed.",
+      "zh": "長青村成為模範村落，撕下了「永遠不變之地」的舊標籤。"
+     },
+     {
+      "en": "It showed how tradition and modernization could live side by side.",
+      "zh": "它展示了傳統與現代化如何並存。"
+     },
+     {
+      "en": "Development does not have to come at the expense of traditional values.",
+      "zh": "發展不必以犧牲傳統價值為代價。"
+     },
+     {
+      "en": "Instead, the old and the new can work together to create a better society.",
+      "zh": "相反地，新與舊可以一起努力，創造更美好的社會。"
+     }
+    ]
+   }
+  ],
+  "title_en": "Balancing Tradition and Modernization in a Rural Village",
+  "title_zh": "鄉村裡平衡傳統與現代化",
+  "unit": 1,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "delicious",
+    "zh": "好吃的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "excellent",
+    "zh": "非常好的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "sleepy",
+    "zh": "想睡的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "traditional",
+    "zh": "傳統的"
+   },
+   {
+    "n": 5,
+    "pos": "adj.",
+    "word": "upper",
+    "zh": "較高的"
+   },
+   {
+    "n": 6,
+    "pos": "v.",
+    "word": "boss",
+    "zh": "指揮；作威作福"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "claim",
+    "zh": "聲稱"
+   },
+   {
+    "n": 8,
+    "pos": "v.",
+    "word": "depend",
+    "zh": "依賴"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "excite",
+    "zh": "使興奮；使激動"
+   },
+   {
+    "n": 10,
+    "pos": "v.",
+    "word": "express",
+    "zh": "表示；表達"
+   },
+   {
+    "n": 11,
+    "pos": "v.",
+    "word": "flag",
+    "zh": "打旗號表示；標示；衰退"
+   },
+   {
+    "n": 12,
+    "pos": "v.",
+    "word": "guard",
+    "zh": "保衛；看守"
+   },
+   {
+    "n": 13,
+    "pos": "v.",
+    "word": "introduce",
+    "zh": "介紹；引進"
+   },
+   {
+    "n": 14,
+    "pos": "v.",
+    "word": "judge",
+    "zh": "判斷；審判；評判"
+   },
+   {
+    "n": 15,
+    "pos": "v.",
+    "word": "needle",
+    "zh": "（用話）刺激"
+   },
+   {
+    "n": 16,
+    "pos": "v.",
+    "word": "picnic",
+    "zh": "去野餐"
+   },
+   {
+    "n": 17,
+    "pos": "v.",
+    "word": "tear",
+    "zh": "撕"
+   },
+   {
+    "n": 18,
+    "pos": "v.",
+    "word": "wave",
+    "zh": "揮動"
+   },
+   {
+    "n": 19,
+    "pos": "v.",
+    "word": "wire",
+    "zh": "用金屬絲縛；拍電報；用導線接通電源"
+   },
+   {
+    "n": 20,
+    "pos": "adv.",
+    "word": "increasingly",
+    "zh": "漸增地；越來越"
+   },
+   {
+    "n": 21,
+    "pos": "prep.",
+    "word": "besides",
+    "zh": "除……之外"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "aircraft",
+    "zh": "航空器；飛機"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "artist",
+    "zh": "藝術家"
+   },
+   {
+    "n": 24,
+    "pos": "n.",
+    "word": "beep",
+    "zh": "嗶嗶的聲音"
+   },
+   {
+    "n": 25,
+    "pos": "n.",
+    "word": "development",
+    "zh": "生長；發展"
+   },
+   {
+    "n": 26,
+    "pos": "n.",
+    "word": "failure",
+    "zh": "失敗"
+   },
+   {
+    "n": 27,
+    "pos": "n.",
+    "word": "favor",
+    "zh": "偏愛；偏袒；幫忙（美式拼寫）"
+   },
+   {
+    "n": 28,
+    "pos": "n.",
+    "word": "forward",
+    "zh": "前鋒"
+   },
+   {
+    "n": 29,
+    "pos": "n.",
+    "word": "improvement",
+    "zh": "改進"
+   },
+   {
+    "n": 30,
+    "pos": "n.",
+    "word": "income",
+    "zh": "收入"
+   },
+   {
+    "n": 31,
+    "pos": "n.",
+    "word": "official",
+    "zh": "官員"
+   },
+   {
+    "n": 32,
+    "pos": "n.",
+    "word": "owl",
+    "zh": "貓頭鷹"
+   },
+   {
+    "n": 33,
+    "pos": "n.",
+    "word": "period",
+    "zh": "一段時間；一堂課；句號"
+   },
+   {
+    "n": 34,
+    "pos": "n.",
+    "word": "pumpkin",
+    "zh": "南瓜"
+   },
+   {
+    "n": 35,
+    "pos": "n.",
+    "word": "result",
+    "zh": "結果"
+   },
+   {
+    "n": 36,
+    "pos": "n.",
+    "word": "semester",
+    "zh": "學期"
+   },
+   {
+    "n": 37,
+    "pos": "n.",
+    "word": "snail",
+    "zh": "蝸牛"
+   },
+   {
+    "n": 38,
+    "pos": "n.",
+    "word": "trumpet",
+    "zh": "小喇叭"
+   },
+   {
+    "n": 39,
+    "pos": "n.",
+    "word": "umbrella",
+    "zh": "雨傘"
+   },
+   {
+    "n": 40,
+    "pos": "n.",
+    "word": "village",
+    "zh": "村落"
+   },
+   {
+    "n": 41,
+    "pos": "n.",
+    "word": "waist",
+    "zh": "腰"
+   }
+  ]
+ }
+}
