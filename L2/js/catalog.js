@@ -58,55 +58,55 @@ window.IVOCAB_CATALOG = [
   "unit": 7,
   "code": "L2U7",
   "titleEn": "The Vibrant Life of a Small Town Community",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "小鎮社區的活力生活",
+  "pageCount": 7,
   "vocabCount": 33,
-  "available": false
+  "available": true
  },
  {
   "unit": 8,
   "code": "L2U8",
   "titleEn": "The Humble Community of Rivertown",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "河畔小鎮的謙遜社區",
+  "pageCount": 6,
   "vocabCount": 20,
-  "available": false
+  "available": true
  },
  {
   "unit": 9,
   "code": "L2U9",
   "titleEn": "A Rare Community Spirit",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "罕見的社區精神",
+  "pageCount": 7,
   "vocabCount": 31,
-  "available": false
+  "available": true
  },
  {
   "unit": 10,
   "code": "L2U10",
   "titleEn": "The Circle of Influence",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "影響力的圈子",
+  "pageCount": 7,
   "vocabCount": 30,
-  "available": false
+  "available": true
  },
  {
   "unit": 11,
   "code": "L2U11",
   "titleEn": "Seeds of Change",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "改變的種子",
+  "pageCount": 7,
   "vocabCount": 22,
-  "available": false
+  "available": true
  },
  {
   "unit": 12,
   "code": "L2U12",
   "titleEn": "The Power of Opinions",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "意見的力量",
+  "pageCount": 7,
   "vocabCount": 30,
-  "available": false
+  "available": true
  },
  {
   "unit": 13,

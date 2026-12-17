@@ -1,0 +1,420 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "unit": 7,
+  "code": "L2U7",
+  "title_en": "The Vibrant Life of a Small Town Community",
+  "title_zh": "小鎮社區的活力生活",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small town nestled between rolling hills, life is anything but silent.",
+      "zh": "在一個坐落在起伏山丘之間的小鎮裡，生活一點也不寂靜。"
+     },
+     {
+      "en": "The streets are always active with the hustle and bustle of daily life.",
+      "zh": "街道上總是充滿日常生活的忙碌與活力。"
+     },
+     {
+      "en": "At the local drugstore, a pharmacist kindly helps her patients, while coffee lovers gather at the cozy cafes nearby.",
+      "zh": "在當地的藥房裡，藥師親切地幫助病人；附近溫馨的咖啡館裡，則聚集著喜歡咖啡的人。"
+     },
+     {
+      "en": "There is a constant mix of people and stories, and together they make the whole town come alive.",
+      "zh": "這裡總是交織著各式各樣的人和故事，大家一起讓整個小鎮充滿生氣。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Nearly everything in the town is discussed at the weekly community meeting.",
+      "zh": "鎮上幾乎所有事情，都會在每週的社區會議中討論。"
+     },
+     {
+      "en": "Every member of the town may come and share topics and ideas for future activities.",
+      "zh": "鎮上的每一位成員都可以來分享主題和想法，一起規劃未來的活動。"
+     },
+     {
+      "en": "The current chairperson is a female officer who stands in a firm, confident pose and makes sure everyone can help make their home a better place.",
+      "zh": "現任主席是一位女性官員，她站姿堅定自信，並確保每個人都能參與，讓家園變得更好。"
+     },
+     {
+      "en": "Visitors often say that other towns could model their community life after this one.",
+      "zh": "訪客常說，其他城鎮可以仿照這裡的社區生活。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The town is also known for the vibrant design of its buildings and its colorful flag.",
+      "zh": "這個小鎮也以建築物充滿活力的設計和色彩鮮豔的旗幟聞名。"
+     },
+     {
+      "en": "In the town square, the flag swings proudly in the breeze.",
+      "zh": "在鎮上的廣場裡，旗幟在微風中自豪地搖擺。"
+     },
+     {
+      "en": "It is a symbol of the town's rich history — one more plus point of living in such a community.",
+      "zh": "它是小鎮豐富歷史的象徵——也是住在這樣社區的另一個優點。"
+     },
+     {
+      "en": "Visitors on a tour, and families on vacation, flock here to experience the town's many activities.",
+      "zh": "參加旅行團的訪客和來度假的家庭，都湧來體驗小鎮豐富的活動。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In the summer, the town hosts a festival where watermelons, pizza, and jam are the stars of the show.",
+      "zh": "夏天時，小鎮會舉辦節慶，西瓜、披薩和果醬是活動的主角。"
+     },
+     {
+      "en": "Locals and visitors alike crowd into the square, eager to enjoy the delicious food and lively entertainment.",
+      "zh": "當地人和訪客都擠進廣場，迫不及待想享用美食和熱鬧的娛樂。"
+     },
+     {
+      "en": "The motion of the swings and rides, coupled with cheerful music, adds to the festive atmosphere.",
+      "zh": "鞦韆和遊樂設施的律動，加上歡快的音樂，讓節慶氣氛更加熱烈。"
+     },
+     {
+      "en": "A fine mist from a water pipe cools the happy crowd.",
+      "zh": "水管噴出的細霧，讓開心的人群感到涼爽。"
+     },
+     {
+      "en": "One visitor sent a message home describing the festival as joyous and exciting.",
+      "zh": "一位訪客傳訊息回家，形容這場節慶既歡樂又令人興奮。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The local airline plays an important role in connecting the town with the outside world.",
+      "zh": "當地的航空公司在連結小鎮與外界方面，扮演著重要的角色。"
+     },
+     {
+      "en": "It brings in visitors and helps local people travel for business or pleasure.",
+      "zh": "它帶來訪客，也幫助當地人為了工作或休閒而旅行。"
+     },
+     {
+      "en": "There are not many flights, and some townsfolk joke, “Here comes the moth again!” when they see a small airplane speeding overhead.",
+      "zh": "航班不多，有些鎮民看到小飛機從頭頂快速飛過時，會開玩笑說：「那隻蛾又來了！」"
+     },
+     {
+      "en": "Even so, the airline keeps the town well connected.",
+      "zh": "即使如此，航空公司仍讓小鎮與外界保持良好的連結。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Even in times of flood or other natural challenges, the town's spirit remains unbroken.",
+      "zh": "即使遇到洪水或其他自然災害的挑戰，小鎮的精神依然堅定不屈。"
+     },
+     {
+      "en": "The community comes together to help those in need, showing resilience and solidarity.",
+      "zh": "社區居民團結起來幫助有需要的人，展現出韌性與團結。"
+     },
+     {
+      "en": "In service projects, townsfolk clothe people who have lost their belongings and give them warm meals.",
+      "zh": "在服務計畫中，鎮民為失去財物的人提供衣服，也送上熱騰騰的餐點。"
+     },
+     {
+      "en": "Each person takes a share of the work, so no one has to carry the burden alone.",
+      "zh": "每個人都分擔一部分工作，所以沒有人需要獨自承擔重擔。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "From the instant you arrive in this town, you can feel a sense of belonging.",
+      "zh": "從你抵達這個小鎮的那一瞬間起，你就能感受到歸屬感。"
+     },
+     {
+      "en": "Whether you are a local resident or a visitor, the vibrant life of the community leaves a lasting impression.",
+      "zh": "無論你是當地居民還是訪客，這個社區充滿活力的生活都會留下深刻的印象。"
+     },
+     {
+      "en": "The active spirit of the people shines through in everything they do.",
+      "zh": "人們積極活躍的精神，展現在他們所做的每一件事上。"
+     },
+     {
+      "en": "It is truly a special place to live in — or simply to visit.",
+      "zh": "這真是一個適合居住——或只是來走走看看——的特別地方。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "active",
+    "pos": "adj.",
+    "zh": "活躍的"
+   },
+   {
+    "n": 2,
+    "word": "alive",
+    "pos": "adj.",
+    "zh": "活著的；活躍的"
+   },
+   {
+    "n": 3,
+    "word": "female",
+    "pos": "adj.",
+    "zh": "女性的"
+   },
+   {
+    "n": 4,
+    "word": "plus",
+    "pos": "adj.",
+    "zh": "正的；外加的；有益的；陽性的；正電的"
+   },
+   {
+    "n": 5,
+    "word": "silent",
+    "pos": "adj.",
+    "zh": "寂靜的"
+   },
+   {
+    "n": 6,
+    "word": "clothe",
+    "pos": "v.",
+    "zh": "給……穿衣；為……提供衣服"
+   },
+   {
+    "n": 7,
+    "word": "couple",
+    "pos": "v.",
+    "zh": "連接；結合；成婚"
+   },
+   {
+    "n": 8,
+    "word": "crowd",
+    "pos": "v.",
+    "zh": "擠滿；聚集"
+   },
+   {
+    "n": 9,
+    "word": "model",
+    "pos": "v.",
+    "zh": "塑像；當模特兒；做成模型；仿照"
+   },
+   {
+    "n": 10,
+    "word": "speed",
+    "pos": "v.",
+    "zh": "加速；促進；超速行駛"
+   },
+   {
+    "n": 11,
+    "word": "swing",
+    "pos": "v.",
+    "zh": "搖擺；揮動；突然轉向"
+   },
+   {
+    "n": 12,
+    "word": "airline",
+    "pos": "n.",
+    "zh": "航空公司"
+   },
+   {
+    "n": 13,
+    "word": "design",
+    "pos": "n.",
+    "zh": "圖案；設計"
+   },
+   {
+    "n": 14,
+    "word": "drugstore",
+    "pos": "n.",
+    "zh": "（常兼售雜貨的）藥房"
+   },
+   {
+    "n": 15,
+    "word": "flag",
+    "pos": "n.",
+    "zh": "旗子"
+   },
+   {
+    "n": 16,
+    "word": "flood",
+    "pos": "n.",
+    "zh": "洪水"
+   },
+   {
+    "n": 17,
+    "word": "instant",
+    "pos": "n.",
+    "zh": "瞬間"
+   },
+   {
+    "n": 18,
+    "word": "jam",
+    "pos": "n.",
+    "zh": "果醬；擁塞"
+   },
+   {
+    "n": 19,
+    "word": "lover",
+    "pos": "n.",
+    "zh": "情人；情侶；愛好者"
+   },
+   {
+    "n": 20,
+    "word": "meeting",
+    "pos": "n.",
+    "zh": "集會"
+   },
+   {
+    "n": 21,
+    "word": "member",
+    "pos": "n.",
+    "zh": "會員"
+   },
+   {
+    "n": 22,
+    "word": "message",
+    "pos": "n.",
+    "zh": "消息；音信"
+   },
+   {
+    "n": 23,
+    "word": "mix",
+    "pos": "n.",
+    "zh": "混合；混合料"
+   },
+   {
+    "n": 24,
+    "word": "moth",
+    "pos": "n.",
+    "zh": "蛾；蠹"
+   },
+   {
+    "n": 25,
+    "word": "motion",
+    "pos": "n.",
+    "zh": "移動"
+   },
+   {
+    "n": 26,
+    "word": "patient",
+    "pos": "n.",
+    "zh": "病人"
+   },
+   {
+    "n": 27,
+    "word": "pipe",
+    "pos": "n.",
+    "zh": "管子；菸鬥"
+   },
+   {
+    "n": 28,
+    "word": "pizza",
+    "pos": "n.",
+    "zh": "披薩"
+   },
+   {
+    "n": 29,
+    "word": "pose",
+    "pos": "n.",
+    "zh": "姿勢；裝腔作勢"
+   },
+   {
+    "n": 30,
+    "word": "share",
+    "pos": "n.",
+    "zh": "股份；市場佔有率；分攤；貢獻"
+   },
+   {
+    "n": 31,
+    "word": "tour",
+    "pos": "n.",
+    "zh": "旅行"
+   },
+   {
+    "n": 32,
+    "word": "vacation",
+    "pos": "n.",
+    "zh": "假期"
+   },
+   {
+    "n": 33,
+    "word": "watermelon",
+    "pos": "n.",
+    "zh": "西瓜"
+   }
+  ]
+ }
+}

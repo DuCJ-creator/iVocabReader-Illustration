@@ -1,0 +1,420 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "unit": 9,
+  "code": "L2U9",
+  "title_en": "A Rare Community Spirit",
+  "title_zh": "罕見的社區精神",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the small town of Harmony, serious disagreement is truly rare.",
+      "zh": "在小鎮「和諧鎮」裡，嚴重的爭執真的很罕見。"
+     },
+     {
+      "en": "People share close bonds, and trust links everyone together.",
+      "zh": "人們彼此關係緊密，信任把每個人連結在一起。"
+     },
+     {
+      "en": "The town's ruler, known for his steady leadership, helps settle problems fairly.",
+      "zh": "這位以穩健領導聞名的鎮上統治者，會幫助大家公平地解決問題。"
+     },
+     {
+      "en": "Under his care, Harmony truly suits its name.",
+      "zh": "在他的照顧下，和諧鎮真的名副其實。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Throughout the year, excitement fills people's faces as they gather for town events.",
+      "zh": "一整年裡，每當人們聚集參加鎮上活動，臉上總是充滿興奮。"
+     },
+     {
+      "en": "At the annual festival, residents show their talents and treasure their shared heritage.",
+      "zh": "在一年一度的節慶上，居民展現自己的才華，也珍愛他們共同的文化傳承。"
+     },
+     {
+      "en": "Older craftspeople still make warm products from wool by hand.",
+      "zh": "年長的工匠仍然用雙手製作溫暖的羊毛製品。"
+     },
+     {
+      "en": "The festival menu features local dishes made with bamboo shoots.",
+      "zh": "節慶菜單上有用竹筍做成的在地料理。"
+     },
+     {
+      "en": "Food sizzles in wide pans, and steam rises from the stalls, making the street warm and inviting.",
+      "zh": "食物在寬平鍋裡滋滋作響，蒸氣從攤位升起，讓整條街溫暖又吸引人。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "In Harmony, the fence around each home is more than a boundary.",
+      "zh": "在和諧鎮，每戶人家周圍的柵欄不只是一道界線。"
+     },
+     {
+      "en": "It is a symbol of the protection and care that neighbors offer one another.",
+      "zh": "它象徵著鄰居彼此給予的保護與關懷。"
+     },
+     {
+      "en": "Their true strength lies in their unity and in facing every challenge together.",
+      "zh": "他們真正的力量來自團結，以及一起面對每一個挑戰。"
+     },
+     {
+      "en": "One day, a thief stole a silver vase that had been plated with gold from the community center.",
+      "zh": "有一天，一名小偷從社區中心偷走了一個鍍了金的銀花瓶。"
+     },
+     {
+      "en": "Townspeople caught him quickly and found that he was injured.",
+      "zh": "鎮民很快抓住了他，發現他受了傷。"
+     },
+     {
+      "en": "With calm judgement, they sent him to the hospital before questioning him.",
+      "zh": "他們冷靜地做出判斷，先把他送到醫院，再詢問他。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One of Harmony's most loved places is its old library.",
+      "zh": "和諧鎮最受喜愛的地方之一，就是它的老圖書館。"
+     },
+     {
+      "en": "There, listeners gather to hear stories of the town's history.",
+      "zh": "在那裡，傾聽者聚集在一起，聽小鎮歷史的故事。"
+     },
+     {
+      "en": "Old records written in ink keep the memory of Harmony's past alive.",
+      "zh": "用墨水寫成的舊紀錄，讓和諧鎮過去的記憶一直保存下來。"
+     },
+     {
+      "en": "Although the building is old, its restrooms are new and open to everyone, including young children and people with disabilities.",
+      "zh": "雖然建築物很舊，裡面的廁所卻很新，而且人人都能使用，包括年幼的孩子和身心障礙者。"
+     },
+     {
+      "en": "Cleaners on duty wet the floors with soapy water, then mop them until they shine.",
+      "zh": "值班的清潔人員先用肥皂水弄濕地板，再拖到地板發亮。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Harmony's residents take pride in their resilience.",
+      "zh": "和諧鎮的居民以自己的韌性為榮。"
+     },
+     {
+      "en": "They know how to change their plans when something unexpected happens.",
+      "zh": "當意外發生時，他們知道如何改變計畫。"
+     },
+     {
+      "en": "One night, a lightning strike started a fire that spread quickly through part of the town.",
+      "zh": "一天夜裡，一道雷擊引發火災，火勢迅速蔓延到鎮上的一部分。"
+     },
+     {
+      "en": "Neighbors ran from door to door to wake every family in danger.",
+      "zh": "鄰居挨家挨戶奔跑，叫醒每個身陷危險的家庭。"
+     },
+     {
+      "en": "Working together, firefighters and residents brought the flames under control and won a hard victory over the fire.",
+      "zh": "消防員和居民齊心協力控制住火勢，艱難地贏得了對抗火災的勝利。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The truth is that Harmony thrives because its people support one another.",
+      "zh": "事實是，和諧鎮之所以興盛，是因為居民彼此扶持。"
+     },
+     {
+      "en": "Even when they argue, they settle their differences with good humor.",
+      "zh": "即使爭論時，他們也會用幽默化解歧見。"
+     },
+     {
+      "en": "People realize that this sense of community makes Harmony such a special place.",
+      "zh": "人們認知到，正是這種社區意識讓和諧鎮如此特別。"
+     },
+     {
+      "en": "That trust is not built in a day; it grows each time neighbors help without being asked.",
+      "zh": "那份信任不是一天建成的；每當鄰居主動幫忙，它就增長一點。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Harmony is a place full of promise, where trust and respect flourish.",
+      "zh": "和諧鎮是一個充滿前途與希望的地方，信任與尊重在此蓬勃發展。"
+     },
+     {
+      "en": "Every resident is committed to keeping the harmonious life they cherish.",
+      "zh": "每位居民都致力於守護他們珍惜的和諧生活。"
+     },
+     {
+      "en": "And when evening comes, gates stand open, neighbors share food, and the town rests in peace.",
+      "zh": "當夜幕降臨，大門敞開，鄰居分享食物，小鎮在平靜中休息。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "rare",
+    "pos": "adj.",
+    "zh": "罕見的"
+   },
+   {
+    "n": 2,
+    "word": "argue",
+    "pos": "v.",
+    "zh": "爭論"
+   },
+   {
+    "n": 3,
+    "word": "change",
+    "pos": "v.",
+    "zh": "改變；更改"
+   },
+   {
+    "n": 4,
+    "word": "link",
+    "pos": "v.",
+    "zh": "聯繫；連結"
+   },
+   {
+    "n": 5,
+    "word": "plate",
+    "pos": "v.",
+    "zh": "鍍；電鍍"
+   },
+   {
+    "n": 6,
+    "word": "realize",
+    "pos": "v.",
+    "zh": "認知；實現（美式拼寫）"
+   },
+   {
+    "n": 7,
+    "word": "suit",
+    "pos": "v.",
+    "zh": "適合；相稱；彼此協調"
+   },
+   {
+    "n": 8,
+    "word": "treasure",
+    "pos": "v.",
+    "zh": "珍愛"
+   },
+   {
+    "n": 9,
+    "word": "wake",
+    "pos": "v.",
+    "zh": "叫醒"
+   },
+   {
+    "n": 10,
+    "word": "wet",
+    "pos": "v.",
+    "zh": "把……淋濕；弄濕；尿濕"
+   },
+   {
+    "n": 11,
+    "word": "throughout",
+    "pos": "prep.",
+    "zh": "貫穿；自始至終；遍及"
+   },
+   {
+    "n": 12,
+    "word": "excitement",
+    "pos": "n.",
+    "zh": "刺激；興奮"
+   },
+   {
+    "n": 13,
+    "word": "fence",
+    "pos": "n.",
+    "zh": "柵欄；籬笆"
+   },
+   {
+    "n": 14,
+    "word": "hospital",
+    "pos": "n.",
+    "zh": "醫院"
+   },
+   {
+    "n": 15,
+    "word": "humor",
+    "pos": "n.",
+    "zh": "幽默（美式拼寫）"
+   },
+   {
+    "n": 16,
+    "word": "ink",
+    "pos": "n.",
+    "zh": "墨水"
+   },
+   {
+    "n": 17,
+    "word": "judgement",
+    "pos": "n.",
+    "zh": "判斷；評價；審判；裁判"
+   },
+   {
+    "n": 18,
+    "word": "listener",
+    "pos": "n.",
+    "zh": "傾聽者"
+   },
+   {
+    "n": 19,
+    "word": "menu",
+    "pos": "n.",
+    "zh": "菜單"
+   },
+   {
+    "n": 20,
+    "word": "pan",
+    "pos": "n.",
+    "zh": "平鍋"
+   },
+   {
+    "n": 21,
+    "word": "promise",
+    "pos": "n.",
+    "zh": "承諾；前途；希望"
+   },
+   {
+    "n": 22,
+    "word": "restroom",
+    "pos": "n.",
+    "zh": "廁所"
+   },
+   {
+    "n": 23,
+    "word": "ruler",
+    "pos": "n.",
+    "zh": "尺；統治者"
+   },
+   {
+    "n": 24,
+    "word": "shoot",
+    "pos": "n.",
+    "zh": "幼芽；竹筍"
+   },
+   {
+    "n": 25,
+    "word": "steam",
+    "pos": "n.",
+    "zh": "蒸氣"
+   },
+   {
+    "n": 26,
+    "word": "strike",
+    "pos": "n.",
+    "zh": "攻擊；罷工；雷擊"
+   },
+   {
+    "n": 27,
+    "word": "thief",
+    "pos": "n.",
+    "zh": "小偷"
+   },
+   {
+    "n": 28,
+    "word": "trust",
+    "pos": "n.",
+    "zh": "信任；信託"
+   },
+   {
+    "n": 29,
+    "word": "truth",
+    "pos": "n.",
+    "zh": "事實；真相"
+   },
+   {
+    "n": 30,
+    "word": "victory",
+    "pos": "n.",
+    "zh": "勝利"
+   },
+   {
+    "n": 31,
+    "word": "wool",
+    "pos": "n.",
+    "zh": "羊毛；毛織品"
+   }
+  ]
+ }
+}

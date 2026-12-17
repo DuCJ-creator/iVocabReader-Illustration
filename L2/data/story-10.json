@@ -1,0 +1,422 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "unit": 10,
+  "code": "L2U10",
+  "title_en": "The Circle of Influence",
+  "title_zh": "影響力的圈子",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small town, a classic school building stood at the center of the community.",
+      "zh": "在一個小鎮裡，一棟古典的學校建築矗立在社區中心。"
+     },
+     {
+      "en": "Its principal, Mrs. Johnson — the boss of the school — was proud of her students and known for her frank discussions with them.",
+      "zh": "校長 Johnson 女士是學校的領導者，她以學生為榮，也以與學生坦白討論聞名。"
+     },
+     {
+      "en": "She had a particular way of listening that made everyone feel comfortable.",
+      "zh": "她有一種特別的傾聽方式，讓每個人都感到自在。"
+     },
+     {
+      "en": "One afternoon, she walked downtown and entered her favorite restaurant.",
+      "zh": "一天下午，她走到市中心，走進她最喜歡的餐廳。"
+     },
+     {
+      "en": "There she noticed a slender young waitress who looked worn down by stress.",
+      "zh": "在那裡，她注意到一位身材纖細的年輕女服務生，看起來被壓力壓得疲憊不堪。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The waitress circled around the tables, carrying plates and trying not to cry.",
+      "zh": "女服務生端著盤子在桌子之間繞來繞去，努力忍住眼淚。"
+     },
+     {
+      "en": "Mrs. Johnson approached her and started a gentle conversation.",
+      "zh": "Johnson 女士走近她，溫和地和她聊了起來。"
+     },
+     {
+      "en": "The girl, Lily, was a student at Mrs. Johnson's school.",
+      "zh": "這個女孩 Lily 是 Johnson 女士學校的學生。"
+     },
+     {
+      "en": "She felt overwhelmed by schoolwork and did not know how to solve her problems.",
+      "zh": "她覺得課業多得喘不過氣，也不知道如何解決自己的問題。"
+     },
+     {
+      "en": "Mrs. Johnson, a wise mentor, suggested that Lily ask her friends for support.",
+      "zh": "身為有智慧的導師，Johnson 女士建議 Lily 向朋友尋求支持。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The next day at lunch, Lily gathered her classmates.",
+      "zh": "隔天午餐時，Lily 把同學們聚在一起。"
+     },
+     {
+      "en": "Together, they decided to locate a quiet spot in the library where they could share their worries.",
+      "zh": "他們一起決定在圖書館找一個安靜的角落，分享彼此的煩惱。"
+     },
+     {
+      "en": "They piled their books in the middle of the table to study together.",
+      "zh": "他們把書堆在桌子中間，一起讀書。"
+     },
+     {
+      "en": "Each student brought a snack to share while they worked.",
+      "zh": "每個學生都帶了一份點心，在讀書時一起分享。"
+     },
+     {
+      "en": "They felt proud of their teamwork.",
+      "zh": "他們為自己的團隊合作感到光榮。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As they met regularly, they began to influence one another in positive ways.",
+      "zh": "隨著他們定期聚會，他們開始以正面的方式彼此影響。"
+     },
+     {
+      "en": "They encouraged one another to do well in class and not to refuse help when they needed it.",
+      "zh": "他們鼓勵彼此在課堂上好好表現，需要時不要拒絕幫助。"
+     },
+     {
+      "en": "They even created a policy for their study group: support and kindness came first.",
+      "zh": "他們甚至為讀書小組訂了一項原則：支持與善意優先。"
+     },
+     {
+      "en": "No one laughed at a question, and no one had to struggle alone.",
+      "zh": "沒有人會嘲笑別人的問題，也沒有人必須獨自苦撐。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "One day, while talking about favorite animals, Lily said, “If I could be any animal, I'd be a penguin, because penguins work as a team!”",
+      "zh": "有一天聊到最喜歡的動物時，Lily 說：「如果我能變成任何動物，我想當企鵝，因為企鵝會團隊合作！」"
+     },
+     {
+      "en": "The group laughed and agreed.",
+      "zh": "大家都笑了，也表示同意。"
+     },
+     {
+      "en": "One boy suggested that they all dress as penguins for the next school spirit day.",
+      "zh": "一個男孩提議，下次學校精神日大家都打扮成企鵝。"
+     },
+     {
+      "en": "When they practiced the school song, his voice jumped to a funny high pitch, and everyone laughed again.",
+      "zh": "當他們練習校歌時，他的聲音突然跳到一個好笑的高音，大家又笑了起來。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As the weeks passed, their friendships deepened, and they learned to manage their stress together.",
+      "zh": "隨著幾週過去，他們的友誼加深了，也學會一起管理壓力。"
+     },
+     {
+      "en": "After each test, they celebrated their progress with praise for one another.",
+      "zh": "每次考試後，他們都會互相讚揚，慶祝彼此的進步。"
+     },
+     {
+      "en": "Mrs. Johnson was impressed by how the students had changed.",
+      "zh": "Johnson 女士對學生們的改變印象深刻。"
+     },
+     {
+      "en": "Altogether, they had created a warm and supportive place to learn.",
+      "zh": "總的來說，他們創造了一個溫暖又互相支持的學習空間。"
+     },
+     {
+      "en": "Looking back, Lily realized that the quantity of her worries had grown much smaller.",
+      "zh": "回想起來，Lily 發現自己的煩惱數量已經少了很多。"
+     },
+     {
+      "en": "She felt a sense of belonging greater than she had ever imagined when she sat alone in the restaurant.",
+      "zh": "她感受到一種歸屬感，遠超過她獨自坐在餐廳時所能想像的。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "She looked toward the hills beyond and smiled, knowing she was no longer alone.",
+      "zh": "她望向遠處的山丘，微笑著，知道自己不再孤單。"
+     },
+     {
+      "en": "Following lunch the next day, she brought her favorite book, a story about a hen that taught important life lessons, to share with her friends.",
+      "zh": "隔天午餐後，她帶來自己最喜歡的書——一個關於母雞教導人生課題的故事——和朋友分享。"
+     },
+     {
+      "en": "With a bow, she thanked Mrs. Johnson for her help and kindness.",
+      "zh": "她鞠了一個躬，感謝 Johnson 女士的幫助與善意。"
+     },
+     {
+      "en": "In the end, the students learned that, together, they could face challenges and grow — just like crops in a field that thrive with care.",
+      "zh": "最後，學生們學到，只要在一起，他們就能面對挑戰並成長——就像田裡的作物，在照顧下茁壯。"
+     },
+     {
+      "en": "Mrs. Johnson knew she had made a difference in their lives.",
+      "zh": "Johnson 女士知道，她已經為他們的人生帶來了改變。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "classic",
+    "pos": "adj.",
+    "zh": "典型的；古典的"
+   },
+   {
+    "n": 2,
+    "word": "frank",
+    "pos": "adj.",
+    "zh": "坦白的"
+   },
+   {
+    "n": 3,
+    "word": "particular",
+    "pos": "adj.",
+    "zh": "特殊的；特指的；挑剔的"
+   },
+   {
+    "n": 4,
+    "word": "proud",
+    "pos": "adj.",
+    "zh": "感到光榮的；驕傲的"
+   },
+   {
+    "n": 5,
+    "word": "slender",
+    "pos": "adj.",
+    "zh": "纖細的"
+   },
+   {
+    "n": 6,
+    "word": "wise",
+    "pos": "adj.",
+    "zh": "有智慧的"
+   },
+   {
+    "n": 7,
+    "word": "circle",
+    "pos": "v.",
+    "zh": "畫圓圈；圈出；盤旋；流傳"
+   },
+   {
+    "n": 8,
+    "word": "influence",
+    "pos": "v.",
+    "zh": "影響"
+   },
+   {
+    "n": 9,
+    "word": "locate",
+    "pos": "v.",
+    "zh": "把……設置在；使……座落於；找到"
+   },
+   {
+    "n": 10,
+    "word": "pile",
+    "pos": "v.",
+    "zh": "堆起"
+   },
+   {
+    "n": 11,
+    "word": "refuse",
+    "pos": "v.",
+    "zh": "拒絕"
+   },
+   {
+    "n": 12,
+    "word": "solve",
+    "pos": "v.",
+    "zh": "解決"
+   },
+   {
+    "n": 13,
+    "word": "altogether",
+    "pos": "adv.",
+    "zh": "完全地；總共；總的來說"
+   },
+   {
+    "n": 14,
+    "word": "beyond",
+    "pos": "adv.",
+    "zh": "在更遠處"
+   },
+   {
+    "n": 15,
+    "word": "downtown",
+    "pos": "adv.",
+    "zh": "往城市商業區；往市中心"
+   },
+   {
+    "n": 16,
+    "word": "following",
+    "pos": "prep.",
+    "zh": "在……以後"
+   },
+   {
+    "n": 17,
+    "word": "boss",
+    "pos": "n.",
+    "zh": "老闆"
+   },
+   {
+    "n": 18,
+    "word": "bow",
+    "pos": "n.",
+    "zh": "弓；鞠躬；蝴蝶結"
+   },
+   {
+    "n": 19,
+    "word": "conversation",
+    "pos": "n.",
+    "zh": "會話；對話"
+   },
+   {
+    "n": 20,
+    "word": "crop",
+    "pos": "n.",
+    "zh": "作物"
+   },
+   {
+    "n": 21,
+    "word": "hen",
+    "pos": "n.",
+    "zh": "母雞"
+   },
+   {
+    "n": 22,
+    "word": "penguin",
+    "pos": "n.",
+    "zh": "企鵝"
+   },
+   {
+    "n": 23,
+    "word": "pitch",
+    "pos": "n.",
+    "zh": "投；投球；音高"
+   },
+   {
+    "n": 24,
+    "word": "policy",
+    "pos": "n.",
+    "zh": "政策；策略"
+   },
+   {
+    "n": 25,
+    "word": "praise",
+    "pos": "n.",
+    "zh": "讚揚"
+   },
+   {
+    "n": 26,
+    "word": "principal",
+    "pos": "n.",
+    "zh": "（中小學）校長"
+   },
+   {
+    "n": 27,
+    "word": "quantity",
+    "pos": "n.",
+    "zh": "量；數量"
+   },
+   {
+    "n": 28,
+    "word": "snack",
+    "pos": "n.",
+    "zh": "點心"
+   },
+   {
+    "n": 29,
+    "word": "stress",
+    "pos": "n.",
+    "zh": "壓力"
+   },
+   {
+    "n": 30,
+    "word": "waitress",
+    "pos": "n.",
+    "zh": "女服務生"
+   }
+  ]
+ }
+}
