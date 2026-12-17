@@ -236,6 +236,7 @@
   /* ---------------- bookshelf ---------------- */
 
   var shelfQuery = "";
+  var tocOpen = false;
   function matchesQuery(meta) {
     var q = shelfQuery.trim().toLowerCase();
     if (q === "") return true;
@@ -283,18 +284,20 @@
         '<span class="tag">可閱讀</span></button></li>';
     }).join("");
     var anyMatch = CATALOG.some(matchesQuery);
+    var doneCount = CATALOG.filter(function (m) { var pp = progress[m.unit]; return pp && pp.finished; }).length;
     app.innerHTML =
       '<main class="wrap">' +
       '<header class="shelf-head"><p class="eyebrow">縱覽人間世 · To Explore the World</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
-      '<p class="tagline">把世界化作一張可展開的地圖，看見文化與生活的多種樣貌。Explore the many ways people, cultures, and communities shape our world.</p></header>' +
+      '<p class="tagline">把世界化作一張可展開的地圖，看見文化與生活的多種樣貌。Explore the many ways people, cultures, and communities shape our world.</p><p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length + " 個故事</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
       '<input type="search" id="search" aria-label="搜尋故事" placeholder="搜尋故事標題或單元編號…" value="' + esc(shelfQuery) + '"></div>' +
-      '<section aria-label="目錄"><h2 class="list-title">目錄 / Contents（Unit 1–50）</h2>' +
+      '<div class="toc-bar"><button type="button" id="toc-toggle" class="toc-toggle" aria-expanded="' + tocOpen + '" aria-controls="toc-drawer">☰ 目錄</button></div>' +
+      '<section id="toc-drawer" class="toc-drawer" aria-label="目錄"' + (tocOpen ? "" : " hidden") + '>' +
       '<ul class="story-list">' + rows + "</ul>" +
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
-      '<section aria-label="故事封面"><h2 class="list-title">故事封面 / Story Covers</h2><div class="card-grid">' + cards + "</div></section>" +
+      '<section aria-label="故事封面"><div class="card-grid">' + cards + "</div></section>" +
       '<footer class="site">看得更近，走得更遠。Look closer. Travel further.<br>iVocab Reader Level 2 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權 · <a href="https://ducj-creator.github.io/gaoyou-FRP/projects/world/" target="_blank" rel="noopener">縱覽人間世專案頁</a></footer>' +
       "</main>";
     var input = document.getElementById("search");
@@ -305,6 +308,12 @@
       var again = document.getElementById("search");
       again.focus();
       try { again.setSelectionRange(pos, pos); } catch (e) { /* noop */ }
+    });
+    var tocBtn = document.getElementById("toc-toggle");
+    tocBtn.addEventListener("click", function () {
+      tocOpen = !tocOpen;
+      document.getElementById("toc-drawer").hidden = !tocOpen;
+      tocBtn.setAttribute("aria-expanded", tocOpen);
     });
     app.querySelectorAll("[data-open]").forEach(function (btn) {
       btn.addEventListener("click", function () {
