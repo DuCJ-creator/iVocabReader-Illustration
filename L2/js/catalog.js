@@ -166,55 +166,55 @@ window.IVOCAB_CATALOG = [
   "unit": 19,
   "code": "L2U19",
   "titleEn": "The Hidden Treasure of River Valley",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "河谷的隱藏寶藏",
+  "pageCount": 7,
   "vocabCount": 27,
-  "available": false
+  "available": true
  },
  {
   "unit": 20,
   "code": "L2U20",
   "titleEn": "The Curious Case of a Lone Whale",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "孤鯨奇案",
+  "pageCount": 7,
   "vocabCount": 29,
-  "available": false
+  "available": true
  },
  {
   "unit": 21,
   "code": "L2U21",
   "titleEn": "The Hero of Rebuilding",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "重建家園的英雄",
+  "pageCount": 6,
   "vocabCount": 27,
-  "available": false
+  "available": true
  },
  {
   "unit": 22,
   "code": "L2U22",
   "titleEn": "The Job-Hopping Journey",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "換工作之旅",
+  "pageCount": 7,
   "vocabCount": 35,
-  "available": false
+  "available": true
  },
  {
   "unit": 23,
   "code": "L2U23",
   "titleEn": "A Day of Running",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "賽跑的一天",
+  "pageCount": 7,
   "vocabCount": 29,
-  "available": false
+  "available": true
  },
  {
   "unit": 24,
   "code": "L2U24",
   "titleEn": "The Hidden Talent",
-  "titleZh": "",
-  "pageCount": 0,
-  "vocabCount": 24,
-  "available": false
+  "titleZh": "隱藏的才華",
+  "pageCount": 7,
+  "vocabCount": 26,
+  "available": true
  },
  {
   "unit": 25,
