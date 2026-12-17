@@ -214,192 +214,480 @@
   "unit": 45,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "choice",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "choice",
     "zh": "上等的；優選的"
    },
    {
+    "marks": [
+     {
+      "form": "colorful",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "colorful",
     "zh": "色彩鮮豔的；富有色彩的"
    },
    {
+    "marks": [
+     {
+      "form": "crazy",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "crazy",
     "zh": "古怪的；著迷的"
    },
    {
+    "marks": [
+     {
+      "form": "international",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "international",
     "zh": "國際的"
    },
    {
+    "marks": [
+     {
+      "form": "patient",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "patient",
     "zh": "有耐心的"
    },
    {
+    "marks": [
+     {
+      "form": "perfect",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "perfect",
     "zh": "完美的"
    },
    {
+    "marks": [
+     {
+      "form": "wild",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 7,
     "pos": "adj.",
     "word": "wild",
     "zh": "野生的；無法無天的"
    },
    {
+    "marks": [
+     {
+      "form": "windy",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 8,
     "pos": "adj.",
     "word": "windy",
     "zh": "多風的"
    },
    {
+    "marks": [
+     {
+      "form": "dressed",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "dress",
     "zh": "穿著；為……穿衣"
    },
    {
+    "marks": [
+     {
+      "form": "governed",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "govern",
     "zh": "統治；管理"
    },
    {
+    "marks": [
+     {
+      "form": "log",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "log",
     "zh": "伐（林木）；記錄"
    },
    {
+    "marks": [
+     {
+      "form": "post",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "post",
     "zh": "郵寄；發表"
    },
    {
+    "marks": [
+     {
+      "form": "section",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 13,
     "pos": "v.",
     "word": "section",
     "zh": "把……分成段（或組）；切片"
    },
    {
+    "marks": [
+     {
+      "form": "album",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 16
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "album",
     "zh": "相簿；集郵簿；唱片集"
    },
    {
+    "marks": [
+     {
+      "form": "almonds",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 12
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "almond",
     "zh": "杏仁"
    },
    {
+    "marks": [
+     {
+      "form": "armchairs",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 16
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "armchair",
     "zh": "扶手椅"
    },
    {
+    "marks": [
+     {
+      "form": "bamboo",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "bamboo",
     "zh": "竹子"
    },
    {
+    "marks": [
+     {
+      "form": "blackboard",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "blackboard",
     "zh": "黑板"
    },
    {
+    "marks": [
+     {
+      "form": "cable",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 22
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "cable",
     "zh": "纜索；電線；有線電視"
    },
    {
+    "marks": [
+     {
+      "form": "comb",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "comb",
     "zh": "梳子"
    },
    {
+    "marks": [
+     {
+      "form": "division",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "division",
     "zh": "區域；部分；除法；分歧"
    },
    {
+    "marks": [
+     {
+      "form": "encouragement",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "encouragement",
     "zh": "鼓勵"
    },
    {
+    "marks": [
+     {
+      "form": "fighter",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 19
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "fighter",
     "zh": "戰士"
    },
    {
+    "marks": [
+     {
+      "form": "figures",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "figure",
     "zh": "人物；外形；數字；圖表"
    },
    {
+    "marks": [
+     {
+      "form": "golf",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "golf",
     "zh": "高爾夫球"
    },
    {
+    "marks": [
+     {
+      "form": "lick",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "lick",
     "zh": "舔（一口）"
    },
    {
+    "marks": [
+     {
+      "form": "meal",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 21
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "meal",
     "zh": "餐"
    },
    {
+    "marks": [
+     {
+      "form": "million",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 11
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "million",
     "zh": "百萬"
    },
    {
+    "marks": [
+     {
+      "form": "puppy",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 29,
     "pos": "n.",
     "word": "puppy",
     "zh": "小狗"
    },
    {
+    "marks": [
+     {
+      "form": "salads",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
     "n": 30,
     "pos": "n.",
     "word": "salad",
     "zh": "沙拉"
    },
    {
+    "marks": [
+     {
+      "form": "stage",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 31,
     "pos": "n.",
     "word": "stage",
     "zh": "舞台；（進展的）階段"
    },
    {
+    "marks": [
+     {
+      "form": "width",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 32,
     "pos": "n.",
     "word": "width",

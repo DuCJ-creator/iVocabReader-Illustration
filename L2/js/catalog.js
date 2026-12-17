@@ -400,7 +400,7 @@ window.IVOCAB_CATALOG = [
   "unit": 45,
   "code": "L2U45",
   "titleEn": "On the International Stage",
-  "titleZh": "登上國際舞台",
+  "titleZh": "在國際舞台上",
   "pageCount": 7,
   "vocabCount": 32,
   "available": true
@@ -418,7 +418,7 @@ window.IVOCAB_CATALOG = [
   "unit": 47,
   "code": "L2U47",
   "titleEn": "From Textbooks to Real Life",
-  "titleZh": "從課本走進真實生活",
+  "titleZh": "從教科書到真實生活",
   "pageCount": 6,
   "vocabCount": 18,
   "available": true

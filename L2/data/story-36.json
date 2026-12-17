@@ -60,125 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U36",
-  "title_en": "The Trust Experiment",
-  "title_zh": "信任實驗",
-  "unit": 36,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "chemical",
-    "zh": "化學的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "neat",
-    "zh": "整潔的；整齊的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "willing",
-    "zh": "願意的"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "insist",
-    "zh": "堅持"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "pat",
-    "zh": "輕拍"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "pipe",
-    "zh": "用管道輸送；吹奏管樂；尖聲叫嚷"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "sink",
-    "zh": "沉下；陷於"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "target",
-    "zh": "把……作為目標（或對象）"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "trust",
-    "zh": "信任"
-   },
-   {
-    "n": 10,
-    "pos": "n.",
-    "word": "amount",
-    "zh": "數量；總數"
-   },
-   {
-    "n": 11,
-    "pos": "n.",
-    "word": "bill",
-    "zh": "帳單；鈔票"
-   },
-   {
-    "n": 12,
-    "pos": "n.",
-    "word": "climate",
-    "zh": "氣候"
-   },
-   {
-    "n": 13,
-    "pos": "n.",
-    "word": "curtain",
-    "zh": "窗簾；（舞台上的）幕"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "doubt",
-    "zh": "懷疑"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "eyebrow",
-    "zh": "眉；眉毛"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "ladybug",
-    "zh": "瓢蟲"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "language",
-    "zh": "語言"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "limit",
-    "zh": "限度"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "team",
-    "zh": "隊；團隊"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -305,6 +186,296 @@
       "zh": "這就是社會科學重要的原因。"
      }
     ]
+   }
+  ],
+  "title_en": "The Trust Experiment",
+  "title_zh": "信任實驗",
+  "unit": 36,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "chemical",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "chemical",
+    "zh": "化學的"
+   },
+   {
+    "marks": [
+     {
+      "form": "neat",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "neat",
+    "zh": "整潔的；整齊的"
+   },
+   {
+    "marks": [
+     {
+      "form": "willing",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 5
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "willing",
+    "zh": "願意的"
+   },
+   {
+    "marks": [
+     {
+      "form": "insisted",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "insist",
+    "zh": "堅持"
+   },
+   {
+    "marks": [
+     {
+      "form": "patted",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 15
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "pat",
+    "zh": "輕拍"
+   },
+   {
+    "marks": [
+     {
+      "form": "pipe",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "pipe",
+    "zh": "用管道輸送；吹奏管樂；尖聲叫嚷"
+   },
+   {
+    "marks": [
+     {
+      "form": "sink",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "sink",
+    "zh": "沉下；陷於"
+   },
+   {
+    "marks": [
+     {
+      "form": "target",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "target",
+    "zh": "把……作為目標（或對象）"
+   },
+   {
+    "marks": [
+     {
+      "form": "trust",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 20
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "trust",
+    "zh": "信任"
+   },
+   {
+    "marks": [
+     {
+      "form": "amount",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 10,
+    "pos": "n.",
+    "word": "amount",
+    "zh": "數量；總數"
+   },
+   {
+    "marks": [
+     {
+      "form": "bill",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
+    "n": 11,
+    "pos": "n.",
+    "word": "bill",
+    "zh": "帳單；鈔票"
+   },
+   {
+    "marks": [
+     {
+      "form": "climates",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 12,
+    "pos": "n.",
+    "word": "climate",
+    "zh": "氣候"
+   },
+   {
+    "marks": [
+     {
+      "form": "curtain",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 13,
+    "pos": "n.",
+    "word": "curtain",
+    "zh": "窗簾；（舞台上的）幕"
+   },
+   {
+    "marks": [
+     {
+      "form": "doubt",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "doubt",
+    "zh": "懷疑"
+   },
+   {
+    "marks": [
+     {
+      "form": "eyebrows",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "eyebrow",
+    "zh": "眉；眉毛"
+   },
+   {
+    "marks": [
+     {
+      "form": "ladybug",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 12
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "ladybug",
+    "zh": "瓢蟲"
+   },
+   {
+    "marks": [
+     {
+      "form": "language",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "language",
+    "zh": "語言"
+   },
+   {
+    "marks": [
+     {
+      "form": "limit",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 18
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "limit",
+    "zh": "限度"
+   },
+   {
+    "marks": [
+     {
+      "form": "team",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 27
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "team",
+    "zh": "隊；團隊"
    }
   ]
  }

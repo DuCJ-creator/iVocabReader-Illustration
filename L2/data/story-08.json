@@ -59,10 +59,7 @@
  },
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
-  "unit": 8,
   "code": "L2U8",
-  "title_en": "The Humble Community of Rivertown",
-  "title_zh": "河畔小鎮的謙遜社區",
   "pages": [
    {
     "page": 1,
@@ -187,125 +184,308 @@
     ]
    }
   ],
+  "title_en": "The Humble Community of Rivertown",
+  "title_zh": "河畔小鎮的謙遜社區",
+  "unit": 8,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "comfortable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 1,
-    "word": "comfortable",
     "pos": "adj.",
+    "word": "comfortable",
     "zh": "舒適的"
    },
    {
+    "marks": [
+     {
+      "form": "firm",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 2,
-    "word": "firm",
     "pos": "adj.",
+    "word": "firm",
     "zh": "牢固的"
    },
    {
+    "marks": [
+     {
+      "form": "humble",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 3,
-    "word": "humble",
     "pos": "adj.",
+    "word": "humble",
     "zh": "謙恭的；微賤的"
    },
    {
+    "marks": [
+     {
+      "form": "nearby",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 4,
-    "word": "nearby",
     "pos": "adj.",
+    "word": "nearby",
     "zh": "附近的"
    },
    {
+    "marks": [
+     {
+      "form": "barbecue",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 5,
-    "word": "barbecue",
     "pos": "v.",
+    "word": "barbecue",
     "zh": "在烤架上烤；燒烤（=BBQ）"
    },
    {
+    "marks": [
+     {
+      "form": "billed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 6,
-    "word": "bill",
     "pos": "v.",
+    "word": "bill",
     "zh": "記入帳"
    },
    {
+    "marks": [
+     {
+      "form": "repeat",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 7,
-    "word": "repeat",
     "pos": "v.",
+    "word": "repeat",
     "zh": "重複"
    },
    {
+    "marks": [
+     {
+      "form": "survive",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 8,
-    "word": "survive",
     "pos": "v.",
+    "word": "survive",
     "zh": "在……之後仍然活著"
    },
    {
+    "marks": [
+     {
+      "form": "overseas",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 9,
-    "word": "overseas",
     "pos": "adv.",
+    "word": "overseas",
     "zh": "在海外"
    },
    {
+    "marks": [
+     {
+      "form": "Assistants",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 0
+     }
+    ],
     "n": 10,
-    "word": "assistant",
     "pos": "n.",
+    "word": "assistant",
     "zh": "助手"
    },
    {
+    "marks": [
+     {
+      "form": "exercise",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 11,
-    "word": "exercise",
     "pos": "n.",
+    "word": "exercise",
     "zh": "運動；習題"
    },
    {
+    "marks": [
+     {
+      "form": "freezer",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 12,
-    "word": "freezer",
     "pos": "n.",
+    "word": "freezer",
     "zh": "冰箱的冷凍部；冷凍箱"
    },
    {
+    "marks": [
+     {
+      "form": "gain",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 5
+     }
+    ],
     "n": 13,
-    "word": "gain",
     "pos": "n.",
+    "word": "gain",
     "zh": "獲得；增加；獲利；收益"
    },
    {
+    "marks": [
+     {
+      "form": "guava",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 20
+     }
+    ],
     "n": 14,
-    "word": "guava",
     "pos": "n.",
+    "word": "guava",
     "zh": "番石榴"
    },
    {
+    "marks": [
+     {
+      "form": "means",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 6
+     }
+    ],
     "n": 15,
-    "word": "means",
     "pos": "n.",
+    "word": "means",
     "zh": "手段"
    },
    {
+    "marks": [
+     {
+      "form": "mosquito",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 16
+     }
+    ],
     "n": 16,
-    "word": "mosquito",
     "pos": "n.",
+    "word": "mosquito",
     "zh": "蚊子"
    },
    {
+    "marks": [
+     {
+      "form": "peanuts",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 17,
-    "word": "peanut",
     "pos": "n.",
+    "word": "peanut",
     "zh": "花生；花生果；花生米"
    },
    {
+    "marks": [
+     {
+      "form": "silence",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 18,
-    "word": "silence",
     "pos": "n.",
+    "word": "silence",
     "zh": "寂靜"
    },
    {
+    "marks": [
+     {
+      "form": "string",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 16
+     }
+    ],
     "n": 19,
-    "word": "string",
     "pos": "n.",
+    "word": "string",
     "zh": "線；細繩；帶子"
    },
    {
+    "marks": [
+     {
+      "form": "trap",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 17
+     }
+    ],
     "n": 20,
-    "word": "trap",
     "pos": "n.",
+    "word": "trap",
     "zh": "陷阱；圈套"
    }
   ]

@@ -59,10 +59,7 @@
  },
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
-  "unit": 9,
   "code": "L2U9",
-  "title_en": "A Rare Community Spirit",
-  "title_zh": "罕見的社區精神",
   "pages": [
    {
     "page": 1,
@@ -228,191 +225,473 @@
     ]
    }
   ],
+  "title_en": "A Rare Community Spirit",
+  "title_zh": "罕見的社區精神",
+  "unit": 9,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "rare",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 1,
-    "word": "rare",
     "pos": "adj.",
+    "word": "rare",
     "zh": "罕見的"
    },
    {
+    "marks": [
+     {
+      "form": "argue",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 2,
-    "word": "argue",
     "pos": "v.",
+    "word": "argue",
     "zh": "爭論"
    },
    {
+    "marks": [
+     {
+      "form": "change",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 3,
-    "word": "change",
     "pos": "v.",
+    "word": "change",
     "zh": "改變；更改"
    },
    {
+    "marks": [
+     {
+      "form": "links",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 4,
-    "word": "link",
     "pos": "v.",
+    "word": "link",
     "zh": "聯繫；連結"
    },
    {
+    "marks": [
+     {
+      "form": "plated",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
     "n": 5,
-    "word": "plate",
     "pos": "v.",
+    "word": "plate",
     "zh": "鍍；電鍍"
    },
    {
+    "marks": [
+     {
+      "form": "realize",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 6,
-    "word": "realize",
     "pos": "v.",
+    "word": "realize",
     "zh": "認知；實現（美式拼寫）"
    },
    {
+    "marks": [
+     {
+      "form": "suits",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 7,
-    "word": "suit",
     "pos": "v.",
+    "word": "suit",
     "zh": "適合；相稱；彼此協調"
    },
    {
+    "marks": [
+     {
+      "form": "treasure",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 8,
-    "word": "treasure",
     "pos": "v.",
+    "word": "treasure",
     "zh": "珍愛"
    },
    {
+    "marks": [
+     {
+      "form": "wake",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 9,
-    "word": "wake",
     "pos": "v.",
+    "word": "wake",
     "zh": "叫醒"
    },
    {
+    "marks": [
+     {
+      "form": "wet",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 3
+     }
+    ],
     "n": 10,
-    "word": "wet",
     "pos": "v.",
+    "word": "wet",
     "zh": "把……淋濕；弄濕；尿濕"
    },
    {
+    "marks": [
+     {
+      "form": "Throughout",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 0
+     }
+    ],
     "n": 11,
-    "word": "throughout",
     "pos": "prep.",
+    "word": "throughout",
     "zh": "貫穿；自始至終；遍及"
    },
    {
+    "marks": [
+     {
+      "form": "excitement",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 12,
-    "word": "excitement",
     "pos": "n.",
+    "word": "excitement",
     "zh": "刺激；興奮"
    },
    {
+    "marks": [
+     {
+      "form": "fence",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 13,
-    "word": "fence",
     "pos": "n.",
+    "word": "fence",
     "zh": "柵欄；籬笆"
    },
    {
+    "marks": [
+     {
+      "form": "hospital",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 5,
+      "token": 8
+     }
+    ],
     "n": 14,
-    "word": "hospital",
     "pos": "n.",
+    "word": "hospital",
     "zh": "醫院"
    },
    {
+    "marks": [
+     {
+      "form": "humor",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 15,
-    "word": "humor",
     "pos": "n.",
+    "word": "humor",
     "zh": "幽默（美式拼寫）"
    },
    {
+    "marks": [
+     {
+      "form": "ink",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 16,
-    "word": "ink",
     "pos": "n.",
+    "word": "ink",
     "zh": "墨水"
    },
    {
+    "marks": [
+     {
+      "form": "judgement",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 5,
+      "token": 2
+     }
+    ],
     "n": 17,
-    "word": "judgement",
     "pos": "n.",
+    "word": "judgement",
     "zh": "判斷；評價；審判；裁判"
    },
    {
+    "marks": [
+     {
+      "form": "listeners",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 18,
-    "word": "listener",
     "pos": "n.",
+    "word": "listener",
     "zh": "傾聽者"
    },
    {
+    "marks": [
+     {
+      "form": "menu",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
     "n": 19,
-    "word": "menu",
     "pos": "n.",
+    "word": "menu",
     "zh": "菜單"
    },
    {
+    "marks": [
+     {
+      "form": "pans",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 20,
-    "word": "pan",
     "pos": "n.",
+    "word": "pan",
     "zh": "平鍋"
    },
    {
+    "marks": [
+     {
+      "form": "promise",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 21,
-    "word": "promise",
     "pos": "n.",
+    "word": "promise",
     "zh": "承諾；前途；希望"
    },
    {
+    "marks": [
+     {
+      "form": "restrooms",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 22,
-    "word": "restroom",
     "pos": "n.",
+    "word": "restroom",
     "zh": "廁所"
    },
    {
+    "marks": [
+     {
+      "form": "ruler",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 23,
-    "word": "ruler",
     "pos": "n.",
+    "word": "ruler",
     "zh": "尺；統治者"
    },
    {
+    "marks": [
+     {
+      "form": "shoots",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 9
+     }
+    ],
     "n": 24,
-    "word": "shoot",
     "pos": "n.",
+    "word": "shoot",
     "zh": "幼芽；竹筍"
    },
    {
+    "marks": [
+     {
+      "form": "steam",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 6
+     }
+    ],
     "n": 25,
-    "word": "steam",
     "pos": "n.",
+    "word": "steam",
     "zh": "蒸氣"
    },
    {
+    "marks": [
+     {
+      "form": "strike",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 26,
-    "word": "strike",
     "pos": "n.",
+    "word": "strike",
     "zh": "攻擊；罷工；雷擊"
    },
    {
+    "marks": [
+     {
+      "form": "thief",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 27,
-    "word": "thief",
     "pos": "n.",
+    "word": "thief",
     "zh": "小偷"
    },
    {
+    "marks": [
+     {
+      "form": "trust",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
     "n": 28,
-    "word": "trust",
     "pos": "n.",
+    "word": "trust",
     "zh": "信任；信託"
    },
    {
+    "marks": [
+     {
+      "form": "truth",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 29,
-    "word": "truth",
     "pos": "n.",
+    "word": "truth",
     "zh": "事實；真相"
    },
    {
+    "marks": [
+     {
+      "form": "victory",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 14
+     }
+    ],
     "n": 30,
-    "word": "victory",
     "pos": "n.",
+    "word": "victory",
     "zh": "勝利"
    },
    {
+    "marks": [
+     {
+      "form": "wool",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 31,
-    "word": "wool",
     "pos": "n.",
+    "word": "wool",
     "zh": "羊毛；毛織品"
    }
   ]

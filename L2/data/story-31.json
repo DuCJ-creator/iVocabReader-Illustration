@@ -60,191 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U31",
-  "title_en": "Leo’s Leadership",
-  "title_zh": "Leo 的領導",
-  "unit": 31,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "absent",
-    "zh": "缺席的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "elder",
-    "zh": "年紀較長的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "private",
-    "zh": "私人的"
-   },
-   {
-    "n": 4,
-    "pos": "adj.",
-    "word": "whatever",
-    "zh": "無論何種的"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "absent",
-    "zh": "缺席；不在"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "arrive",
-    "zh": "到達"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "crane",
-    "zh": "伸（頸）"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "crop",
-    "zh": "收成"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "elect",
-    "zh": "選出"
-   },
-   {
-    "n": 10,
-    "pos": "v.",
-    "word": "mark",
-    "zh": "做記號"
-   },
-   {
-    "n": 11,
-    "pos": "v.",
-    "word": "parrot",
-    "zh": "機械地模仿"
-   },
-   {
-    "n": 12,
-    "pos": "v.",
-    "word": "record",
-    "zh": "記錄；錄音"
-   },
-   {
-    "n": 13,
-    "pos": "v.",
-    "word": "sample",
-    "zh": "取……的樣品；抽樣檢查"
-   },
-   {
-    "n": 14,
-    "pos": "v.",
-    "word": "telephone",
-    "zh": "打電話"
-   },
-   {
-    "n": 15,
-    "pos": "v.",
-    "word": "trumpet",
-    "zh": "吹喇叭"
-   },
-   {
-    "n": 16,
-    "pos": "adv.",
-    "word": "ill",
-    "zh": "惡劣地；困難地；不利地"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "alarm",
-    "zh": "警鈴；警報；驚慌"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "chemical",
-    "zh": "化學製品；化學藥品"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "club",
-    "zh": "俱樂部；夜總會；社團"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "debt",
-    "zh": "債"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "drawing",
-    "zh": "繪畫；描繪"
-   },
-   {
-    "n": 22,
-    "pos": "n.",
-    "word": "guard",
-    "zh": "警衛"
-   },
-   {
-    "n": 23,
-    "pos": "n.",
-    "word": "pork",
-    "zh": "豬肉"
-   },
-   {
-    "n": 24,
-    "pos": "n.",
-    "word": "quality",
-    "zh": "品質"
-   },
-   {
-    "n": 25,
-    "pos": "n.",
-    "word": "score",
-    "zh": "得分；二十；刻痕；樂譜"
-   },
-   {
-    "n": 26,
-    "pos": "n.",
-    "word": "telephone",
-    "zh": "電話"
-   },
-   {
-    "n": 27,
-    "pos": "n.",
-    "word": "theater",
-    "zh": "戲院；劇院"
-   },
-   {
-    "n": 28,
-    "pos": "n.",
-    "word": "trade",
-    "zh": "貿易"
-   },
-   {
-    "n": 29,
-    "pos": "n.",
-    "word": "triangle",
-    "zh": "三角形"
-   },
-   {
-    "n": 30,
-    "pos": "n.",
-    "word": "wave",
-    "zh": "波浪；風潮；心潮；揮手"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -380,6 +195,461 @@
       "zh": "Leo 回答：「我從來不想當領導，但當大家需要你時，你就要站出來。」"
      }
     ]
+   }
+  ],
+  "title_en": "Leo’s Leadership",
+  "title_zh": "Leo 的領導",
+  "unit": 31,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "absent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "absent",
+    "zh": "缺席的"
+   },
+   {
+    "marks": [
+     {
+      "form": "elder",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "elder",
+    "zh": "年紀較長的"
+   },
+   {
+    "marks": [
+     {
+      "form": "private",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "private",
+    "zh": "私人的"
+   },
+   {
+    "marks": [
+     {
+      "form": "whatever",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
+    "n": 4,
+    "pos": "adj.",
+    "word": "whatever",
+    "zh": "無論何種的"
+   },
+   {
+    "marks": [
+     {
+      "form": "absent",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "absent",
+    "zh": "缺席；不在"
+   },
+   {
+    "marks": [
+     {
+      "form": "arrived",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "arrive",
+    "zh": "到達"
+   },
+   {
+    "marks": [
+     {
+      "form": "craning",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "crane",
+    "zh": "伸（頸）"
+   },
+   {
+    "marks": [
+     {
+      "form": "crop",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "crop",
+    "zh": "收成"
+   },
+   {
+    "marks": [
+     {
+      "form": "elected",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 12
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "elect",
+    "zh": "選出"
+   },
+   {
+    "marks": [
+     {
+      "form": "marked",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 10,
+    "pos": "v.",
+    "word": "mark",
+    "zh": "做記號"
+   },
+   {
+    "marks": [
+     {
+      "form": "parroted",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 11,
+    "pos": "v.",
+    "word": "parrot",
+    "zh": "機械地模仿"
+   },
+   {
+    "marks": [
+     {
+      "form": "recorded",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
+    "n": 12,
+    "pos": "v.",
+    "word": "record",
+    "zh": "記錄；錄音"
+   },
+   {
+    "marks": [
+     {
+      "form": "sampled",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 13,
+    "pos": "v.",
+    "word": "sample",
+    "zh": "取……的樣品；抽樣檢查"
+   },
+   {
+    "marks": [
+     {
+      "form": "telephoned",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
+    "n": 14,
+    "pos": "v.",
+    "word": "telephone",
+    "zh": "打電話"
+   },
+   {
+    "marks": [
+     {
+      "form": "trumpeted",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
+    "n": 15,
+    "pos": "v.",
+    "word": "trumpet",
+    "zh": "吹喇叭"
+   },
+   {
+    "marks": [
+     {
+      "form": "ill",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
+    "n": 16,
+    "pos": "adv.",
+    "word": "ill",
+    "zh": "惡劣地；困難地；不利地"
+   },
+   {
+    "marks": [
+     {
+      "form": "alarm",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 13
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "alarm",
+    "zh": "警鈴；警報；驚慌"
+   },
+   {
+    "marks": [
+     {
+      "form": "chemicals",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "chemical",
+    "zh": "化學製品；化學藥品"
+   },
+   {
+    "marks": [
+     {
+      "form": "club",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "club",
+    "zh": "俱樂部；夜總會；社團"
+   },
+   {
+    "marks": [
+     {
+      "form": "debt",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 22
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "debt",
+    "zh": "債"
+   },
+   {
+    "marks": [
+     {
+      "form": "drawing",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "drawing",
+    "zh": "繪畫；描繪"
+   },
+   {
+    "marks": [
+     {
+      "form": "guard",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "guard",
+    "zh": "警衛"
+   },
+   {
+    "marks": [
+     {
+      "form": "pork",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "pork",
+    "zh": "豬肉"
+   },
+   {
+    "marks": [
+     {
+      "form": "quality",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "quality",
+    "zh": "品質"
+   },
+   {
+    "marks": [
+     {
+      "form": "score",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 19
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "score",
+    "zh": "得分；二十；刻痕；樂譜"
+   },
+   {
+    "marks": [
+     {
+      "form": "telephone",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "telephone",
+    "zh": "電話"
+   },
+   {
+    "marks": [
+     {
+      "form": "theater",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 27,
+    "pos": "n.",
+    "word": "theater",
+    "zh": "戲院；劇院"
+   },
+   {
+    "marks": [
+     {
+      "form": "trade",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
+    "n": 28,
+    "pos": "n.",
+    "word": "trade",
+    "zh": "貿易"
+   },
+   {
+    "marks": [
+     {
+      "form": "triangle",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
+    "n": 29,
+    "pos": "n.",
+    "word": "triangle",
+    "zh": "三角形"
+   },
+   {
+    "marks": [
+     {
+      "form": "waves",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
+    "n": 30,
+    "pos": "n.",
+    "word": "wave",
+    "zh": "波浪；風潮；心潮；揮手"
    }
   ]
  }

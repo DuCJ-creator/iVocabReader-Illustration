@@ -193,108 +193,270 @@
   "unit": 47,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "narrow",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 7
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "narrow",
     "zh": "窄的"
    },
    {
+    "marks": [
+     {
+      "form": "natural",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "natural",
     "zh": "天然的；自然的"
    },
    {
+    "marks": [
+     {
+      "form": "personal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "personal",
     "zh": "個人的"
    },
    {
+    "marks": [
+     {
+      "form": "slim",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 13
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "slim",
     "zh": "細長的；微小的"
    },
    {
+    "marks": [
+     {
+      "form": "Arm",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 0
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "arm",
     "zh": "用武器裝備；提供；裝備"
    },
    {
+    "marks": [
+     {
+      "form": "burst",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "burst",
     "zh": "爆開；闖入"
    },
    {
+    "marks": [
+     {
+      "form": "hurry",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "hurry",
     "zh": "趕快"
    },
    {
+    "marks": [
+     {
+      "form": "vote",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "vote",
     "zh": "投票"
    },
    {
+    "marks": [
+     {
+      "form": "attack",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
     "n": 9,
     "pos": "n.",
     "word": "attack",
     "zh": "攻擊"
    },
    {
+    "marks": [
+     {
+      "form": "bomb",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 10,
     "pos": "n.",
     "word": "bomb",
     "zh": "炸彈"
    },
    {
+    "marks": [
+     {
+      "form": "coach",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "coach",
     "zh": "教練"
    },
    {
+    "marks": [
+     {
+      "form": "drug",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "drug",
     "zh": "藥品；毒品"
    },
    {
+    "marks": [
+     {
+      "form": "garbage",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 31
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "garbage",
     "zh": "垃圾"
    },
    {
+    "marks": [
+     {
+      "form": "grapes",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 21
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "grape",
     "zh": "葡萄"
    },
    {
+    "marks": [
+     {
+      "form": "honey",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 25
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "honey",
     "zh": "蜂蜜；心愛的人"
    },
    {
+    "marks": [
+     {
+      "form": "koala",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 17
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "koala",
     "zh": "澳洲產無尾熊"
    },
    {
+    "marks": [
+     {
+      "form": "mat",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "mat",
     "zh": "蓆子；墊子"
    },
    {
+    "marks": [
+     {
+      "form": "textbook",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "textbook",

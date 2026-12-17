@@ -226,132 +226,330 @@
   "unit": 11,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "central",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "central",
     "zh": "中央的"
    },
    {
+    "marks": [
+     {
+      "form": "foggy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "foggy",
     "zh": "有霧的"
    },
    {
+    "marks": [
+     {
+      "form": "humid",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "humid",
     "zh": "潮濕的"
    },
    {
+    "marks": [
+     {
+      "form": "bow",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 7
+     }
+    ],
     "n": 4,
     "pos": "v.",
     "word": "bow",
     "zh": "鞠躬；（使）彎曲"
    },
    {
+    "marks": [
+     {
+      "form": "pattern",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "pattern",
     "zh": "仿造；構成圖案"
    },
    {
+    "marks": [
+     {
+      "form": "pitched",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "pitch",
     "zh": "搭（帳篷）；紮（營）；為……定調；用力扔"
    },
    {
+    "marks": [
+     {
+      "form": "steeled",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "steel",
     "zh": "鋼化；給……包上鋼；使堅強"
    },
    {
+    "marks": [
+     {
+      "form": "extra",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 18
+     }
+    ],
     "n": 8,
     "pos": "adv.",
     "word": "extra",
     "zh": "額外地；另外；特別地"
    },
    {
+    "marks": [
+     {
+      "form": "simply",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 9,
     "pos": "adv.",
     "word": "simply",
     "zh": "簡單地"
    },
    {
+    "marks": [
+     {
+      "form": "aid",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
     "n": 10,
     "pos": "n.",
     "word": "aid",
     "zh": "幫助；助手；助聽器"
    },
    {
+    "marks": [
+     {
+      "form": "downtown",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 17
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "downtown",
     "zh": "城市商業區；市中心"
    },
    {
+    "marks": [
+     {
+      "form": "flight",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "flight",
     "zh": "飛行"
    },
    {
+    "marks": [
+     {
+      "form": "future",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "future",
     "zh": "未來"
    },
    {
+    "marks": [
+     {
+      "form": "giants",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "giant",
     "zh": "巨人；巨大的"
    },
    {
+    "marks": [
+     {
+      "form": "hips",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 23
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "hip",
     "zh": "臀部"
    },
    {
+    "marks": [
+     {
+      "form": "influence",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 16
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "influence",
     "zh": "影響"
    },
    {
+    "marks": [
+     {
+      "form": "lettuce",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 19
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "lettuce",
     "zh": "類似萵苣的生菜"
    },
    {
+    "marks": [
+     {
+      "form": "log",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "log",
     "zh": "原木；木料；工作記錄簿"
    },
    {
+    "marks": [
+     {
+      "form": "magazine",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "magazine",
     "zh": "雜誌"
    },
    {
+    "marks": [
+     {
+      "form": "nod",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "nod",
     "zh": "點頭"
    },
    {
+    "marks": [
+     {
+      "form": "pattern",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "pattern",
     "zh": "圖案；模式"
    },
    {
+    "marks": [
+     {
+      "form": "tank",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "tank",

@@ -193,120 +193,300 @@
   "unit": 6,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "lonely",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 13
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "lonely",
     "zh": "寂寞的"
    },
    {
+    "marks": [
+     {
+      "form": "minus",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 17
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "minus",
     "zh": "負的"
    },
    {
+    "marks": [
+     {
+      "form": "negative",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 11
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "negative",
     "zh": "否定的；負面的"
    },
    {
+    "marks": [
+     {
+      "form": "popular",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "popular",
     "zh": "流行的；受歡迎的"
    },
    {
+    "marks": [
+     {
+      "form": "Thick",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 0
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "thick",
     "zh": "粗的；厚的"
    },
    {
+    "marks": [
+     {
+      "form": "protects",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "protect",
     "zh": "保護"
    },
    {
+    "marks": [
+     {
+      "form": "fair",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 7,
     "pos": "adv.",
     "word": "fair",
     "zh": "公平地"
    },
    {
+    "marks": [
+     {
+      "form": "arrow",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 8,
     "pos": "n.",
     "word": "arrow",
     "zh": "箭；箭號"
    },
    {
+    "marks": [
+     {
+      "form": "dragonfly",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 18
+     }
+    ],
     "n": 9,
     "pos": "n.",
     "word": "dragonfly",
     "zh": "蜻蜓"
    },
    {
+    "marks": [
+     {
+      "form": "duties",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 10,
     "pos": "n.",
     "word": "duty",
     "zh": "義務；關稅"
    },
    {
+    "marks": [
+     {
+      "form": "energy",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "energy",
     "zh": "精力；能量"
    },
    {
+    "marks": [
+     {
+      "form": "instruments",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 18
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "instrument",
     "zh": "儀器；樂器"
    },
    {
+    "marks": [
+     {
+      "form": "jog",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "jog",
     "zh": "輕推；輕撞；慢跑；緩行；暗示"
    },
    {
+    "marks": [
+     {
+      "form": "pigeon",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "pigeon",
     "zh": "鴿子"
    },
    {
+    "marks": [
+     {
+      "form": "respect",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "respect",
     "zh": "尊敬"
    },
    {
+    "marks": [
+     {
+      "form": "roach",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 20
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "roach",
     "zh": "蟑螂（亦作 cockroach）"
    },
    {
+    "marks": [
+     {
+      "form": "Shelves",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 0
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "shelf",
     "zh": "架子"
    },
    {
+    "marks": [
+     {
+      "form": "somebody",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 24
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "somebody",
     "zh": "某人；有名氣的人"
    },
    {
+    "marks": [
+     {
+      "form": "soy",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 9
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "soy",
     "zh": "醬油；大豆"
    },
    {
+    "marks": [
+     {
+      "form": "Thunder",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 0
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "thunder",

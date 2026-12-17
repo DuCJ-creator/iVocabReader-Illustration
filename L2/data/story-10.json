@@ -59,10 +59,7 @@
  },
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
-  "unit": 10,
   "code": "L2U10",
-  "title_en": "The Circle of Influence",
-  "title_zh": "影響力的圈子",
   "pages": [
    {
     "page": 1,
@@ -236,185 +233,458 @@
     ]
    }
   ],
+  "title_en": "The Circle of Influence",
+  "title_zh": "影響力的圈子",
+  "unit": 10,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "classic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 1,
-    "word": "classic",
     "pos": "adj.",
+    "word": "classic",
     "zh": "典型的；古典的"
    },
    {
+    "marks": [
+     {
+      "form": "frank",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 18
+     }
+    ],
     "n": 2,
-    "word": "frank",
     "pos": "adj.",
+    "word": "frank",
     "zh": "坦白的"
    },
    {
+    "marks": [
+     {
+      "form": "particular",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 3,
-    "word": "particular",
     "pos": "adj.",
+    "word": "particular",
     "zh": "特殊的；特指的；挑剔的"
    },
    {
+    "marks": [
+     {
+      "form": "proud",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 4,
-    "word": "proud",
     "pos": "adj.",
+    "word": "proud",
     "zh": "感到光榮的；驕傲的"
    },
    {
+    "marks": [
+     {
+      "form": "slender",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 5,
-    "word": "slender",
     "pos": "adj.",
+    "word": "slender",
     "zh": "纖細的"
    },
    {
+    "marks": [
+     {
+      "form": "wise",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 3
+     }
+    ],
     "n": 6,
-    "word": "wise",
     "pos": "adj.",
+    "word": "wise",
     "zh": "有智慧的"
    },
    {
+    "marks": [
+     {
+      "form": "circled",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 7,
-    "word": "circle",
     "pos": "v.",
+    "word": "circle",
     "zh": "畫圓圈；圈出；盤旋；流傳"
    },
    {
+    "marks": [
+     {
+      "form": "influence",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 8,
-    "word": "influence",
     "pos": "v.",
+    "word": "influence",
     "zh": "影響"
    },
    {
+    "marks": [
+     {
+      "form": "locate",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 9,
-    "word": "locate",
     "pos": "v.",
+    "word": "locate",
     "zh": "把……設置在；使……座落於；找到"
    },
    {
+    "marks": [
+     {
+      "form": "piled",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 10,
-    "word": "pile",
     "pos": "v.",
+    "word": "pile",
     "zh": "堆起"
    },
    {
+    "marks": [
+     {
+      "form": "refuse",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 12
+     }
+    ],
     "n": 11,
-    "word": "refuse",
     "pos": "v.",
+    "word": "refuse",
     "zh": "拒絕"
    },
    {
+    "marks": [
+     {
+      "form": "solve",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
     "n": 12,
-    "word": "solve",
     "pos": "v.",
+    "word": "solve",
     "zh": "解決"
    },
    {
+    "marks": [
+     {
+      "form": "Altogether",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 0
+     }
+    ],
     "n": 13,
-    "word": "altogether",
     "pos": "adv.",
+    "word": "altogether",
     "zh": "完全地；總共；總的來說"
    },
    {
+    "marks": [
+     {
+      "form": "beyond",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 14,
-    "word": "beyond",
     "pos": "adv.",
+    "word": "beyond",
     "zh": "在更遠處"
    },
    {
+    "marks": [
+     {
+      "form": "downtown",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 15,
-    "word": "downtown",
     "pos": "adv.",
+    "word": "downtown",
     "zh": "往城市商業區；往市中心"
    },
    {
+    "marks": [
+     {
+      "form": "Following",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 0
+     }
+    ],
     "n": 16,
-    "word": "following",
     "pos": "prep.",
+    "word": "following",
     "zh": "在……以後"
    },
    {
+    "marks": [
+     {
+      "form": "boss",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
     "n": 17,
-    "word": "boss",
     "pos": "n.",
+    "word": "boss",
     "zh": "老闆"
    },
    {
+    "marks": [
+     {
+      "form": "bow",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 18,
-    "word": "bow",
     "pos": "n.",
+    "word": "bow",
     "zh": "弓；鞠躬；蝴蝶結"
    },
    {
+    "marks": [
+     {
+      "form": "conversation",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 19,
-    "word": "conversation",
     "pos": "n.",
+    "word": "conversation",
     "zh": "會話；對話"
    },
    {
+    "marks": [
+     {
+      "form": "crops",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 16
+     }
+    ],
     "n": 20,
-    "word": "crop",
     "pos": "n.",
+    "word": "crop",
     "zh": "作物"
    },
    {
+    "marks": [
+     {
+      "form": "hen",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 21,
-    "word": "hen",
     "pos": "n.",
+    "word": "hen",
     "zh": "母雞"
    },
    {
+    "marks": [
+     {
+      "form": "penguin",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 18
+     }
+    ],
     "n": 22,
-    "word": "penguin",
     "pos": "n.",
+    "word": "penguin",
     "zh": "企鵝"
    },
    {
+    "marks": [
+     {
+      "form": "pitch",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
     "n": 23,
-    "word": "pitch",
     "pos": "n.",
+    "word": "pitch",
     "zh": "投；投球；音高"
    },
    {
+    "marks": [
+     {
+      "form": "policy",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 24,
-    "word": "policy",
     "pos": "n.",
+    "word": "policy",
     "zh": "政策；策略"
    },
    {
+    "marks": [
+     {
+      "form": "praise",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 25,
-    "word": "praise",
     "pos": "n.",
+    "word": "praise",
     "zh": "讚揚"
    },
    {
+    "marks": [
+     {
+      "form": "principal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 26,
-    "word": "principal",
     "pos": "n.",
+    "word": "principal",
     "zh": "（中小學）校長"
    },
    {
+    "marks": [
+     {
+      "form": "quantity",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 6
+     }
+    ],
     "n": 27,
-    "word": "quantity",
     "pos": "n.",
+    "word": "quantity",
     "zh": "量；數量"
    },
    {
+    "marks": [
+     {
+      "form": "snack",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 28,
-    "word": "snack",
     "pos": "n.",
+    "word": "snack",
     "zh": "點心"
    },
    {
+    "marks": [
+     {
+      "form": "stress",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 12
+     }
+    ],
     "n": 29,
-    "word": "stress",
     "pos": "n.",
+    "word": "stress",
     "zh": "壓力"
    },
    {
+    "marks": [
+     {
+      "form": "waitress",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 6
+     }
+    ],
     "n": 30,
-    "word": "waitress",
     "pos": "n.",
+    "word": "waitress",
     "zh": "女服務生"
    }
   ]

@@ -226,174 +226,435 @@
   "unit": 20,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "curious",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "curious",
     "zh": "好奇的"
    },
    {
+    "marks": [
+     {
+      "form": "exact",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "exact",
     "zh": "確切的"
    },
    {
+    "marks": [
+     {
+      "form": "rude",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "rude",
     "zh": "無禮的"
    },
    {
+    "marks": [
+     {
+      "form": "terrible",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "terrible",
     "zh": "可怕的"
    },
    {
+    "marks": [
+     {
+      "form": "cash",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "cash",
     "zh": "兌現"
    },
    {
+    "marks": [
+     {
+      "form": "explain",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 21
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "explain",
     "zh": "解釋"
    },
    {
+    "marks": [
+     {
+      "form": "increase",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "increase",
     "zh": "增加"
    },
    {
+    "marks": [
+     {
+      "form": "mask",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 3
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "mask",
     "zh": "在（臉上）戴面具；掩飾"
    },
    {
+    "marks": [
+     {
+      "form": "pot",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "pot",
     "zh": "把...放在罐（或鍋）裡；亂射"
    },
    {
+    "marks": [
+     {
+      "form": "snacked",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "snack",
     "zh": "吃快餐；吃點心"
    },
    {
+    "marks": [
+     {
+      "form": "winged",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 12
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "wing",
     "zh": "在...裝翼；飛行；迅速送往"
    },
    {
+    "marks": [
+     {
+      "form": "wounded",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "wound",
     "zh": "傷害；使受傷"
    },
    {
+    "marks": [
+     {
+      "form": "affair",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "affair",
     "zh": "事件；風流韻事；喜慶活動"
    },
    {
+    "marks": [
+     {
+      "form": "babysitter",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "babysitter",
     "zh": "保姆"
    },
    {
+    "marks": [
+     {
+      "form": "boil",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 13
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "boil",
     "zh": "沸騰；煮沸；翻滾"
    },
    {
+    "marks": [
+     {
+      "form": "calendar",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "calendar",
     "zh": "日曆；月曆；行事曆"
    },
    {
+    "marks": [
+     {
+      "form": "character",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 14
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "character",
     "zh": "特性；角色；（中文）字"
    },
    {
+    "marks": [
+     {
+      "form": "customers",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 17
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "customer",
     "zh": "顧客"
    },
    {
+    "marks": [
+     {
+      "form": "drawer",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "drawer",
     "zh": "抽屜"
    },
    {
+    "marks": [
+     {
+      "form": "enemy",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "enemy",
     "zh": "敵人"
    },
    {
+    "marks": [
+     {
+      "form": "flash",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "flash",
     "zh": "閃光"
    },
    {
+    "marks": [
+     {
+      "form": "geography",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 9
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "geography",
     "zh": "地理"
    },
    {
+    "marks": [
+     {
+      "form": "pillow",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "pillow",
     "zh": "枕頭"
    },
    {
+    "marks": [
+     {
+      "form": "postcard",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "postcard",
     "zh": "明信片"
    },
    {
+    "marks": [
+     {
+      "form": "support",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "support",
     "zh": "支持"
    },
    {
+    "marks": [
+     {
+      "form": "treatment",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "treatment",
     "zh": "對待；待遇；治療法"
    },
    {
+    "marks": [
+     {
+      "form": "truck",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 17
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "truck",
     "zh": "卡車"
    },
    {
+    "marks": [
+     {
+      "form": "waterfall",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "waterfall",
     "zh": "瀑布"
    },
    {
+    "marks": [
+     {
+      "form": "whale",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 18
+     }
+    ],
     "n": 29,
     "pos": "n.",
     "word": "whale",

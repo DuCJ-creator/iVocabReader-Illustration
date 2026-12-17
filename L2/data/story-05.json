@@ -209,198 +209,495 @@
   "unit": 5,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "former",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "former",
     "zh": "前者的；以前的"
    },
    {
+    "marks": [
+     {
+      "form": "instant",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "instant",
     "zh": "即時的"
    },
    {
+    "marks": [
+     {
+      "form": "recent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "recent",
     "zh": "最近的"
    },
    {
+    "marks": [
+     {
+      "form": "royal",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "royal",
     "zh": "皇家的"
    },
    {
+    "marks": [
+     {
+      "form": "snowy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "snowy",
     "zh": "似雪的；多雪的"
    },
    {
+    "marks": [
+     {
+      "form": "southern",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "southern",
     "zh": "南方的；向南方的"
    },
    {
+    "marks": [
+     {
+      "form": "cure",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "cure",
     "zh": "治癒"
    },
    {
+    "marks": [
+     {
+      "form": "hire",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "hire",
     "zh": "雇用"
    },
    {
+    "marks": [
+     {
+      "form": "includes",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "include",
     "zh": "包含"
    },
    {
+    "marks": [
+     {
+      "form": "lock",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "lock",
     "zh": "鎖住"
    },
    {
+    "marks": [
+     {
+      "form": "separate",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 19
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "separate",
     "zh": "分隔；分開"
    },
    {
+    "marks": [
+     {
+      "form": "backwards",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 12,
     "pos": "adv.",
     "word": "backwards",
     "zh": "向後；倒向原處"
    },
    {
+    "marks": [
+     {
+      "form": "Besides",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 0
+     }
+    ],
     "n": 13,
     "pos": "adv.",
     "word": "besides",
     "zh": "並且；況且"
    },
    {
+    "marks": [
+     {
+      "form": "ability",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "ability",
     "zh": "能力；專門技能"
    },
    {
+    "marks": [
+     {
+      "form": "bookcase",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 11
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "bookcase",
     "zh": "書架"
    },
    {
+    "marks": [
+     {
+      "form": "crab",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "crab",
     "zh": "螃蟹"
    },
    {
+    "marks": [
+     {
+      "form": "emotions",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "emotion",
     "zh": "情緒"
    },
    {
+    "marks": [
+     {
+      "form": "flour",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "flour",
     "zh": "麵粉"
    },
    {
+    "marks": [
+     {
+      "form": "hammer",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "hammer",
     "zh": "鎚"
    },
    {
+    "marks": [
+     {
+      "form": "lanterns",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 17
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "lantern",
     "zh": "燈籠"
    },
    {
+    "marks": [
+     {
+      "form": "length",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 16
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "length",
     "zh": "距離；長度"
    },
    {
+    "marks": [
+     {
+      "form": "loser",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 19
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "loser",
     "zh": "輸家"
    },
    {
+    "marks": [
+     {
+      "form": "methods",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "method",
     "zh": "方法"
    },
    {
+    "marks": [
+     {
+      "form": "necklaces",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "necklace",
     "zh": "項鍊"
    },
    {
+    "marks": [
+     {
+      "form": "onions",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "onion",
     "zh": "洋蔥"
    },
    {
+    "marks": [
+     {
+      "form": "peace",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 10
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "peace",
     "zh": "和平"
    },
    {
+    "marks": [
+     {
+      "form": "population",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "population",
     "zh": "人口"
    },
    {
+    "marks": [
+     {
+      "form": "squirrel",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "squirrel",
     "zh": "松鼠"
    },
    {
+    "marks": [
+     {
+      "form": "target",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 29,
     "pos": "n.",
     "word": "target",
     "zh": "目標"
    },
    {
+    "marks": [
+     {
+      "form": "topics",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 30,
     "pos": "n.",
     "word": "topic",
     "zh": "論題；話題"
    },
    {
+    "marks": [
+     {
+      "form": "treats",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 31,
     "pos": "n.",
     "word": "treat",
     "zh": "款待"
    },
    {
+    "marks": [
+     {
+      "form": "turkey",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 32,
     "pos": "n.",
     "word": "turkey",
     "zh": "火雞"
    },
    {
+    "marks": [
+     {
+      "form": "weekdays",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 33,
     "pos": "n.",
     "word": "weekday",

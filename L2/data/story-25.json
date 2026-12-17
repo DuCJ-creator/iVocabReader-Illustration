@@ -60,197 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U25",
-  "title_en": "Breaking the Standard",
-  "title_zh": "打破標準",
-  "unit": 25,
-  "vocabulary": [
-   {
-    "n": 1,
-    "word": "bloody",
-    "pos": "adj.",
-    "zh": "流血的"
-   },
-   {
-    "n": 2,
-    "word": "express",
-    "pos": "adj.",
-    "zh": "快遞的； 特快的"
-   },
-   {
-    "n": 3,
-    "word": "positive",
-    "pos": "adj.",
-    "zh": "正面的；確信的"
-   },
-   {
-    "n": 4,
-    "word": "present",
-    "pos": "adj.",
-    "zh": "出席的；當前的；現在式的"
-   },
-   {
-    "n": 5,
-    "word": "secret",
-    "pos": "adj.",
-    "zh": "神秘的；保密的"
-   },
-   {
-    "n": 6,
-    "word": "standard",
-    "pos": "adj.",
-    "zh": "一般性的； 標準的"
-   },
-   {
-    "n": 7,
-    "word": "strict",
-    "pos": "adj.",
-    "zh": "嚴格的；嚴謹的"
-   },
-   {
-    "n": 8,
-    "word": "accept",
-    "pos": "v.",
-    "zh": "接受"
-   },
-   {
-    "n": 9,
-    "word": "apply",
-    "pos": "v.",
-    "zh": "申請、塗抹"
-   },
-   {
-    "n": 10,
-    "word": "carpet",
-    "pos": "v.",
-    "zh": "在…上鋪地毯；斥責"
-   },
-   {
-    "n": 11,
-    "word": "clown",
-    "pos": "v.",
-    "zh": "開玩笑；裝傻"
-   },
-   {
-    "n": 12,
-    "word": "disagree",
-    "pos": "v.",
-    "zh": "不一致"
-   },
-   {
-    "n": 13,
-    "word": "narrow",
-    "pos": "v.",
-    "zh": "變窄；收縮；減少"
-   },
-   {
-    "n": 14,
-    "word": "through",
-    "pos": "prep.",
-    "zh": "經過"
-   },
-   {
-    "n": 15,
-    "word": "addition",
-    "pos": "n.",
-    "zh": "加；附加"
-   },
-   {
-    "n": 16,
-    "word": "banker",
-    "pos": "n.",
-    "zh": "銀行家；莊家"
-   },
-   {
-    "n": 17,
-    "word": "brief",
-    "pos": "n.",
-    "zh": "概要；簡報"
-   },
-   {
-    "n": 18,
-    "word": "charge",
-    "pos": "n.",
-    "zh": "費用；充電"
-   },
-   {
-    "n": 19,
-    "word": "congratulation",
-    "pos": "n.",
-    "zh": "祝賀（常用複數 congratulations）"
-   },
-   {
-    "n": 20,
-    "word": "courage",
-    "pos": "n.",
-    "zh": "勇氣"
-   },
-   {
-    "n": 21,
-    "word": "cross",
-    "pos": "n.",
-    "zh": "十字架； 叉字型記號"
-   },
-   {
-    "n": 22,
-    "word": "dryer",
-    "pos": "n.",
-    "zh": "烘衣機"
-   },
-   {
-    "n": 23,
-    "word": "extra",
-    "pos": "n.",
-    "zh": "額外的人或錢；號外"
-   },
-   {
-    "n": 24,
-    "word": "function",
-    "pos": "n.",
-    "zh": "功能"
-   },
-   {
-    "n": 25,
-    "word": "garage",
-    "pos": "n.",
-    "zh": "車庫；汽修廠"
-   },
-   {
-    "n": 26,
-    "word": "jeep",
-    "pos": "n.",
-    "zh": "吉普車"
-   },
-   {
-    "n": 27,
-    "word": "marriage",
-    "pos": "n.",
-    "zh": "結婚"
-   },
-   {
-    "n": 28,
-    "word": "model",
-    "pos": "n.",
-    "zh": "模型；模特兒"
-   },
-   {
-    "n": 29,
-    "word": "record",
-    "pos": "n.",
-    "zh": "記錄；唱片"
-   },
-   {
-    "n": 30,
-    "word": "safety",
-    "pos": "n.",
-    "zh": "安全"
-   },
-   {
-    "n": 31,
-    "word": "standard",
-    "pos": "n.",
-    "zh": "標準"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -402,6 +211,476 @@
       "zh": "因為這個藝術運動，鎮上的人們很快就會接受他們需要的正面改變。"
      }
     ]
+   }
+  ],
+  "title_en": "Breaking the Standard",
+  "title_zh": "打破標準",
+  "unit": 25,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "bloody",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "bloody",
+    "zh": "流血的"
+   },
+   {
+    "marks": [
+     {
+      "form": "express",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "express",
+    "zh": "快遞的； 特快的"
+   },
+   {
+    "marks": [
+     {
+      "form": "positive",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "positive",
+    "zh": "正面的；確信的"
+   },
+   {
+    "marks": [
+     {
+      "form": "present",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 15
+     }
+    ],
+    "n": 4,
+    "pos": "adj.",
+    "word": "present",
+    "zh": "出席的；當前的；現在式的"
+   },
+   {
+    "marks": [
+     {
+      "form": "secret",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 18
+     }
+    ],
+    "n": 5,
+    "pos": "adj.",
+    "word": "secret",
+    "zh": "神秘的；保密的"
+   },
+   {
+    "marks": [
+     {
+      "form": "standard",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 6,
+    "pos": "adj.",
+    "word": "standard",
+    "zh": "一般性的； 標準的"
+   },
+   {
+    "marks": [
+     {
+      "form": "strict",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 7,
+    "pos": "adj.",
+    "word": "strict",
+    "zh": "嚴格的；嚴謹的"
+   },
+   {
+    "marks": [
+     {
+      "form": "accept",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "accept",
+    "zh": "接受"
+   },
+   {
+    "marks": [
+     {
+      "form": "apply",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 8
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "apply",
+    "zh": "申請、塗抹"
+   },
+   {
+    "marks": [
+     {
+      "form": "carpeted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
+    "n": 10,
+    "pos": "v.",
+    "word": "carpet",
+    "zh": "在…上鋪地毯；斥責"
+   },
+   {
+    "marks": [
+     {
+      "form": "clowned",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
+    "n": 11,
+    "pos": "v.",
+    "word": "clown",
+    "zh": "開玩笑；裝傻"
+   },
+   {
+    "marks": [
+     {
+      "form": "disagree",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
+    "n": 12,
+    "pos": "v.",
+    "word": "disagree",
+    "zh": "不一致"
+   },
+   {
+    "marks": [
+     {
+      "form": "narrow",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
+    "n": 13,
+    "pos": "v.",
+    "word": "narrow",
+    "zh": "變窄；收縮；減少"
+   },
+   {
+    "marks": [
+     {
+      "form": "through",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 12
+     }
+    ],
+    "n": 14,
+    "pos": "prep.",
+    "word": "through",
+    "zh": "經過"
+   },
+   {
+    "marks": [
+     {
+      "form": "addition",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "addition",
+    "zh": "加；附加"
+   },
+   {
+    "marks": [
+     {
+      "form": "banker",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "banker",
+    "zh": "銀行家；莊家"
+   },
+   {
+    "marks": [
+     {
+      "form": "brief",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "brief",
+    "zh": "概要；簡報"
+   },
+   {
+    "marks": [
+     {
+      "form": "charge",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "charge",
+    "zh": "費用；充電"
+   },
+   {
+    "marks": [
+     {
+      "form": "congratulations",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "congratulation",
+    "zh": "祝賀（常用複數 congratulations）"
+   },
+   {
+    "marks": [
+     {
+      "form": "courage",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "courage",
+    "zh": "勇氣"
+   },
+   {
+    "marks": [
+     {
+      "form": "cross",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 7
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "cross",
+    "zh": "十字架； 叉字型記號"
+   },
+   {
+    "marks": [
+     {
+      "form": "dryer",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "dryer",
+    "zh": "烘衣機"
+   },
+   {
+    "marks": [
+     {
+      "form": "extra",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "extra",
+    "zh": "額外的人或錢；號外"
+   },
+   {
+    "marks": [
+     {
+      "form": "function",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 1
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "function",
+    "zh": "功能"
+   },
+   {
+    "marks": [
+     {
+      "form": "garage",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "garage",
+    "zh": "車庫；汽修廠"
+   },
+   {
+    "marks": [
+     {
+      "form": "jeep",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "jeep",
+    "zh": "吉普車"
+   },
+   {
+    "marks": [
+     {
+      "form": "marriage",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 16
+     }
+    ],
+    "n": 27,
+    "pos": "n.",
+    "word": "marriage",
+    "zh": "結婚"
+   },
+   {
+    "marks": [
+     {
+      "form": "model",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 28,
+    "pos": "n.",
+    "word": "model",
+    "zh": "模型；模特兒"
+   },
+   {
+    "marks": [
+     {
+      "form": "record",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
+    "n": 29,
+    "pos": "n.",
+    "word": "record",
+    "zh": "記錄；唱片"
+   },
+   {
+    "marks": [
+     {
+      "form": "safety",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
+    "n": 30,
+    "pos": "n.",
+    "word": "safety",
+    "zh": "安全"
+   },
+   {
+    "marks": [
+     {
+      "form": "standard",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
+    "n": 31,
+    "pos": "n.",
+    "word": "standard",
+    "zh": "標準"
    }
   ]
  }

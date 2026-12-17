@@ -78,7 +78,7 @@
     "page": 2,
     "sentences": [
      {
-      "en": "One group, led by a fifteen-year-old scientist, compared liquid samples from rivers near a famous temple.",
+      "en": "One group, led by a fifteen-year-old scientist, compared samples of liquid from rivers near a famous temple.",
       "zh": "一個由十五歲科學家帶領的小組，比較了著名廟宇附近河川的液體樣品。"
      },
      {
@@ -185,144 +185,360 @@
   "unit": 44,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "cheap",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "cheap",
     "zh": "便宜的"
    },
    {
+    "marks": [
+     {
+      "form": "select",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "select",
     "zh": "精選的；卓越的"
    },
    {
+    "marks": [
+     {
+      "form": "thin",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "thin",
     "zh": "瘦的"
    },
    {
+    "marks": [
+     {
+      "form": "bear",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 4,
     "pos": "v.",
     "word": "bear",
     "zh": "承受"
    },
    {
+    "marks": [
+     {
+      "form": "broadcast",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "broadcast",
     "zh": "廣播"
    },
    {
+    "marks": [
+     {
+      "form": "comb",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "comb",
     "zh": "用梳子梳理"
    },
    {
+    "marks": [
+     {
+      "form": "jam",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 13
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "jam",
     "zh": "擠；夾傷"
    },
    {
+    "marks": [
+     {
+      "form": "omit",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 13
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "omit",
     "zh": "略過；省略"
    },
    {
+    "marks": [
+     {
+      "form": "operate",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "operate",
     "zh": "運作；運轉；動手術"
    },
    {
+    "marks": [
+     {
+      "form": "slide",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 15
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "slide",
     "zh": "滑動"
    },
    {
+    "marks": [
+     {
+      "form": "subtract",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "subtract",
     "zh": "減"
    },
    {
+    "marks": [
+     {
+      "form": "trade",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "trade",
     "zh": "交換；做買賣"
    },
    {
+    "marks": [
+     {
+      "form": "anyhow",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 13,
     "pos": "adv.",
     "word": "anyhow",
     "zh": "無論如何"
    },
    {
+    "marks": [
+     {
+      "form": "claws",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 30
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "claw",
     "zh": "（動物的）爪；（蝦等的）鉗、螯"
    },
    {
+    "marks": [
+     {
+      "form": "fellows",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "fellow",
     "zh": "夥伴；同事"
    },
    {
+    "marks": [
+     {
+      "form": "liquid",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "liquid",
     "zh": "液體"
    },
    {
+    "marks": [
+     {
+      "form": "project",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "project",
     "zh": "計畫；專案"
    },
    {
+    "marks": [
+     {
+      "form": "samples",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "sample",
     "zh": "樣品"
    },
    {
+    "marks": [
+     {
+      "form": "scientist",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "scientist",
     "zh": "科學家"
    },
    {
+    "marks": [
+     {
+      "form": "secret",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "secret",
     "zh": "秘密"
    },
    {
+    "marks": [
+     {
+      "form": "temple",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 18
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "temple",
     "zh": "廟宇；神殿"
    },
    {
+    "marks": [
+     {
+      "form": "users",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "user",
     "zh": "使用者"
    },
    {
+    "marks": [
+     {
+      "form": "volleyball",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 17
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "volleyball",
     "zh": "排球"
    },
    {
+    "marks": [
+     {
+      "form": "youth",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "youth",

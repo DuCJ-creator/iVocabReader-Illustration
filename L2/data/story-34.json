@@ -60,167 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U34",
-  "title_en": "The Puzzle of Choice",
-  "title_zh": "選擇的謎題",
-  "unit": 34,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "believable",
-    "zh": "可信的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "effective",
-    "zh": "有效的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "further",
-    "zh": "較遠的；另外的"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "brief",
-    "zh": "簡報；作……的提要"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "choose",
-    "zh": "選擇；挑選"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "collect",
-    "zh": "收集"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "compare",
-    "zh": "比較"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "indicate",
-    "zh": "指出"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "knock",
-    "zh": "敲"
-   },
-   {
-    "n": 10,
-    "pos": "v.",
-    "word": "lower",
-    "zh": "放下；降低"
-   },
-   {
-    "n": 11,
-    "pos": "v.",
-    "word": "obey",
-    "zh": "服從"
-   },
-   {
-    "n": 12,
-    "pos": "v.",
-    "word": "trap",
-    "zh": "設陷阱；困住"
-   },
-   {
-    "n": 13,
-    "pos": "adv.",
-    "word": "forward",
-    "zh": "向前地"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "carrot",
-    "zh": "胡蘿蔔"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "chess",
-    "zh": "西洋棋"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "cream",
-    "zh": "奶油"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "flashlight",
-    "zh": "手電筒"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "luck",
-    "zh": "好運；幸運"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "pink",
-    "zh": "粉紅色"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "principle",
-    "zh": "原則；主義"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "printer",
-    "zh": "印表機；印刷業者"
-   },
-   {
-    "n": 22,
-    "pos": "n.",
-    "word": "purse",
-    "zh": "錢包"
-   },
-   {
-    "n": 23,
-    "pos": "n.",
-    "word": "puzzle",
-    "zh": "謎；謎題"
-   },
-   {
-    "n": 24,
-    "pos": "n.",
-    "word": "steel",
-    "zh": "鋼"
-   },
-   {
-    "n": 25,
-    "pos": "n.",
-    "word": "title",
-    "zh": "標題；頭銜"
-   },
-   {
-    "n": 26,
-    "pos": "n.",
-    "word": "trick",
-    "zh": "詭計；戲法；惡作劇"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -360,6 +199,401 @@
       "zh": "透過練習明智地選擇、比較各種選項，並理解核心原則，我們能成為更好的決策者。"
      }
     ]
+   }
+  ],
+  "title_en": "The Puzzle of Choice",
+  "title_zh": "選擇的謎題",
+  "unit": 34,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "believable",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "believable",
+    "zh": "可信的"
+   },
+   {
+    "marks": [
+     {
+      "form": "effective",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "effective",
+    "zh": "有效的"
+   },
+   {
+    "marks": [
+     {
+      "form": "further",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "further",
+    "zh": "較遠的；另外的"
+   },
+   {
+    "marks": [
+     {
+      "form": "briefed",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "brief",
+    "zh": "簡報；作……的提要"
+   },
+   {
+    "marks": [
+     {
+      "form": "choose",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "choose",
+    "zh": "選擇；挑選"
+   },
+   {
+    "marks": [
+     {
+      "form": "collect",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "collect",
+    "zh": "收集"
+   },
+   {
+    "marks": [
+     {
+      "form": "compare",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "compare",
+    "zh": "比較"
+   },
+   {
+    "marks": [
+     {
+      "form": "indicate",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "indicate",
+    "zh": "指出"
+   },
+   {
+    "marks": [
+     {
+      "form": "knocked",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "knock",
+    "zh": "敲"
+   },
+   {
+    "marks": [
+     {
+      "form": "lower",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 10,
+    "pos": "v.",
+    "word": "lower",
+    "zh": "放下；降低"
+   },
+   {
+    "marks": [
+     {
+      "form": "obey",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
+    "n": 11,
+    "pos": "v.",
+    "word": "obey",
+    "zh": "服從"
+   },
+   {
+    "marks": [
+     {
+      "form": "trapped",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 12,
+    "pos": "v.",
+    "word": "trap",
+    "zh": "設陷阱；困住"
+   },
+   {
+    "marks": [
+     {
+      "form": "forward",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 13,
+    "pos": "adv.",
+    "word": "forward",
+    "zh": "向前地"
+   },
+   {
+    "marks": [
+     {
+      "form": "carrot",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "carrot",
+    "zh": "胡蘿蔔"
+   },
+   {
+    "marks": [
+     {
+      "form": "chess",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "chess",
+    "zh": "西洋棋"
+   },
+   {
+    "marks": [
+     {
+      "form": "cream",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "cream",
+    "zh": "奶油"
+   },
+   {
+    "marks": [
+     {
+      "form": "flashlight",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "flashlight",
+    "zh": "手電筒"
+   },
+   {
+    "marks": [
+     {
+      "form": "luck",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "luck",
+    "zh": "好運；幸運"
+   },
+   {
+    "marks": [
+     {
+      "form": "pink",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "pink",
+    "zh": "粉紅色"
+   },
+   {
+    "marks": [
+     {
+      "form": "principles",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 13
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "principle",
+    "zh": "原則；主義"
+   },
+   {
+    "marks": [
+     {
+      "form": "printer",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "printer",
+    "zh": "印表機；印刷業者"
+   },
+   {
+    "marks": [
+     {
+      "form": "purse",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 12
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "purse",
+    "zh": "錢包"
+   },
+   {
+    "marks": [
+     {
+      "form": "puzzle",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "puzzle",
+    "zh": "謎；謎題"
+   },
+   {
+    "marks": [
+     {
+      "form": "steel",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "steel",
+    "zh": "鋼"
+   },
+   {
+    "marks": [
+     {
+      "form": "title",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 17
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "title",
+    "zh": "標題；頭銜"
+   },
+   {
+    "marks": [
+     {
+      "form": "trick",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "trick",
+    "zh": "詭計；戲法；惡作劇"
    }
   ]
  }

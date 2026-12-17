@@ -59,10 +59,7 @@
  },
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
-  "unit": 7,
   "code": "L2U7",
-  "title_en": "The Vibrant Life of a Small Town Community",
-  "title_zh": "小鎮社區的活力生活",
   "pages": [
    {
     "page": 1,
@@ -216,203 +213,503 @@
     ]
    }
   ],
+  "title_en": "The Vibrant Life of a Small Town Community",
+  "title_zh": "小鎮社區的活力生活",
+  "unit": 7,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "active",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 1,
-    "word": "active",
     "pos": "adj.",
+    "word": "active",
     "zh": "活躍的"
    },
    {
+    "marks": [
+     {
+      "form": "alive",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 17
+     }
+    ],
     "n": 2,
-    "word": "alive",
     "pos": "adj.",
+    "word": "alive",
     "zh": "活著的；活躍的"
    },
    {
+    "marks": [
+     {
+      "form": "female",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 3,
-    "word": "female",
     "pos": "adj.",
+    "word": "female",
     "zh": "女性的"
    },
    {
+    "marks": [
+     {
+      "form": "plus",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 4,
-    "word": "plus",
     "pos": "adj.",
+    "word": "plus",
     "zh": "正的；外加的；有益的；陽性的；正電的"
    },
    {
+    "marks": [
+     {
+      "form": "silent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 5,
-    "word": "silent",
     "pos": "adj.",
+    "word": "silent",
     "zh": "寂靜的"
    },
    {
+    "marks": [
+     {
+      "form": "clothe",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 6,
-    "word": "clothe",
     "pos": "v.",
+    "word": "clothe",
     "zh": "給……穿衣；為……提供衣服"
    },
    {
+    "marks": [
+     {
+      "form": "coupled",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 7,
-    "word": "couple",
     "pos": "v.",
+    "word": "couple",
     "zh": "連接；結合；成婚"
    },
    {
+    "marks": [
+     {
+      "form": "crowd",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 8,
-    "word": "crowd",
     "pos": "v.",
+    "word": "crowd",
     "zh": "擠滿；聚集"
    },
    {
+    "marks": [
+     {
+      "form": "model",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 9,
-    "word": "model",
     "pos": "v.",
+    "word": "model",
     "zh": "塑像；當模特兒；做成模型；仿照"
    },
    {
+    "marks": [
+     {
+      "form": "speeding",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 20
+     }
+    ],
     "n": 10,
-    "word": "speed",
     "pos": "v.",
+    "word": "speed",
     "zh": "加速；促進；超速行駛"
    },
    {
+    "marks": [
+     {
+      "form": "swings",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 11,
-    "word": "swing",
     "pos": "v.",
+    "word": "swing",
     "zh": "搖擺；揮動；突然轉向"
    },
    {
+    "marks": [
+     {
+      "form": "airline",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 12,
-    "word": "airline",
     "pos": "n.",
+    "word": "airline",
     "zh": "航空公司"
    },
    {
+    "marks": [
+     {
+      "form": "design",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 13,
-    "word": "design",
     "pos": "n.",
+    "word": "design",
     "zh": "圖案；設計"
    },
    {
+    "marks": [
+     {
+      "form": "drugstore",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 14,
-    "word": "drugstore",
     "pos": "n.",
+    "word": "drugstore",
     "zh": "（常兼售雜貨的）藥房"
    },
    {
+    "marks": [
+     {
+      "form": "flag",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 15
+     }
+    ],
     "n": 15,
-    "word": "flag",
     "pos": "n.",
+    "word": "flag",
     "zh": "旗子"
    },
    {
+    "marks": [
+     {
+      "form": "flood",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 16,
-    "word": "flood",
     "pos": "n.",
+    "word": "flood",
     "zh": "洪水"
    },
    {
+    "marks": [
+     {
+      "form": "instant",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 17,
-    "word": "instant",
     "pos": "n.",
+    "word": "instant",
     "zh": "瞬間"
    },
    {
+    "marks": [
+     {
+      "form": "jam",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 18,
-    "word": "jam",
     "pos": "n.",
+    "word": "jam",
     "zh": "果醬；擁塞"
    },
    {
+    "marks": [
+     {
+      "form": "lovers",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
     "n": 19,
-    "word": "lover",
     "pos": "n.",
+    "word": "lover",
     "zh": "情人；情侶；愛好者"
    },
    {
+    "marks": [
+     {
+      "form": "meeting",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 20,
-    "word": "meeting",
     "pos": "n.",
+    "word": "meeting",
     "zh": "集會"
    },
    {
+    "marks": [
+     {
+      "form": "member",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 21,
-    "word": "member",
     "pos": "n.",
+    "word": "member",
     "zh": "會員"
    },
    {
+    "marks": [
+     {
+      "form": "message",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 22,
-    "word": "message",
     "pos": "n.",
+    "word": "message",
     "zh": "消息；音信"
    },
    {
+    "marks": [
+     {
+      "form": "mix",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 23,
-    "word": "mix",
     "pos": "n.",
+    "word": "mix",
     "zh": "混合；混合料"
    },
    {
+    "marks": [
+     {
+      "form": "moth",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
     "n": 24,
-    "word": "moth",
     "pos": "n.",
+    "word": "moth",
     "zh": "蛾；蠹"
    },
    {
+    "marks": [
+     {
+      "form": "motion",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 25,
-    "word": "motion",
     "pos": "n.",
+    "word": "motion",
     "zh": "移動"
    },
    {
+    "marks": [
+     {
+      "form": "patients",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 26,
-    "word": "patient",
     "pos": "n.",
+    "word": "patient",
     "zh": "病人"
    },
    {
+    "marks": [
+     {
+      "form": "pipe",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 27,
-    "word": "pipe",
     "pos": "n.",
+    "word": "pipe",
     "zh": "管子；菸鬥"
    },
    {
+    "marks": [
+     {
+      "form": "pizza",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 28,
-    "word": "pizza",
     "pos": "n.",
+    "word": "pizza",
     "zh": "披薩"
    },
    {
+    "marks": [
+     {
+      "form": "pose",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
     "n": 29,
-    "word": "pose",
     "pos": "n.",
+    "word": "pose",
     "zh": "姿勢；裝腔作勢"
    },
    {
+    "marks": [
+     {
+      "form": "share",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 30,
-    "word": "share",
     "pos": "n.",
+    "word": "share",
     "zh": "股份；市場佔有率；分攤；貢獻"
    },
    {
+    "marks": [
+     {
+      "form": "tour",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 31,
-    "word": "tour",
     "pos": "n.",
+    "word": "tour",
     "zh": "旅行"
    },
    {
+    "marks": [
+     {
+      "form": "vacation",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 32,
-    "word": "vacation",
     "pos": "n.",
+    "word": "vacation",
     "zh": "假期"
    },
    {
+    "marks": [
+     {
+      "form": "watermelons",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 33,
-    "word": "watermelon",
     "pos": "n.",
+    "word": "watermelon",
     "zh": "西瓜"
    }
   ]

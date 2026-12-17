@@ -234,168 +234,420 @@
   "unit": 48,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "alike",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "alike",
     "zh": "相似的"
    },
    {
+    "marks": [
+     {
+      "form": "bitter",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "bitter",
     "zh": "苦的；嚴酷的"
    },
    {
+    "marks": [
+     {
+      "form": "costly",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "costly",
     "zh": "昂貴的；代價高的"
    },
    {
+    "marks": [
+     {
+      "form": "handsome",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "handsome",
     "zh": "英俊的"
    },
    {
+    "marks": [
+     {
+      "form": "neither",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "neither",
     "zh": "兩者都不"
    },
    {
+    "marks": [
+     {
+      "form": "barbecue",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 6,
     "pos": "n.",
     "word": "barbecue",
     "zh": "（在戶外）烤；燒烤"
    },
    {
+    "marks": [
+     {
+      "form": "claw",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "claw",
     "zh": "用爪子抓"
    },
    {
+    "marks": [
+     {
+      "form": "describe",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "describe",
     "zh": "描述"
    },
    {
+    "marks": [
+     {
+      "form": "existed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "exist",
     "zh": "存在"
    },
    {
+    "marks": [
+     {
+      "form": "invented",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 12
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "invent",
     "zh": "發明"
    },
    {
+    "marks": [
+     {
+      "form": "present",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "present",
     "zh": "提出；把……交給；呈現"
    },
    {
+    "marks": [
+     {
+      "form": "calm",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 18
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "calm",
     "zh": "安靜；鎮定；平靜；無風"
    },
    {
+    "marks": [
+     {
+      "form": "crane",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "crane",
     "zh": "起重機；鶴"
    },
    {
+    "marks": [
+     {
+      "form": "crowd",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "crowd",
     "zh": "群眾"
    },
    {
+    "marks": [
+     {
+      "form": "dessert",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "dessert",
     "zh": "餐後甜點"
    },
    {
+    "marks": [
+     {
+      "form": "flu",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "flu",
     "zh": "流行性感冒"
    },
    {
+    "marks": [
+     {
+      "form": "foreigners",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "foreigner",
     "zh": "外國人"
    },
    {
+    "marks": [
+     {
+      "form": "general",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "general",
     "zh": "將軍"
    },
    {
+    "marks": [
+     {
+      "form": "knowledge",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "knowledge",
     "zh": "學問；知識"
    },
    {
+    "marks": [
+     {
+      "form": "net",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 11
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "net",
     "zh": "網子"
    },
    {
+    "marks": [
+     {
+      "form": "presence",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "presence",
     "zh": "出席；到場"
    },
    {
+    "marks": [
+     {
+      "form": "riches",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "riches",
     "zh": "財富；豐饒"
    },
    {
+    "marks": [
+     {
+      "form": "screen",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "screen",
     "zh": "屏；銀幕；螢幕"
    },
    {
+    "marks": [
+     {
+      "form": "secretary",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "secretary",
     "zh": "秘書"
    },
    {
+    "marks": [
+     {
+      "form": "servant",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 13
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "servant",
     "zh": "僱工；僕人"
    },
    {
+    "marks": [
+     {
+      "form": "stove",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "stove",
     "zh": "爐灶"
    },
    {
+    "marks": [
+     {
+      "form": "thumb",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "thumb",
     "zh": "拇指"
    },
    {
+    "marks": [
+     {
+      "form": "tofu",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "tofu",

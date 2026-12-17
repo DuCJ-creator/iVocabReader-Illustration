@@ -60,167 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U33",
-  "title_en": "A Brunch to Remember",
-  "title_zh": "難忘的早午餐",
-  "unit": 33,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "ill",
-    "zh": "生病的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "skillful",
-    "zh": "有技術的"
-   },
-   {
-    "n": 3,
-    "pos": "v.",
-    "word": "disappear",
-    "zh": "消失"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "flat",
-    "zh": "使變平；降半音"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "flour",
-    "zh": "撒粉於；把……磨成粉"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "limit",
-    "zh": "限定；限制"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "poison",
-    "zh": "放毒；使……中毒"
-   },
-   {
-    "n": 8,
-    "pos": "n.",
-    "word": "brunch",
-    "zh": "早午餐"
-   },
-   {
-    "n": 9,
-    "pos": "n.",
-    "word": "burn",
-    "zh": "灼傷"
-   },
-   {
-    "n": 10,
-    "pos": "n.",
-    "word": "cafeteria",
-    "zh": "自助餐館"
-   },
-   {
-    "n": 11,
-    "pos": "n.",
-    "word": "custom",
-    "zh": "習俗"
-   },
-   {
-    "n": 12,
-    "pos": "n.",
-    "word": "hire",
-    "zh": "租用；聘用"
-   },
-   {
-    "n": 13,
-    "pos": "n.",
-    "word": "hunter",
-    "zh": "獵人"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "increase",
-    "zh": "增加；增強"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "invitation",
-    "zh": "邀請"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "leopard",
-    "zh": "豹；美洲豹"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "Mandarin",
-    "zh": "華語；普通話"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "oven",
-    "zh": "烤箱"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "photograph",
-    "zh": "照片"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "photographer",
-    "zh": "攝影師"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "puppet",
-    "zh": "木偶；傀儡"
-   },
-   {
-    "n": 22,
-    "pos": "n.",
-    "word": "reply",
-    "zh": "答覆"
-   },
-   {
-    "n": 23,
-    "pos": "n.",
-    "word": "shock",
-    "zh": "震驚"
-   },
-   {
-    "n": 24,
-    "pos": "n.",
-    "word": "throat",
-    "zh": "喉嚨"
-   },
-   {
-    "n": 25,
-    "pos": "n.",
-    "word": "wallet",
-    "zh": "皮夾"
-   },
-   {
-    "n": 26,
-    "pos": "n.",
-    "word": "wonder",
-    "zh": "驚奇；奇觀"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -352,6 +191,401 @@
       "zh": "一天結束時，表弟已經康復了，我們都帶著對世界重新燃起的驚奇離開。"
      }
     ]
+   }
+  ],
+  "title_en": "A Brunch to Remember",
+  "title_zh": "難忘的早午餐",
+  "unit": 33,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "ill",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "ill",
+    "zh": "生病的"
+   },
+   {
+    "marks": [
+     {
+      "form": "skillful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "skillful",
+    "zh": "有技術的"
+   },
+   {
+    "marks": [
+     {
+      "form": "disappeared",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 3,
+    "pos": "v.",
+    "word": "disappear",
+    "zh": "消失"
+   },
+   {
+    "marks": [
+     {
+      "form": "flat",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "flat",
+    "zh": "使變平；降半音"
+   },
+   {
+    "marks": [
+     {
+      "form": "floured",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "flour",
+    "zh": "撒粉於；把……磨成粉"
+   },
+   {
+    "marks": [
+     {
+      "form": "limit",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "limit",
+    "zh": "限定；限制"
+   },
+   {
+    "marks": [
+     {
+      "form": "poison",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "poison",
+    "zh": "放毒；使……中毒"
+   },
+   {
+    "marks": [
+     {
+      "form": "brunch",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 8,
+    "pos": "n.",
+    "word": "brunch",
+    "zh": "早午餐"
+   },
+   {
+    "marks": [
+     {
+      "form": "burn",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
+    "n": 9,
+    "pos": "n.",
+    "word": "burn",
+    "zh": "灼傷"
+   },
+   {
+    "marks": [
+     {
+      "form": "cafeteria",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
+    "n": 10,
+    "pos": "n.",
+    "word": "cafeteria",
+    "zh": "自助餐館"
+   },
+   {
+    "marks": [
+     {
+      "form": "custom",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
+    "n": 11,
+    "pos": "n.",
+    "word": "custom",
+    "zh": "習俗"
+   },
+   {
+    "marks": [
+     {
+      "form": "hire",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
+    "n": 12,
+    "pos": "n.",
+    "word": "hire",
+    "zh": "租用；聘用"
+   },
+   {
+    "marks": [
+     {
+      "form": "hunter",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
+    "n": 13,
+    "pos": "n.",
+    "word": "hunter",
+    "zh": "獵人"
+   },
+   {
+    "marks": [
+     {
+      "form": "increase",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "increase",
+    "zh": "增加；增強"
+   },
+   {
+    "marks": [
+     {
+      "form": "invitation",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "invitation",
+    "zh": "邀請"
+   },
+   {
+    "marks": [
+     {
+      "form": "leopard",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "leopard",
+    "zh": "豹；美洲豹"
+   },
+   {
+    "marks": [
+     {
+      "form": "Mandarin",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "Mandarin",
+    "zh": "華語；普通話"
+   },
+   {
+    "marks": [
+     {
+      "form": "oven",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "oven",
+    "zh": "烤箱"
+   },
+   {
+    "marks": [
+     {
+      "form": "photograph",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "photograph",
+    "zh": "照片"
+   },
+   {
+    "marks": [
+     {
+      "form": "photographer",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "photographer",
+    "zh": "攝影師"
+   },
+   {
+    "marks": [
+     {
+      "form": "puppet",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "puppet",
+    "zh": "木偶；傀儡"
+   },
+   {
+    "marks": [
+     {
+      "form": "reply",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "reply",
+    "zh": "答覆"
+   },
+   {
+    "marks": [
+     {
+      "form": "shock",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "shock",
+    "zh": "震驚"
+   },
+   {
+    "marks": [
+     {
+      "form": "throat",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "throat",
+    "zh": "喉嚨"
+   },
+   {
+    "marks": [
+     {
+      "form": "wallet",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "wallet",
+    "zh": "皮夾"
+   },
+   {
+    "marks": [
+     {
+      "form": "wonder",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "wonder",
+    "zh": "驚奇；奇觀"
    }
   ]
  }

@@ -214,162 +214,405 @@
   "unit": 19,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "main",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "main",
     "zh": "最主要的"
    },
    {
+    "marks": [
+     {
+      "form": "expected",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 2,
     "pos": "v.",
     "word": "expect",
     "zh": "期待"
    },
    {
+    "marks": [
+     {
+      "form": "focused",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 3,
     "pos": "v.",
     "word": "focus",
     "zh": "集中"
    },
    {
+    "marks": [
+     {
+      "form": "handle",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 4,
     "pos": "v.",
     "word": "handle",
     "zh": "處理；搬弄"
    },
    {
+    "marks": [
+     {
+      "form": "perfect",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 19
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "perfect",
     "zh": "使完美；做完"
    },
    {
+    "marks": [
+     {
+      "form": "pinned",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "pin",
     "zh": "釘住；壓住；按住；把...歸罪於"
    },
    {
+    "marks": [
+     {
+      "form": "proposed",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "propose",
     "zh": "提議；求婚"
    },
    {
+    "marks": [
+     {
+      "form": "screened",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "screen",
     "zh": "篩選；放映電影；庇護"
    },
    {
+    "marks": [
+     {
+      "form": "shot",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "shoot",
     "zh": "注射；射擊；拍攝"
    },
    {
+    "marks": [
+     {
+      "form": "somewhere",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 10,
     "pos": "adv.",
     "word": "somewhere",
     "zh": "在某處"
    },
    {
+    "marks": [
+     {
+      "form": "cave",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "cave",
     "zh": "洞穴"
    },
    {
+    "marks": [
+     {
+      "form": "change",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "change",
     "zh": "零錢；變化"
    },
    {
+    "marks": [
+     {
+      "form": "cloth",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "cloth",
     "zh": "布；（棉合成纖維等）織物；衣料"
    },
    {
+    "marks": [
+     {
+      "form": "completion",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "completion",
     "zh": "完成"
    },
    {
+    "marks": [
+     {
+      "form": "dial",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 13
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "dial",
     "zh": "刻度盤；調節器；撥號盤"
    },
    {
+    "marks": [
+     {
+      "form": "difference",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "difference",
     "zh": "差別"
    },
    {
+    "marks": [
+     {
+      "form": "express",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "express",
     "zh": "快車；快遞；快運"
    },
    {
+    "marks": [
+     {
+      "form": "flat",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "flat",
     "zh": "平坦部分；公寓"
    },
    {
+    "marks": [
+     {
+      "form": "heroine",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "heroine",
     "zh": "女英雄"
    },
    {
+    "marks": [
+     {
+      "form": "hippopotamuses",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "hippopotamus",
     "zh": "河馬（hippo）"
    },
    {
+    "marks": [
+     {
+      "form": "host",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "host",
     "zh": "主人"
    },
    {
+    "marks": [
+     {
+      "form": "pins",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "pin",
     "zh": "大頭針；胸針"
    },
    {
+    "marks": [
+     {
+      "form": "progress",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 16
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "progress",
     "zh": "進步"
    },
    {
+    "marks": [
+     {
+      "form": "restaurant",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "restaurant",
     "zh": "餐廳"
    },
    {
+    "marks": [
+     {
+      "form": "sources",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "source",
     "zh": "源頭"
    },
    {
+    "marks": [
+     {
+      "form": "treasure",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 21
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "treasure",
     "zh": "財寶"
    },
    {
+    "marks": [
+     {
+      "form": "type",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "type",

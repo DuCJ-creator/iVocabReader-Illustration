@@ -60,197 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U35",
-  "title_en": "The Festival of Teamwork",
-  "title_zh": "團隊合作的慶典",
-  "unit": 35,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "naughty",
-    "zh": "頑皮的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "sunny",
-    "zh": "晴朗的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "talkative",
-    "zh": "健談的；好說話的"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "button",
-    "zh": "扣鈕扣"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "contact",
-    "zh": "接觸；聯繫"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "hunt",
-    "zh": "追獵"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "lick",
-    "zh": "舔"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "organize",
-    "zh": "使有條理；安排"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "photograph",
-    "zh": "拍照"
-   },
-   {
-    "n": 10,
-    "pos": "v.",
-    "word": "quit",
-    "zh": "放棄；停止"
-   },
-   {
-    "n": 11,
-    "pos": "v.",
-    "word": "reply",
-    "zh": "回答"
-   },
-   {
-    "n": 12,
-    "pos": "v.",
-    "word": "sandwich",
-    "zh": "將……夾在中間"
-   },
-   {
-    "n": 13,
-    "pos": "v.",
-    "word": "tour",
-    "zh": "參觀；巡迴演出"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "clay",
-    "zh": "黏土"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "corner",
-    "zh": "角落"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "direction",
-    "zh": "方向；指示"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "ending",
-    "zh": "結局"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "expert",
-    "zh": "專家；能手"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "festival",
-    "zh": "節日；慶典"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "giraffe",
-    "zh": "長頸鹿"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "goal",
-    "zh": "目標；球門"
-   },
-   {
-    "n": 22,
-    "pos": "n.",
-    "word": "instance",
-    "zh": "例子"
-   },
-   {
-    "n": 23,
-    "pos": "n.",
-    "word": "mango",
-    "zh": "芒果"
-   },
-   {
-    "n": 24,
-    "pos": "n.",
-    "word": "meaning",
-    "zh": "意義"
-   },
-   {
-    "n": 25,
-    "pos": "n.",
-    "word": "metal",
-    "zh": "金屬"
-   },
-   {
-    "n": 26,
-    "pos": "n.",
-    "word": "organization",
-    "zh": "組織"
-   },
-   {
-    "n": 27,
-    "pos": "n.",
-    "word": "pepper",
-    "zh": "胡椒；辣椒"
-   },
-   {
-    "n": 28,
-    "pos": "n.",
-    "word": "plate",
-    "zh": "盤；碟"
-   },
-   {
-    "n": 29,
-    "pos": "n.",
-    "word": "stamp",
-    "zh": "郵票；印章"
-   },
-   {
-    "n": 30,
-    "pos": "n.",
-    "word": "vote",
-    "zh": "選舉；表決；選票"
-   },
-   {
-    "n": 31,
-    "pos": "n.",
-    "word": "wolf",
-    "zh": "狼"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -390,6 +199,476 @@
       "zh": "我們不只是展示文化——我們親身活出了文化。而我相信，那正是這一天真正的目標。"
      }
     ]
+   }
+  ],
+  "title_en": "The Festival of Teamwork",
+  "title_zh": "團隊合作的慶典",
+  "unit": 35,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "naughty",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 17
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "naughty",
+    "zh": "頑皮的"
+   },
+   {
+    "marks": [
+     {
+      "form": "sunny",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 13
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "sunny",
+    "zh": "晴朗的"
+   },
+   {
+    "marks": [
+     {
+      "form": "talkative",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "talkative",
+    "zh": "健談的；好說話的"
+   },
+   {
+    "marks": [
+     {
+      "form": "buttoned",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 16
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "button",
+    "zh": "扣鈕扣"
+   },
+   {
+    "marks": [
+     {
+      "form": "contacted",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "contact",
+    "zh": "接觸；聯繫"
+   },
+   {
+    "marks": [
+     {
+      "form": "hunt",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "hunt",
+    "zh": "追獵"
+   },
+   {
+    "marks": [
+     {
+      "form": "lick",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "lick",
+    "zh": "舔"
+   },
+   {
+    "marks": [
+     {
+      "form": "organize",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 19
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "organize",
+    "zh": "使有條理；安排"
+   },
+   {
+    "marks": [
+     {
+      "form": "photographed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "photograph",
+    "zh": "拍照"
+   },
+   {
+    "marks": [
+     {
+      "form": "quit",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
+    "n": 10,
+    "pos": "v.",
+    "word": "quit",
+    "zh": "放棄；停止"
+   },
+   {
+    "marks": [
+     {
+      "form": "replied",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 4,
+      "token": 1
+     }
+    ],
+    "n": 11,
+    "pos": "v.",
+    "word": "reply",
+    "zh": "回答"
+   },
+   {
+    "marks": [
+     {
+      "form": "sandwich",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
+    "n": 12,
+    "pos": "v.",
+    "word": "sandwich",
+    "zh": "將……夾在中間"
+   },
+   {
+    "marks": [
+     {
+      "form": "touring",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
+    "n": 13,
+    "pos": "v.",
+    "word": "tour",
+    "zh": "參觀；巡迴演出"
+   },
+   {
+    "marks": [
+     {
+      "form": "clay",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "clay",
+    "zh": "黏土"
+   },
+   {
+    "marks": [
+     {
+      "form": "corner",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "corner",
+    "zh": "角落"
+   },
+   {
+    "marks": [
+     {
+      "form": "directions",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "direction",
+    "zh": "方向；指示"
+   },
+   {
+    "marks": [
+     {
+      "form": "ending",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 19
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "ending",
+    "zh": "結局"
+   },
+   {
+    "marks": [
+     {
+      "form": "expert",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "expert",
+    "zh": "專家；能手"
+   },
+   {
+    "marks": [
+     {
+      "form": "festival",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "festival",
+    "zh": "節日；慶典"
+   },
+   {
+    "marks": [
+     {
+      "form": "giraffe",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "giraffe",
+    "zh": "長頸鹿"
+   },
+   {
+    "marks": [
+     {
+      "form": "goal",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "goal",
+    "zh": "目標；球門"
+   },
+   {
+    "marks": [
+     {
+      "form": "instance",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "instance",
+    "zh": "例子"
+   },
+   {
+    "marks": [
+     {
+      "form": "mango",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "mango",
+    "zh": "芒果"
+   },
+   {
+    "marks": [
+     {
+      "form": "meaning",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "meaning",
+    "zh": "意義"
+   },
+   {
+    "marks": [
+     {
+      "form": "metal",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "metal",
+    "zh": "金屬"
+   },
+   {
+    "marks": [
+     {
+      "form": "organization",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 15
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "organization",
+    "zh": "組織"
+   },
+   {
+    "marks": [
+     {
+      "form": "pepper",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 27,
+    "pos": "n.",
+    "word": "pepper",
+    "zh": "胡椒；辣椒"
+   },
+   {
+    "marks": [
+     {
+      "form": "plate",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
+    "n": 28,
+    "pos": "n.",
+    "word": "plate",
+    "zh": "盤；碟"
+   },
+   {
+    "marks": [
+     {
+      "form": "stamp",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 29,
+    "pos": "n.",
+    "word": "stamp",
+    "zh": "郵票；印章"
+   },
+   {
+    "marks": [
+     {
+      "form": "vote",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
+    "n": 30,
+    "pos": "n.",
+    "word": "vote",
+    "zh": "選舉；表決；選票"
+   },
+   {
+    "marks": [
+     {
+      "form": "wolf",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
+    "n": 31,
+    "pos": "n.",
+    "word": "wolf",
+    "zh": "狼"
    }
   ]
  }

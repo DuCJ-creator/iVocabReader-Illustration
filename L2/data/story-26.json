@@ -60,185 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U26",
-  "title_en": "The Melody of Time",
-  "title_zh": "時間的旋律",
-  "unit": 26,
-  "vocabulary": [
-   {
-    "n": 1,
-    "word": "ancient",
-    "pos": "adj.",
-    "zh": "古代的"
-   },
-   {
-    "n": 2,
-    "word": "famous",
-    "pos": "adj.",
-    "zh": "著名的"
-   },
-   {
-    "n": 3,
-    "word": "friendly",
-    "pos": "adj.",
-    "zh": "友善的"
-   },
-   {
-    "n": 4,
-    "word": "similar",
-    "pos": "adj.",
-    "zh": "相似的"
-   },
-   {
-    "n": 5,
-    "word": "hum",
-    "pos": "v.",
-    "zh": "哼曲子"
-   },
-   {
-    "n": 6,
-    "word": "press",
-    "pos": "v.",
-    "zh": "壓"
-   },
-   {
-    "n": 7,
-    "word": "skirt",
-    "pos": "v.",
-    "zh": "繞開；環繞…的四周"
-   },
-   {
-    "n": 8,
-    "word": "tape",
-    "pos": "v.",
-    "zh": "用帶子捆紮；用錄音帶錄製"
-   },
-   {
-    "n": 9,
-    "word": "flat",
-    "pos": "adv.",
-    "zh": "平直地；正好；斷然地"
-   },
-   {
-    "n": 10,
-    "word": "coin",
-    "pos": "n.",
-    "zh": "硬幣"
-   },
-   {
-    "n": 11,
-    "word": "degree",
-    "pos": "n.",
-    "zh": "程度； 學位"
-   },
-   {
-    "n": 12,
-    "word": "film",
-    "pos": "n.",
-    "zh": "膠捲；影片"
-   },
-   {
-    "n": 13,
-    "word": "fridge",
-    "pos": "n.",
-    "zh": "電冰箱"
-   },
-   {
-    "n": 14,
-    "word": "manner",
-    "pos": "n.",
-    "zh": "舉止；態度"
-   },
-   {
-    "n": 15,
-    "word": "melody",
-    "pos": "n.",
-    "zh": "旋律；主調"
-   },
-   {
-    "n": 16,
-    "word": "mule",
-    "pos": "n.",
-    "zh": "騾；固執的人"
-   },
-   {
-    "n": 17,
-    "word": "paste",
-    "pos": "n.",
-    "zh": "漿糊"
-   },
-   {
-    "n": 18,
-    "word": "pick",
-    "pos": "n.",
-    "zh": "精華； 選中的人或物"
-   },
-   {
-    "n": 19,
-    "word": "prince",
-    "pos": "n.",
-    "zh": "王子"
-   },
-   {
-    "n": 20,
-    "word": "princess",
-    "pos": "n.",
-    "zh": "公主"
-   },
-   {
-    "n": 21,
-    "word": "produce",
-    "pos": "n.",
-    "zh": "農產品"
-   },
-   {
-    "n": 22,
-    "word": "pudding",
-    "pos": "n.",
-    "zh": "布丁"
-   },
-   {
-    "n": 23,
-    "word": "soldier",
-    "pos": "n.",
-    "zh": "軍人"
-   },
-   {
-    "n": 24,
-    "word": "sort",
-    "pos": "n.",
-    "zh": "類型；種類"
-   },
-   {
-    "n": 25,
-    "word": "supermarket",
-    "pos": "n.",
-    "zh": "超級市場"
-   },
-   {
-    "n": 26,
-    "word": "television",
-    "pos": "n.",
-    "zh": "電視"
-   },
-   {
-    "n": 27,
-    "word": "toast",
-    "pos": "n.",
-    "zh": "烤麵包片"
-   },
-   {
-    "n": 28,
-    "word": "underwear",
-    "pos": "n.",
-    "zh": "內衣"
-   },
-   {
-    "n": 29,
-    "word": "value",
-    "pos": "n.",
-    "zh": "價值"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -374,6 +195,446 @@
       "zh": "於是，隨著每一場未來的節慶，他們的傳統將在很大程度上延續下去，由新一代承載。"
      }
     ]
+   }
+  ],
+  "title_en": "The Melody of Time",
+  "title_zh": "時間的旋律",
+  "unit": 26,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "ancient",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "ancient",
+    "zh": "古代的"
+   },
+   {
+    "marks": [
+     {
+      "form": "famous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "famous",
+    "zh": "著名的"
+   },
+   {
+    "marks": [
+     {
+      "form": "friendly",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "friendly",
+    "zh": "友善的"
+   },
+   {
+    "marks": [
+     {
+      "form": "similar",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
+    "n": 4,
+    "pos": "adj.",
+    "word": "similar",
+    "zh": "相似的"
+   },
+   {
+    "marks": [
+     {
+      "form": "hum",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "hum",
+    "zh": "哼曲子"
+   },
+   {
+    "marks": [
+     {
+      "form": "press",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "press",
+    "zh": "壓"
+   },
+   {
+    "marks": [
+     {
+      "form": "skirting",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "skirt",
+    "zh": "繞開；環繞…的四周"
+   },
+   {
+    "marks": [
+     {
+      "form": "taped",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "tape",
+    "zh": "用帶子捆紮；用錄音帶錄製"
+   },
+   {
+    "marks": [
+     {
+      "form": "flat",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
+    "n": 9,
+    "pos": "adv.",
+    "word": "flat",
+    "zh": "平直地；正好；斷然地"
+   },
+   {
+    "marks": [
+     {
+      "form": "coin",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
+    "n": 10,
+    "pos": "n.",
+    "word": "coin",
+    "zh": "硬幣"
+   },
+   {
+    "marks": [
+     {
+      "form": "degree",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 5,
+      "token": 15
+     }
+    ],
+    "n": 11,
+    "pos": "n.",
+    "word": "degree",
+    "zh": "程度； 學位"
+   },
+   {
+    "marks": [
+     {
+      "form": "film",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 11
+     }
+    ],
+    "n": 12,
+    "pos": "n.",
+    "word": "film",
+    "zh": "膠捲；影片"
+   },
+   {
+    "marks": [
+     {
+      "form": "fridge",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 13,
+    "pos": "n.",
+    "word": "fridge",
+    "zh": "電冰箱"
+   },
+   {
+    "marks": [
+     {
+      "form": "manner",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 16
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "manner",
+    "zh": "舉止；態度"
+   },
+   {
+    "marks": [
+     {
+      "form": "melody",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "melody",
+    "zh": "旋律；主調"
+   },
+   {
+    "marks": [
+     {
+      "form": "mules",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "mule",
+    "zh": "騾；固執的人"
+   },
+   {
+    "marks": [
+     {
+      "form": "paste",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 17
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "paste",
+    "zh": "漿糊"
+   },
+   {
+    "marks": [
+     {
+      "form": "pick",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "pick",
+    "zh": "精華； 選中的人或物"
+   },
+   {
+    "marks": [
+     {
+      "form": "prince",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "prince",
+    "zh": "王子"
+   },
+   {
+    "marks": [
+     {
+      "form": "princess",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "princess",
+    "zh": "公主"
+   },
+   {
+    "marks": [
+     {
+      "form": "produce",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "produce",
+    "zh": "農產品"
+   },
+   {
+    "marks": [
+     {
+      "form": "pudding",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 18
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "pudding",
+    "zh": "布丁"
+   },
+   {
+    "marks": [
+     {
+      "form": "soldiers",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "soldier",
+    "zh": "軍人"
+   },
+   {
+    "marks": [
+     {
+      "form": "sorts",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "sort",
+    "zh": "類型；種類"
+   },
+   {
+    "marks": [
+     {
+      "form": "supermarket",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "supermarket",
+    "zh": "超級市場"
+   },
+   {
+    "marks": [
+     {
+      "form": "television",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 13
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "television",
+    "zh": "電視"
+   },
+   {
+    "marks": [
+     {
+      "form": "toast",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
+    "n": 27,
+    "pos": "n.",
+    "word": "toast",
+    "zh": "烤麵包片"
+   },
+   {
+    "marks": [
+     {
+      "form": "underwear",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 18
+     }
+    ],
+    "n": 28,
+    "pos": "n.",
+    "word": "underwear",
+    "zh": "內衣"
+   },
+   {
+    "marks": [
+     {
+      "form": "value",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
+    "n": 29,
+    "pos": "n.",
+    "word": "value",
+    "zh": "價值"
    }
   ]
  }

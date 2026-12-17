@@ -214,162 +214,405 @@
   "unit": 38,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "bony",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "bony",
     "zh": "骨的；似骨的"
    },
    {
+    "marks": [
+     {
+      "form": "dangerous",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "dangerous",
     "zh": "危險的"
    },
    {
+    "marks": [
+     {
+      "form": "forward",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "forward",
     "zh": "前面的；向前的"
    },
    {
+    "marks": [
+     {
+      "form": "gentle",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "gentle",
     "zh": "溫柔的"
    },
    {
+    "marks": [
+     {
+      "form": "separate",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 20
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "separate",
     "zh": "單獨的"
    },
    {
+    "marks": [
+     {
+      "form": "single",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "single",
     "zh": "單一的；獨身的"
    },
    {
+    "marks": [
+     {
+      "form": "tasty",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 7,
     "pos": "adj.",
     "word": "tasty",
     "zh": "高雅的；大方的；好吃的"
    },
    {
+    "marks": [
+     {
+      "form": "arrange",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "arrange",
     "zh": "排列；整理"
    },
    {
+    "marks": [
+     {
+      "form": "bothered",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 16
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "bother",
     "zh": "煩擾"
    },
    {
+    "marks": [
+     {
+      "form": "deserted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "desert",
     "zh": "遺棄；離棄；逃跑"
    },
    {
+    "marks": [
+     {
+      "form": "fail",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "fail",
     "zh": "失敗；不及格"
    },
    {
+    "marks": [
+     {
+      "form": "pray",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "pray",
     "zh": "禱告"
    },
    {
+    "marks": [
+     {
+      "form": "require",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 13,
     "pos": "v.",
     "word": "require",
     "zh": "需要"
    },
    {
+    "marks": [
+     {
+      "form": "resulted",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 14,
     "pos": "v.",
     "word": "result",
     "zh": "發生"
    },
    {
+    "marks": [
+     {
+      "form": "select",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 15,
     "pos": "v.",
     "word": "select",
     "zh": "挑選"
    },
    {
+    "marks": [
+     {
+      "form": "share",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 21
+     }
+    ],
     "n": 16,
     "pos": "v.",
     "word": "share",
     "zh": "分享"
    },
    {
+    "marks": [
+     {
+      "form": "succeed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 27
+     }
+    ],
     "n": 17,
     "pos": "v.",
     "word": "succeed",
     "zh": "成功"
    },
    {
+    "marks": [
+     {
+      "form": "per",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 20
+     }
+    ],
     "n": 18,
     "pos": "prep.",
     "word": "per",
     "zh": "每一"
    },
    {
+    "marks": [
+     {
+      "form": "cheat",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "cheat",
     "zh": "騙子；欺詐；作弊"
    },
    {
+    "marks": [
+     {
+      "form": "difficulty",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "difficulty",
     "zh": "困難"
    },
    {
+    "marks": [
+     {
+      "form": "fireman",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "fireman",
     "zh": "消防隊員"
    },
    {
+    "marks": [
+     {
+      "form": "hunger",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "hunger",
     "zh": "饑餓"
    },
    {
+    "marks": [
+     {
+      "form": "napkins",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "napkin",
     "zh": "餐巾"
    },
    {
+    "marks": [
+     {
+      "form": "plains",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "plain",
     "zh": "平原"
    },
    {
+    "marks": [
+     {
+      "form": "swallows",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "swallow",
     "zh": "燕子；吞嚥"
    },
    {
+    "marks": [
+     {
+      "form": "symbol",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 13
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "symbol",
     "zh": "符號；象徵"
    },
    {
+    "marks": [
+     {
+      "form": "tunnel",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "tunnel",

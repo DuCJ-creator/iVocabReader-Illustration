@@ -197,150 +197,375 @@
   "unit": 43,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "convenient",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "convenient",
     "zh": "方便的"
    },
    {
+    "marks": [
+     {
+      "form": "magic",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "magic",
     "zh": "不可思議的；有魔力的"
    },
    {
+    "marks": [
+     {
+      "form": "modern",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "modern",
     "zh": "現代的"
    },
    {
+    "marks": [
+     {
+      "form": "ordinary",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "ordinary",
     "zh": "平常的"
    },
    {
+    "marks": [
+     {
+      "form": "painful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 11
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "painful",
     "zh": "痛的"
    },
    {
+    "marks": [
+     {
+      "form": "regular",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "regular",
     "zh": "通常的；定期的"
    },
    {
+    "marks": [
+     {
+      "form": "skinny",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 7,
     "pos": "adj.",
     "word": "skinny",
     "zh": "很瘦的"
    },
    {
+    "marks": [
+     {
+      "form": "cart",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "cart",
     "zh": "用運貨車裝運"
    },
    {
+    "marks": [
+     {
+      "form": "charge",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "charge",
     "zh": "索價；充電"
    },
    {
+    "marks": [
+     {
+      "form": "debate",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "debate",
     "zh": "辯論"
    },
    {
+    "marks": [
+     {
+      "form": "improve",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "improve",
     "zh": "改善"
    },
    {
+    "marks": [
+     {
+      "form": "tunneling",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "tunnel",
     "zh": "挖掘隧道"
    },
    {
+    "marks": [
+     {
+      "form": "anyway",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 13
+     }
+    ],
     "n": 13,
     "pos": "adv.",
     "word": "anyway",
     "zh": "不管怎樣"
    },
    {
+    "marks": [
+     {
+      "form": "Minus",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 14,
     "pos": "prep.",
     "word": "minus",
     "zh": "減（去）；零下"
    },
    {
+    "marks": [
+     {
+      "form": "beef",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "beef",
     "zh": "牛肉"
    },
    {
+    "marks": [
+     {
+      "form": "chin",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 18
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "chin",
     "zh": "下巴"
    },
    {
+    "marks": [
+     {
+      "form": "debate",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "debate",
     "zh": "辯論"
    },
    {
+    "marks": [
+     {
+      "form": "freedom",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "freedom",
     "zh": "自由"
    },
    {
+    "marks": [
+     {
+      "form": "main",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "main",
     "zh": "總管道；主要部分；要點"
    },
    {
+    "marks": [
+     {
+      "form": "mask",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "mask",
     "zh": "面具"
    },
    {
+    "marks": [
+     {
+      "form": "musician",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "musician",
     "zh": "音樂家"
    },
    {
+    "marks": [
+     {
+      "form": "package",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "package",
     "zh": "包裹"
    },
    {
+    "marks": [
+     {
+      "form": "partner",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "partner",
     "zh": "夥伴"
    },
    {
+    "marks": [
+     {
+      "form": "storm",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "storm",
     "zh": "暴風雨"
    },
    {
+    "marks": [
+     {
+      "form": "vocabulary",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "vocabulary",

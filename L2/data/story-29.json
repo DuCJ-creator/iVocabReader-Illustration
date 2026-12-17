@@ -60,167 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U29",
-  "title_en": "The Branded Beginning",
-  "title_zh": "品牌的起點",
-  "unit": 29,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "expert",
-    "zh": "熟練的；專業的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "honest",
-    "zh": "誠實的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "local",
-    "zh": "本地的"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "bomb",
-    "zh": "轟炸"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "brand",
-    "zh": "印……商標於"
-   },
-   {
-    "n": 6,
-    "pos": "v.",
-    "word": "clap",
-    "zh": "拍（手）；鼓（掌）"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "dot",
-    "zh": "點綴；打點"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "firm",
-    "zh": "使穩固；使牢固；變堅實"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "further",
-    "zh": "進一步；促進；助長"
-   },
-   {
-    "n": 10,
-    "pos": "v.",
-    "word": "pose",
-    "zh": "擺姿勢"
-   },
-   {
-    "n": 11,
-    "pos": "v.",
-    "word": "swallow",
-    "zh": "吞嚥"
-   },
-   {
-    "n": 12,
-    "pos": "n.",
-    "word": "beginner",
-    "zh": "新手"
-   },
-   {
-    "n": 13,
-    "pos": "n.",
-    "word": "board",
-    "zh": "木板；膳食；車上；船上；董事會"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "brand",
-    "zh": "商標"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "clothing",
-    "zh": "（總稱）衣服"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "cotton",
-    "zh": "棉花"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "damage",
-    "zh": "損害"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "flow",
-    "zh": "流動"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "handle",
-    "zh": "把手"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "lemonade",
-    "zh": "檸檬水"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "lightning",
-    "zh": "閃電"
-   },
-   {
-    "n": 22,
-    "pos": "n.",
-    "word": "nephew",
-    "zh": "侄子；外甥"
-   },
-   {
-    "n": 23,
-    "pos": "n.",
-    "word": "poem",
-    "zh": "詩"
-   },
-   {
-    "n": 24,
-    "pos": "n.",
-    "word": "pot",
-    "zh": "罐；鍋"
-   },
-   {
-    "n": 25,
-    "pos": "n.",
-    "word": "region",
-    "zh": "地區"
-   },
-   {
-    "n": 26,
-    "pos": "n.",
-    "word": "sock",
-    "zh": "短襪"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -388,6 +227,401 @@
       "zh": "Mira 笑了。她沒有讓挫折把夢想轟炸得粉碎，而是學會調整——她的小點子，已經變得比她想像的還要大。"
      }
     ]
+   }
+  ],
+  "title_en": "The Branded Beginning",
+  "title_zh": "品牌的起點",
+  "unit": 29,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "expert",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 9
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "expert",
+    "zh": "熟練的；專業的"
+   },
+   {
+    "marks": [
+     {
+      "form": "honest",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "honest",
+    "zh": "誠實的"
+   },
+   {
+    "marks": [
+     {
+      "form": "local",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "local",
+    "zh": "本地的"
+   },
+   {
+    "marks": [
+     {
+      "form": "bomb",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 5,
+      "token": 6
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "bomb",
+    "zh": "轟炸"
+   },
+   {
+    "marks": [
+     {
+      "form": "branded",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "brand",
+    "zh": "印……商標於"
+   },
+   {
+    "marks": [
+     {
+      "form": "clapped",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 4,
+      "token": 6
+     }
+    ],
+    "n": 6,
+    "pos": "v.",
+    "word": "clap",
+    "zh": "拍（手）；鼓（掌）"
+   },
+   {
+    "marks": [
+     {
+      "form": "dotted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "dot",
+    "zh": "點綴；打點"
+   },
+   {
+    "marks": [
+     {
+      "form": "firm",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 3
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "firm",
+    "zh": "使穩固；使牢固；變堅實"
+   },
+   {
+    "marks": [
+     {
+      "form": "further",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 13
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "further",
+    "zh": "進一步；促進；助長"
+   },
+   {
+    "marks": [
+     {
+      "form": "posed",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 1
+     }
+    ],
+    "n": 10,
+    "pos": "v.",
+    "word": "pose",
+    "zh": "擺姿勢"
+   },
+   {
+    "marks": [
+     {
+      "form": "swallowed",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
+    "n": 11,
+    "pos": "v.",
+    "word": "swallow",
+    "zh": "吞嚥"
+   },
+   {
+    "marks": [
+     {
+      "form": "beginner",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
+    "n": 12,
+    "pos": "n.",
+    "word": "beginner",
+    "zh": "新手"
+   },
+   {
+    "marks": [
+     {
+      "form": "board",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
+    "n": 13,
+    "pos": "n.",
+    "word": "board",
+    "zh": "木板；膳食；車上；船上；董事會"
+   },
+   {
+    "marks": [
+     {
+      "form": "brand",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "brand",
+    "zh": "商標"
+   },
+   {
+    "marks": [
+     {
+      "form": "clothing",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "clothing",
+    "zh": "（總稱）衣服"
+   },
+   {
+    "marks": [
+     {
+      "form": "cotton",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "cotton",
+    "zh": "棉花"
+   },
+   {
+    "marks": [
+     {
+      "form": "damage",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "damage",
+    "zh": "損害"
+   },
+   {
+    "marks": [
+     {
+      "form": "flow",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "flow",
+    "zh": "流動"
+   },
+   {
+    "marks": [
+     {
+      "form": "handle",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 11
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "handle",
+    "zh": "把手"
+   },
+   {
+    "marks": [
+     {
+      "form": "lemonade",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "lemonade",
+    "zh": "檸檬水"
+   },
+   {
+    "marks": [
+     {
+      "form": "lightning",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "lightning",
+    "zh": "閃電"
+   },
+   {
+    "marks": [
+     {
+      "form": "nephew",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
+    "n": 22,
+    "pos": "n.",
+    "word": "nephew",
+    "zh": "侄子；外甥"
+   },
+   {
+    "marks": [
+     {
+      "form": "poem",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
+    "n": 23,
+    "pos": "n.",
+    "word": "poem",
+    "zh": "詩"
+   },
+   {
+    "marks": [
+     {
+      "form": "pot",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 24,
+    "pos": "n.",
+    "word": "pot",
+    "zh": "罐；鍋"
+   },
+   {
+    "marks": [
+     {
+      "form": "region",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 14
+     }
+    ],
+    "n": 25,
+    "pos": "n.",
+    "word": "region",
+    "zh": "地區"
+   },
+   {
+    "marks": [
+     {
+      "form": "socks",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 26,
+    "pos": "n.",
+    "word": "sock",
+    "zh": "短襪"
    }
   ]
  }

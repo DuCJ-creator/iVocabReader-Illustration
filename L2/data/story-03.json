@@ -152,8 +152,8 @@
       "zh": "她得知，幾年前村民們投票並做出了保存這座城堡的決定。"
      },
      {
-      "en": "They felt they could not do without this piece of their history, and the work was finished with little damage to the old building.",
-      "zh": "他們覺得不能沒有這段屬於他們的歷史，而修復工程完成時，這座老建築幾乎沒有受到損傷。"
+      "en": "To the villagers, the castle was a piece of their history; they felt they simply could not do without, and the work was finished with little damage to the old building.",
+      "zh": "對村民來說，這座城堡是他們歷史的一部分；他們覺得實在不能沒有它，而修復工程完成時，這座老建築幾乎沒有受到損傷。"
      },
      {
       "en": "The castle's halls echoed with history, and Sarah could almost hear the footsteps of those who had walked there long ago.",
@@ -209,138 +209,345 @@
   "unit": 3,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "generous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "generous",
     "zh": "慷慨的"
    },
    {
+    "marks": [
+     {
+      "form": "lovely",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "lovely",
     "zh": "動人的"
    },
    {
+    "marks": [
+     {
+      "form": "ugly",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "ugly",
     "zh": "醜的"
    },
    {
+    "marks": [
+     {
+      "form": "used",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "used",
     "zh": "習慣於；舊的；用舊了的"
    },
    {
+    "marks": [
+     {
+      "form": "bottled",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "bottle",
     "zh": "把……裝入瓶中；約束"
    },
    {
+    "marks": [
+     {
+      "form": "puzzled",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "puzzle",
     "zh": "使迷惑"
    },
    {
+    "marks": [
+     {
+      "form": "sorting",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "sort",
     "zh": "把……分類"
    },
    {
+    "marks": [
+     {
+      "form": "backward",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 19
+     }
+    ],
     "n": 8,
     "pos": "adv.",
     "word": "backward",
     "zh": "向後地；落後地"
    },
    {
+    "marks": [
+     {
+      "form": "without",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 18
+     }
+    ],
     "n": 9,
     "pos": "adv.",
     "word": "without",
     "zh": "在沒有（或缺少）的情況下"
    },
    {
+    "marks": [
+     {
+      "form": "burgers",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 13
+     }
+    ],
     "n": 10,
     "pos": "n.",
     "word": "burger",
     "zh": "漢堡牛肉餅"
    },
    {
+    "marks": [
+     {
+      "form": "candle",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "candle",
     "zh": "蠟燭"
    },
    {
+    "marks": [
+     {
+      "form": "carpets",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "carpet",
     "zh": "地毯"
    },
    {
+    "marks": [
+     {
+      "form": "cassette",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "cassette",
     "zh": "卡式磁帶"
    },
    {
+    "marks": [
+     {
+      "form": "castle",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "castle",
     "zh": "城堡"
    },
    {
+    "marks": [
+     {
+      "form": "decision",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "decision",
     "zh": "決定"
    },
    {
+    "marks": [
+     {
+      "form": "dolphin",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 22
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "dolphin",
     "zh": "海豚"
    },
    {
+    "marks": [
+     {
+      "form": "hum",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "hum",
     "zh": "嗡嗡聲"
    },
    {
+    "marks": [
+     {
+      "form": "male",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "male",
     "zh": "男性；雄性動物"
    },
    {
+    "marks": [
+     {
+      "form": "museum",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "museum",
     "zh": "博物館"
    },
    {
+    "marks": [
+     {
+      "form": "objects",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "object",
     "zh": "物件"
    },
    {
+    "marks": [
+     {
+      "form": "sandwiches",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "sandwich",
     "zh": "三明治"
    },
    {
+    "marks": [
+     {
+      "form": "swings",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "swing",
     "zh": "鞦韆；搖擺音樂"
    },
    {
+    "marks": [
+     {
+      "form": "visitor",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "visitor",

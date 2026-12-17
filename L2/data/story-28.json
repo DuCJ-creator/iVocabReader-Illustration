@@ -60,137 +60,6 @@
  "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
   "code": "L2U28",
-  "title_en": "The Dentist with a Dream",
-  "title_zh": "有夢想的牙醫",
-  "unit": 28,
-  "vocabulary": [
-   {
-    "n": 1,
-    "pos": "adj.",
-    "word": "cream",
-    "zh": "奶油色的；乳黃色的"
-   },
-   {
-    "n": 2,
-    "pos": "adj.",
-    "word": "entire",
-    "zh": "全部的"
-   },
-   {
-    "n": 3,
-    "pos": "adj.",
-    "word": "skilled",
-    "zh": "熟練的；有技能的"
-   },
-   {
-    "n": 4,
-    "pos": "v.",
-    "word": "boil",
-    "zh": "（水等）沸騰；開；滾"
-   },
-   {
-    "n": 5,
-    "pos": "v.",
-    "word": "fit",
-    "zh": "合身；適合"
-   },
-   {
-    "n": 6,
-    "pos": "n.",
-    "word": "flute",
-    "zh": "長笛；用長笛奏（樂曲）"
-   },
-   {
-    "n": 7,
-    "pos": "v.",
-    "word": "forgive",
-    "zh": "原諒"
-   },
-   {
-    "n": 8,
-    "pos": "v.",
-    "word": "spot",
-    "zh": "沾污；察出"
-   },
-   {
-    "n": 9,
-    "pos": "v.",
-    "word": "title",
-    "zh": "加標題於；授頭銜於"
-   },
-   {
-    "n": 10,
-    "pos": "adv.",
-    "word": "rather",
-    "zh": "寧可；頗為"
-   },
-   {
-    "n": 11,
-    "pos": "prep.",
-    "word": "within",
-    "zh": "在……裡；不超過"
-   },
-   {
-    "n": 12,
-    "pos": "n.",
-    "word": "bedroom",
-    "zh": "臥房"
-   },
-   {
-    "n": 13,
-    "pos": "n.",
-    "word": "cart",
-    "zh": "手推車"
-   },
-   {
-    "n": 14,
-    "pos": "n.",
-    "word": "clerk",
-    "zh": "店員；辦事員；職員"
-   },
-   {
-    "n": 15,
-    "pos": "n.",
-    "word": "dentist",
-    "zh": "牙醫"
-   },
-   {
-    "n": 16,
-    "pos": "n.",
-    "word": "doughnut",
-    "zh": "油炸圈餅"
-   },
-   {
-    "n": 17,
-    "pos": "n.",
-    "word": "field",
-    "zh": "原野；田賽場地；野外"
-   },
-   {
-    "n": 18,
-    "pos": "n.",
-    "word": "fisherman",
-    "zh": "漁夫"
-   },
-   {
-    "n": 19,
-    "pos": "n.",
-    "word": "interview",
-    "zh": "面談；採訪"
-   },
-   {
-    "n": 20,
-    "pos": "n.",
-    "word": "metro",
-    "zh": "地下鐵道"
-   },
-   {
-    "n": 21,
-    "pos": "n.",
-    "word": "sign",
-    "zh": "記號；徵兆；符號；標誌"
-   }
-  ],
   "pages": [
    {
     "page": 1,
@@ -354,6 +223,326 @@
       "zh": "Luca 第一次原諒了自己沒有早一點追逐夢想。"
      }
     ]
+   }
+  ],
+  "title_en": "The Dentist with a Dream",
+  "title_zh": "有夢想的牙醫",
+  "unit": 28,
+  "vocabulary": [
+   {
+    "marks": [
+     {
+      "form": "cream",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
+    "n": 1,
+    "pos": "adj.",
+    "word": "cream",
+    "zh": "奶油色的；乳黃色的"
+   },
+   {
+    "marks": [
+     {
+      "form": "entire",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
+    "n": 2,
+    "pos": "adj.",
+    "word": "entire",
+    "zh": "全部的"
+   },
+   {
+    "marks": [
+     {
+      "form": "skilled",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
+    "n": 3,
+    "pos": "adj.",
+    "word": "skilled",
+    "zh": "熟練的；有技能的"
+   },
+   {
+    "marks": [
+     {
+      "form": "boil",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 11
+     }
+    ],
+    "n": 4,
+    "pos": "v.",
+    "word": "boil",
+    "zh": "（水等）沸騰；開；滾"
+   },
+   {
+    "marks": [
+     {
+      "form": "fit",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 19
+     }
+    ],
+    "n": 5,
+    "pos": "v.",
+    "word": "fit",
+    "zh": "合身；適合"
+   },
+   {
+    "marks": [
+     {
+      "form": "flute",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
+    "n": 6,
+    "pos": "n.",
+    "word": "flute",
+    "zh": "長笛；用長笛奏（樂曲）"
+   },
+   {
+    "marks": [
+     {
+      "form": "forgave",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
+    "n": 7,
+    "pos": "v.",
+    "word": "forgive",
+    "zh": "原諒"
+   },
+   {
+    "marks": [
+     {
+      "form": "spotted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 8,
+    "pos": "v.",
+    "word": "spot",
+    "zh": "沾污；察出"
+   },
+   {
+    "marks": [
+     {
+      "form": "titled",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 10
+     }
+    ],
+    "n": 9,
+    "pos": "v.",
+    "word": "title",
+    "zh": "加標題於；授頭銜於"
+   },
+   {
+    "marks": [
+     {
+      "form": "rather",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 5,
+      "token": 5
+     }
+    ],
+    "n": 10,
+    "pos": "adv.",
+    "word": "rather",
+    "zh": "寧可；頗為"
+   },
+   {
+    "marks": [
+     {
+      "form": "within",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
+    "n": 11,
+    "pos": "prep.",
+    "word": "within",
+    "zh": "在……裡；不超過"
+   },
+   {
+    "marks": [
+     {
+      "form": "bedroom",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
+    "n": 12,
+    "pos": "n.",
+    "word": "bedroom",
+    "zh": "臥房"
+   },
+   {
+    "marks": [
+     {
+      "form": "cart",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
+    "n": 13,
+    "pos": "n.",
+    "word": "cart",
+    "zh": "手推車"
+   },
+   {
+    "marks": [
+     {
+      "form": "clerks",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
+    "n": 14,
+    "pos": "n.",
+    "word": "clerk",
+    "zh": "店員；辦事員；職員"
+   },
+   {
+    "marks": [
+     {
+      "form": "dentist",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
+    "n": 15,
+    "pos": "n.",
+    "word": "dentist",
+    "zh": "牙醫"
+   },
+   {
+    "marks": [
+     {
+      "form": "doughnut",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
+    "n": 16,
+    "pos": "n.",
+    "word": "doughnut",
+    "zh": "油炸圈餅"
+   },
+   {
+    "marks": [
+     {
+      "form": "field",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
+    "n": 17,
+    "pos": "n.",
+    "word": "field",
+    "zh": "原野；田賽場地；野外"
+   },
+   {
+    "marks": [
+     {
+      "form": "fisherman",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
+    "n": 18,
+    "pos": "n.",
+    "word": "fisherman",
+    "zh": "漁夫"
+   },
+   {
+    "marks": [
+     {
+      "form": "interview",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
+    "n": 19,
+    "pos": "n.",
+    "word": "interview",
+    "zh": "面談；採訪"
+   },
+   {
+    "marks": [
+     {
+      "form": "metro",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 18
+     }
+    ],
+    "n": 20,
+    "pos": "n.",
+    "word": "metro",
+    "zh": "地下鐵道"
+   },
+   {
+    "marks": [
+     {
+      "form": "sign",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
+    "n": 21,
+    "pos": "n.",
+    "word": "sign",
+    "zh": "記號；徵兆；符號；標誌"
    }
   ]
  }

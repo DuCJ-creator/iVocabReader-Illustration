@@ -222,210 +222,525 @@
   "unit": 22,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "fair",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "fair",
     "zh": "公平的；美好的"
    },
    {
+    "marks": [
+     {
+      "form": "foolish",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "foolish",
     "zh": "愚蠢的"
    },
    {
+    "marks": [
+     {
+      "form": "male",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "male",
     "zh": "男性的"
    },
    {
+    "marks": [
+     {
+      "form": "peaceful",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "peaceful",
     "zh": "寧靜的；和平的"
    },
    {
+    "marks": [
+     {
+      "form": "pleasant",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "pleasant",
     "zh": "愉快的；美好的"
    },
    {
+    "marks": [
+     {
+      "form": "principal",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "principal",
     "zh": "主要的；本金的"
    },
    {
+    "marks": [
+     {
+      "form": "rainy",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 7,
     "pos": "adj.",
     "word": "rainy",
     "zh": "下雨的；多雨的"
    },
    {
+    "marks": [
+     {
+      "form": "terrific",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 8,
     "pos": "adj.",
     "word": "terrific",
     "zh": "非常好的；可怕的"
    },
    {
+    "marks": [
+     {
+      "form": "amounted",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "amount",
     "zh": "合計"
    },
    {
+    "marks": [
+     {
+      "form": "delay",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "delay",
     "zh": "延緩；使延期"
    },
    {
+    "marks": [
+     {
+      "form": "pack",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "pack",
     "zh": "包裝"
    },
    {
+    "marks": [
+     {
+      "form": "packaged",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "package",
     "zh": "把...打包；包裝"
    },
    {
+    "marks": [
+     {
+      "form": "Although",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 0
+     }
+    ],
     "n": 13,
     "pos": "conj.",
     "word": "although",
     "zh": "雖然"
    },
    {
+    "marks": [
+     {
+      "form": "apron",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "apron",
     "zh": "圍裙；工作裙"
    },
    {
+    "marks": [
+     {
+      "form": "brain",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "brain",
     "zh": "腦；智力"
    },
    {
+    "marks": [
+     {
+      "form": "computers",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "computer",
     "zh": "電腦"
    },
    {
+    "marks": [
+     {
+      "form": "county",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "county",
     "zh": "郡； 縣"
    },
    {
+    "marks": [
+     {
+      "form": "desire",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "desire",
     "zh": "渴望"
    },
    {
+    "marks": [
+     {
+      "form": "dumpling",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "dumpling",
     "zh": "餃子"
    },
    {
+    "marks": [
+     {
+      "form": "elevator",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 5
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "elevator",
     "zh": "電梯；升降機"
    },
    {
+    "marks": [
+     {
+      "form": "event",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 18
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "event",
     "zh": "事件"
    },
    {
+    "marks": [
+     {
+      "form": "gardener",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "gardener",
     "zh": "園丁；花匠"
    },
    {
+    "marks": [
+     {
+      "form": "guy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "guy",
     "zh": "傢伙；人"
    },
    {
+    "marks": [
+     {
+      "form": "hippo",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "hippo",
     "zh": "河馬"
    },
    {
+    "marks": [
+     {
+      "form": "poet",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "poet",
     "zh": "詩人"
    },
    {
+    "marks": [
+     {
+      "form": "post",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 3
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "post",
     "zh": "郵件；柱；樁；崗位；站；交易所"
    },
    {
+    "marks": [
+     {
+      "form": "pounds",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 7
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "pound",
     "zh": "磅"
    },
    {
+    "marks": [
+     {
+      "form": "refrigerator",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "refrigerator",
     "zh": "電冰箱"
    },
    {
+    "marks": [
+     {
+      "form": "relationships",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 29,
     "pos": "n.",
     "word": "relationship",
     "zh": "關係"
    },
    {
+    "marks": [
+     {
+      "form": "reviews",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 1
+     }
+    ],
     "n": 30,
     "pos": "n.",
     "word": "review",
     "zh": "複習；評論"
    },
    {
+    "marks": [
+     {
+      "form": "soccer",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 8
+     }
+    ],
     "n": 31,
     "pos": "n.",
     "word": "soccer",
     "zh": "足球"
    },
    {
+    "marks": [
+     {
+      "form": "spread",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 32,
     "pos": "n.",
     "word": "spread",
     "zh": "蔓延；普及；價格差異"
    },
    {
+    "marks": [
+     {
+      "form": "sticks",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 33,
     "pos": "n.",
     "word": "stick",
     "zh": "棍；棒；杖；枝條"
    },
    {
+    "marks": [
+     {
+      "form": "stranger",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 34,
     "pos": "n.",
     "word": "stranger",
     "zh": "陌生人"
    },
    {
+    "marks": [
+     {
+      "form": "worth",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 35,
     "pos": "n.",
     "word": "worth",

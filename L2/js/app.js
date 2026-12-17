@@ -5,8 +5,9 @@
    - English text with per-sentence Traditional Chinese toggle
    - browser speechSynthesis (en-US): whole page, single sentence, word,
      stop, slower speed, current-sentence highlight
-   - vocabulary highlighting incl. irregular inflected forms; tap a word
-     for its part of speech / Chinese meaning / pronunciation
+   - vocabulary highlighting at the POS-checked positions recorded in each
+     entry's marks[] (only the first occurrence matching the listed part of
+     speech); tap a word for its part of speech / Chinese meaning / pronunciation
    Story data loads from data/story-XX.json; when fetch() is unavailable
    (e.g. file://), the generated js/data-fallback.js copy is used instead. */
 (function () {
@@ -17,74 +18,56 @@
   var CATALOG_BY_UNIT = {};
   CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
 
-  /* ---------------- vocabulary matching (ported from the space) ---------------- */
+  /* ---------------- vocabulary marks (POS-checked positions) ---------------- */
 
-  // Irregular inflected forms that appear in the stories and cannot be
-  // reduced to their vocabulary entry by suffix rules alone.
-  var IRREGULAR_FORMS = {
-    began: "begin", won: "win", wore: "wear", mice: "mouse", wrote: "write",
-    rang: "ring", held: "hold", became: "become", told: "tell", felt: "feel",
-    lying: "lie", lighter: "light", geese: "goose", blew: "blow", blown: "blow",
-    took: "take", grown: "grow", threw: "throw", heard: "hear", met: "meet",
-    dug: "dig", shook: "shake", leaves: "leaf", laid: "lay",
-    policemen: "policeman", spent: "spend", wound: "wind", had: "have"
-  };
-
-  function buildVocabMap(story) {
-    // A unit may list the same word twice with different parts of speech
-    // (e.g. Unit 4 "front"); the first entry wins for in-text highlighting,
-    // and both stay in the end-of-story vocabulary list.
+  // Each vocabulary entry carries marks[]: the exact occurrences in the story
+  // where the word is used with the part of speech listed for that entry
+  // ({page, sentence, token, form, occurrence}; page is 1-based, sentence and
+  // token are 0-based within the page / sentence). Only those positions are
+  // highlighted, so e.g. Unit 31 "absent himself" (verb) is marked for the verb entry
+  // but the adjective "was absent" is marked for the adjective entry. Entries with marks: [] stay in the vocabulary list unmarked, and
+  // same-word entries with different parts of speech are told apart by their
+  // own marks. Tokenising must treat the curly apostrophe as an apostrophe,
+  // matching how the token indexes were counted.
+  function buildVocabByN(story) {
     var map = {};
-    story.vocabulary.forEach(function (v) {
-      var key = v.word.toLowerCase();
-      if (!(key in map)) map[key] = v;
-    });
+    story.vocabulary.forEach(function (v) { map[v.n] = v; });
     return map;
   }
 
-  // Finds the vocabulary entry a word in the text belongs to, allowing simple
-  // inflections (shots -> shot, handed -> hand, making -> make, radioed -> radio).
-  function vocabFor(map, token) {
-    var t = token.toLowerCase();
-    if (map[t]) return map[t];
-    var irregular = IRREGULAR_FORMS[t];
-    if (irregular && map[irregular]) return map[irregular];
-    var candidates = [];
-    if (t.endsWith("n't")) candidates.push(t.slice(0, -3));
-    if (t.endsWith("'s")) candidates.push(t.slice(0, -2));
-    if (t.endsWith("ies") && t.length > 3) candidates.push(t.slice(0, -3) + "y");
-    if (t.endsWith("ied") && t.length > 3) candidates.push(t.slice(0, -3) + "y");
-    if (t.endsWith("ing")) {
-      var baseIng = t.slice(0, -3);
-      candidates.push(baseIng, baseIng + "e");
-      if (baseIng.length > 1 && baseIng[baseIng.length - 1] === baseIng[baseIng.length - 2]) {
-        candidates.push(baseIng.slice(0, -1));
-      }
-    }
-    if (t.endsWith("ed")) {
-      var baseEd = t.slice(0, -2);
-      candidates.push(baseEd, baseEd + "e", t.slice(0, -1));
-      if (baseEd.length > 1 && baseEd[baseEd.length - 1] === baseEd[baseEd.length - 2]) {
-        candidates.push(baseEd.slice(0, -1));
-      }
-    }
-    if (t.endsWith("es")) candidates.push(t.slice(0, -2));
-    if (t.endsWith("s")) candidates.push(t.slice(0, -1));
-    for (var i = 0; i < candidates.length; i++) {
-      if (map[candidates[i]]) return map[candidates[i]];
-    }
-    return undefined;
+  function buildMarkIndex(story) {
+    var index = {};
+    story.vocabulary.forEach(function (v) {
+      (v.marks || []).forEach(function (mk) {
+        index[mk.page + "|" + mk.sentence + "|" + mk.token] = { vocab: v, form: mk.form };
+      });
+    });
+    return index;
   }
 
-  // Splits a sentence into plain / vocabulary parts.
-  function splitSentence(map, en) {
+  // Splits a sentence into plain / vocabulary parts using the mark index.
+  function splitSentence(markIndex, pageNo, sentenceIdx, en) {
     var parts = [];
-    var re = /[A-Za-z]+(?:'[A-Za-z]+)?/g;
-    var last = 0, m;
+    var re = /[A-Za-z]+(?:['\u2019][A-Za-z]+)?/g;
+    var last = 0, tokenIdx = 0, m;
     while ((m = re.exec(en)) !== null) {
       if (m.index > last) parts.push({ text: en.slice(last, m.index) });
-      parts.push({ text: m[0], vocab: vocabFor(map, m[0]) });
+      var hit = markIndex[pageNo + "|" + sentenceIdx + "|" + tokenIdx];
+      var vocab = undefined;
+      if (hit) {
+        // Guard against stale marks after a text edit: never mark a token
+        // whose form no longer matches the recorded one.
+        if (m[0].replace(/\u2019/g, "'").toLowerCase() === String(hit.form).toLowerCase()) {
+          vocab = hit.vocab;
+        } else if (window.console && console.warn) {
+          console.warn("Vocabulary mark mismatch at page " + pageNo +
+            ", sentence " + sentenceIdx + ", token " + tokenIdx +
+            ": expected \"" + hit.form + "\", found \"" + m[0] + "\"");
+        }
+      }
+      parts.push({ text: m[0], vocab: vocab });
       last = m.index + m[0].length;
+      tokenIdx += 1;
     }
     if (last < en.length) parts.push({ text: en.slice(last) });
     return parts;
@@ -213,7 +196,7 @@
   var storyCache = {};
   function loadStory(unit) {
     if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
-    var url = "data/story-" + pad2(unit) + ".json";
+    var url = "data/story-" + pad2(unit) + ".json?v=2";
     var fromFallback = function () {
       var s = (window.IVOCAB_STORIES || {})[unit];
       if (!s) throw new Error("找不到故事資料");
@@ -325,7 +308,7 @@
 
   /* ---------------- reader ---------------- */
 
-  var current = null; // { story, slide, vocabMap, alreadyFinished }
+  var current = null; // { story, slide, vocabByN, markIndex, alreadyFinished }
 
   function openReader(unit, slide) {
     loadStory(unit).then(function (story) {
@@ -333,7 +316,8 @@
       current = {
         story: story,
         slide: slide,
-        vocabMap: buildVocabMap(story),
+        vocabByN: buildVocabByN(story),
+        markIndex: buildMarkIndex(story),
         alreadyFinished: !!(p && p.finished)
       };
       try { history.replaceState(null, "", "#story-" + unit); } catch (e) { /* file:// */ }
@@ -423,18 +407,18 @@
     } else if (page) {
       var seenVocab = {};
       story.pages.slice(0, slide - 1).forEach(function (pg) {
-        pg.sentences.forEach(function (sn) {
-          splitSentence(current.vocabMap, sn.en).forEach(function (pt) {
+        pg.sentences.forEach(function (sn, snIdx) {
+          splitSentence(current.markIndex, pg.page, snIdx, sn.en).forEach(function (pt) {
             if (pt.vocab) seenVocab[pt.vocab.n] = true;
           });
         });
       });
       var sentences = page.sentences.map(function (sentence, idx) {
-        var parts = splitSentence(current.vocabMap, sentence.en).map(function (part) {
+        var parts = splitSentence(current.markIndex, page.page, idx, sentence.en).map(function (part) {
           if (part.vocab) {
             var sup = "";
             if (!seenVocab[part.vocab.n]) { seenVocab[part.vocab.n] = true; sup = '<sup class="vocab-n">' + part.vocab.n + "</sup>"; }
-            return '<button type="button" class="vocab-word" data-word="' + esc(part.vocab.word.toLowerCase()) +
+            return '<button type="button" class="vocab-word" data-vocab-n="' + part.vocab.n +
               '" aria-label="生詞 ' + part.vocab.n + " " + esc(part.vocab.word) + "，" + esc(part.vocab.pos) + " " + esc(part.vocab.zh) + '">' +
               esc(part.text) + sup + "</button>";
           }
@@ -520,7 +504,7 @@
       var wordBtn = e.target.closest(".vocab-word");
       if (wordBtn) {
         e.stopPropagation();
-        var entry = current.vocabMap[wordBtn.getAttribute("data-word")];
+        var entry = current.vocabByN[wordBtn.getAttribute("data-vocab-n")];
         if (entry) openPopover(entry);
         return;
       }

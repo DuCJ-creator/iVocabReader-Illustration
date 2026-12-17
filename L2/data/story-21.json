@@ -201,162 +201,405 @@
   "unit": 21,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "brief",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "brief",
     "zh": "短暫的"
    },
    {
+    "marks": [
+     {
+      "form": "avoid",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 2,
     "pos": "v.",
     "word": "avoid",
     "zh": "避免"
    },
    {
+    "marks": [
+     {
+      "form": "desired",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 1
+     }
+    ],
     "n": 3,
     "pos": "v.",
     "word": "desire",
     "zh": "渴望；要求"
    },
    {
+    "marks": [
+     {
+      "form": "distance",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 2
+     }
+    ],
     "n": 4,
     "pos": "v.",
     "word": "distance",
     "zh": "使疏遠； 拉開距離"
    },
    {
+    "marks": [
+     {
+      "form": "match",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "match",
     "zh": "相配"
    },
    {
+    "marks": [
+     {
+      "form": "progressing",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "progress",
     "zh": "前進；進行；上進；進步"
    },
    {
+    "marks": [
+     {
+      "form": "traffick",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "traffick",
     "zh": "在…上通行；交易"
    },
    {
+    "marks": [
+     {
+      "form": "anywhere",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 8,
     "pos": "adv.",
     "word": "anywhere",
     "zh": "任何地方"
    },
    {
+    "marks": [
+     {
+      "form": "Further",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 0
+     }
+    ],
     "n": 9,
     "pos": "adv.",
     "word": "further",
     "zh": "而且；再者"
    },
    {
+    "marks": [
+     {
+      "form": "hardly",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 10,
     "pos": "adv.",
     "word": "hardly",
     "zh": "幾乎不"
    },
    {
+    "marks": [
+     {
+      "form": "worth",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 13
+     }
+    ],
     "n": 11,
     "pos": "adj.",
     "word": "worth",
     "zh": "值得（做...）； 有...價值"
    },
    {
+    "marks": [
+     {
+      "form": "attention",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "attention",
     "zh": "注意；專心"
    },
    {
+    "marks": [
+     {
+      "form": "beads",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "bead",
     "zh": "有孔小珠"
    },
    {
+    "marks": [
+     {
+      "form": "cure",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "cure",
     "zh": "藥物；療法；治療；措施"
    },
    {
+    "marks": [
+     {
+      "form": "earthquake",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "earthquake",
     "zh": "地震"
    },
    {
+    "marks": [
+     {
+      "form": "enjoyment",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "enjoyment",
     "zh": "樂趣"
    },
    {
+    "marks": [
+     {
+      "form": "hall",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "hall",
     "zh": "大廳；講堂"
    },
    {
+    "marks": [
+     {
+      "form": "height",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "height",
     "zh": "高度"
    },
    {
+    "marks": [
+     {
+      "form": "hero",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "hero",
     "zh": "英雄"
    },
    {
+    "marks": [
+     {
+      "form": "magic",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "magic",
     "zh": "魔術； 法術； 魔力"
    },
    {
+    "marks": [
+     {
+      "form": "organ",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "organ",
     "zh": "管風琴；器官"
    },
    {
+    "marks": [
+     {
+      "form": "press",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "press",
     "zh": "新聞輿論"
    },
    {
+    "marks": [
+     {
+      "form": "rectangle",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "rectangle",
     "zh": "長方形"
    },
    {
+    "marks": [
+     {
+      "form": "shrimp",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "shrimp",
     "zh": "蝦子"
    },
    {
+    "marks": [
+     {
+      "form": "tangerines",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "tangerine",
     "zh": "橘子"
    },
    {
+    "marks": [
+     {
+      "form": "track",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 20
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "track",
     "zh": "行蹤；軌道"
    },
    {
+    "marks": [
+     {
+      "form": "voters",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 1
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "voter",

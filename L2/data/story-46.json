@@ -205,156 +205,390 @@
   "unit": 46,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "measurable",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "measurable",
     "zh": "可測量的；可預見的"
    },
    {
+    "marks": [
+     {
+      "form": "national",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 16
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "national",
     "zh": "國家的"
    },
    {
+    "marks": [
+     {
+      "form": "straight",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "straight",
     "zh": "直的"
    },
    {
+    "marks": [
+     {
+      "form": "usual",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "usual",
     "zh": "例常的；平常的"
    },
    {
+    "marks": [
+     {
+      "form": "brush",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "brush",
     "zh": "刷"
    },
    {
+    "marks": [
+     {
+      "form": "completed",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "complete",
     "zh": "完成"
    },
    {
+    "marks": [
+     {
+      "form": "curtained",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 3
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "curtain",
     "zh": "（用簾子）遮掉"
    },
    {
+    "marks": [
+     {
+      "form": "deliver",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "deliver",
     "zh": "遞送；發表；傳達"
    },
    {
+    "marks": [
+     {
+      "form": "develop",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 4
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "develop",
     "zh": "發展；開發"
    },
    {
+    "marks": [
+     {
+      "form": "nodded",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 17
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "nod",
     "zh": "點頭"
    },
    {
+    "marks": [
+     {
+      "form": "praised",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "praise",
     "zh": "讚美"
    },
    {
+    "marks": [
+     {
+      "form": "pump",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "pump",
     "zh": "跳動；用泵輸送"
    },
    {
+    "marks": [
+     {
+      "form": "respect",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 13,
     "pos": "v.",
     "word": "respect",
     "zh": "尊敬；尊重"
    },
    {
+    "marks": [
+     {
+      "form": "slip",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 14,
     "pos": "v.",
     "word": "slip",
     "zh": "滑動；鬆脫；溜過"
    },
    {
+    "marks": [
+     {
+      "form": "sweep",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 10
+     }
+    ],
     "n": 15,
     "pos": "v.",
     "word": "sweep",
     "zh": "掃"
    },
    {
+    "marks": [
+     {
+      "form": "belt",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 14
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "belt",
     "zh": "腰帶"
    },
    {
+    "marks": [
+     {
+      "form": "chopsticks",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 19
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "chopstick",
     "zh": "筷子"
    },
    {
+    "marks": [
+     {
+      "form": "claim",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 8
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "claim",
     "zh": "主張"
    },
    {
+    "marks": [
+     {
+      "form": "Confucius",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 17
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "Confucius",
     "zh": "孔子"
    },
    {
+    "marks": [
+     {
+      "form": "error",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 9
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "error",
     "zh": "錯誤"
    },
    {
+    "marks": [
+     {
+      "form": "hanger",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "hanger",
     "zh": "衣架"
    },
    {
+    "marks": [
+     {
+      "form": "industry",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "industry",
     "zh": "企業；行業"
    },
    {
+    "marks": [
+     {
+      "form": "melon",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 12
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "melon",
     "zh": "瓜"
    },
    {
+    "marks": [
+     {
+      "form": "spelling",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 8
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "spelling",
     "zh": "拼字；拼寫；拼法"
    },
    {
+    "marks": [
+     {
+      "form": "swan",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 9
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "swan",
     "zh": "天鵝"
    },
    {
+    "marks": [
+     {
+      "form": "tongue",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "tongue",

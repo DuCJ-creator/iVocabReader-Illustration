@@ -222,186 +222,465 @@
   "unit": 41,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "asleep",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 8
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "asleep",
     "zh": "睡著的"
    },
    {
+    "marks": [
+     {
+      "form": "cloudy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "cloudy",
     "zh": "多雲的；陰天的"
    },
    {
+    "marks": [
+     {
+      "form": "eastern",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "eastern",
     "zh": "東方的；東部的"
    },
    {
+    "marks": [
+     {
+      "form": "helpful",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 4,
     "pos": "adj.",
     "word": "helpful",
     "zh": "有益的；有幫助的；樂於助人的"
    },
    {
+    "marks": [
+     {
+      "form": "polite",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 11
+     }
+    ],
     "n": 5,
     "pos": "adj.",
     "word": "polite",
     "zh": "有禮貌的"
    },
    {
+    "marks": [
+     {
+      "form": "rapid",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 4
+     }
+    ],
     "n": 6,
     "pos": "adj.",
     "word": "rapid",
     "zh": "迅速的"
    },
    {
+    "marks": [
+     {
+      "form": "aid",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "aid",
     "zh": "幫助；有助於"
    },
    {
+    "marks": [
+     {
+      "form": "blind",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 15
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "blind",
     "zh": "使看不見"
    },
    {
+    "marks": [
+     {
+      "form": "conflict",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 4
+     }
+    ],
     "n": 9,
     "pos": "v.",
     "word": "conflict",
     "zh": "矛盾；衝突"
    },
    {
+    "marks": [
+     {
+      "form": "drug",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 5
+     }
+    ],
     "n": 10,
     "pos": "v.",
     "word": "drug",
     "zh": "使服麻醉藥；使服毒品"
    },
    {
+    "marks": [
+     {
+      "form": "form",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 9
+     }
+    ],
     "n": 11,
     "pos": "v.",
     "word": "form",
     "zh": "形成；組成"
    },
    {
+    "marks": [
+     {
+      "form": "Imagine",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 5,
+      "token": 0
+     }
+    ],
     "n": 12,
     "pos": "v.",
     "word": "imagine",
     "zh": "想像"
    },
    {
+    "marks": [
+     {
+      "form": "phrase",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 13,
     "pos": "v.",
     "word": "phrase",
     "zh": "用言語表達"
    },
    {
+    "marks": [
+     {
+      "form": "sign",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 14,
     "pos": "v.",
     "word": "sign",
     "zh": "簽字；做信號"
    },
    {
+    "marks": [
+     {
+      "form": "supply",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 15,
     "pos": "v.",
     "word": "supply",
     "zh": "供給；供應"
    },
    {
+    "marks": [
+     {
+      "form": "track",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 16,
     "pos": "v.",
     "word": "track",
     "zh": "跟蹤；追蹤；沿著（道路）走"
    },
    {
+    "marks": [
+     {
+      "form": "daily",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 15
+     }
+    ],
     "n": 17,
     "pos": "adv.",
     "word": "daily",
     "zh": "每日；每天"
    },
    {
+    "marks": [
+     {
+      "form": "bark",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 9
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "bark",
     "zh": "吠聲；樹皮"
    },
    {
+    "marks": [
+     {
+      "form": "bottles",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 2
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "bottle",
     "zh": "瓶子"
    },
    {
+    "marks": [
+     {
+      "form": "branch",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "branch",
     "zh": "樹枝；支部"
    },
    {
+    "marks": [
+     {
+      "form": "buns",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "bun",
     "zh": "小圓麵包"
    },
    {
+    "marks": [
+     {
+      "form": "diary",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 5
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "diary",
     "zh": "日記"
    },
    {
+    "marks": [
+     {
+      "form": "display",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 5
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "display",
     "zh": "展覽；展示"
    },
    {
+    "marks": [
+     {
+      "form": "fail",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 14
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "fail",
     "zh": "不及格"
    },
    {
+    "marks": [
+     {
+      "form": "hunt",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "hunt",
     "zh": "打獵；搜尋"
    },
    {
+    "marks": [
+     {
+      "form": "library",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "library",
     "zh": "圖書館"
    },
    {
+    "marks": [
+     {
+      "form": "match",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 4
+     }
+    ],
     "n": 27,
     "pos": "n.",
     "word": "match",
     "zh": "比賽"
    },
    {
+    "marks": [
+     {
+      "form": "prisoner",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 2
+     }
+    ],
     "n": 28,
     "pos": "n.",
     "word": "prisoner",
     "zh": "囚犯；俘虜"
    },
    {
+    "marks": [
+     {
+      "form": "term",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 29,
     "pos": "n.",
     "word": "term",
     "zh": "術語；學期"
    },
    {
+    "marks": [
+     {
+      "form": "typhoon",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 30,
     "pos": "n.",
     "word": "typhoon",
     "zh": "颱風"
    },
    {
+    "marks": [
+     {
+      "form": "yard",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 31,
     "pos": "n.",
     "word": "yard",

@@ -210,156 +210,390 @@
   "unit": 24,
   "vocabulary": [
    {
+    "marks": [
+     {
+      "form": "Golden",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 10
+     }
+    ],
     "n": 1,
     "pos": "adj.",
     "word": "golden",
     "zh": "金色的"
    },
    {
+    "marks": [
+     {
+      "form": "serious",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ],
     "n": 2,
     "pos": "adj.",
     "word": "serious",
     "zh": "嚴肅的；嚴重的；認真的"
    },
    {
+    "marks": [
+     {
+      "form": "wonderful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ],
     "n": 3,
     "pos": "adj.",
     "word": "wonderful",
     "zh": "很棒的；奇妙的"
    },
    {
+    "marks": [
+     {
+      "form": "club",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 4,
     "pos": "v.",
     "word": "club",
     "zh": "募集；捐獻；集資；用棍棒打"
    },
    {
+    "marks": [
+     {
+      "form": "detect",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 3
+     }
+    ],
     "n": 5,
     "pos": "v.",
     "word": "detect",
     "zh": "查出"
    },
    {
+    "marks": [
+     {
+      "form": "dialed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ],
     "n": 6,
     "pos": "v.",
     "word": "dial",
     "zh": "撥(電話號碼)"
    },
    {
+    "marks": [
+     {
+      "form": "glue",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 6
+     }
+    ],
     "n": 7,
     "pos": "v.",
     "word": "glue",
     "zh": "黏住；緊附"
    },
    {
+    "marks": [
+     {
+      "form": "hung",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 1
+     }
+    ],
     "n": 8,
     "pos": "v.",
     "word": "hang",
     "zh": "把…掛起；吊"
    },
    {
+    "marks": [
+     {
+      "form": "neither",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 9,
     "pos": "adv.",
     "word": "neither",
     "zh": "也不"
    },
    {
+    "marks": [
+     {
+      "form": "basement",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ],
     "n": 10,
     "pos": "n.",
     "word": "basement",
     "zh": "地下室"
    },
    {
+    "marks": [
+     {
+      "form": "caf",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ],
     "n": 11,
     "pos": "n.",
     "word": "café",
     "zh": "咖啡館"
    },
    {
+    "marks": [
+     {
+      "form": "cookers",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 14
+     }
+    ],
     "n": 12,
     "pos": "n.",
     "word": "cooker",
     "zh": "炊具"
    },
    {
+    "marks": [
+     {
+      "form": "copy",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 3
+     }
+    ],
     "n": 13,
     "pos": "n.",
     "word": "copy",
     "zh": "拷貝；副本"
    },
    {
+    "marks": [
+     {
+      "form": "envelopes",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 9
+     }
+    ],
     "n": 14,
     "pos": "n.",
     "word": "envelope",
     "zh": "信封"
    },
    {
+    "marks": [
+     {
+      "form": "hostess",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 1
+     }
+    ],
     "n": 15,
     "pos": "n.",
     "word": "hostess",
     "zh": "女主人"
    },
    {
+    "marks": [
+     {
+      "form": "loaves",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ],
     "n": 16,
     "pos": "n.",
     "word": "loaf",
     "zh": "一條(麵包)"
    },
    {
+    "marks": [
+     {
+      "form": "painter",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 16
+     }
+    ],
     "n": 17,
     "pos": "n.",
     "word": "painter",
     "zh": "油漆匠；畫家"
    },
    {
+    "marks": [
+     {
+      "form": "pile",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 18,
     "pos": "n.",
     "word": "pile",
     "zh": "一堆"
    },
    {
+    "marks": [
+     {
+      "form": "Rabbit",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ],
     "n": 19,
     "pos": "n.",
     "word": "rabbit",
     "zh": "兔子"
    },
    {
+    "marks": [
+     {
+      "form": "repeat",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 8
+     }
+    ],
     "n": 20,
     "pos": "n.",
     "word": "repeat",
     "zh": "重複；重播；複寫；副本"
    },
    {
+    "marks": [
+     {
+      "form": "role",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 1
+     }
+    ],
     "n": 21,
     "pos": "n.",
     "word": "role",
     "zh": "角色"
    },
    {
+    "marks": [
+     {
+      "form": "spring",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 16
+     }
+    ],
     "n": 22,
     "pos": "n.",
     "word": "spring",
     "zh": "春天；泉；彈簧；發條；跳躍；朝氣"
    },
    {
+    "marks": [
+     {
+      "form": "struggle",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ],
     "n": 23,
     "pos": "n.",
     "word": "struggle",
     "zh": "使勁；掙扎"
    },
    {
+    "marks": [
+     {
+      "form": "talent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 8
+     }
+    ],
     "n": 24,
     "pos": "n.",
     "word": "talent",
     "zh": "天才"
    },
    {
+    "marks": [
+     {
+      "form": "teen",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 1
+     }
+    ],
     "n": 25,
     "pos": "n.",
     "word": "teen",
     "zh": "青少年"
    },
    {
+    "marks": [
+     {
+      "form": "weapon",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 2
+     }
+    ],
     "n": 26,
     "pos": "n.",
     "word": "weapon",
