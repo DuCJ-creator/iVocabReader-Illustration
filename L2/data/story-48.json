@@ -1,0 +1,406 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U48",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last Saturday, our school hosted a cultural exchange fair where locals and foreigners gathered to share food, traditions, and ideas.",
+      "zh": "上週六，我們學校舉辦了一場文化交流市集，當地人和外國人聚在一起分享食物、傳統與想法。"
+     },
+     {
+      "en": "The goal was to promote mutual understanding and knowledge about different lifestyles and values.",
+      "zh": "目標是促進彼此的理解，並增進對不同生活方式與價值觀的知識。"
+     },
+     {
+      "en": "It showed how identity is shaped through culture and interaction.",
+      "zh": "它展現了身分認同如何透過文化與互動而形成。"
+     },
+     {
+      "en": "My best friend could not come because she had the flu, and I missed her all day.",
+      "zh": "我最好的朋友因為得了流行性感冒不能來，我整天都很想她。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The event opened with a speech by a retired general who now volunteered at our school.",
+      "zh": "活動由一位現在在我們學校擔任志工的退休將軍致詞揭開序幕。"
+     },
+     {
+      "en": "He warmly welcomed the crowd and praised the presence of every guest.",
+      "zh": "他熱情地歡迎群眾，並讚揚每一位賓客的到場。"
+     },
+     {
+      "en": "“Today is not just about food,” he said. “It is about connection.”",
+      "zh": "「今天不只是關於食物，」他說。「而是關於連結。」"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "At the Japanese booth, I tried grilled tofu for the first time. It was soft and delicious.",
+      "zh": "在日本攤位，我第一次嘗試烤豆腐。它柔軟又美味。"
+     },
+     {
+      "en": "I tasted two sauces with it, and neither sauce was bitter.",
+      "zh": "我配著兩種醬汁品嘗，兩種醬汁都不苦。"
+     },
+     {
+      "en": "“Tofu has existed for centuries,” the chef said, happy to describe its health benefits and how it was prepared.",
+      "zh": "「豆腐已經存在好幾個世紀了，」廚師說，很樂意描述它的健康益處與製作方式。"
+     },
+     {
+      "en": "Nearby, a Korean team served spicy chicken cooked on a small stove.",
+      "zh": "附近，一支韓國團隊供應在小爐灶上煮好的辣味雞肉。"
+     },
+     {
+      "en": "The Indian booth offered mango pudding as a dessert.",
+      "zh": "印度攤位供應芒果布丁作為餐後甜點。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In the middle of the area, a Thai student gave a cooking demo using a traditional barbecue pit.",
+      "zh": "在場地中央，一名泰國學生用傳統燒烤坑做烹飪示範。"
+     },
+     {
+      "en": "Smoke rose gently as she worked. Even when her dish began to sizzle too fast, she kept her calm and adjusted the heat.",
+      "zh": "她工作時，煙輕輕升起。即使她的菜開始滋滋作響得太快，她仍保持鎮定，調整了火力。"
+     },
+     {
+      "en": "Next, we visited a historical exhibit where students had to present cultural inventions.",
+      "zh": "接著，我們參觀了一個歷史展覽，學生們必須在那裡呈現文化發明。"
+     },
+     {
+      "en": "One group showed how a crane — the machine, not the bird — was invented in the ancient world.",
+      "zh": "一組學生展示了起重機——是機器，不是鳥——如何在古代世界被發明。"
+     },
+     {
+      "en": "They even brought a mini model made with string and a net.",
+      "zh": "他們甚至帶來了一個用繩子和網子做成的迷你模型。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In the technology zone, people stood in front of a big screen displaying animated maps.",
+      "zh": "在科技區，人們站在一面大螢幕前，螢幕上展示著動畫地圖。"
+     },
+     {
+      "en": "The maps explored where certain customs exist in the world today.",
+      "zh": "這些地圖探索了某些習俗今天存在於世界的哪些地方。"
+     },
+     {
+      "en": "I stood beside a French exchange student who looked quite handsome, and we joked that every country claims to have the best food.",
+      "zh": "我站在一名看起來很英俊的法國交換學生旁邊，我們開玩笑說每個國家都宣稱自己有最好吃的食物。"
+     },
+     {
+      "en": "“We are not so different,” he said. “Our hearts are alike.”",
+      "zh": "「我們並沒有那麼不同，」他說。「我們的心是相似的。」"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Meanwhile, a workshop on manners asked students to act as a secretary, a servant, or a noble guest.",
+      "zh": "同時，一場禮儀工作坊請學生扮演秘書、僕人或貴族賓客。"
+     },
+     {
+      "en": "Each student learned to bow, greet others, and react politely.",
+      "zh": "每名學生都學習鞠躬、問候他人，並有禮貌地回應。"
+     },
+     {
+      "en": "The exercise helped us understand historical riches and class roles — and how they still affect modern society.",
+      "zh": "這個練習幫助我們理解歷史上的財富與階級角色——以及它們如何仍影響現代社會。"
+     },
+     {
+      "en": "Later, one girl nicked her thumb while helping cook and stepped aside for a bandage.",
+      "zh": "後來，一個女孩在幫忙烹飪時劃傷了拇指，退到一旁包紮。"
+     },
+     {
+      "en": "“Do not worry,” her classmate said. “We are not master chefs yet.”",
+      "zh": "「別擔心，」她的同學說。「我們還不是大廚呢。」"
+     },
+     {
+      "en": "We laughed and helped her clean up.",
+      "zh": "我們笑了起來，幫她一起清理。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "At the Chinese cultural table, a student brought a hand-crafted dragon that could claw at the air by itself.",
+      "zh": "在中華文化桌，一名學生帶來了一條手工製作的龍，它能自己用爪子抓向空中。"
+     },
+     {
+      "en": "She explained the symbolism of dragons and their importance in Chinese New Year celebrations.",
+      "zh": "她解釋了龍的象徵意義，以及它們在農曆新年慶祝活動中的重要性。"
+     },
+     {
+      "en": "Of course, all this learning was not costly. The school covered the costs, so the event was open to all.",
+      "zh": "當然，這一切學習並不昂貴。學校負擔了費用，所以活動對所有人開放。"
+     },
+     {
+      "en": "The impact was clear: students left with new friends, stories, and experiences that textbooks alone could not offer.",
+      "zh": "影響很明顯：學生們帶著新朋友、故事與單靠教科書無法提供的體驗離開。"
+     },
+     {
+      "en": "By the end of the day, everyone agreed that cultural exchange is not just a barbecue and desserts.",
+      "zh": "到了這一天結束時，大家都同意，文化交流不只是燒烤和甜點。"
+     },
+     {
+      "en": "It is a way to better understand ourselves and each other.",
+      "zh": "它是更好地理解我們自己與彼此的一種方式。"
+     }
+    ]
+   }
+  ],
+  "title_en": "Barbecue and Beyond",
+  "title_zh": "燒烤之外",
+  "unit": 48,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "alike",
+    "zh": "相似的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "bitter",
+    "zh": "苦的；嚴酷的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "costly",
+    "zh": "昂貴的；代價高的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "handsome",
+    "zh": "英俊的"
+   },
+   {
+    "n": 5,
+    "pos": "adj.",
+    "word": "neither",
+    "zh": "兩者都不"
+   },
+   {
+    "n": 6,
+    "pos": "n.",
+    "word": "barbecue",
+    "zh": "（在戶外）烤；燒烤"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "claw",
+    "zh": "用爪子抓"
+   },
+   {
+    "n": 8,
+    "pos": "v.",
+    "word": "describe",
+    "zh": "描述"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "exist",
+    "zh": "存在"
+   },
+   {
+    "n": 10,
+    "pos": "v.",
+    "word": "invent",
+    "zh": "發明"
+   },
+   {
+    "n": 11,
+    "pos": "v.",
+    "word": "present",
+    "zh": "提出；把……交給；呈現"
+   },
+   {
+    "n": 12,
+    "pos": "n.",
+    "word": "calm",
+    "zh": "安靜；鎮定；平靜；無風"
+   },
+   {
+    "n": 13,
+    "pos": "n.",
+    "word": "crane",
+    "zh": "起重機；鶴"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "crowd",
+    "zh": "群眾"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "dessert",
+    "zh": "餐後甜點"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "flu",
+    "zh": "流行性感冒"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "foreigner",
+    "zh": "外國人"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "general",
+    "zh": "將軍"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "knowledge",
+    "zh": "學問；知識"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "net",
+    "zh": "網子"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "presence",
+    "zh": "出席；到場"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "riches",
+    "zh": "財富；豐饒"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "screen",
+    "zh": "屏；銀幕；螢幕"
+   },
+   {
+    "n": 24,
+    "pos": "n.",
+    "word": "secretary",
+    "zh": "秘書"
+   },
+   {
+    "n": 25,
+    "pos": "n.",
+    "word": "servant",
+    "zh": "僱工；僕人"
+   },
+   {
+    "n": 26,
+    "pos": "n.",
+    "word": "stove",
+    "zh": "爐灶"
+   },
+   {
+    "n": 27,
+    "pos": "n.",
+    "word": "thumb",
+    "zh": "拇指"
+   },
+   {
+    "n": 28,
+    "pos": "n.",
+    "word": "tofu",
+    "zh": "豆腐"
+   }
+  ]
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U45",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last weekend, our school hosted an international youth forum celebrating culture, cooperation, and identity.",
+      "zh": "上週末，我們學校主辦了一場國際青年論壇，慶祝文化、合作與身分認同。"
+     },
+     {
+      "en": "Students came from many communities around the world, and over a million people watched the forum online.",
+      "zh": "學生來自世界各地的許多社區，還有超過一百萬人在線上觀看這場論壇。"
+     },
+     {
+      "en": "Each team represented a region and showcased its values on stage through music, food, and performance.",
+      "zh": "每個團隊代表一個地區，透過音樂、食物與表演在舞台上展現其價值。"
+     },
+     {
+      "en": "The forum was governed by the student council and the Parent Teacher Association.",
+      "zh": "論壇由學生會與家長教師協會管理。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The event was held outdoors, and though it was a bit windy, spirits stayed high.",
+      "zh": "活動在戶外舉行，雖然有點多風，大家的士氣依然高昂。"
+     },
+     {
+      "en": "One booth displayed traditional crafts made from bamboo, while another offered sweet almonds and fresh salads as part of a shared meal.",
+      "zh": "一個攤位展示了竹子做的傳統工藝品，另一個攤位則提供甜杏仁和新鮮沙拉，作為共享餐點的一部分。"
+     },
+     {
+      "en": "The menu was written on a blackboard they had brought.",
+      "zh": "菜單寫在他們帶來的一塊黑板上。"
+     },
+     {
+      "en": "A group from Southeast Asia showed how villages used local plants and resources to make intricate armchairs for their elders.",
+      "zh": "一個來自東南亞的小組展示了村莊如何利用當地植物與資源，為長者製作精緻的扶手椅。"
+     },
+     {
+      "en": "These creations were nearly perfect, despite the use of simple tools.",
+      "zh": "儘管使用的是簡單的工具，這些作品幾乎完美。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Each team had to log its progress and post updates online.",
+      "zh": "每個團隊都必須記錄進度，並在線上發表最新消息。"
+     },
+     {
+      "en": "A jury of educators and artists used those records to section the teams into groups for the final performance rounds.",
+      "zh": "由教育工作者與藝術家組成的評審團利用這些紀錄，把團隊分成幾組，進行最後的表演回合。"
+     },
+     {
+      "en": "I was impressed by one student, a calm and patient leader, who helped his group through a tech failure involving a broken cable.",
+      "zh": "一位冷靜又有耐心的學生領袖讓我印象深刻，他幫助團隊度過了一次電線損壞造成的技術故障。"
+     },
+     {
+      "en": "He said, \"We adapt. That is what good teams do.\"",
+      "zh": "他說：「我們適應變化。好的團隊就是這樣。」"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Our school's group prepared a dance based on wildlife protection.",
+      "zh": "我們學校的團隊準備了一支以野生動物保護為主題的舞蹈。"
+     },
+     {
+      "en": "We wore wild animal masks, and our youngest dancer pretended to be a lost puppy.",
+      "zh": "我們戴著野生動物的面具，年紀最小的舞者假裝成一隻迷路的小狗。"
+     },
+     {
+      "en": "She even pretended to give the air a lick, like a real puppy, making the crowd laugh.",
+      "zh": "她甚至假裝像真的小狗一樣舔了空氣一口，逗得觀眾大笑。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Later, we visited a booth where each student displayed a choice cultural object.",
+      "zh": "後來，我們參觀了一個攤位，每位學生都展示了一件精選的文化物品。"
+     },
+     {
+      "en": "One girl had a tiny wooden golf club made by her grandfather, and another boy brought a small wooden fighter that his grandfather had carved to honor their family's history.",
+      "zh": "一位女孩帶來祖父做的小木製高爾夫球桿，另一位男孩帶來一個小木製戰士，那是他祖父雕刻的，用來紀念家族的歷史。"
+     },
+     {
+      "en": "Inside the main hall, an art gallery featured painted figures, musical posters, and a colorful photo album from past events.",
+      "zh": "主大廳裡的藝廊展出了彩繪人物、音樂海報，以及一本色彩鮮豔的歷屆活動相簿。"
+     },
+     {
+      "en": "It showed funny, crazy photos of past activities and participants.",
+      "zh": "相簿裡有過去活動與參加者有趣又瘋狂的照片。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "One of the judges emphasized the importance of encouragement and praised us for our passion.",
+      "zh": "一位評審強調了鼓勵的重要性，並讚揚我們的熱情。"
+     },
+     {
+      "en": "\"Whether through food or fashion, your work promotes understanding,\" she said.",
+      "zh": "她說：「無論透過食物還是時尚，你們的作品都促進了理解。」"
+     },
+     {
+      "en": "A surprising highlight was a student who dressed a fellow participant in a cultural outfit live on stage, describing each item's meaning.",
+      "zh": "一個令人驚喜的亮點是，一位學生在舞台上現場幫另一位參加者穿上文化服裝，並說明每一件物品的意義。"
+     },
+     {
+      "en": "She finished by using a carved comb to brush their hair, the final gesture of welcome in her culture.",
+      "zh": "最後，她用一把雕刻的梳子為對方梳頭，這是她文化中最後的歡迎手勢。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "After the performances, the hosts explained how events like this teach youth about social division, equality, and shared governance.",
+      "zh": "表演結束後，主持人說明這類活動如何教導青少年認識社會分歧、平等與共同治理。"
+     },
+     {
+      "en": "The forum was not about competition, but collaboration, and everyone was a winner.",
+      "zh": "論壇不是關於競爭，而是合作，每個人都是贏家。"
+     },
+     {
+      "en": "As we packed up, we marked the width of each cultural booth with tape.",
+      "zh": "收拾時，我們用膠帶標記每個文化攤位的寬度。"
+     },
+     {
+      "en": "In a world that can feel divided, this international forum reminded us how colorful, diverse, and connected we truly are.",
+      "zh": "在一個有時讓人感到分裂的世界裡，這場國際論壇提醒我們，我們是多麼色彩鮮豔、多元，而且彼此相連。"
+     }
+    ]
+   }
+  ],
+  "title_en": "On the International Stage",
+  "title_zh": "在國際舞台上",
+  "unit": 45,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "choice",
+    "zh": "上等的；優選的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "colorful",
+    "zh": "色彩鮮豔的；富有色彩的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "crazy",
+    "zh": "古怪的；著迷的"
+   },
+   {
+    "n": 4,
+    "pos": "adj.",
+    "word": "international",
+    "zh": "國際的"
+   },
+   {
+    "n": 5,
+    "pos": "adj.",
+    "word": "patient",
+    "zh": "有耐心的"
+   },
+   {
+    "n": 6,
+    "pos": "adj.",
+    "word": "perfect",
+    "zh": "完美的"
+   },
+   {
+    "n": 7,
+    "pos": "adj.",
+    "word": "wild",
+    "zh": "野生的；無法無天的"
+   },
+   {
+    "n": 8,
+    "pos": "adj.",
+    "word": "windy",
+    "zh": "多風的"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "dress",
+    "zh": "穿著；為……穿衣"
+   },
+   {
+    "n": 10,
+    "pos": "v.",
+    "word": "govern",
+    "zh": "統治；管理"
+   },
+   {
+    "n": 11,
+    "pos": "v.",
+    "word": "log",
+    "zh": "伐（林木）；記錄"
+   },
+   {
+    "n": 12,
+    "pos": "v.",
+    "word": "post",
+    "zh": "郵寄；發表"
+   },
+   {
+    "n": 13,
+    "pos": "v.",
+    "word": "section",
+    "zh": "把……分成段（或組）；切片"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "album",
+    "zh": "相簿；集郵簿；唱片集"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "almond",
+    "zh": "杏仁"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "armchair",
+    "zh": "扶手椅"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "bamboo",
+    "zh": "竹子"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "blackboard",
+    "zh": "黑板"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "cable",
+    "zh": "纜索；電線；有線電視"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "comb",
+    "zh": "梳子"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "division",
+    "zh": "區域；部分；除法；分歧"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "encouragement",
+    "zh": "鼓勵"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "fighter",
+    "zh": "戰士"
+   },
+   {
+    "n": 24,
+    "pos": "n.",
+    "word": "figure",
+    "zh": "人物；外形；數字；圖表"
+   },
+   {
+    "n": 25,
+    "pos": "n.",
+    "word": "golf",
+    "zh": "高爾夫球"
+   },
+   {
+    "n": 26,
+    "pos": "n.",
+    "word": "lick",
+    "zh": "舔（一口）"
+   },
+   {
+    "n": 27,
+    "pos": "n.",
+    "word": "meal",
+    "zh": "餐"
+   },
+   {
+    "n": 28,
+    "pos": "n.",
+    "word": "million",
+    "zh": "百萬"
+   },
+   {
+    "n": 29,
+    "pos": "n.",
+    "word": "puppy",
+    "zh": "小狗"
+   },
+   {
+    "n": 30,
+    "pos": "n.",
+    "word": "salad",
+    "zh": "沙拉"
+   },
+   {
+    "n": 31,
+    "pos": "n.",
+    "word": "stage",
+    "zh": "舞台；（進展的）階段"
+   },
+   {
+    "n": 32,
+    "pos": "n.",
+    "word": "width",
+    "zh": "寬度"
+   }
+  ]
+ }
+}

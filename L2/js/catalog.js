@@ -382,55 +382,55 @@ window.IVOCAB_CATALOG = [
   "unit": 43,
   "code": "L2U43",
   "titleEn": "Debate Under the Storm",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "風暴下的辯論",
+  "pageCount": 6,
   "vocabCount": 25,
-  "available": false
+  "available": true
  },
  {
   "unit": 44,
   "code": "L2U44",
   "titleEn": "Youth Projects and Global Sharing",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "青少年專案與全球分享",
+  "pageCount": 6,
   "vocabCount": 24,
-  "available": false
+  "available": true
  },
  {
   "unit": 45,
   "code": "L2U45",
   "titleEn": "On the International Stage",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "在國際舞台上",
+  "pageCount": 7,
   "vocabCount": 32,
-  "available": false
+  "available": true
  },
  {
   "unit": 46,
   "code": "L2U46",
   "titleEn": "Straight Lessons from the Past: Confucius in the Modern Classroom",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "過去的坦率課程：現代課堂中的孔子",
+  "pageCount": 6,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 47,
   "code": "L2U47",
   "titleEn": "From Textbooks to Real Life",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "從教科書到真實生活",
+  "pageCount": 6,
   "vocabCount": 18,
-  "available": false
+  "available": true
  },
  {
   "unit": 48,
   "code": "L2U48",
   "titleEn": "Barbecue and Beyond",
-  "titleZh": "",
-  "pageCount": 0,
-  "vocabCount": 27,
-  "available": false
+  "titleZh": "燒烤之外",
+  "pageCount": 7,
+  "vocabCount": 28,
+  "available": true
  },
  {
   "unit": 49,
