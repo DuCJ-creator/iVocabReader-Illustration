@@ -50,3 +50,12 @@
 @media (prefers-reduced-motion: reduce) {
   .flip-sheet { display: none; }
 }
+
+/* Hardcover board opening/closing: slower, weightier turn. */
+.flip-sheet.flip-cover {
+  border-radius: 5px 12px 12px 5px;
+  box-shadow: 26px 10px 52px rgba(35, 22, 8, 0.45);
+}
+.flip-sheet.flip-cover.flip-next,
+.flip-sheet.flip-cover.flip-prev { animation-duration: 0.95s; }
+.flip-sheet.flip-cover .flip-shade { animation-duration: 0.95s; }

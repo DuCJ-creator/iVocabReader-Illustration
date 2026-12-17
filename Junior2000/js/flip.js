@@ -104,7 +104,10 @@
       window.innerHeight - top);
     if (rect.width < 40 || height < 40) return null;
     var sheet = document.createElement("div");
-    sheet.className = "flip-sheet";
+    // Opening/closing the hardcover board turns slower and heavier
+    // than a parchment page (see .flip-cover in flip.css/parchment.css).
+    sheet.className = "flip-sheet" +
+      (el.querySelector(".cover-slide") ? " flip-cover" : "");
     sheet.setAttribute("aria-hidden", "true");
     var inner = document.createElement("div");
     inner.className = "flip-sheet-inner";
@@ -159,7 +162,7 @@
       sheet.remove();
     };
     sheet.addEventListener("animationend", done);
-    setTimeout(done, 900); // safety net if animationend is missed
+    setTimeout(done, 1250); // safety net if animationend is missed
   }
 
   window.PageFlip = {
