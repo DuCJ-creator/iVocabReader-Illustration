@@ -77,7 +77,12 @@
     if (!SPEECH_OK || !items.length) return;
     var session = ++speechSession;
     window.speechSynthesis.cancel();
-    if (all && window.AutoRead) AutoRead.speechStarted();
+    if (window.AutoRead) {
+      // Whole-page narration: AutoRead follow-scrolls with the spoken
+      // sentence. Single-sentence/word playback replaces it.
+      if (all) AutoRead.speechStarted();
+      else AutoRead.speechStoppedManual();
+    }
     var step = function (idx) {
       if (speechSession !== session) return;
       clearSpeaking();

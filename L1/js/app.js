@@ -108,7 +108,12 @@
     var session = ++speechSession;
     window.speechSynthesis.cancel();
     playingAll = all;
-    if (all && window.AutoRead) AutoRead.speechStarted();
+    if (window.AutoRead) {
+      // Whole-page narration: AutoRead follow-scrolls with the spoken
+      // sentence. Single-sentence playback replaces it, so stop that.
+      if (all) AutoRead.speechStarted();
+      else AutoRead.speechStoppedManual();
+    }
     var rate = isSlow() ? 0.75 : 1;
     var step = function (idx) {
       if (speechSession !== session) return;
@@ -138,6 +143,7 @@
 
   function speakWord(word) {
     if (!SPEECH_OK) return;
+    if (window.AutoRead) AutoRead.speechStoppedManual();
     speechSession += 1;
     window.speechSynthesis.cancel();
     speakingIdx = null; playingAll = false; refreshSpeechUI();
@@ -369,7 +375,10 @@
       playBtn.innerHTML = (playingAll ? ICON_STOP + "停止" : ICON_PLAY + "朗讀整頁");
       playBtn.setAttribute("aria-label", playingAll ? "停止朗讀" : "朗讀整頁");
     }
-    if (speakingIdx !== null) {
+    if (speakingIdx !== null && !playingAll) {
+      // Single-sentence playback only: whole-page narration is
+      // follow-scrolled smoothly by AutoRead, and scrollIntoView
+      // jumps would fight it.
       var el = document.getElementById("sentence-" + current.slide + "-" + speakingIdx);
       if (el) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
@@ -489,7 +498,10 @@
     });
     document.getElementById("btn-slow").addEventListener("click", function () {
       localStorage.setItem("pb-slow", isSlow() ? "0" : "1");
-      if (playingAll) stopSpeech();
+      if (playingAll) {
+        if (window.AutoRead) AutoRead.speechStoppedManual();
+        stopSpeech();
+      }
       renderReader();
     });
     var vocabBtn = document.getElementById("btn-vocab");

@@ -23,9 +23,19 @@
      and the page turns ~0.8s after the narration finishes. Manually
      starting whole-page read-aloud while auto-flip runs also waits for
      the narration before turning.
-   - Any manual interaction pauses auto mode (wheel, touch-drag, arrow
-     keys, tapping text/vocabulary, manual prev/next): the play button
-     becomes "▶ 繼續" and nothing fights the reader. */
+   - Narration and scrolling run together, never instead of each other:
+     while a page is being read aloud the view smoothly follows the
+     sentence being spoken (kept in the upper-middle of the screen),
+     whether narration was started by hand, by follow-aloud, or while
+     teleprompter scrolling was already running; the fixed-pace
+     teleprompter yields to sentence-following during narration and
+     resumes afterwards. Turning scroll/follow on mid-narration joins
+     the narration in progress instead of restarting it.
+   - Manual scrolling during narration pauses only the following (the
+     narration keeps playing); following resumes after a few idle
+     seconds or when play/continue is pressed. Other manual interaction
+     pauses auto mode (arrow keys, tapping text/vocabulary, manual
+     prev/next): the play button becomes "▶ 繼續". */
 (function () {
   "use strict";
 
@@ -52,6 +62,8 @@
   var scrollCarry = 0;      // fractional px owed: per-frame steps are <1px
                             // and some browsers truncate them away entirely
   var lastMoveAt = 0;       // last time scrollY actually changed (status)
+  var followPauseUntil = 0; // manual scroll during narration: follow
+                            // pauses until this timestamp, speech goes on
 
   function loadPrefs() {
     var p = { scroll: true, flip: true, follow: false, speed: "medium" };
@@ -108,7 +120,7 @@
     document.querySelectorAll("[data-auto-speed]").forEach(function (sel) {
       if (sel.value !== prefs.speed) sel.value = prefs.speed;
     });
-    if (!running) setStatus("");
+    if (!running && !speechActive) setStatus("");
   }
   function setStatus(text) {
     document.querySelectorAll("[data-auto-status]").forEach(function (el) {
@@ -143,6 +155,13 @@
   }
 
   function schedulePage() {
+    if (speechActive) {
+      // Narration already in progress (started by hand or by follow):
+      // joining auto mode mid-page must not restart it. The turn waits
+      // for speechEnded(), exactly as if follow had started it.
+      flipAt = performance.now() + 3600000;
+      return;
+    }
     pageStart = performance.now();
     bottomSince = 0;
     waiveScroll = false;
@@ -161,18 +180,19 @@
     }
   }
 
+  function loopWanted() { return !!info && (running || speechActive); }
   function startLoop() {
     if (rafId !== null) return;
     lastTs = performance.now();
     var step = function (ts) {
       rafId = null;
-      if (!running || !info) return;
+      if (!loopWanted()) return;
       var dt = Math.min(0.1, (ts - lastTs) / 1000);
       lastTs = ts;
       tick(ts, dt);
       // pageChanged() inside tick (auto-flip) may already have scheduled
       // the next frame via startLoop(); don't start a second loop chain.
-      if (running && info && rafId === null) rafId = requestAnimationFrame(step);
+      if (loopWanted() && rafId === null) rafId = requestAnimationFrame(step);
     };
     rafId = requestAnimationFrame(step);
   }
@@ -181,10 +201,49 @@
     rafId = null;
   }
 
+  function following() {
+    return speechActive && (prefs.scroll || prefs.follow);
+  }
+  // Smoothly keep the sentence being spoken in the comfortable band of
+  // the screen (top around the upper third). Downward only, like a
+  // teleprompter, unless the sentence has scrolled completely above
+  // the view (reader scrolled away and following resumed).
+  function followScroll(now, dt) {
+    if (now < followPauseUntil) { scrollCarry = 0; return; }
+    var el = document.querySelector(".sentence.speaking, .sent.speaking");
+    if (!el) { scrollCarry = 0; return; }
+    var rect = el.getBoundingClientRect();
+    var vh = window.innerHeight;
+    if (rect.top >= vh * 0.12 && rect.top <= vh * 0.42 &&
+        rect.bottom <= vh * 0.78) { scrollCarry = 0; return; } // comfortable
+    var maxY = Math.max(0, document.documentElement.scrollHeight - vh);
+    var target = window.scrollY + rect.top - vh * 0.38;
+    target = Math.max(0, Math.min(maxY, target));
+    var diff = target - window.scrollY;
+    if (Math.abs(diff) < 2) { scrollCarry = 0; return; }
+    if (diff < 0 && rect.bottom > vh * 0.1) { scrollCarry = 0; return; }
+    var step = diff * Math.min(1, dt * 3.2);        // ease toward target
+    var cap = 850 * dt + 2;                          // but never lurch
+    step = Math.max(-cap, Math.min(cap, step));
+    scrollCarry += step;
+    var whole = scrollCarry >= 0 ? Math.floor(scrollCarry)
+                                 : Math.ceil(scrollCarry);
+    if (whole !== 0) {
+      scrollCarry -= whole;
+      var beforeY = window.scrollY;
+      scrollByInstant(whole);
+      if (window.scrollY !== beforeY) lastMoveAt = now;
+    }
+  }
+
   function tick(now, dt) {
-    // Teleprompter scroll (paused while narration is highlighting lines,
-    // so the two never fight over the scroll position).
-    if (prefs.scroll && !speechActive && scrollable() && !atBottom()) {
+    // During narration the sentence-following scroll is in charge; the
+    // fixed-pace teleprompter yields so the two never fight, and picks
+    // back up when narration ends.
+    if (following()) {
+      followScroll(now, dt);
+    } else if (running && prefs.scroll && !speechActive &&
+               scrollable() && !atBottom()) {
       // Accumulate fractional pixels and scroll whole pixels only:
       // 18-58px/s is 0.3-1px per frame, which truncating browsers
       // would otherwise discard every frame (status said 捲動中,
@@ -209,9 +268,12 @@
     // moved recently — never while parked at the bottom waiting to flip.
     if (now - statusTick > 250) {
       statusTick = now;
-      var actuallyScrolling = prefs.scroll && !speechActive && scrollable() &&
-        !atBottom() && lastMoveAt && now - lastMoveAt < 700;
-      if (speechActive) setStatus("跟讀中…");
+      var actuallyScrolling = running && prefs.scroll && !speechActive &&
+        scrollable() && !atBottom() && lastMoveAt && now - lastMoveAt < 700;
+      if (speechActive) {
+        setStatus(now < followPauseUntil ? "跟讀中… · 跟隨暫停"
+          : following() ? "跟讀中…" : "朗讀中…");
+      }
       else if (actuallyScrolling) setStatus("捲動中…");
       else if (prefs.flip && !isLast()) {
         if (prefs.scroll && scrollable() && !waiveScroll && !bottom) {
@@ -226,7 +288,7 @@
       } else setStatus("");
     }
 
-    if (speechActive) return; // narration decides when to turn
+    if (speechActive || !running) return; // narration decides when to turn
 
     if (prefs.flip && !isLast()) {
       var due;
@@ -261,17 +323,18 @@
   function play() {
     if (!info) return;
     if (!prefs.scroll && !prefs.flip) { prefs.scroll = true; prefs.flip = true; savePrefs(); }
-    if (isLast() && prefs.flip && !prefs.scroll) return;
+    if (isLast() && prefs.flip && !prefs.scroll && !speechActive) return;
     running = true;
     everRan = true;
-    schedulePage();
+    followPauseUntil = 0; // pressing play/continue resumes following now
+    schedulePage();       // no-op restart-wise while narration is active
     startLoop();
     refresh();
   }
   function pause() {
     if (!running) { refresh(); return; }
     running = false;
-    stopLoop();
+    if (!speechActive) stopLoop(); // narration following keeps its loop
     refresh();
   }
 
@@ -282,6 +345,7 @@
     info = nextInfo;
     if (samePage) { refresh(); return; } // e.g. zh/slow toggle re-render
     speechActive = false;
+    followPauseUntil = 0;
     if (running) {
       // Auto-turned page: start scrolling from the top. The app's own
       // scrollTo(0,0) can be a smooth animation (CSS scroll-behavior)
@@ -297,25 +361,35 @@
     running = false;
     info = null;
     speechActive = false;
+    followPauseUntil = 0;
     stopLoop();
     refresh();
   }
   function speechStarted() {
     speechActive = true;
+    followPauseUntil = 0;
     if (running && prefs.flip) flipAt = performance.now() + 3600000; // wait for end
+    startLoop(); // sentence-following scroll runs even if auto is off
+    refresh();
   }
   function speechEnded() {
     var wasActive = speechActive;
     speechActive = false;
+    followPauseUntil = 0;
     if (running && prefs.flip && wasActive && !isLast()) {
       waiveScroll = true;
       flipAt = performance.now() + 800;
       startLoop();
+    } else if (running) {
+      startLoop(); // teleprompter resumes where narration left off
     }
+    refresh();
   }
   function speechStoppedManual() {
     speechActive = false;
+    followPauseUntil = 0;
     if (running) pause();
+    else refresh();
   }
 
   /* ---------------- user controls + manual-interaction pause ---------------- */
@@ -361,14 +435,23 @@
     refresh();
   });
 
-  // Manual scrolling / swiping / arrow keys pause auto mode.
-  window.addEventListener("wheel", function () { if (running) pause(); },
-    { passive: true });
-  window.addEventListener("touchmove", function () { if (running) pause(); },
-    { passive: true });
+  // Manual scrolling during narration pauses only the sentence
+  // following — the narration keeps playing and following resumes
+  // after a few idle seconds. Without narration, manual scrolling /
+  // swiping / arrow keys pause auto mode as before.
+  function manualScroll() {
+    if (speechActive) followPauseUntil = performance.now() + 4000;
+    else if (running) pause();
+  }
+  window.addEventListener("wheel", manualScroll, { passive: true });
+  window.addEventListener("touchmove", manualScroll, { passive: true });
   document.addEventListener("keydown", function (e) {
-    if (running && (e.key === "ArrowRight" || e.key === "ArrowLeft" ||
-        e.key === "PageDown" || e.key === "PageUp" || e.key === " ")) pause();
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft" ||
+        e.key === "PageDown" || e.key === "PageUp" || e.key === " ") {
+      if (speechActive && (e.key === " " || e.key === "PageDown" ||
+          e.key === "PageUp")) manualScroll();
+      else if (running) pause();
+    }
   }, true);
   document.addEventListener("visibilitychange", function () {
     if (document.hidden && running) pause();
