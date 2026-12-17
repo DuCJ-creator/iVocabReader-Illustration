@@ -19,6 +19,11 @@
      When auto-scroll is also on and the page can scroll, the flip happens
      shortly after the scroll reaches the bottom instead (the scroll pace
      is the reading pace); a page that fits the screen uses the timer.
+   - Voice is opt-in only, never a side effect: scroll-only and
+     flip-only are silent (hands-free silent reading). Turning 捲動 or
+     翻頁 on clears 跟讀, so a remembered follow preference can never
+     make a later scroll/flip start speaking. Only explicitly turning
+     跟讀 on (or pressing read-aloud by hand) produces sound.
    - Follow-aloud (跟讀): each content page is read aloud automatically
      and the page turns ~0.8s after the narration finishes. Manually
      starting whole-page read-aloud while auto-flip runs also waits for
@@ -64,6 +69,10 @@
   var lastMoveAt = 0;       // last time scrollY actually changed (status)
   var followPauseUntil = 0; // manual scroll during narration: follow
                             // pauses until this timestamp, speech goes on
+  var narrationByFollow = false; // current narration was started by 跟讀
+                                 // mode (status 跟讀中) vs by hand (朗讀中)
+  var expectFollowSpeech = false; // speakPage hook is about to call
+                                  // speechStarted() for follow mode
 
   function loadPrefs() {
     var p = { scroll: true, flip: true, follow: false, speed: "medium" };
@@ -91,9 +100,9 @@
       '<button type="button" class="' + cls + ' auto-play" data-auto-play ' +
         'aria-pressed="false" title="自動捲動／自動翻頁播放或暫停">▶ 自動</button>' +
       '<button type="button" class="' + cls + '" data-auto-toggle="scroll" ' +
-        'aria-pressed="' + prefs.scroll + '" title="提詞器式自動往下捲">⬇ 捲動</button>' +
+        'aria-pressed="' + prefs.scroll + '" title="提詞器式自動往下捲（只捲動，不朗讀）">⬇ 捲動</button>' +
       '<button type="button" class="' + cls + '" data-auto-toggle="flip" ' +
-        'aria-pressed="' + prefs.flip + '" title="依閱讀時間自動翻到下一頁">📖 翻頁</button>' +
+        'aria-pressed="' + prefs.flip + '" title="依閱讀時間自動翻到下一頁（只翻頁，不朗讀）">📖 翻頁</button>' +
       '<button type="button" class="' + cls + '" data-auto-toggle="follow" ' +
         'aria-pressed="' + prefs.follow + '" title="自動朗讀整頁，唸完才翻頁">🔊 跟讀</button>' +
       '<select class="auto-speed" data-auto-speed aria-label="自動速度">' +
@@ -174,9 +183,11 @@
       // speech engine never fires its end event.
       flipAt = pageStart + Math.max(estimateMs() * 2.5, 60000);
       var started = false;
+      expectFollowSpeech = true; // speechStarted() inside the hook is ours
       try { started = hooks.speakPage() !== false; } catch (e) { started = false; }
-      if (started) speechActive = true;
-      else flipAt = pageStart + estimateMs();
+      expectFollowSpeech = false;
+      if (started) { speechActive = true; narrationByFollow = true; }
+      else { narrationByFollow = false; flipAt = pageStart + estimateMs(); }
     }
   }
 
@@ -202,7 +213,10 @@
   }
 
   function following() {
-    return speechActive && (prefs.scroll || prefs.follow);
+    // Narration always comes with sentence-following auto-scroll,
+    // however it was started; the 捲動 toggle governs silent
+    // teleprompter scrolling, not whether listening follows along.
+    return speechActive;
   }
   // Smoothly keep the sentence being spoken in the comfortable band of
   // the screen (top around the upper third). Downward only, like a
@@ -271,8 +285,8 @@
       var actuallyScrolling = running && prefs.scroll && !speechActive &&
         scrollable() && !atBottom() && lastMoveAt && now - lastMoveAt < 700;
       if (speechActive) {
-        setStatus(now < followPauseUntil ? "跟讀中… · 跟隨暫停"
-          : following() ? "跟讀中…" : "朗讀中…");
+        var label = narrationByFollow ? "跟讀中…" : "朗讀中…";
+        setStatus(now < followPauseUntil ? label + " · 跟隨暫停" : label);
       }
       else if (actuallyScrolling) setStatus("捲動中…");
       else if (prefs.flip && !isLast()) {
@@ -345,6 +359,7 @@
     info = nextInfo;
     if (samePage) { refresh(); return; } // e.g. zh/slow toggle re-render
     speechActive = false;
+    narrationByFollow = false;
     followPauseUntil = 0;
     if (running) {
       // Auto-turned page: start scrolling from the top. The app's own
@@ -361,12 +376,14 @@
     running = false;
     info = null;
     speechActive = false;
+    narrationByFollow = false;
     followPauseUntil = 0;
     stopLoop();
     refresh();
   }
   function speechStarted() {
     speechActive = true;
+    narrationByFollow = expectFollowSpeech;
     followPauseUntil = 0;
     if (running && prefs.flip) flipAt = performance.now() + 3600000; // wait for end
     startLoop(); // sentence-following scroll runs even if auto is off
@@ -375,6 +392,7 @@
   function speechEnded() {
     var wasActive = speechActive;
     speechActive = false;
+    narrationByFollow = false;
     followPauseUntil = 0;
     if (running && prefs.flip && wasActive && !isLast()) {
       waiveScroll = true;
@@ -387,6 +405,7 @@
   }
   function speechStoppedManual() {
     speechActive = false;
+    narrationByFollow = false;
     followPauseUntil = 0;
     if (running) pause();
     else refresh();
@@ -404,6 +423,11 @@
       var key = toggle.getAttribute("data-auto-toggle");
       prefs[key] = !prefs[key];
       if (key === "follow" && prefs.follow) prefs.flip = true;
+      // Silent modes never produce voice: choosing 捲動 or 翻頁 means
+      // hands-free silent reading, so it clears any remembered 跟讀.
+      // Sound starts only when the reader explicitly turns 跟讀 on
+      // (or presses read-aloud by hand).
+      if ((key === "scroll" || key === "flip") && prefs[key]) prefs.follow = false;
       if (key === "flip" && !prefs.flip) prefs.follow = false;
       savePrefs();
       if (prefs[key] && info) play();          // turning a feature on starts it
