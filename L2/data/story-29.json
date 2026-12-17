@@ -1,0 +1,394 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U29",
+  "title_en": "The Branded Beginning",
+  "title_zh": "品牌的起點",
+  "unit": 29,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "expert",
+    "zh": "熟練的；專業的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "honest",
+    "zh": "誠實的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "local",
+    "zh": "本地的"
+   },
+   {
+    "n": 4,
+    "pos": "v.",
+    "word": "bomb",
+    "zh": "轟炸"
+   },
+   {
+    "n": 5,
+    "pos": "v.",
+    "word": "brand",
+    "zh": "印……商標於"
+   },
+   {
+    "n": 6,
+    "pos": "v.",
+    "word": "clap",
+    "zh": "拍（手）；鼓（掌）"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "dot",
+    "zh": "點綴；打點"
+   },
+   {
+    "n": 8,
+    "pos": "v.",
+    "word": "firm",
+    "zh": "使穩固；使牢固；變堅實"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "further",
+    "zh": "進一步；促進；助長"
+   },
+   {
+    "n": 10,
+    "pos": "v.",
+    "word": "pose",
+    "zh": "擺姿勢"
+   },
+   {
+    "n": 11,
+    "pos": "v.",
+    "word": "swallow",
+    "zh": "吞嚥"
+   },
+   {
+    "n": 12,
+    "pos": "n.",
+    "word": "beginner",
+    "zh": "新手"
+   },
+   {
+    "n": 13,
+    "pos": "n.",
+    "word": "board",
+    "zh": "木板；膳食；車上；船上；董事會"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "brand",
+    "zh": "商標"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "clothing",
+    "zh": "（總稱）衣服"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "cotton",
+    "zh": "棉花"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "damage",
+    "zh": "損害"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "flow",
+    "zh": "流動"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "handle",
+    "zh": "把手"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "lemonade",
+    "zh": "檸檬水"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "lightning",
+    "zh": "閃電"
+   },
+   {
+    "n": 22,
+    "pos": "n.",
+    "word": "nephew",
+    "zh": "侄子；外甥"
+   },
+   {
+    "n": 23,
+    "pos": "n.",
+    "word": "poem",
+    "zh": "詩"
+   },
+   {
+    "n": 24,
+    "pos": "n.",
+    "word": "pot",
+    "zh": "罐；鍋"
+   },
+   {
+    "n": 25,
+    "pos": "n.",
+    "word": "region",
+    "zh": "地區"
+   },
+   {
+    "n": 26,
+    "pos": "n.",
+    "word": "sock",
+    "zh": "短襪"
+   }
+  ],
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Mira had never been afraid of hard work.",
+      "zh": "Mira 從來不怕辛苦工作。"
+     },
+     {
+      "en": "She had grown up in a local town where small businesses thrived, but she had never imagined she would one day run one herself.",
+      "zh": "她在一個小生意興旺的本地城鎮長大，卻從未想過有一天自己也會經營一家店。"
+     },
+     {
+      "en": "After losing her corporate job when her company ran out of cash flow, she faced a tough decision.",
+      "zh": "公司現金流動枯竭後，她失去了企業裡的工作，面臨一個艱難的決定。"
+     },
+     {
+      "en": "Should she simply accept what fate had given her, or take the risk of starting all over again?",
+      "zh": "她應該就這樣接受命運的安排，還是冒險重新開始？"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One evening, Mira was warming some lemonade in a small pot.",
+      "zh": "一天傍晚，Mira 正在小鍋裡溫熱檸檬水。"
+     },
+     {
+      "en": "She swallowed a small sip to taste it, then gripped the handle of the pot to pour the rest into a cup.",
+      "zh": "她吞下一小口嚐味道，接著握住鍋子的把手，準備把剩下的倒進杯子裡。"
+     },
+     {
+      "en": "The handle was hotter than she expected, and she nearly let go of the pot.",
+      "zh": "把手比她預想的還燙，她差點鬆手讓鍋子掉下去。"
+     },
+     {
+      "en": "Right then, an idea struck her: she would open a clothing shop.",
+      "zh": "就在那一刻，一個念頭閃過：她要開一間服裝店。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Using soft, organic cotton, Mira designed eco-friendly clothing and stitched each piece by hand.",
+      "zh": "Mira 用柔軟的有機棉設計環保衣服，每一件都親手縫製。"
+     },
+     {
+      "en": "She branded every item, even the socks, with a small leaf logo.",
+      "zh": "她在每一件商品上都印上小小的葉子商標，連短襪也不例外。"
+     },
+     {
+      "en": "She dotted cute designs across her products, and even made a shirt with a short poem printed on its back.",
+      "zh": "她在產品上點綴可愛的圖案，甚至做了一件背後印著一首短詩的襯衫。"
+     },
+     {
+      "en": "That little leaf became her brand.",
+      "zh": "那片小葉子成了她的商標。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "At first, things went smoothly, and customers admired Mira's dedication.",
+      "zh": "起初一切順利，顧客們欣賞 Mira 的用心。"
+     },
+     {
+      "en": "But soon, a freak storm brought lightning that knocked out the shop's power.",
+      "zh": "但不久，一場突如其來的暴風雨帶來閃電，使店裡停電。"
+     },
+     {
+      "en": "Rain leaked through the roof, and the water damage ruined half her inventory.",
+      "zh": "雨水從屋頂漏進來，水造成的損害毀了她一半的庫存。"
+     },
+     {
+      "en": "Her savings dwindled and bills piled up.",
+      "zh": "她的積蓄越來越少，帳單卻越堆越高。"
+     },
+     {
+      "en": "She had to firm up her new business before it fell apart.",
+      "zh": "她必須讓這門新事業穩固下來，免得它垮掉。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Doubt crept in. “Maybe this was a mistake!” Mira thought.",
+      "zh": "懷疑悄悄浮上心頭。「也許這是個錯誤！」Mira 心想。"
+     },
+     {
+      "en": "But just as she considered giving up, her nephew, Kai, visited.",
+      "zh": "但就在她考慮放棄時，她的外甥 Kai 來訪了。"
+     },
+     {
+      "en": "“Aunt Mira, my school is hosting a business fair! You should showcase your designs!” he said.",
+      "zh": "「Mira 阿姨，我們學校要辦商業展覽會！你應該去展示你的設計！」他說。"
+     },
+     {
+      "en": "“To be honest, I've always known you are an expert designer.”",
+      "zh": "「說真的，我一直都知道你是一位專業的設計師。」"
+     },
+     {
+      "en": "Mira hesitated. She had been selling only in her town — could she really further her reach?",
+      "zh": "Mira 猶豫了。她一直只在自己的城鎮販售——她真的能進一步擴大影響範圍嗎？"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "She decided to try.",
+      "zh": "她決定試一試。"
+     },
+     {
+      "en": "At the fair, she set up a simple display, pinning her items onto a wooden board.",
+      "zh": "在展覽會上，她布置了一個簡單的展示，把商品別在一塊木板上。"
+     },
+     {
+      "en": "Visitors admired the soft fabric and her sustainable message.",
+      "zh": "參觀者欣賞柔軟的布料，也認同她永續環保的理念。"
+     },
+     {
+      "en": "Mira posed beside her display while a journalist took her photo.",
+      "zh": "Mira 在展示旁擺姿勢，讓一位記者拍照。"
+     },
+     {
+      "en": "The journalist featured her shop in an article about eco-conscious businesses in the region.",
+      "zh": "那位記者在一篇介紹該地區環保企業的文章中，報導了她的店。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Orders poured in.",
+      "zh": "訂單如潮水般湧入。"
+     },
+     {
+      "en": "One day, a major retailer called. “We'd love to brand your designs and carry them nationwide.”",
+      "zh": "有一天，一家大型零售商打來電話。「我們很想為你的設計印上商標，並在全國販售。」"
+     },
+     {
+      "en": "Mira's heart pounded. She had started as a beginner, just a woman with a dream.",
+      "zh": "Mira 的心怦怦直跳。她當初只是個新手，一個懷著夢想的女人。"
+     },
+     {
+      "en": "Now her logo was about to reach thousands of people.",
+      "zh": "如今，她的標誌即將被成千上萬的人看見。"
+     },
+     {
+      "en": "As she signed the contract, Kai clapped. “Told you you'd make it.”",
+      "zh": "她簽下合約時，Kai 鼓起掌來。「就說你一定會成功的。」"
+     },
+     {
+      "en": "Mira chuckled. Instead of letting setbacks bomb her dream to pieces, she had adapted — and her small idea had become something bigger than she ever imagined.",
+      "zh": "Mira 笑了。她沒有讓挫折把夢想轟炸得粉碎，而是學會調整——她的小點子，已經變得比她想像的還要大。"
+     }
+    ]
+   }
+  ]
+ }
+}

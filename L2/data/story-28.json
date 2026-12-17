@@ -1,0 +1,360 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U28",
+  "title_en": "The Dentist with a Dream",
+  "title_zh": "有夢想的牙醫",
+  "unit": 28,
+  "vocabulary": [
+   {
+    "n": 1,
+    "pos": "adj.",
+    "word": "cream",
+    "zh": "奶油色的；乳黃色的"
+   },
+   {
+    "n": 2,
+    "pos": "adj.",
+    "word": "entire",
+    "zh": "全部的"
+   },
+   {
+    "n": 3,
+    "pos": "adj.",
+    "word": "skilled",
+    "zh": "熟練的；有技能的"
+   },
+   {
+    "n": 4,
+    "pos": "v.",
+    "word": "boil",
+    "zh": "（水等）沸騰；開；滾"
+   },
+   {
+    "n": 5,
+    "pos": "v.",
+    "word": "fit",
+    "zh": "合身；適合"
+   },
+   {
+    "n": 6,
+    "pos": "n.",
+    "word": "flute",
+    "zh": "長笛；用長笛奏（樂曲）"
+   },
+   {
+    "n": 7,
+    "pos": "v.",
+    "word": "forgive",
+    "zh": "原諒"
+   },
+   {
+    "n": 8,
+    "pos": "v.",
+    "word": "spot",
+    "zh": "沾污；察出"
+   },
+   {
+    "n": 9,
+    "pos": "v.",
+    "word": "title",
+    "zh": "加標題於；授頭銜於"
+   },
+   {
+    "n": 10,
+    "pos": "adv.",
+    "word": "rather",
+    "zh": "寧可；頗為"
+   },
+   {
+    "n": 11,
+    "pos": "prep.",
+    "word": "within",
+    "zh": "在……裡；不超過"
+   },
+   {
+    "n": 12,
+    "pos": "n.",
+    "word": "bedroom",
+    "zh": "臥房"
+   },
+   {
+    "n": 13,
+    "pos": "n.",
+    "word": "cart",
+    "zh": "手推車"
+   },
+   {
+    "n": 14,
+    "pos": "n.",
+    "word": "clerk",
+    "zh": "店員；辦事員；職員"
+   },
+   {
+    "n": 15,
+    "pos": "n.",
+    "word": "dentist",
+    "zh": "牙醫"
+   },
+   {
+    "n": 16,
+    "pos": "n.",
+    "word": "doughnut",
+    "zh": "油炸圈餅"
+   },
+   {
+    "n": 17,
+    "pos": "n.",
+    "word": "field",
+    "zh": "原野；田賽場地；野外"
+   },
+   {
+    "n": 18,
+    "pos": "n.",
+    "word": "fisherman",
+    "zh": "漁夫"
+   },
+   {
+    "n": 19,
+    "pos": "n.",
+    "word": "interview",
+    "zh": "面談；採訪"
+   },
+   {
+    "n": 20,
+    "pos": "n.",
+    "word": "metro",
+    "zh": "地下鐵道"
+   },
+   {
+    "n": 21,
+    "pos": "n.",
+    "word": "sign",
+    "zh": "記號；徵兆；符號；標誌"
+   }
+  ],
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Luca was a skilled dentist, known for his steady hands and careful work.",
+      "zh": "Luca 是一位熟練的牙醫，以雙手穩定、做事仔細聞名。"
+     },
+     {
+      "en": "His patients trusted him, and the clerks at his clinic respected him.",
+      "zh": "他的病人信任他，診所裡的職員也尊敬他。"
+     },
+     {
+      "en": "But within the cream walls of his clinic, as he examined teeth and planned treatments, his mind wandered elsewhere.",
+      "zh": "但在診所奶油色的牆壁裡，當他檢查牙齒、安排治療時，心思卻飄到了別處。"
+     },
+     {
+      "en": "He thought of the scent of freshly baked pastries, the softness of kneaded dough, and the dream he had never pursued.",
+      "zh": "他想著剛出爐糕點的香氣、揉好的麵團的柔軟，以及那個他從未追求過的夢想。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Luca had grown up in a family with little stability.",
+      "zh": "Luca 在一個不太安定的家庭中長大。"
+     },
+     {
+      "en": "His father was a fisherman, and his mother earned a little money by playing the flute.",
+      "zh": "他的父親是漁夫，母親靠吹長笛賺一點錢。"
+     },
+     {
+      "en": "Both of them had struggled to make a good living throughout their entire lives.",
+      "zh": "他們兩人一輩子都努力想過上好一點的生活，卻一直很辛苦。"
+     },
+     {
+      "en": "On rare days off, the family picnicked in a green field while his mother played soft tunes.",
+      "zh": "難得休假時，全家會在綠色的原野上野餐，母親則吹奏柔和的曲子。"
+     },
+     {
+      "en": "His parents often told him that stability was more important than passion.",
+      "zh": "父母常告訴他，安定比熱情更重要。"
+     },
+     {
+      "en": "So Luca had chosen the rather safe path of dentistry, pushing aside his love for baking.",
+      "zh": "所以 Luca 選擇了頗為安穩的牙醫之路，把對烘焙的熱愛放到一邊。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One evening, after a long shift at the clinic, Luca spotted a small, newly opened bakery near the metro station.",
+      "zh": "一天傍晚，診所的長班結束後，Luca 看見地鐵站附近有一間新開的小麵包店。"
+     },
+     {
+      "en": "The aroma of warm bread and pastries pulled him inside.",
+      "zh": "溫熱麵包和糕點的香氣把他吸引了進去。"
+     },
+     {
+      "en": "He watched the baker shape the dough expertly, making it look effortless.",
+      "zh": "他看著麵包師熟練地整形麵團，看起來毫不費力。"
+     },
+     {
+      "en": "Just then, a sign on the wall caught his eye.",
+      "zh": "就在這時，牆上的一個標誌吸引了他的目光。"
+     },
+     {
+      "en": "It announced a baking competition, and the winner would be titled “Master Baker”.",
+      "zh": "上面宣布有一場烘焙比賽，優勝者將被授予「烘焙大師」的頭銜。"
+     },
+     {
+      "en": "Luca knew he had to try.",
+      "zh": "Luca 知道自己一定要試一試。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "At home, Luca turned a corner of his bedroom into a mini test kitchen.",
+      "zh": "回到家，Luca 把臥房的一角變成了迷你實驗廚房。"
+     },
+     {
+      "en": "He used his cart to bring home bags of flour and sugar from the store.",
+      "zh": "他用手推車從商店把一袋袋麵粉和糖帶回家。"
+     },
+     {
+      "en": "During the following days, he experimented in every spare moment.",
+      "zh": "接下來的日子裡，他利用每一個空檔做實驗。"
+     },
+     {
+      "en": "He adjusted his recipes, learned how long to let the filling boil, and tested how sweet and salty flavors fit together.",
+      "zh": "他調整食譜，摸索餡料要沸騰多久，也試驗甜味和鹹味如何適合地搭配在一起。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "On competition day, the other contestants presented elaborate cakes, pastries, and breads.",
+      "zh": "比賽當天，其他參賽者端出了精緻的蛋糕、糕點和麵包。"
+     },
+     {
+      "en": "Luca, however, arrived with something simple — a doughnut with a surprise filling.",
+      "zh": "然而，Luca 帶來的卻很簡單——一個藏著驚喜餡料的油炸圈餅。"
+     },
+     {
+      "en": "When the judges took a bite, they were shocked.",
+      "zh": "評審咬了一口，都震驚了。"
+     },
+     {
+      "en": "The flavors were unlike anything they had tasted before.",
+      "zh": "那滋味和他們以前嚐過的任何東西都不一樣。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "“What do you call this?” one judge asked during the interview session.",
+      "zh": "「你叫這個什麼名字？」一位評審在採訪時問道。"
+     },
+     {
+      "en": "Luca smiled. “I haven't named it yet, but I'd like to call it ‘The Dreamer's Bite’.”",
+      "zh": "Luca 微笑了。「我還沒幫它取名字，不過我想叫它『夢想者的一口』。」"
+     },
+     {
+      "en": "The room erupted in applause.",
+      "zh": "全場爆出熱烈的掌聲。"
+     },
+     {
+      "en": "Even before the results were announced, Luca knew he had won in more ways than one.",
+      "zh": "甚至在結果公布之前，Luca 就知道自己贏得的不只是一場比賽。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Later, as he walked home, Luca saw his reflection in a bakery window.",
+      "zh": "後來，他走回家時，在麵包店的櫥窗裡看見自己的倒影。"
+     },
+     {
+      "en": "He was still a dentist, but for the first time, he felt like something more.",
+      "zh": "他仍然是一位牙醫，但第一次覺得自己不只是牙醫。"
+     },
+     {
+      "en": "He wasn't just fixing teeth — he was shaping his future.",
+      "zh": "他不只是在修補牙齒——他正在塑造自己的未來。"
+     },
+     {
+      "en": "For the first time, Luca forgave himself for not chasing his dreams sooner.",
+      "zh": "Luca 第一次原諒了自己沒有早一點追逐夢想。"
+     }
+    ]
+   }
+  ]
+ }
+}

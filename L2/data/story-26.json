@@ -1,0 +1,380 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U26",
+  "title_en": "The Melody of Time",
+  "title_zh": "時間的旋律",
+  "unit": 26,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "ancient",
+    "pos": "adj.",
+    "zh": "古代的"
+   },
+   {
+    "n": 2,
+    "word": "famous",
+    "pos": "adj.",
+    "zh": "著名的"
+   },
+   {
+    "n": 3,
+    "word": "friendly",
+    "pos": "adj.",
+    "zh": "友善的"
+   },
+   {
+    "n": 4,
+    "word": "similar",
+    "pos": "adj.",
+    "zh": "相似的"
+   },
+   {
+    "n": 5,
+    "word": "hum",
+    "pos": "v.",
+    "zh": "哼曲子"
+   },
+   {
+    "n": 6,
+    "word": "press",
+    "pos": "v.",
+    "zh": "壓"
+   },
+   {
+    "n": 7,
+    "word": "skirt",
+    "pos": "v.",
+    "zh": "繞開；環繞…的四周"
+   },
+   {
+    "n": 8,
+    "word": "tape",
+    "pos": "v.",
+    "zh": "用帶子捆紮；用錄音帶錄製"
+   },
+   {
+    "n": 9,
+    "word": "flat",
+    "pos": "adv.",
+    "zh": "平直地；正好；斷然地"
+   },
+   {
+    "n": 10,
+    "word": "coin",
+    "pos": "n.",
+    "zh": "硬幣"
+   },
+   {
+    "n": 11,
+    "word": "degree",
+    "pos": "n.",
+    "zh": "程度； 學位"
+   },
+   {
+    "n": 12,
+    "word": "film",
+    "pos": "n.",
+    "zh": "膠捲；影片"
+   },
+   {
+    "n": 13,
+    "word": "fridge",
+    "pos": "n.",
+    "zh": "電冰箱"
+   },
+   {
+    "n": 14,
+    "word": "manner",
+    "pos": "n.",
+    "zh": "舉止；態度"
+   },
+   {
+    "n": 15,
+    "word": "melody",
+    "pos": "n.",
+    "zh": "旋律；主調"
+   },
+   {
+    "n": 16,
+    "word": "mule",
+    "pos": "n.",
+    "zh": "騾；固執的人"
+   },
+   {
+    "n": 17,
+    "word": "paste",
+    "pos": "n.",
+    "zh": "漿糊"
+   },
+   {
+    "n": 18,
+    "word": "pick",
+    "pos": "n.",
+    "zh": "精華； 選中的人或物"
+   },
+   {
+    "n": 19,
+    "word": "prince",
+    "pos": "n.",
+    "zh": "王子"
+   },
+   {
+    "n": 20,
+    "word": "princess",
+    "pos": "n.",
+    "zh": "公主"
+   },
+   {
+    "n": 21,
+    "word": "produce",
+    "pos": "n.",
+    "zh": "農產品"
+   },
+   {
+    "n": 22,
+    "word": "pudding",
+    "pos": "n.",
+    "zh": "布丁"
+   },
+   {
+    "n": 23,
+    "word": "soldier",
+    "pos": "n.",
+    "zh": "軍人"
+   },
+   {
+    "n": 24,
+    "word": "sort",
+    "pos": "n.",
+    "zh": "類型；種類"
+   },
+   {
+    "n": 25,
+    "word": "supermarket",
+    "pos": "n.",
+    "zh": "超級市場"
+   },
+   {
+    "n": 26,
+    "word": "television",
+    "pos": "n.",
+    "zh": "電視"
+   },
+   {
+    "n": 27,
+    "word": "toast",
+    "pos": "n.",
+    "zh": "烤麵包片"
+   },
+   {
+    "n": 28,
+    "word": "underwear",
+    "pos": "n.",
+    "zh": "內衣"
+   },
+   {
+    "n": 29,
+    "word": "value",
+    "pos": "n.",
+    "zh": "價值"
+   }
+  ],
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In an ancient village nestled between rolling hills, a famous baker named Elias was known for his sweet pudding and warm hospitality.",
+      "zh": "在群山環抱的一座古老村莊裡，一位著名的麵包師 Elias 以他的甜布丁和熱情好客聞名。"
+     },
+     {
+      "en": "His friendly nature and the lively melody played by a flute band made the bakery a gathering place.",
+      "zh": "他友善的性格，以及長笛樂隊演奏的活潑旋律，使麵包店成為人們聚集的地方。"
+     },
+     {
+      "en": "There, people exchanged stories and laughter.",
+      "zh": "在那裡，人們交換故事與笑聲。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, while rearranging supplies, Elias found an old coin lying flat in a sack of flour.",
+      "zh": "有一天，Elias 在整理用品時，發現一枚舊硬幣平躺在一袋麵粉裡。"
+     },
+     {
+      "en": "It bore the images of a prince and a princess, their faces worn yet regal.",
+      "zh": "硬幣上有王子與公主的圖像，他們的臉龐雖已磨損，卻依然威嚴。"
+     },
+     {
+      "en": "Intrigued, he brought it to Mira, the town historian.",
+      "zh": "他感到好奇，便把硬幣拿給鎮上的歷史學者 Mira 看。"
+     },
+     {
+      "en": "“This is from the royal era,” Mira explained. “It holds great value — not in money, but in history.”",
+      "zh": "「這來自王室時代，」Mira 解釋。「它有很大的價值——不在金錢，而在歷史。」"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Determined to learn more, Elias visited his grandmother's house, where the scent of fresh toast and tomato paste filled the air.",
+      "zh": "Elias 決心了解更多，便去拜訪祖母家，那裡瀰漫著新鮮烤麵包片和番茄醬的香氣。"
+     },
+     {
+      "en": "She searched through an old box and pulled out a faded film reel.",
+      "zh": "她翻找一個舊箱子，拿出一卷褪色的膠捲。"
+     },
+     {
+      "en": "“Your great-grandfather recorded a festival where they honored this very coin,” she said.",
+      "zh": "「你的曾祖父記錄了一場節慶，人們在節慶上向這枚硬幣致敬，」她說。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Elias decided to restore the footage.",
+      "zh": "Elias 決定修復這段影片。"
+     },
+     {
+      "en": "He carefully taped the broken parts together and played it on an old television.",
+      "zh": "他小心地用膠帶把斷裂的部分黏好，並在舊電視上播放。"
+     },
+     {
+      "en": "The screen flickered to life: villagers harvesting produce in the fields, mules transporting goods, and laundry — shirts and underwear — drying on lines.",
+      "zh": "螢幕閃爍著亮了起來：村民在田裡收穫農產品，騾子運送貨物，晾衣繩上曬著襯衫和內衣。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Inspired, Elias wanted to recreate the lost festival.",
+      "zh": "受到啟發，Elias 想重現那場失落的節慶。"
+     },
+     {
+      "en": "He knew the town had changed: now a supermarket stood where the old market once was, and the younger generation spent more time glued to screens than embracing traditions.",
+      "zh": "他知道小鎮已經改變：如今超市矗立在舊市場曾經所在的地方，年輕一代花更多時間盯著螢幕，而不是擁抱傳統。"
+     },
+     {
+      "en": "But he believed he could bring both worlds together.",
+      "zh": "但他相信自己能把兩個世界連結在一起。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "He enlisted the help of local soldiers to set up decorations.",
+      "zh": "他請當地士兵幫忙佈置裝飾。"
+     },
+     {
+      "en": "He borrowed a fridge from the bakery to store different sorts of traditional dishes.",
+      "zh": "他向麵包店借了一台冰箱，存放各種類型的傳統菜餚。"
+     },
+     {
+      "en": "His favorite pick was the signature pudding, made from a recipe handed down in a similar manner to the one his ancestors had followed.",
+      "zh": "他最喜歡的選擇是招牌布丁，做法來自一份以與祖先相似的方式傳承下來的食譜。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The day of the festival arrived.",
+      "zh": "節慶的日子到了。"
+     },
+     {
+      "en": "As villagers gathered, musicians began to hum the old festival tune.",
+      "zh": "村民聚集時，音樂家開始哼起古老的節慶曲調。"
+     },
+     {
+      "en": "Elias watched in delight as elders and children alike joined the dance, skirting the village square in a wide, joyful circle.",
+      "zh": "Elias 欣喜地看著長者和孩子一起加入舞蹈，繞著村莊廣場形成一個寬廣、歡樂的圓圈。"
+     },
+     {
+      "en": "Even the town's mayor, known for his strict ways, could not help but press his hands together in applause.",
+      "zh": "就連以嚴格著稱的鎮長，也忍不住把雙手合在一起鼓掌。"
+     },
+     {
+      "en": "The echoes of laughter reminded everyone that history was not meant to be forgotten — it was meant to evolve, just like the village itself.",
+      "zh": "笑聲的迴響提醒每個人，歷史不是為了被遺忘，而是為了演進，就像村莊本身一樣。"
+     },
+     {
+      "en": "And so, with every festival to come, their heritage would live on to a great degree, carried by a new generation.",
+      "zh": "於是，隨著每一場未來的節慶，他們的傳統將在很大程度上延續下去，由新一代承載。"
+     }
+    ]
+   }
+  ]
+ }
+}

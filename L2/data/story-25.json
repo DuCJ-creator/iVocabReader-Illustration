@@ -1,0 +1,408 @@
+{
+ "all_story_titles": [
+  "Balancing Tradition and Modernization in a Rural Village",
+  "Balancing Life Between the City and the Countryside",
+  "A Day of Discovery in the Village of Harmony",
+  "The Festival of Pinewood Village",
+  "The Social Impact of Seasonal Changes",
+  "The Challenges of Winter in a Small Town",
+  "The Vibrant Life of a Small Town Community",
+  "The Humble Community of Rivertown",
+  "A Rare Community Spirit",
+  "The Circle of Influence",
+  "Seeds of Change",
+  "The Power of Opinions",
+  "The Future of Fun",
+  "The Underground Adventure",
+  "The Kingdom of the Environment",
+  "The Forest’s Hidden Wonders",
+  "The Fox and The Choice",
+  "Town Heroes",
+  "The Hidden Treasure of River Valley",
+  "The Curious Case of a Lone Whale",
+  "The Hero of Rebuilding",
+  "The Job-Hopping Journey",
+  "A Day of Running",
+  "The Hidden Talent",
+  "Breaking the Standard",
+  "The Melody of Time",
+  "The Price of Independence",
+  "The Dentist with a Dream",
+  "The Branded Beginning",
+  "Noah’s Invention",
+  "Leo’s Leadership",
+  "The Magician’s Final Trick",
+  "A Brunch to Remember",
+  "The Puzzle of Choice",
+  "The Festival of Teamwork",
+  "The Trust Experiment",
+  "A Day at Education Fair",
+  "Through the Tunnel",
+  "A Stormy Night",
+  "My Awesome Uncle",
+  "Typhoon Season and the Power of Cooperation",
+  "A Sudden Battle at the Grassy Settlement",
+  "Debate Under the Storm",
+  "Youth Projects and Global Sharing",
+  "On the International Stage",
+  "Straight Lessons from the Past: Confucius in the Modern Classroom",
+  "From Textbooks to Real Life",
+  "Barbecue and Beyond",
+  "The Tower of Hobbies: A Global Youth Exchange",
+  "Forward Together: A Community Emergency Experience"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
+ "story": {
+  "code": "L2U25",
+  "title_en": "Breaking the Standard",
+  "title_zh": "打破標準",
+  "unit": 25,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "bloody",
+    "pos": "adj.",
+    "zh": "流血的"
+   },
+   {
+    "n": 2,
+    "word": "express",
+    "pos": "adj.",
+    "zh": "快遞的； 特快的"
+   },
+   {
+    "n": 3,
+    "word": "positive",
+    "pos": "adj.",
+    "zh": "正面的；確信的"
+   },
+   {
+    "n": 4,
+    "word": "present",
+    "pos": "adj.",
+    "zh": "出席的；當前的；現在式的"
+   },
+   {
+    "n": 5,
+    "word": "secret",
+    "pos": "adj.",
+    "zh": "神秘的；保密的"
+   },
+   {
+    "n": 6,
+    "word": "standard",
+    "pos": "adj.",
+    "zh": "一般性的； 標準的"
+   },
+   {
+    "n": 7,
+    "word": "strict",
+    "pos": "adj.",
+    "zh": "嚴格的；嚴謹的"
+   },
+   {
+    "n": 8,
+    "word": "accept",
+    "pos": "v.",
+    "zh": "接受"
+   },
+   {
+    "n": 9,
+    "word": "apply",
+    "pos": "v.",
+    "zh": "申請、塗抹"
+   },
+   {
+    "n": 10,
+    "word": "carpet",
+    "pos": "v.",
+    "zh": "在…上鋪地毯；斥責"
+   },
+   {
+    "n": 11,
+    "word": "clown",
+    "pos": "v.",
+    "zh": "開玩笑；裝傻"
+   },
+   {
+    "n": 12,
+    "word": "disagree",
+    "pos": "v.",
+    "zh": "不一致"
+   },
+   {
+    "n": 13,
+    "word": "narrow",
+    "pos": "v.",
+    "zh": "變窄；收縮；減少"
+   },
+   {
+    "n": 14,
+    "word": "through",
+    "pos": "prep.",
+    "zh": "經過"
+   },
+   {
+    "n": 15,
+    "word": "addition",
+    "pos": "n.",
+    "zh": "加；附加"
+   },
+   {
+    "n": 16,
+    "word": "banker",
+    "pos": "n.",
+    "zh": "銀行家；莊家"
+   },
+   {
+    "n": 17,
+    "word": "brief",
+    "pos": "n.",
+    "zh": "概要；簡報"
+   },
+   {
+    "n": 18,
+    "word": "charge",
+    "pos": "n.",
+    "zh": "費用；充電"
+   },
+   {
+    "n": 19,
+    "word": "congratulation",
+    "pos": "n.",
+    "zh": "祝賀（常用複數 congratulations）"
+   },
+   {
+    "n": 20,
+    "word": "courage",
+    "pos": "n.",
+    "zh": "勇氣"
+   },
+   {
+    "n": 21,
+    "word": "cross",
+    "pos": "n.",
+    "zh": "十字架； 叉字型記號"
+   },
+   {
+    "n": 22,
+    "word": "dryer",
+    "pos": "n.",
+    "zh": "烘衣機"
+   },
+   {
+    "n": 23,
+    "word": "extra",
+    "pos": "n.",
+    "zh": "額外的人或錢；號外"
+   },
+   {
+    "n": 24,
+    "word": "function",
+    "pos": "n.",
+    "zh": "功能"
+   },
+   {
+    "n": 25,
+    "word": "garage",
+    "pos": "n.",
+    "zh": "車庫；汽修廠"
+   },
+   {
+    "n": 26,
+    "word": "jeep",
+    "pos": "n.",
+    "zh": "吉普車"
+   },
+   {
+    "n": 27,
+    "word": "marriage",
+    "pos": "n.",
+    "zh": "結婚"
+   },
+   {
+    "n": 28,
+    "word": "model",
+    "pos": "n.",
+    "zh": "模型；模特兒"
+   },
+   {
+    "n": 29,
+    "word": "record",
+    "pos": "n.",
+    "zh": "記錄；唱片"
+   },
+   {
+    "n": 30,
+    "word": "safety",
+    "pos": "n.",
+    "zh": "安全"
+   },
+   {
+    "n": 31,
+    "word": "standard",
+    "pos": "n.",
+    "zh": "標準"
+   }
+  ],
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a strict town where standard rules dictated behavior, people rarely questioned tradition.",
+      "zh": "在一座嚴格的小鎮裡，標準的規則決定了人們的行為，人們很少質疑傳統。"
+     },
+     {
+      "en": "The town's most respected banker, Samuel, embodied these values.",
+      "zh": "鎮上最受尊敬的銀行家 Samuel 是這些價值觀的化身。"
+     },
+     {
+      "en": "He kept a clean record, followed every law, and never dared to disagree with authority.",
+      "zh": "他保持清白的記錄，遵守每一條法律，也從不敢與權威意見不一致。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, Samuel received a brief from the mayor, asking him to investigate an underground art movement.",
+      "zh": "有一天，Samuel 收到市長的一份簡報，要他調查一個地下藝術運動。"
+     },
+     {
+      "en": "The brief offered no extra for the work, and Samuel had to cover every charge himself.",
+      "zh": "這份簡報沒有為這項工作提供任何額外報酬，Samuel 必須自己負擔每一筆費用。"
+     },
+     {
+      "en": "He was expected to shut the movement down and ensure safety in the community.",
+      "zh": "市長期望他關閉這個運動，並確保社區的安全。"
+     },
+     {
+      "en": "He took the express train to the edge of town, then walked through a tunnel to find the secret movement.",
+      "zh": "他搭乘特快火車到鎮邊，然後穿過一條隧道，去尋找這個秘密的運動。"
+     },
+     {
+      "en": "At last he arrived at a dimly lit garage, where an artist named Evelyn, the present leader of the organization, stood at the center.",
+      "zh": "最後他抵達一間燈光昏暗的車庫，藝術家 Evelyn 站在中央，她是這個組織現在的領導者。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "At the center of the exhibit, Evelyn had carpeted the floor with torn newspapers, each covering a past scandal the town had tried to hide.",
+      "zh": "在展覽中央，Evelyn 用撕碎的報紙鋪滿地板，每一張都遮蓋著小鎮曾試圖隱藏的過去醜聞。"
+     },
+     {
+      "en": "A massive, bloody mural depicted the consequences of forced conformity.",
+      "zh": "一幅巨大的、血淋淋的壁畫描繪了被迫服從的後果。"
+     },
+     {
+      "en": "Samuel listened as Evelyn spoke with determination.",
+      "zh": "Samuel 聆聽 Evelyn 堅定地說話。"
+     },
+     {
+      "en": "“This town fears the addition of new ideas,” she said. “People need the courage to question outdated beliefs.”",
+      "zh": "「這座小鎮害怕新想法的加入，」她說。「人們需要勇氣去質疑過時的信念。」"
+     },
+     {
+      "en": "Something about Evelyn's words made Samuel want to accept a different perspective.",
+      "zh": "Evelyn 的話中有某種力量，讓 Samuel 想接受一個不同的觀點。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As the days passed, Samuel secretly returned to the garage, watching Evelyn's movement grow.",
+      "zh": "日子一天天過去，Samuel 秘密地回到車庫，看著 Evelyn 的運動逐漸成長。"
+     },
+     {
+      "en": "She had modified an old dryer to heat the space where the artists gathered.",
+      "zh": "她改造了一台舊烘衣機，為藝術家聚集的空間供暖。"
+     },
+     {
+      "en": "She would often arrive in a battered jeep, bringing supplies to expand the exhibit.",
+      "zh": "她常開著一輛破舊的吉普車抵達，帶來擴充展覽的用品。"
+     },
+     {
+      "en": "The function of the exhibit was to serve as a model for change, highlighting the voices their town had suppressed.",
+      "zh": "這個展覽的功能是作為改變的典範，凸顯他們小鎮一直壓抑的聲音。"
+     },
+     {
+      "en": "He noticed that someone had added a cross, a symbol of Christianity that represented the people's wish for religious freedom.",
+      "zh": "他注意到有人加上了一個十字架，那是基督教的象徵，代表人們對宗教自由的渴望。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Some citizens, even those who usually clowned around, admired Evelyn's work.",
+      "zh": "一些市民，甚至那些平常喜歡開玩笑裝傻的人，都欣賞 Evelyn 的作品。"
+     },
+     {
+      "en": "They expressed their congratulations on what she had done.",
+      "zh": "他們對她所做的事表示祝賀。"
+     },
+     {
+      "en": "Samuel realized that enforcing rules blindly was not justice — it was control.",
+      "zh": "Samuel 明白，盲目執行規則不是正義，而是控制。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "One night, Samuel took a bold step and stood in front of the exhibit, refusing to shut it down.",
+      "zh": "一天夜裡，Samuel 採取了大膽的一步，站在展覽前，拒絕將它關閉。"
+     },
+     {
+      "en": "The mayor arrived, furious. “Samuel, you are breaking the standard this town lives by!”",
+      "zh": "市長憤怒地抵達。「Samuel，你正在打破這座小鎮賴以生活的標準！」"
+     },
+     {
+      "en": "“But maybe that standard should change,” Samuel replied. “Society should not fear progress.”",
+      "zh": "「但或許那個標準應該改變，」Samuel 回答。「社會不該害怕進步。」"
+     },
+     {
+      "en": "In the crowd, a woman whispered, “This will apply pressure on the council.”",
+      "zh": "人群中，一位女子低語：「這將對議會施加壓力。」"
+     },
+     {
+      "en": "Another man nodded, adding, “It is time for a change, not just in politics but in marriage, education — everything.”",
+      "zh": "另一名男子點頭補充：「是改變的時候了，不只在政治上，也在婚姻、教育——一切方面。」"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Samuel knew the gap between perspectives would not close overnight.",
+      "zh": "Samuel 知道，觀點之間的差距不會在一夜之間消失。"
+     },
+     {
+      "en": "But he also knew it was time to narrow the divide between control and freedom.",
+      "zh": "但他也知道，是時候縮小控制與自由之間的鴻溝了。"
+     },
+     {
+      "en": "Because of the art movement, people in the town would soon accept the positive changes they needed.",
+      "zh": "因為這個藝術運動，鎮上的人們很快就會接受他們需要的正面改變。"
+     }
+    ]
+   }
+  ]
+ }
+}

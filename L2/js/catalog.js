@@ -220,55 +220,55 @@ window.IVOCAB_CATALOG = [
   "unit": 25,
   "code": "L2U25",
   "titleEn": "Breaking the Standard",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "打破標準",
+  "pageCount": 7,
   "vocabCount": 31,
-  "available": false
+  "available": true
  },
  {
   "unit": 26,
   "code": "L2U26",
   "titleEn": "The Melody of Time",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "時間的旋律",
+  "pageCount": 7,
   "vocabCount": 29,
-  "available": false
+  "available": true
  },
  {
   "unit": 27,
   "code": "L2U27",
   "titleEn": "The Price of Independence",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "獨立的代價",
+  "pageCount": 7,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 28,
   "code": "L2U28",
   "titleEn": "The Dentist with a Dream",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "有夢想的牙醫",
+  "pageCount": 7,
   "vocabCount": 21,
-  "available": false
+  "available": true
  },
  {
   "unit": 29,
   "code": "L2U29",
   "titleEn": "The Branded Beginning",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "品牌的起點",
+  "pageCount": 7,
   "vocabCount": 26,
-  "available": false
+  "available": true
  },
  {
   "unit": 30,
   "code": "L2U30",
   "titleEn": "Noah’s Invention",
-  "titleZh": "",
-  "pageCount": 0,
+  "titleZh": "Noah 的發明",
+  "pageCount": 7,
   "vocabCount": 28,
-  "available": false
+  "available": true
  },
  {
   "unit": 31,
