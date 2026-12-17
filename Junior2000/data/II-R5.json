@@ -1,0 +1,1672 @@
+{
+ "id": "II-R5",
+ "book": "II",
+ "units": "U21-25",
+ "unit_ids": [
+  "II-U21",
+  "II-U22",
+  "II-U23",
+  "II-U24",
+  "II-U25"
+ ],
+ "title_en": "The Wonders of Photosynthesis",
+ "title_zh": "光合作用的奧妙",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Photosynthesis is a fascinating process that takes place in plants and allows them to turn sunlight into energy.",
+     "zh": "光合作用是植物中一個迷人的過程，讓植物把陽光轉化為能量。"
+    },
+    {
+     "en": "This process is very important, not just for the plants themselves but for all living beings on Earth.",
+     "zh": "這個過程非常重要，不只是對植物本身，對地球上所有生物都很重要。"
+    },
+    {
+     "en": "Without photosynthesis, life as we know it would be impossible.",
+     "zh": "沒有光合作用，我們所知的生命將不可能存在。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When you look at a green plant, you may not realize how much work is happening inside its leaves.",
+     "zh": "當你看著一株綠色植物，你可能沒有意識到它的葉子裡正在進行多少工作。"
+    },
+    {
+     "en": "Here inside each leaf, there are tiny structures called chloroplasts, which contain a green pigment called chlorophyll.",
+     "zh": "在每片葉子裡面，有稱為葉綠體的微小構造，裡面含有稱為葉綠素的綠色色素。"
+    },
+    {
+     "en": "This pigment absorbs sunlight, which is essential for photosynthesis.",
+     "zh": "這種色素吸收陽光，這對光合作用非常重要。"
+    },
+    {
+     "en": "However, the process is not as simple as just soaking up sunlight.",
+     "zh": "然而，這個過程並不像只是吸收陽光那麼簡單。"
+    },
+    {
+     "en": "How amazing it is that a quiet leaf can do so much work!",
+     "zh": "一片安靜的葉子能做這麼多工作，真是太神奇了！"
+    },
+    {
+     "en": "What do green plants need to grow?",
+     "zh": "綠色植物生長需要什麼？"
+    },
+    {
+     "en": "Outside the leaf, sunlight may be bright, but the real work happens in the green cells within.",
+     "zh": "葉子外面陽光可能很明亮，但真正的工作發生在裡面的綠色細胞中。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "During photosynthesis, plants take in carbon dioxide from the air through tiny openings in their leaves.",
+     "zh": "光合作用進行時，植物透過葉子上的微小開口，從空氣中吸收二氧化碳。"
+    },
+    {
+     "en": "This gas comes from the atmosphere and is needed for the chemical reactions in the process.",
+     "zh": "這種氣體來自大氣，是這個過程中化學反應所需要的。"
+    },
+    {
+     "en": "At the same time, plants absorb water through their roots.",
+     "zh": "同時，植物透過根部吸收水分。"
+    },
+    {
+     "en": "Water travels up from the roots to the leaves, carrying minerals with it.",
+     "zh": "水從根部向上傳送到葉子，並帶著礦物質。"
+    },
+    {
+     "en": "It is amazing to think that many different elements come together to make food for the plant.",
+     "zh": "想到許多不同的元素結合在一起，為植物製造食物，真是令人驚奇。"
+    },
+    {
+     "en": "Most plants also need minerals from the soil, but sunlight gives them the energy to start.",
+     "zh": "大多數植物也需要土壤中的礦物質，但陽光給它們開始所需的能量。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Once the chlorophyll captures sunlight, it starts a series of reactions.",
+     "zh": "葉綠素一旦捕捉到陽光，就會啟動一連串反應。"
+    },
+    {
+     "en": "These reactions change water and carbon dioxide into glucose, a type of sugar that serves as food for the plant.",
+     "zh": "這些反應把水和二氧化碳轉變成葡萄糖，一種作為植物食物的糖。"
+    },
+    {
+     "en": "Finally, scientists can write the whole process as an equation like this:",
+     "zh": "最後，科學家可以把整個過程寫成像這樣的方程式："
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "6CO2+6H2O+light energy→C6H12O6+6O2",
+     "zh": "六個二氧化碳分子加六個水分子，再加上光能，產生一個葡萄糖分子和六個氧分子。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "This means that six molecules of carbon dioxide and six molecules of water, together with light energy, produce one molecule of glucose and six molecules of oxygen.",
+     "zh": "這表示六個二氧化碳分子和六個水分子，加上光能，會產生一個葡萄糖分子和六個氧分子。"
+    },
+    {
+     "en": "The oxygen is released back into the atmosphere, which is excellent for us humans and other animals.",
+     "zh": "氧氣被釋放回大氣中，這對我們人類和其他動物都非常好。"
+    },
+    {
+     "en": "From the leaf, oxygen moves out into the air and travels to every living thing that breathes.",
+     "zh": "氧氣從葉子移出到空氣中，傳送到每一個呼吸的生物。"
+    },
+    {
+     "en": "Plants do this not just once, but all day long.",
+     "zh": "植物做這件事不只一次，而是整天都在進行。"
+    },
+    {
+     "en": "Nearly all the oxygen we breathe comes from photosynthesis.",
+     "zh": "我們呼吸的氧氣幾乎全部來自光合作用。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Something wonderful happens in every green leaf.",
+     "zh": "每片綠葉裡都發生著美妙的事情。"
+    },
+    {
+     "en": "If you think about it, photosynthesis is a piece of nature's magic.",
+     "zh": "如果你仔細想想，光合作用是大自然魔法的一部分。"
+    },
+    {
+     "en": "It allows plants to grow and provide food, while also producing the oxygen we need to breathe.",
+     "zh": "它讓植物生長並提供食物，同時也產生我們呼吸需要的氧氣。"
+    },
+    {
+     "en": "In this way, plants play a crucial role in sustaining life on Earth.",
+     "zh": "透過這種方式，植物在維持地球生命方面扮演關鍵角色。"
+    },
+    {
+     "en": "A plant may look still, but inside it, tiny reactions are still happening.",
+     "zh": "植物看起來可能靜止不動，但它的內部，微小的反應仍在進行。"
+    },
+    {
+     "en": "Sometimes the work is fast, and sometimes it is slow, but it seldom stops completely in daylight.",
+     "zh": "有時候這項工作很快，有時候很慢，但在白天它很少完全停止。"
+    },
+    {
+     "en": "It is pretty amazing, and quite simple, too.",
+     "zh": "這非常神奇，也相當簡單。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Many people do not realize how essential photosynthesis is until they learn about it.",
+     "zh": "許多人直到學習光合作用，才意識到它有多重要。"
+    },
+    {
+     "en": "For example, a loaf of bread comes from wheat, a plant that depends on photosynthesis to grow.",
+     "zh": "例如，一條麵包來自小麥，而小麥是依賴光合作用生長的植物。"
+    },
+    {
+     "en": "Without plants, our diets would be very different.",
+     "zh": "沒有植物，我們的飲食會非常不同。"
+    },
+    {
+     "en": "Goodbye to sandwiches and salads!",
+     "zh": "跟三明治和沙拉說再見吧！"
+    },
+    {
+     "en": "There would be no rice, no fruit, and almost nothing sweet to eat.",
+     "zh": "將沒有米飯、沒有水果，幾乎沒有甜的東西可吃。"
+    },
+    {
+     "en": "Someone might ask, \"Where does my food really come from?\"",
+     "zh": "有人可能會問：「我的食物到底是從哪裡來的？」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Some people wonder how photosynthesis affects us on a global scale.",
+     "zh": "有些人想知道光合作用如何影響全球的我們。"
+    },
+    {
+     "en": "A scientist, Dr. Lin, studied forests for many years.",
+     "zh": "一位科學家林博士研究森林多年。"
+    },
+    {
+     "en": "She found that Earth's climate is also influenced by photosynthesis, and her work helped many students understand it.",
+     "zh": "她發現地球的氣候也受到光合作用影響，她的工作幫助許多學生了解這一點。"
+    },
+    {
+     "en": "As plants grow, they absorb carbon dioxide, which helps reduce greenhouse gases in our atmosphere.",
+     "zh": "植物生長時吸收二氧化碳，幫助減少大氣中的溫室氣體。"
+    },
+    {
+     "en": "This is crucial for keeping the climate stable.",
+     "zh": "這對保持氣候穩定非常重要。"
+    },
+    {
+     "en": "A farmer near her laboratory said his trees kept his fields cool in summer.",
+     "zh": "她實驗室附近的一位農夫說，他的樹讓他的田地在夏天保持涼爽。"
+    },
+    {
+     "en": "He often plants a new tree when an old one falls.",
+     "zh": "他經常在一棵老樹倒下時種一棵新樹。"
+    },
+    {
+     "en": "Trees give us less heat and more shade than bare ground.",
+     "zh": "樹木給我們的熱比裸露的地面少，樹蔭也更多。"
+    },
+    {
+     "en": "Perhaps that is why people feel calm under a big tree.",
+     "zh": "或許這就是為什麼人們在大樹下感到平靜。"
+    },
+    {
+     "en": "That shade is a gift from the leaves above us.",
+     "zh": "那片樹蔭是我們上方葉子送來的禮物。"
+    },
+    {
+     "en": "Far from the city, wild forests do the same work on a much larger scale.",
+     "zh": "遠離城市，野生森林以大得多的規模做著同樣的工作。"
+    },
+    {
+     "en": "Sunlight spreads over the fields, and trees turn it into shade and food.",
+     "zh": "陽光灑在田野上，樹木把它轉化為樹蔭和食物。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Later, scientists discovered that cutting down forests and pollution can harm photosynthesis.",
+     "zh": "後來，科學家發現砍伐森林和汙染會傷害光合作用。"
+    },
+    {
+     "en": "If we cut down too many trees or release harmful chemicals into the air, fewer plants can perform this life-giving process.",
+     "zh": "如果我們砍太多樹，或把有害化學物質排放到空氣中，能進行這個賦予生命過程的植物就會變少。"
+    },
+    {
+     "en": "This understanding has led to conservation efforts to protect forests and promote sustainable practices.",
+     "zh": "這種理解促成了保護森林和推廣永續做法的保育行動。"
+    },
+    {
+     "en": "A pile of fallen leaves in the forest slowly becomes food for the soil.",
+     "zh": "森林裡一堆落葉慢慢成為土壤的食物。"
+    },
+    {
+     "en": "Since early morning, a healthy forest has been quietly cleaning the air.",
+     "zh": "從清晨以來，一片健康的森林一直安靜地淨化空氣。"
+    },
+    {
+     "en": "It works till evening, and even then, the trees are ready for the next day.",
+     "zh": "它一直工作到傍晚，即使到了那時，樹木也已為隔天做好準備。"
+    },
+    {
+     "en": "When the day is over, the leaves rest, but the plant is not finished growing.",
+     "zh": "當一天結束時，葉子休息，但植物還沒有停止生長。"
+    },
+    {
+     "en": "Sunlight falls upon the leaves again the next morning, and the work begins once more.",
+     "zh": "隔天早晨，陽光再次落在葉子上，工作又開始了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "There are few people who would argue against the importance of plants in our lives.",
+     "zh": "很少有人會反對植物在我們生活中的重要性。"
+    },
+    {
+     "en": "They provide shade, beauty, and food, and they are essential for the health of our planet.",
+     "zh": "它們提供樹蔭、美麗和食物，對我們星球的健康非常重要。"
+    },
+    {
+     "en": "Therefore, we must take care of our environment and make sure plants can thrive.",
+     "zh": "因此，我們必須照顧環境，確保植物能茁壯成長。"
+    },
+    {
+     "en": "We should never say no to planting trees, and nobody should cut down a healthy forest without a good reason.",
+     "zh": "我們永遠不該拒絕種樹，也沒有人應該無緣無故砍掉一片健康的森林。"
+    },
+    {
+     "en": "Neither plants nor animals can live well without clean air and water.",
+     "zh": "沒有乾淨的空氣和水，植物和動物都無法好好生存。"
+    },
+    {
+     "en": "None of us can make oxygen as well as a forest can.",
+     "zh": "我們之中沒有人能像森林一樣製造氧氣。"
+    },
+    {
+     "en": "That is a lesson we can learn from every leaf.",
+     "zh": "那是我們可以從每一片葉子學到的一課。"
+    },
+    {
+     "en": "These are not just green decorations; they are quiet workers.",
+     "zh": "這些不只是綠色裝飾，它們是安靜的工作者。"
+    },
+    {
+     "en": "Probably, we would rather protect a forest today than only talk about it tomorrow.",
+     "zh": "或許，我們寧可今天保護一片森林，也不要只在明天談論它。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Hello!",
+     "zh": "你好！"
+    },
+    {
+     "en": "It is easy to enjoy the beauty of a garden or a forest, but we must also understand the science behind it.",
+     "zh": "欣賞花園或森林的美麗很容易，但我們也必須了解背後的科學。"
+    },
+    {
+     "en": "How can we help?",
+     "zh": "我們可以如何幫忙？"
+    },
+    {
+     "en": "One way is to plant trees and native plants in our communities.",
+     "zh": "一個方法是在我們的社區種植樹木和原生植物。"
+    },
+    {
+     "en": "Together, we can contribute to a healthier planet.",
+     "zh": "我們一起努力，可以為更健康的地球貢獻一份力量。"
+    },
+    {
+     "en": "Shall we start with a pair of small seedlings by the school gate?",
+     "zh": "我們從校門旁一對小樹苗開始，好嗎？"
+    },
+    {
+     "en": "Those are easy to water, and several students can take turns caring for them.",
+     "zh": "那些樹苗很容易澆水，幾個學生可以輪流照顧它們。"
+    },
+    {
+     "en": "Whose turn is it today?",
+     "zh": "今天輪到誰？"
+    },
+    {
+     "en": "Who will bring water, and which seedlings need it most?",
+     "zh": "誰會帶水來，哪些樹苗最需要水？"
+    },
+    {
+     "en": "When should we water them, in the morning or in the evening?",
+     "zh": "我們應該什麼時候澆水，早上還是傍晚？"
+    },
+    {
+     "en": "A teacher may ask whether the soil is dry before we water the plants.",
+     "zh": "老師可能會先問土壤是否乾燥，我們再澆水。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "OK, let us check the soil first and then water them slowly.",
+     "zh": "好的，讓我們先檢查土壤，然後慢慢澆水。"
+    },
+    {
+     "en": "Yes, even a small garden can help.",
+     "zh": "是的，即使是一座小花園也能幫忙。"
+    },
+    {
+     "en": "Have the seedlings grown tall yet?",
+     "zh": "樹苗長高了嗎？"
+    },
+    {
+     "en": "Not yet, but they usually grow a little taller every week.",
+     "zh": "還沒有，但它們通常每週都會長高一點。"
+    },
+    {
+     "en": "The seedlings were very small last spring, but they are growing taller every week.",
+     "zh": "樹苗去年春天非常小，但它們每週都在長高。"
+    },
+    {
+     "en": "Your hands can help, and your care can make a difference.",
+     "zh": "你的雙手可以幫忙，你的關心可以帶來改變。"
+    },
+    {
+     "en": "I remind myself to water them, even on busy days.",
+     "zh": "我提醒自己，即使在忙碌的日子也要給它們澆水。"
+    },
+    {
+     "en": "Somewhere in your town, there is a place waiting for a new tree.",
+     "zh": "在你城鎮的某個地方，有一個地方正等待一棵新樹。"
+    },
+    {
+     "en": "Soon, its leaves will open toward the sun.",
+     "zh": "不久，它的葉子將朝著太陽展開。"
+    },
+    {
+     "en": "Twice a week, students can check the leaves and write down what they see.",
+     "zh": "學生每週可以檢查兩次葉子，並寫下他們看到的情況。"
+    },
+    {
+     "en": "They can hardly wait to see the first new leaf.",
+     "zh": "他們幾乎等不及要看到第一片新葉了。"
+    },
+    {
+     "en": "A small garden can teach us a big lesson.",
+     "zh": "一座小花園可以教我們一個大道理。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, photosynthesis is a complex yet fascinating process that supports life on Earth.",
+     "zh": "總之，光合作用是一個複雜卻迷人的過程，支持著地球上的生命。"
+    },
+    {
+     "en": "It is not only the plants that benefit; we all depend on their ability to produce oxygen and food.",
+     "zh": "受益的不只是植物；我們都依賴它們產生氧氣和食物的能力。"
+    },
+    {
+     "en": "So the next time you see a tree or a field of flowers, remember the vital role they play in sustaining life.",
+     "zh": "所以，下次你看到一棵樹或一片花田時，記得它們在維持生命中扮演的重要角色。"
+    },
+    {
+     "en": "We must protect our environment for ourselves and future generations.",
+     "zh": "我們必須為自己和後代保護環境。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Hey, let us make a promise to be mindful of our actions and how they affect the world around us.",
+     "zh": "嘿，讓我們許下承諾，留意我們的行為以及它們如何影響我們周圍的世界。"
+    },
+    {
+     "en": "Maybe we can all do our part to make sure photosynthesis continues to thrive, for the sake of our planet and the many species that call it home.",
+     "zh": "也許我們都能盡一份力，確保光合作用繼續蓬勃進行，為了我們的地球和以它為家的許多物種。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 8,
+   "form": "in",
+   "word": "in",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "在…裡面"
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 16,
+   "form": "into",
+   "word": "into",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "到…裡面"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "very",
+   "word": "very",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "非常地"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 5,
+   "form": "not",
+   "word": "not",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "不是的"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 6,
+   "form": "just",
+   "word": "just",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "只是"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 7,
+   "form": "for",
+   "word": "for",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "為了"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 8,
+   "form": "the",
+   "word": "the",
+   "pos": "determ.",
+   "unit_id": "II-U24",
+   "gloss_zh": "這(那)"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 10,
+   "form": "themselves",
+   "word": "themselves",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "他們自己"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 16,
+   "form": "on",
+   "word": "on",
+   "pos": "prep.",
+   "unit_id": "II-U22",
+   "gloss_zh": "在…上面"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Without",
+   "word": "without",
+   "pos": "prep.",
+   "unit_id": "II-U25",
+   "gloss_zh": "沒有"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 4,
+   "form": "we",
+   "word": "we",
+   "pos": "pron.",
+   "unit_id": "II-U25",
+   "gloss_zh": "我們"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 6,
+   "form": "it",
+   "word": "it",
+   "pos": "pron.",
+   "unit_id": "II-U21",
+   "gloss_zh": "它(牠)"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 1,
+   "form": "you",
+   "word": "you",
+   "pos": "pron.",
+   "unit_id": "II-U25",
+   "gloss_zh": "你（們）"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 8,
+   "form": "may",
+   "word": "may",
+   "pos": "aux.",
+   "unit_id": "II-U22",
+   "gloss_zh": "可以;可能"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 12,
+   "form": "much",
+   "word": "much",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "許多的"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 16,
+   "form": "inside",
+   "word": "inside",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "在…裡面"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 17,
+   "form": "its",
+   "word": "its",
+   "pos": "adj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "它的"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Here",
+   "word": "here",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "這裡"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 4,
+   "form": "there",
+   "word": "there",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "那裡;有"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 0,
+   "form": "However",
+   "word": "however",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "然而"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 10,
+   "form": "up",
+   "word": "up",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "向上"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 0,
+   "form": "How",
+   "word": "how",
+   "pos": "interj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "如何"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 10,
+   "form": "so",
+   "word": "so",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "很;非常"
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 0,
+   "form": "What",
+   "word": "what",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "什麼"
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 0,
+   "form": "Outside",
+   "word": "outside",
+   "pos": "prep./adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "外面(的)"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 7,
+   "form": "from",
+   "word": "from",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "從…"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 10,
+   "form": "through",
+   "word": "through",
+   "pos": "prep.",
+   "unit_id": "II-U24",
+   "gloss_zh": "穿過;透過"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 14,
+   "form": "their",
+   "word": "their",
+   "pos": "adj.",
+   "unit_id": "II-U24",
+   "gloss_zh": "他們的"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 6,
+   "form": "to",
+   "word": "to",
+   "pos": "prep.",
+   "unit_id": "II-U24",
+   "gloss_zh": "到;至"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 11,
+   "form": "with",
+   "word": "with",
+   "pos": "prep.",
+   "unit_id": "II-U25",
+   "gloss_zh": "和…一起"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 6,
+   "form": "many",
+   "word": "many",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "許多(可數)"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 10,
+   "form": "together",
+   "word": "together",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "一起"
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Most",
+   "word": "most",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "大部份的"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 9,
+   "form": "of",
+   "word": "of",
+   "pos": "prep.",
+   "unit_id": "II-U22",
+   "gloss_zh": "...的;屬於"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Finally",
+   "word": "finally",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "最後;終於"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 10,
+   "form": "like",
+   "word": "like",
+   "pos": "prep.",
+   "unit_id": "II-U21",
+   "gloss_zh": "和…一樣"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 11,
+   "form": "this",
+   "word": "this",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "這"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 5,
+   "form": "out",
+   "word": "out",
+   "pos": "prep.",
+   "unit_id": "II-U22",
+   "gloss_zh": "向外"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 5,
+   "form": "once",
+   "word": "once",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "一旦;一次"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Nearly",
+   "word": "nearly",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "幾乎;差不多"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Something",
+   "word": "something",
+   "pos": "n.",
+   "unit_id": "II-U23",
+   "gloss_zh": "某事"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 0,
+   "form": "If",
+   "word": "if",
+   "pos": "conj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "假如;如果"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 8,
+   "form": "piece",
+   "word": "piece",
+   "pos": "n.",
+   "unit_id": "II-U23",
+   "gloss_zh": "一張(片、塊)"
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 8,
+   "form": "while",
+   "word": "while",
+   "pos": "conj.",
+   "unit_id": "II-U25",
+   "gloss_zh": "當…時"
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 11,
+   "form": "still",
+   "word": "still",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "仍然"
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Sometimes",
+   "word": "sometimes",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "有時候"
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 12,
+   "form": "seldom",
+   "word": "seldom",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "很少"
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 2,
+   "form": "pretty",
+   "word": "pretty",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "非常地"
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 5,
+   "form": "quite",
+   "word": "quite",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "非常地"
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 7,
+   "form": "too",
+   "word": "too",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "也(肯定句)"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 9,
+   "form": "until",
+   "word": "until",
+   "pos": "prep.",
+   "unit_id": "II-U25",
+   "gloss_zh": "直到…時"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 10,
+   "form": "they",
+   "word": "they",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "他們"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 3,
+   "form": "loaf",
+   "word": "loaf",
+   "pos": "n.",
+   "unit_id": "II-U21",
+   "gloss_zh": "條(吐司)"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 2,
+   "form": "our",
+   "word": "our",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "我們的"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Goodbye",
+   "word": "goodbye",
+   "pos": "interj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "再見"
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 9,
+   "form": "nothing",
+   "word": "nothing",
+   "pos": "n.",
+   "unit_id": "II-U22",
+   "gloss_zh": "沒什麼"
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Someone",
+   "word": "someone",
+   "pos": "n.",
+   "unit_id": "II-U23",
+   "gloss_zh": "某人"
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 3,
+   "form": "Where",
+   "word": "where",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "在哪裡"
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 5,
+   "form": "my",
+   "word": "my",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "我的"
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 7,
+   "form": "really",
+   "word": "really",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "真正地"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Some",
+   "word": "some",
+   "pos": "determ.",
+   "unit_id": "II-U23",
+   "gloss_zh": "一些"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 0,
+   "form": "She",
+   "word": "she",
+   "pos": "pron.",
+   "unit_id": "II-U23",
+   "gloss_zh": "她"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 11,
+   "form": "her",
+   "word": "her",
+   "pos": "adj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "她的"
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 6,
+   "form": "his",
+   "word": "his",
+   "pos": "adj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "他的"
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 0,
+   "form": "He",
+   "word": "he",
+   "pos": "pron.",
+   "unit_id": "II-U21",
+   "gloss_zh": "他"
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 1,
+   "form": "often",
+   "word": "often",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "經常"
+  },
+  {
+   "para": 8,
+   "sent": 7,
+   "token_index": 3,
+   "form": "less",
+   "word": "less",
+   "pos": "adj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "較少的"
+  },
+  {
+   "para": 8,
+   "sent": 7,
+   "token_index": 6,
+   "form": "more",
+   "word": "more",
+   "pos": "adj./adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "更多的;更多;更甚"
+  },
+  {
+   "para": 8,
+   "sent": 7,
+   "token_index": 8,
+   "form": "than",
+   "word": "than",
+   "pos": "conj.",
+   "unit_id": "II-U24",
+   "gloss_zh": "比"
+  },
+  {
+   "para": 8,
+   "sent": 8,
+   "token_index": 0,
+   "form": "Perhaps",
+   "word": "perhaps",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "或許;可能"
+  },
+  {
+   "para": 8,
+   "sent": 8,
+   "token_index": 1,
+   "form": "that",
+   "word": "that",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "那"
+  },
+  {
+   "para": 8,
+   "sent": 8,
+   "token_index": 3,
+   "form": "why",
+   "word": "why",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "為什麼"
+  },
+  {
+   "para": 8,
+   "sent": 8,
+   "token_index": 7,
+   "form": "under",
+   "word": "under",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "在...下面"
+  },
+  {
+   "para": 8,
+   "sent": 10,
+   "token_index": 0,
+   "form": "Far",
+   "word": "far",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "遙遠地"
+  },
+  {
+   "para": 8,
+   "sent": 11,
+   "token_index": 2,
+   "form": "over",
+   "word": "over",
+   "pos": "prep.",
+   "unit_id": "II-U22",
+   "gloss_zh": "在…之上"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Later",
+   "word": "later",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "較晚"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 7,
+   "form": "or",
+   "word": "or",
+   "pos": "conj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "或;或者"
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 1,
+   "form": "pile",
+   "word": "pile",
+   "pos": "n.",
+   "unit_id": "II-U23",
+   "gloss_zh": "一堆"
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Since",
+   "word": "since",
+   "pos": "prep.",
+   "unit_id": "II-U23",
+   "gloss_zh": "自從…以來"
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 2,
+   "form": "till",
+   "word": "till",
+   "pos": "prep.",
+   "unit_id": "II-U24",
+   "gloss_zh": "直到"
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 6,
+   "form": "then",
+   "word": "then",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "然後"
+  },
+  {
+   "para": 9,
+   "sent": 6,
+   "token_index": 4,
+   "form": "over",
+   "word": "over",
+   "pos": "adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "結束的"
+  },
+  {
+   "para": 9,
+   "sent": 7,
+   "token_index": 2,
+   "form": "upon",
+   "word": "upon",
+   "pos": "prep.",
+   "unit_id": "II-U25",
+   "gloss_zh": "在...之上"
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "token_index": 2,
+   "form": "few",
+   "word": "few",
+   "pos": "adj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "一些"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Therefore",
+   "word": "therefore",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "因此"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 2,
+   "form": "must",
+   "word": "must",
+   "pos": "aux.",
+   "unit_id": "II-U22",
+   "gloss_zh": "必須;一定要"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 1,
+   "form": "should",
+   "word": "should",
+   "pos": "aux.",
+   "unit_id": "II-U23",
+   "gloss_zh": "應該"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 2,
+   "form": "never",
+   "word": "never",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "從不"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 4,
+   "form": "no",
+   "word": "no",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "不是;沒有"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 9,
+   "form": "nobody",
+   "word": "nobody",
+   "pos": "pron.",
+   "unit_id": "II-U22",
+   "gloss_zh": "沒有人"
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Neither",
+   "word": "neither",
+   "pos": "conj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "兩者都不"
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 2,
+   "form": "nor",
+   "word": "nor",
+   "pos": "conj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "也不"
+  },
+  {
+   "para": 10,
+   "sent": 5,
+   "token_index": 0,
+   "form": "None",
+   "word": "none",
+   "pos": "pron.",
+   "unit_id": "II-U22",
+   "gloss_zh": "沒有一個(人或物)"
+  },
+  {
+   "para": 10,
+   "sent": 7,
+   "token_index": 0,
+   "form": "These",
+   "word": "these",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "這些"
+  },
+  {
+   "para": 10,
+   "sent": 8,
+   "token_index": 0,
+   "form": "Probably",
+   "word": "probably",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "或許;很有可能"
+  },
+  {
+   "para": 10,
+   "sent": 8,
+   "token_index": 3,
+   "form": "rather",
+   "word": "rather",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "寧可"
+  },
+  {
+   "para": 10,
+   "sent": 8,
+   "token_index": 9,
+   "form": "only",
+   "word": "only",
+   "pos": "adv./adj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "僅有的;只是;唯一的"
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Hello",
+   "word": "hello",
+   "pos": "interj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "哈囉"
+  },
+  {
+   "para": 11,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Shall",
+   "word": "shall",
+   "pos": "aux.",
+   "unit_id": "II-U23",
+   "gloss_zh": "將要"
+  },
+  {
+   "para": 11,
+   "sent": 5,
+   "token_index": 5,
+   "form": "pair",
+   "word": "pair",
+   "pos": "n.",
+   "unit_id": "II-U23",
+   "gloss_zh": "一對;一雙"
+  },
+  {
+   "para": 11,
+   "sent": 6,
+   "token_index": 0,
+   "form": "Those",
+   "word": "those",
+   "pos": "pron.",
+   "unit_id": "II-U24",
+   "gloss_zh": "那些"
+  },
+  {
+   "para": 11,
+   "sent": 6,
+   "token_index": 6,
+   "form": "several",
+   "word": "several",
+   "pos": "adj.",
+   "unit_id": "II-U23",
+   "gloss_zh": "幾個的;數個的"
+  },
+  {
+   "para": 11,
+   "sent": 7,
+   "token_index": 0,
+   "form": "Whose",
+   "word": "whose",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "誰的"
+  },
+  {
+   "para": 11,
+   "sent": 8,
+   "token_index": 0,
+   "form": "Who",
+   "word": "who",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "誰"
+  },
+  {
+   "para": 11,
+   "sent": 8,
+   "token_index": 5,
+   "form": "which",
+   "word": "which",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "哪個"
+  },
+  {
+   "para": 11,
+   "sent": 9,
+   "token_index": 0,
+   "form": "When",
+   "word": "when",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "何時"
+  },
+  {
+   "para": 11,
+   "sent": 10,
+   "token_index": 4,
+   "form": "whether",
+   "word": "whether",
+   "pos": "int p.",
+   "unit_id": "II-U25",
+   "gloss_zh": "是否"
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "token_index": 0,
+   "form": "OK",
+   "word": "OK",
+   "pos": "interj.",
+   "unit_id": "II-U22",
+   "gloss_zh": "可以的;同意的"
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Yes",
+   "word": "yes",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "是的"
+  },
+  {
+   "para": 12,
+   "sent": 2,
+   "token_index": 5,
+   "form": "yet",
+   "word": "yet",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "尚未"
+  },
+  {
+   "para": 12,
+   "sent": 3,
+   "token_index": 4,
+   "form": "usually",
+   "word": "usually",
+   "pos": "adv.",
+   "unit_id": "II-U25",
+   "gloss_zh": "通常"
+  },
+  {
+   "para": 12,
+   "sent": 4,
+   "token_index": 2,
+   "form": "were",
+   "word": "were",
+   "pos": "v.",
+   "unit_id": "II-U25",
+   "gloss_zh": "是"
+  },
+  {
+   "para": 12,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Your",
+   "word": "your",
+   "pos": "adj.",
+   "unit_id": "II-U25",
+   "gloss_zh": "你的"
+  },
+  {
+   "para": 12,
+   "sent": 6,
+   "token_index": 2,
+   "form": "myself",
+   "word": "myself",
+   "pos": "pron.",
+   "unit_id": "II-U22",
+   "gloss_zh": "我自己"
+  },
+  {
+   "para": 12,
+   "sent": 7,
+   "token_index": 0,
+   "form": "Somewhere",
+   "word": "somewhere",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "某處"
+  },
+  {
+   "para": 12,
+   "sent": 8,
+   "token_index": 0,
+   "form": "Soon",
+   "word": "soon",
+   "pos": "adv.",
+   "unit_id": "II-U23",
+   "gloss_zh": "很快地;不久"
+  },
+  {
+   "para": 12,
+   "sent": 8,
+   "token_index": 5,
+   "form": "toward",
+   "word": "toward",
+   "pos": "prep.",
+   "unit_id": "II-U24",
+   "gloss_zh": "向;朝"
+  },
+  {
+   "para": 12,
+   "sent": 9,
+   "token_index": 0,
+   "form": "Twice",
+   "word": "twice",
+   "pos": "adv.",
+   "unit_id": "II-U24",
+   "gloss_zh": "兩次"
+  },
+  {
+   "para": 12,
+   "sent": 10,
+   "token_index": 2,
+   "form": "hardly",
+   "word": "hardly",
+   "pos": "adv.",
+   "unit_id": "II-U21",
+   "gloss_zh": "幾乎不;簡直不"
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Hey",
+   "word": "hey",
+   "pos": "interj.",
+   "unit_id": "II-U21",
+   "gloss_zh": "嘿"
+  },
+  {
+   "para": 14,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Maybe",
+   "word": "maybe",
+   "pos": "adv.",
+   "unit_id": "II-U22",
+   "gloss_zh": "可能;也許"
+  }
+ ]
+}

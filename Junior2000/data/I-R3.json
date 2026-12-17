@@ -1,0 +1,1430 @@
+{
+ "id": "I-R3",
+ "book": "I",
+ "units": "U11-15",
+ "unit_ids": [
+  "I-U11",
+  "I-U12",
+  "I-U13",
+  "I-U14",
+  "I-U15"
+ ],
+ "title_en": "The Mystery of Disappearing Bees",
+ "title_zh": "蜜蜂消失之謎",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Once upon a time in a small town, there was a buzzing mystery: the local bee population began to disappear.",
+     "zh": "從前在一個小鎮，有一個嗡嗡作響的謎團：當地的蜜蜂數量開始消失。"
+    },
+    {
+     "en": "Many residents had always loved watching the bees fly around colorful flowers, helping them bloom.",
+     "zh": "許多居民一直喜歡看蜜蜂在色彩繽紛的花朵間飛舞，幫助花朵綻放。"
+    },
+    {
+     "en": "However, as the number of bees continued to decrease, people started to complain and argue about what could be happening.",
+     "zh": "然而，隨著蜜蜂數量持續減少，人們開始抱怨並爭論到底發生了什麼事。"
+    },
+    {
+     "en": "Some assumed the bees had simply moved away, while others blamed the farmers, although nobody had any real evidence.",
+     "zh": "有些人假設蜜蜂只是搬走了，其他人則責怪農民，雖然沒有人有真正的證據。"
+    },
+    {
+     "en": "The bees that remained seemed to behave strangely, flying in slow, uneven circles.",
+     "zh": "留下來的蜜蜂行為似乎很奇怪，緩慢而不規則地繞圈飛。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "One day, a curious girl named Lily decided to investigate, for she had a strong desire to discover the truth.",
+     "zh": "有一天，一個名叫莉莉的好奇女孩決定展開調查，因為她非常渴望發現真相。"
+    },
+    {
+     "en": "With her notebook in hand, she aimed to find out why the bees were vanishing.",
+     "zh": "她手拿筆記本，目標是找出蜜蜂消失的原因。"
+    },
+    {
+     "en": "She went to ask her science teacher, Mr. Thompson, for help; he always encouraged students to explore nature and accept advice from experienced people.",
+     "zh": "她去向科學老師湯普森先生尋求幫助；他總是鼓勵學生探索自然，並接受有經驗的人的建議。"
+    },
+    {
+     "en": "“I advise you to borrow a magnifying glass from the science room,” he said.",
+     "zh": "「我建議你向科學教室借一個放大鏡，」他說。"
+    },
+    {
+     "en": "“You can also download a guide to local bees, but first define your question clearly, and never cheat by making up numbers.”",
+     "zh": "「你也可以下載一份當地蜜蜂指南，但首先要清楚定義你的問題，也絕不要捏造數字作弊。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Later, Lily went back to Mr. Thompson with more questions.",
+     "zh": "後來，莉莉帶著更多問題回去找湯普森老師。"
+    },
+    {
+     "en": "“The bees are disappearing, and I want to know why.”",
+     "zh": "「蜜蜂正在消失，我想知道為什麼。」"
+    },
+    {
+     "en": "Mr. Thompson nodded thoughtfully.",
+     "zh": "湯普森老師若有所思地點點頭。"
+    },
+    {
+     "en": "“You should observe their habitat and check for any changes that might affect them,” he said.",
+     "zh": "「你應該觀察牠們的棲息地，檢查可能影響牠們的任何變化，」他說。"
+    },
+    {
+     "en": "“Discuss your findings with classmates, compare this week with last spring, and do not forget the date, weather, and flowers.”",
+     "zh": "「和同學討論你的發現，把這週和去年春天做比較，也別忘了日期、天氣和花朵。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Feeling motivated, Lily decided to begin her exploration and arranged for a small group of friends to help her.",
+     "zh": "莉莉受到激勵，決定開始探索，並安排了一小群朋友來幫忙。"
+    },
+    {
+     "en": "Together, they would dig deeper into the problem at the local park.",
+     "zh": "他們將在當地公園一起更深入地挖掘這個問題。"
+    },
+    {
+     "en": "Before leaving, they chose a leader for each job and carried their notebooks, pencils, and a camera.",
+     "zh": "出發前，他們為每項工作選了一位負責人，並帶著筆記本、鉛筆和相機。"
+    },
+    {
+     "en": "Jake almost forgot the magnifying glass and apologized for being late, but Lily smiled to ease his worry.",
+     "zh": "傑克差點忘了放大鏡，也為遲到道歉；莉莉微笑著，緩解他的擔憂。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When they entered the park, they noticed that the flowers appeared less vibrant than before.",
+     "zh": "他們進入公園時，注意到花朵看起來不如以前鮮豔。"
+    },
+    {
+     "en": "A cold wind began to blow, and dry leaves started to fall from the trees.",
+     "zh": "一陣冷風開始吹起，枯葉開始從樹上落下。"
+    },
+    {
+     "en": "“What do you think happened?” Jake asked.",
+     "zh": "「你覺得發生了什麼事？」傑克問。"
+    },
+    {
+     "en": "“Could it be the pesticides?”",
+     "zh": "「會不會是殺蟲劑造成的？」"
+    },
+    {
+     "en": "Lily considered this and said, “I believe it’s possible.”",
+     "zh": "莉莉思考後說：「我相信有可能。」"
+    },
+    {
+     "en": "“Pesticides can damage bee populations and even attack a bee’s body from inside, so we should check for signs of pesticide use here.”",
+     "zh": "「殺蟲劑會損害蜜蜂族群，甚至從內部攻擊蜜蜂的身體，所以我們應該檢查這裡是否有使用殺蟲劑的跡象。」"
+    },
+    {
+     "en": "They crossed the park slowly, looking at every flower bed, until Emma caught sight of a warning sign near the gate.",
+     "zh": "他們慢慢穿過公園，查看每一個花圃，直到艾瑪瞥見大門附近的一塊警告牌。"
+    },
+    {
+     "en": "“Please close the gate,” the sign said, “and do not cut the flowers.”",
+     "zh": "「請關上大門，」告示牌上寫著，「不要摘花。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As they continued their investigation, they found a small patch of flowers that still attracted bees.",
+     "zh": "他們繼續調查時，發現一小片仍然吸引蜜蜂的花叢。"
+    },
+    {
+     "en": "They sat quietly, hoping to see if any bees would come by, and after a few minutes, a few bees began to buzz around the flowers.",
+     "zh": "他們安靜地坐著，希望看到蜜蜂飛來；幾分鐘後，幾隻蜜蜂開始在花朵間嗡嗡飛舞。"
+    },
+    {
+     "en": "When one bee seemed to chase Jake around the flower bed, everyone laughed, and he stepped back slowly.",
+     "zh": "當一隻蜜蜂似乎繞著花圃追傑克時，大家都笑了，他慢慢往後退。"
+    },
+    {
+     "en": "As a bee landed near Jake’s shoe, Lily tried to calm him with a quiet voice.",
+     "zh": "一隻蜜蜂停在傑克的鞋子附近時，莉莉試著用輕柔的聲音讓他平靜下來。"
+    },
+    {
+     "en": "“A loud noise might frighten them,” she whispered.",
+     "zh": "「太大的聲音可能會嚇到牠們，」她輕聲說。"
+    },
+    {
+     "en": "However, they soon noticed something alarming: the bees seemed to struggle to fly, as if bothered by something.",
+     "zh": "然而，他們很快注意到令人擔憂的情況：蜜蜂似乎飛得很吃力，好像被什麼東西困擾著。"
+    },
+    {
+     "en": "One bee fell onto a leaf and could not get up again.",
+     "zh": "一隻蜜蜂掉到葉子上，再也爬不起來。"
+    },
+    {
+     "en": "Lily quickly took notes and added a small drawing of the bee.",
+     "zh": "莉莉迅速做筆記，並加了一幅蜜蜂的小素描。"
+    },
+    {
+     "en": "“We need to find out what is causing this,” she said.",
+     "zh": "「我們需要找出原因，」她說。"
+    },
+    {
+     "en": "“Let’s not give up.”",
+     "zh": "「我們不要放棄。」"
+    },
+    {
+     "en": "Emma wanted to cry, but she wiped her eyes and kept watching.",
+     "zh": "艾瑪想哭，但她擦了擦眼睛，繼續觀察。"
+    },
+    {
+     "en": "“The flowers here feed the bees,” she said, “so we must protect this place.”",
+     "zh": "「這裡的花朵餵養蜜蜂，」她說，「所以我們必須保護這個地方。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The group decided to take samples of the flowers and soil to analyze later, putting each sample in a clean jar and covering it with a lid.",
+     "zh": "小組決定採集花朵和土壤樣本，之後再分析；他們把每個樣本放進乾淨的罐子，蓋上蓋子。"
+    },
+    {
+     "en": "As they worked, they discussed their findings and brainstormed solutions.",
+     "zh": "他們一邊工作，一邊討論發現，並腦力激盪解決方法。"
+    },
+    {
+     "en": "“What if we create a safe garden for bees?” Lily suggested.",
+     "zh": "「如果我們為蜜蜂打造一個安全的花園，怎麼樣？」莉莉提議。"
+    },
+    {
+     "en": "“We could plant flowers that bees love and that belong in this area.”",
+     "zh": "「我們可以種蜜蜂喜歡、而且適合這一帶生長的花。」"
+    },
+    {
+     "en": "“That sounds great!” agreed Jake.",
+     "zh": "「聽起來很棒！」傑克同意道。"
+    },
+    {
+     "en": "“We should also teach others about the importance of bees, for many people don’t realize how much they depend on them.”",
+     "zh": "「我們也應該教導別人蜜蜂的重要性，因為許多人沒有意識到自己有多依賴蜜蜂。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "After a long day, they returned home with their samples, and Lily felt a sense of accomplishment.",
+     "zh": "經過漫長的一天，他們帶著樣本回家，莉莉感到很有成就感。"
+    },
+    {
+     "en": "She had discovered something important and was determined to bring awareness to the community.",
+     "zh": "她發現了重要的事，決心喚起社區的意識。"
+    },
+    {
+     "en": "That night, rain beat softly against her window, and she dreamed of a garden full of flowers.",
+     "zh": "那天晚上，雨輕輕敲打著她的窗戶，她夢見一個開滿花的花園。"
+    },
+    {
+     "en": "She woke up early to develop her plan and filled three notebook pages before breakfast.",
+     "zh": "她很早就醒了，完善她的計劃，早餐前就寫滿了筆記本的三頁。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The next day, she decided to deliver a presentation at school to explain how bees affect the environment.",
+     "zh": "第二天，她決定在學校發表報告，解釋蜜蜂如何影響環境。"
+    },
+    {
+     "en": "Some classmates doubted that a school garden could help.",
+     "zh": "一些同學懷疑學校花園能幫上忙。"
+    },
+    {
+     "en": "“Our conclusion is based on what we saw, not on guesses,” Lily told them, and she described the weak bees and the warning sign in detail.",
+     "zh": "「我們的結論是根據我們所見，而不是猜測，」莉莉告訴他們，並詳細描述了虛弱的蜜蜂和那塊警告牌。"
+    },
+    {
+     "en": "She also emphasized that people must avoid spraying chemicals near flowers.",
+     "zh": "她還強調，人們必須避免在花朵附近噴灑化學藥劑。"
+    },
+    {
+     "en": "Mr. Thompson allowed the class to use part of the schoolyard for a garden if everyone agreed.",
+     "zh": "湯普森老師允許全班在大家都同意的情況下，使用校園的一部分來建花園。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As she spoke, Lily felt nervous but eager, and she was a little embarrassed when her voice shook at first.",
+     "zh": "莉莉說話時感到緊張又期待；一開始聲音發抖時，她有點尷尬。"
+    },
+    {
+     "en": "She had worked hard to prepare, and now she was ready to express her findings.",
+     "zh": "她努力準備，現在準備好表達她的發現。"
+    },
+    {
+     "en": "“Bees help our food grow,” she began.",
+     "zh": "「蜜蜂幫助我們的食物生長，」她開始說。"
+    },
+    {
+     "en": "“Without them, many plants would disappear.”",
+     "zh": "「沒有牠們，許多植物會消失。」"
+    },
+    {
+     "en": "The class listened closely, and some students even commented that they had never thought about bees in such a way.",
+     "zh": "全班都專心聆聽，一些學生甚至評論說，他們從未這樣想過蜜蜂。"
+    },
+    {
+     "en": "Afterwards, they asked many questions and shared ideas on how to help the bees.",
+     "zh": "之後，他們提出了許多問題，分享如何幫助蜜蜂的想法。"
+    },
+    {
+     "en": "When she finished, Lily bowed to the class and thanked them for listening.",
+     "zh": "結束後，莉莉向全班鞠躬，感謝他們聆聽。"
+    },
+    {
+     "en": "The good news excited everyone: the garden project could begin.",
+     "zh": "這個好消息讓大家都很興奮：花園計劃可以開始了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "They all agreed to start a bee-friendly garden at school, planting flowers and avoiding harmful chemicals.",
+     "zh": "他們都同意在學校打造對蜜蜂友善的花園，種花並避免使用有害的化學藥劑。"
+    },
+    {
+     "en": "First, they had to complete a simple map of the garden and correct two mistakes on it before digging.",
+     "zh": "首先，他們必須完成一張簡單的花園地圖，並在挖掘前改正上面的兩個錯誤。"
+    },
+    {
+     "en": "Jake fixed a broken wooden sign for the garden gate, while Emma warned everyone not to break the young stems.",
+     "zh": "傑克修理了花園大門一塊破損的木牌，艾瑪則提醒大家不要折斷幼嫩的莖。"
+    },
+    {
+     "en": "The students learned to control weeds by pulling them out by hand, and that cutting the grass too short could dry out the soil.",
+     "zh": "學生們學會用手拔除雜草來控制它們，也學到草剪得太短會使土壤變乾。"
+    },
+    {
+     "en": "“We must follow this plan and focus on flowers that bloom in different seasons,” Mr. Thompson said.",
+     "zh": "「我們必須遵循這個計劃，專注於在不同季節開花的花，」湯普森老師說。"
+    },
+    {
+     "en": "“Then the bees will always find food.”",
+     "zh": "「這樣蜜蜂就總能找到食物。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the following weeks, the students worked hard to create their garden.",
+     "zh": "接下來的幾週，學生們努力打造他們的花園。"
+    },
+    {
+     "en": "Lily directed the work each afternoon, asking one group to water the young plants and another to pull weeds.",
+     "zh": "莉莉每天下午指揮工作，請一組澆灌幼苗，另一組拔除雜草。"
+    },
+    {
+     "en": "Some seeds failed to grow, but they did not desert the project when the work became hard.",
+     "zh": "一些種子沒能發芽，但工作變得辛苦時，他們沒有放棄這個計劃。"
+    },
+    {
+     "en": "Instead, they debated which flowers to try next and changed their plan.",
+     "zh": "相反地，他們討論接下來要試種哪些花，並改變了計劃。"
+    },
+    {
+     "en": "They learned how to care for the plants and spent time observing the bees that began to return.",
+     "zh": "他們學會照顧植物，也花時間觀察開始回來的蜜蜂。"
+    },
+    {
+     "en": "It was a joyful sight when the first buds burst open and bees came buzzing around their colorful flowers.",
+     "zh": "當第一批花苞綻放、蜜蜂在色彩繽紛的花朵間嗡嗡飛舞時，真是令人喜悅的景象。"
+    },
+    {
+     "en": "They could detect the sweet smell of flowers from the classroom door and expected more bees in summer.",
+     "zh": "他們在教室門口就能察覺到花朵的甜香，並預期夏天會有更多蜜蜂。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Lily felt proud of what they had accomplished: they had not only helped the bees, but also learned to appreciate nature more.",
+     "zh": "莉莉為他們的成就感到自豪：他們不僅幫助了蜜蜂，也學會更欣賞大自然。"
+    },
+    {
+     "en": "The garden became a place where they could relax and enjoy the beauty of their surroundings.",
+     "zh": "花園成了他們可以放鬆、享受周遭美景的地方。"
+    },
+    {
+     "en": "As time went on, the garden flourished, and the bee population started to grow again.",
+     "zh": "隨著時間過去，花園茂盛起來，蜜蜂數量也開始再次增加。"
+    },
+    {
+     "en": "The community began to realize the importance of protecting these small creatures, and people began to act responsibly.",
+     "zh": "社區開始意識到保護這些小生物的重要性，人們也開始負責任地行動。"
+    },
+    {
+     "en": "A local farmer canceled his plan to spray near the school and said he would deal with pests in a safer way.",
+     "zh": "一位當地農民取消了在學校附近噴藥的計劃，並說他會用更安全的方式處理害蟲。"
+    },
+    {
+     "en": "The students earned his trust by sharing their records with him.",
+     "zh": "學生們與他分享紀錄，贏得了他的信任。"
+    },
+    {
+     "en": "When Jake accidentally stepped on a young plant, Emma forgave him at once.",
+     "zh": "傑克不小心踩到一株幼苗時，艾瑪立刻原諒了他。"
+    },
+    {
+     "en": "“We all make mistakes,” she said.",
+     "zh": "「我們都會犯錯，」她說。"
+    },
+    {
+     "en": "Dry leaves near the fence could burn easily, so they cleared them away, wanting to fight for the bees without harming other living things.",
+     "zh": "籬笆旁的枯葉很容易燃燒，所以他們把枯葉清走了；他們想為蜜蜂奮鬥，同時不傷害其他生物。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "This experience taught Lily and her friends a valuable lesson: to respect nature and to always protect the environment.",
+     "zh": "這段經驗教給莉莉和朋友們寶貴的一課：尊重自然，永遠保護環境。"
+    },
+    {
+     "en": "They had learned that even though they were just kids, they could make a difference in the world.",
+     "zh": "他們學到，即使只是孩子，也能為世界帶來改變。"
+    },
+    {
+     "en": "In the end, Lily’s dream of helping the bees had not only become a reality, but had also brought the community together.",
+     "zh": "最後，莉莉幫助蜜蜂的夢想不僅成真，也讓社區團結在一起。"
+    },
+    {
+     "en": "They all agreed that they would continue to work together to ensure the bees would exist for many generations to come.",
+     "zh": "他們都同意要繼續合作，確保蜜蜂能在未來世世代代生存下去。"
+    },
+    {
+     "en": "“This garden belongs to the bees and to all of us,” Lily said.",
+     "zh": "「這個花園屬於蜜蜂，也屬於我們所有人，」莉莉說。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 17,
+   "form": "began",
+   "word": "begin",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "開始"
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 19,
+   "form": "disappear",
+   "word": "disappear",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "消失"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 8,
+   "form": "fly",
+   "word": "fly",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "飛"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 6,
+   "form": "continued",
+   "word": "continue",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "繼續"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 8,
+   "form": "decrease",
+   "word": "decrease",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "減少"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 12,
+   "form": "complain",
+   "word": "complain",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "抱怨"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 14,
+   "form": "argue",
+   "word": "argue",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "爭論"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "assumed",
+   "word": "assume",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "假設"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 10,
+   "form": "blamed",
+   "word": "blame",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "責備;歸咎"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 6,
+   "form": "behave",
+   "word": "behave",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "表現;守規矩"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 7,
+   "form": "decided",
+   "word": "decide",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "決定"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 17,
+   "form": "discover",
+   "word": "discover",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "發現"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 6,
+   "form": "aimed",
+   "word": "aim",
+   "pos": "v./n.",
+   "unit_id": "I-U11",
+   "gloss_zh": "瞄準;目標"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "find",
+   "word": "find",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "發現"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 3,
+   "form": "ask",
+   "word": "ask",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "問"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 19,
+   "form": "accept",
+   "word": "accept",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "接受"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 1,
+   "form": "advise",
+   "word": "advise",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "建議;規勸"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "borrow",
+   "word": "borrow",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "借(入)"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 3,
+   "form": "download",
+   "word": "download",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "下載"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 11,
+   "form": "define",
+   "word": "define",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "定義"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 17,
+   "form": "cheat",
+   "word": "cheat",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "詐欺;作弊;欺騙"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 6,
+   "form": "check",
+   "word": "check",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "檢查"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 12,
+   "form": "affect",
+   "word": "affect",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "影響;感染"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Discuss",
+   "word": "discuss",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "討論"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 5,
+   "form": "compare",
+   "word": "compare",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "比較"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 14,
+   "form": "forget",
+   "word": "forget",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "忘記"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 9,
+   "form": "arranged",
+   "word": "arrange",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "安排;整理"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 3,
+   "form": "dig",
+   "word": "dig",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "掘(土);挖(洞)"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 3,
+   "form": "chose",
+   "word": "choose",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "選擇"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 10,
+   "form": "carried",
+   "word": "carry",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "運載;帶著"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 7,
+   "form": "apologized",
+   "word": "apologize",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "道歉"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 15,
+   "form": "ease",
+   "word": "ease",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "使放鬆(舒緩)"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 2,
+   "form": "entered",
+   "word": "enter",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "進入"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 10,
+   "form": "appeared",
+   "word": "appear",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "出現"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "blow",
+   "word": "blow",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "吹"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 11,
+   "form": "fall",
+   "word": "fall",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "落下;跌倒"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 6,
+   "form": "believe",
+   "word": "believe",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "相信"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "damage",
+   "word": "damage",
+   "pos": "v./n.",
+   "unit_id": "I-U14",
+   "gloss_zh": "損害"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 7,
+   "form": "attack",
+   "word": "attack",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "進攻;襲擊"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 1,
+   "form": "crossed",
+   "word": "cross",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "過(河、街)"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 12,
+   "form": "caught",
+   "word": "catch",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "抓住;趕上"
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 1,
+   "form": "close",
+   "word": "close",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "關上"
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 10,
+   "form": "cut",
+   "word": "cut",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "切割"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 10,
+   "form": "come",
+   "word": "come",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "來"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 5,
+   "form": "chase",
+   "word": "chase",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "追逐"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 10,
+   "form": "calm",
+   "word": "calm",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "使平靜"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 4,
+   "form": "frighten",
+   "word": "frighten",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "使害怕"
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 15,
+   "form": "bothered",
+   "word": "bother",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "打擾"
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "token_index": 5,
+   "form": "added",
+   "word": "add",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "添加"
+  },
+  {
+   "para": 5,
+   "sent": 10,
+   "token_index": 3,
+   "form": "cry",
+   "word": "cry",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "哭泣"
+  },
+  {
+   "para": 5,
+   "sent": 11,
+   "token_index": 3,
+   "form": "feed",
+   "word": "feed",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "餵食;飼養"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 22,
+   "form": "covering",
+   "word": "cover",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "覆蓋"
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 9,
+   "form": "belong",
+   "word": "belong",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "屬於"
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "agreed",
+   "word": "agree",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "同意"
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 18,
+   "form": "depend",
+   "word": "depend",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "依賴;取決於"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 9,
+   "form": "bring",
+   "word": "bring",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "帶來"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 3,
+   "form": "beat",
+   "word": "beat",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "擊敗;敲打"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 10,
+   "form": "dreamed",
+   "word": "dream",
+   "pos": "v./n.",
+   "unit_id": "I-U14",
+   "gloss_zh": "作夢;夢想"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 5,
+   "form": "develop",
+   "word": "develop",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "發展"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 9,
+   "form": "filled",
+   "word": "fill",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "充滿"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 6,
+   "form": "deliver",
+   "word": "deliver",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "遞送;發表"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 12,
+   "form": "explain",
+   "word": "explain",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "解釋;說明"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 2,
+   "form": "doubted",
+   "word": "doubt",
+   "pos": "v./n.",
+   "unit_id": "I-U14",
+   "gloss_zh": "懷疑"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 3,
+   "form": "based",
+   "word": "base",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "以…為基礎、根據"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 16,
+   "form": "described",
+   "word": "describe",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "描述"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 2,
+   "form": "emphasized",
+   "word": "emphasize",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "強調"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 6,
+   "form": "avoid",
+   "word": "avoid",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "避免"
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 2,
+   "form": "allowed",
+   "word": "allow",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "允許"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 13,
+   "form": "embarrassed",
+   "word": "embarrass",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "使困窘"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 12,
+   "form": "express",
+   "word": "express",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "表示"
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 8,
+   "form": "commented",
+   "word": "comment",
+   "pos": "v./n.",
+   "unit_id": "I-U13",
+   "gloss_zh": "評論"
+  },
+  {
+   "para": 9,
+   "sent": 6,
+   "token_index": 2,
+   "form": "finished",
+   "word": "finish",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "結束;完成"
+  },
+  {
+   "para": 9,
+   "sent": 6,
+   "token_index": 4,
+   "form": "bowed",
+   "word": "bow",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "鞠躬"
+  },
+  {
+   "para": 9,
+   "sent": 7,
+   "token_index": 3,
+   "form": "excited",
+   "word": "excite",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "使興奮"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 4,
+   "form": "complete",
+   "word": "complete",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "完成"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 12,
+   "form": "correct",
+   "word": "correct",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "改正"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 1,
+   "form": "fixed",
+   "word": "fix",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "固定;修理"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 16,
+   "form": "break",
+   "word": "break",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "弄壞"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 4,
+   "form": "control",
+   "word": "control",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "控制"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 20,
+   "form": "dry",
+   "word": "dry",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "曬乾;烘乾;變乾"
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 2,
+   "form": "follow",
+   "word": "follow",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "遵守;跟隨"
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 6,
+   "form": "focus",
+   "word": "focus",
+   "pos": "v./n.",
+   "unit_id": "I-U15",
+   "gloss_zh": "專注;焦點"
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "token_index": 1,
+   "form": "directed",
+   "word": "direct",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "指揮"
+  },
+  {
+   "para": 11,
+   "sent": 2,
+   "token_index": 2,
+   "form": "failed",
+   "word": "fail",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "失敗"
+  },
+  {
+   "para": 11,
+   "sent": 2,
+   "token_index": 9,
+   "form": "desert",
+   "word": "desert",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "遺棄;"
+  },
+  {
+   "para": 11,
+   "sent": 2,
+   "token_index": 15,
+   "form": "became",
+   "word": "become",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "成為;變得"
+  },
+  {
+   "para": 11,
+   "sent": 3,
+   "token_index": 2,
+   "form": "debated",
+   "word": "debate",
+   "pos": "v./n.",
+   "unit_id": "I-U14",
+   "gloss_zh": "辯論"
+  },
+  {
+   "para": 11,
+   "sent": 3,
+   "token_index": 9,
+   "form": "changed",
+   "word": "change",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "改變"
+  },
+  {
+   "para": 11,
+   "sent": 5,
+   "token_index": 9,
+   "form": "burst",
+   "word": "burst",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "爆裂;闖入"
+  },
+  {
+   "para": 11,
+   "sent": 6,
+   "token_index": 2,
+   "form": "detect",
+   "word": "detect",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "察覺"
+  },
+  {
+   "para": 11,
+   "sent": 6,
+   "token_index": 13,
+   "form": "expected",
+   "word": "expect",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "期望"
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "token_index": 19,
+   "form": "appreciate",
+   "word": "appreciate",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "感謝;賞識"
+  },
+  {
+   "para": 12,
+   "sent": 3,
+   "token_index": 16,
+   "form": "act",
+   "word": "act",
+   "pos": "v.",
+   "unit_id": "I-U11",
+   "gloss_zh": "主演;行動"
+  },
+  {
+   "para": 12,
+   "sent": 4,
+   "token_index": 3,
+   "form": "canceled",
+   "word": "cancel",
+   "pos": "v.",
+   "unit_id": "I-U13",
+   "gloss_zh": "取消"
+  },
+  {
+   "para": 12,
+   "sent": 4,
+   "token_index": 15,
+   "form": "deal",
+   "word": "deal",
+   "pos": "v.",
+   "unit_id": "I-U14",
+   "gloss_zh": "處理"
+  },
+  {
+   "para": 12,
+   "sent": 5,
+   "token_index": 2,
+   "form": "earned",
+   "word": "earn",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "賺到"
+  },
+  {
+   "para": 12,
+   "sent": 6,
+   "token_index": 9,
+   "form": "forgave",
+   "word": "forgive",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "原諒"
+  },
+  {
+   "para": 12,
+   "sent": 8,
+   "token_index": 6,
+   "form": "burn",
+   "word": "burn",
+   "pos": "v.",
+   "unit_id": "I-U12",
+   "gloss_zh": "燃燒"
+  },
+  {
+   "para": 12,
+   "sent": 8,
+   "token_index": 15,
+   "form": "fight",
+   "word": "fight",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "打架;奮鬥"
+  },
+  {
+   "para": 13,
+   "sent": 3,
+   "token_index": 15,
+   "form": "exist",
+   "word": "exist",
+   "pos": "v.",
+   "unit_id": "I-U15",
+   "gloss_zh": "存在"
+  }
+ ]
+}

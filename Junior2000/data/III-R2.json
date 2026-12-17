@@ -1,0 +1,1200 @@
+{
+ "id": "III-R2",
+ "book": "III",
+ "units": "U6-10",
+ "unit_ids": [
+  "III-U6",
+  "III-U7",
+  "III-U8",
+  "III-U9",
+  "III-U10"
+ ],
+ "title_en": "The Wonders of Natural Science",
+ "title_zh": "自然科學的奇妙世界",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Natural science helps us understand the world around us.",
+     "zh": "自然科學幫助我們了解身邊的世界。"
+    },
+    {
+     "en": "It includes biology, chemistry, and physics.",
+     "zh": "它包括生物學、化學和物理學。"
+    },
+    {
+     "en": "It affects the air we breathe, the food we eat, and many parts of our daily lives.",
+     "zh": "它影響我們呼吸的空氣、吃的食物，以及日常生活的許多方面。"
+    },
+    {
+     "en": "Our study of science begins early and continues as we grow older.",
+     "zh": "我們對科學的學習很早就開始，並隨著年齡增長而持續下去。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In kindergarten, children learn the alphabet and ask simple questions about animals and plants.",
+     "zh": "在幼稚園裡，孩子們學習字母，並提出關於動物和植物的簡單問題。"
+    },
+    {
+     "en": "At elementary school, they read their first science book and draw pictures of what they see.",
+     "zh": "在小學裡，他們讀第一本科學書，並畫下所看到的事物的圖片。"
+    },
+    {
+     "en": "In junior high school, courses in biology, chemistry, geography, and mathematics become more serious.",
+     "zh": "到了國中，生物、化學、地理和數學等課程變得更加深入。"
+    },
+    {
+     "en": "Other subjects, such as English, Chinese, history, and art, also help students share ideas.",
+     "zh": "英文、中文、歷史和美術等其他科目，也幫助學生分享想法。"
+    },
+    {
+     "en": "Every language gives us words for describing the natural world.",
+     "zh": "每一種語言都提供我們描述自然世界的詞彙。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A science lesson often begins when the bell rings and students take their seats on chairs around the tables.",
+     "zh": "科學課常常在鈴聲響起、學生在桌邊的椅子上坐好時開始。"
+    },
+    {
+     "en": "The teacher writes a question on the blackboard with chalk or uses a marker on a whiteboard.",
+     "zh": "老師用粉筆在黑板上寫下問題，或用麥克筆在白板上書寫。"
+    },
+    {
+     "en": "Students look up new words in a dictionary, write answers in their notebooks, and use an eraser when they make mistakes.",
+     "zh": "學生在字典裡查生字，把答案寫在筆記本上，寫錯時就用橡皮擦擦掉。"
+    },
+    {
+     "en": "If a pen runs out of ink, a pencil will do just as well.",
+     "zh": "如果原子筆沒墨水了，用鉛筆也一樣好。"
+    },
+    {
+     "en": "Students of every age also learn better when they sleep well at night.",
+     "zh": "任何年齡的學生，晚上睡得好，學習效果也更好。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Science also reaches us through the media at home.",
+     "zh": "科學也透過家中的媒體來到我們身邊。"
+    },
+    {
+     "en": "A television program may broadcast a live scene from a laboratory or a forest.",
+     "zh": "電視節目可能會直播實驗室或森林的現場場面。"
+    },
+    {
+     "en": "Cable channels carry news, films, cartoons, and dramas about nature and space.",
+     "zh": "有線電視頻道播放有關自然與太空的新聞、電影、卡通和戲劇。"
+    },
+    {
+     "en": "An advertisement between programs may try to sell us a new phone or camera.",
+     "zh": "節目之間的廣告可能會試著向我們推銷新手機或相機。"
+    },
+    {
+     "en": "With a camera, students can take a photo or record a short video of an experiment.",
+     "zh": "學生可以用相機拍下實驗的相片，或錄製一段短影片。"
+    },
+    {
+     "en": "They can use tape to put a printed picture on a classroom poster.",
+     "zh": "他們可以用膠帶把列印出來的圖片貼在教室的海報上。"
+    },
+    {
+     "en": "Watching a good film can make a difficult idea clear and interesting.",
+     "zh": "看一部好電影，能讓困難的概念變得清楚又有趣。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Experiments also teach students about money.",
+     "zh": "實驗也能教學生認識金錢。"
+    },
+    {
+     "en": "A school may buy seeds, bottles, and simple tools for a class.",
+     "zh": "學校可能會為一堂課購買種子、瓶子和簡單的工具。"
+    },
+    {
+     "en": "Some materials are cheap, while others are expensive.",
+     "zh": "有些材料便宜，有些則昂貴。"
+    },
+    {
+     "en": "Students compare the price of each item and ask how much the whole project will cost.",
+     "zh": "學生比較每件物品的價格，並詢問整個專題要花多少錢。"
+    },
+    {
+     "en": "They may pay in cash or with a credit card.",
+     "zh": "他們可以用現金或信用卡付款。"
+    },
+    {
+     "en": "If an item costs ten dollars and they give the shop eleven, they receive one dollar in change.",
+     "zh": "如果一件物品要十元，他們給店家十一元，就會收到一元找零。"
+    },
+    {
+     "en": "Small coins and cents matter too: a packet of seeds may cost only fifty cents.",
+     "zh": "小硬幣和分幣也很重要：一包種子可能只要五十分。"
+    },
+    {
+     "en": "In Britain, the same packet might cost less than one pound.",
+     "zh": "在英國，同一包種子可能不到一英鎊。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A shop may charge a fee for delivery, and the school must check the bill before it pays.",
+     "zh": "店家可能會收取送貨費用，學校在付款前必須核對帳單。"
+    },
+    {
+     "en": "There may also be a small charge for renting special equipment.",
+     "zh": "租用特殊設備也可能需要一筆小額收費。"
+    },
+    {
+     "en": "Electricity is not free, so students should turn off lights and machines when they finish.",
+     "zh": "電力不是免費的，所以學生做完實驗後應該關掉電燈和機器。"
+    },
+    {
+     "en": "If they sell plants or handmade products at a school fair, the income can help pay for the next project.",
+     "zh": "如果他們在學校園遊會販售植物或手工製品，這筆收入可以幫助支付下一個專題的費用。"
+    },
+    {
+     "en": "In this way, they learn to spend money carefully.",
+     "zh": "透過這種方式，他們學會謹慎地花錢。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Science is not all about experiments; it also involves discussion and conversation.",
+     "zh": "科學不只是做實驗，也包括討論和對話。"
+    },
+    {
+     "en": "In a group, each beginner can ask questions and share a different idea.",
+     "zh": "在小組裡，每位初學者都可以提問，並分享不同的想法。"
+    },
+    {
+     "en": "Homework helps students review a lesson before the next exam.",
+     "zh": "功課幫助學生在下一次考試前複習課程內容。"
+    },
+    {
+     "en": "Their grade shows part of what they have learned, but it is not the only goal of education.",
+     "zh": "成績顯示他們所學的一部分，但它不是教育的唯一目標。"
+    },
+    {
+     "en": "On campus, a science club gives students more time to do experiments and share ideas.",
+     "zh": "在校園裡，科學社團讓學生有更多時間做實驗和分享想法。"
+    },
+    {
+     "en": "Some students keep a diary of what they observe, from the growth of a plant to the weather each day.",
+     "zh": "有些學生把觀察到的事物寫進日記，從植物的生長到每天的天氣都有。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Science is also part of culture, not only a school subject.",
+     "zh": "科學也是文化的一部分，不只是學校科目。"
+    },
+    {
+     "en": "Every culture has customs that shape how people eat, dress, celebrate, and care for nature.",
+     "zh": "每種文化都有自己的習俗，影響人們如何飲食、穿著、慶祝和照顧自然。"
+    },
+    {
+     "en": "When two people marry, their families may celebrate with a wedding full of food, music, and special clothes.",
+     "zh": "當兩個人結婚時，他們的家人可能會舉辦一場婚禮來慶祝，有美食、音樂和特別的服裝。"
+    },
+    {
+     "en": "As people grow older, they may face illness and death, so medical science matters to everyone.",
+     "zh": "隨著人們年紀增長，可能會面對疾病和死亡，因此醫學對每個人都很重要。"
+    },
+    {
+     "en": "Plants and animals also die when their homes are destroyed.",
+     "zh": "當家園被摧毀時，植物和動物也會死亡。"
+    },
+    {
+     "en": "Daily habits matter too: we comb our hair, wash our hands, and eat well to stay healthy.",
+     "zh": "日常習慣也很重要：我們梳頭髮、洗手、好好吃飯，以保持健康。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When students think about their future, some may go to college and earn a degree in science.",
+     "zh": "當學生思考未來時，有些人可能會上大學，取得科學方面的學位。"
+    },
+    {
+     "en": "A student may choose biology as a major and chemistry as a minor, or the other way around.",
+     "zh": "學生可以選擇生物學為主修、化學為副修，或反過來。"
+    },
+    {
+     "en": "Whatever they choose, the skills they learn in natural science will help them in their future work.",
+     "zh": "無論他們選擇什麼，在自然科學中學到的技能都會對未來的職業有所幫助。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Science is not just about facts; it is also about our duty to understand and protect our world.",
+     "zh": "科學不只是事實，也關係到我們了解和保護世界的義務。"
+    },
+    {
+     "en": "Every life has value, and our actions can help or harm other living things.",
+     "zh": "每個生命都有價值，我們的行為可能幫助或傷害其他生物。"
+    },
+    {
+     "en": "Understanding how pollution can wipe out a species may inspire students to protect the environment.",
+     "zh": "了解污染如何使一個物種滅絕，可能會激勵學生保護環境。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, natural science is an essential part of education that prepares students for the future.",
+     "zh": "總而言之，自然科學是教育中不可或缺的一部分，能為學生的未來做準備。"
+    },
+    {
+     "en": "It encourages careful thinking, creativity, and working together.",
+     "zh": "它鼓勵謹慎思考、創造力和團隊合作。"
+    },
+    {
+     "en": "Whether students are studying biology, chemistry, or geography, they are gaining knowledge for modern life.",
+     "zh": "無論學生學習的是生物、化學還是地理，他們都在獲得現代生活所需的知識。"
+    },
+    {
+     "en": "With good education and enough resources, they can become citizens who are ready for the challenges of tomorrow.",
+     "zh": "只要有良好的教育和充足的資源，他們就能成為準備好迎接明日挑戰的公民。"
+    },
+    {
+     "en": "So, as you continue your journey of learning, remember the wonders of science and the opportunities it brings.",
+     "zh": "因此，在你繼續學習的旅程中，請記住科學的奇妙和它帶來的機會。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 2,
+   "form": "biology",
+   "word": "biology",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "生物學"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "chemistry",
+   "word": "chemistry",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "化學"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 16,
+   "form": "lives",
+   "word": "life",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "生活"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 1,
+   "form": "kindergarten",
+   "word": "kindergarten",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "幼稚園"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 3,
+   "form": "learn",
+   "word": "learn",
+   "pos": "v.",
+   "unit_id": "III-U10",
+   "gloss_zh": "學習"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "alphabet",
+   "word": "alphabet",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "字母"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 1,
+   "form": "elementary school",
+   "word": "elementary school",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "小學"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "book",
+   "word": "book",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "書本"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 11,
+   "form": "pictures",
+   "word": "picture",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "照片;圖片"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 1,
+   "form": "junior high school",
+   "word": "junior high school",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "國中"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "courses",
+   "word": "course",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "課程;路線"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 8,
+   "form": "geography",
+   "word": "geography",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "地理學"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 10,
+   "form": "mathematics",
+   "word": "mathematics",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "數學=math"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "English",
+   "word": "English",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "英文"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 5,
+   "form": "Chinese",
+   "word": "Chinese",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "中文"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "history",
+   "word": "history",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "歷史"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 8,
+   "form": "art",
+   "word": "art",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "美術"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 1,
+   "form": "language",
+   "word": "language",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "語言"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 2,
+   "form": "lesson",
+   "word": "lesson",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "功課;課業"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 7,
+   "form": "bell",
+   "word": "bell",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "鈴"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 15,
+   "form": "chairs",
+   "word": "chair",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "椅子"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 7,
+   "form": "blackboard",
+   "word": "blackboard",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "黑板"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "chalk",
+   "word": "chalk",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "粉筆"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 13,
+   "form": "marker",
+   "word": "marker",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "麥克筆"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 7,
+   "form": "dictionary",
+   "word": "dictionary",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "字典"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "answers",
+   "word": "answer",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "回答"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 16,
+   "form": "eraser",
+   "word": "eraser",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "橡皮擦"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 6,
+   "form": "ink",
+   "word": "ink",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "墨水"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 3,
+   "form": "age",
+   "word": "age",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "年齡"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 9,
+   "form": "sleep",
+   "word": "sleep",
+   "pos": "v.",
+   "unit_id": "III-U8",
+   "gloss_zh": "睡"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 2,
+   "form": "program",
+   "word": "program",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "節目"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 4,
+   "form": "broadcast",
+   "word": "broadcast",
+   "pos": "v./n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "廣播(節目)"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 6,
+   "form": "live",
+   "word": "live",
+   "pos": "adj.",
+   "unit_id": "III-U7",
+   "gloss_zh": "現場的;直播的"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 7,
+   "form": "scene",
+   "word": "scene",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "景色;場面"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Cable",
+   "word": "cable",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "電纜線;有線電視"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 1,
+   "form": "channels",
+   "word": "channel",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "頻道;管道"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 3,
+   "form": "news",
+   "word": "news",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "新聞;消息"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 4,
+   "form": "films",
+   "word": "film",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "底片;電影"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 5,
+   "form": "cartoons",
+   "word": "cartoon",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "卡通"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 7,
+   "form": "dramas",
+   "word": "drama",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "戲劇"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 1,
+   "form": "advertisement",
+   "word": "advertisement",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "廣告"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 7,
+   "form": "sell",
+   "word": "sell",
+   "pos": "v.",
+   "unit_id": "III-U8",
+   "gloss_zh": "出售;賣出"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 13,
+   "form": "camera",
+   "word": "camera",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "相機"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 7,
+   "form": "photo",
+   "word": "photo",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "相片"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 9,
+   "form": "record",
+   "word": "record",
+   "pos": "v./n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "錄音;唱片"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 12,
+   "form": "video",
+   "word": "video",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "影像;影片"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 3,
+   "form": "tape",
+   "word": "tape",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "錄音帶;膠帶"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 5,
+   "form": "money",
+   "word": "money",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "錢"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 3,
+   "form": "buy",
+   "word": "buy",
+   "pos": "v.",
+   "unit_id": "III-U6",
+   "gloss_zh": "購買"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "cheap",
+   "word": "cheap",
+   "pos": "adj.",
+   "unit_id": "III-U6",
+   "gloss_zh": "便宜的"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 7,
+   "form": "expensive",
+   "word": "expensive",
+   "pos": "adj.",
+   "unit_id": "III-U7",
+   "gloss_zh": "昂貴的"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 3,
+   "form": "price",
+   "word": "price",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "價格"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 15,
+   "form": "cost",
+   "word": "cost",
+   "pos": "v.",
+   "unit_id": "III-U6",
+   "gloss_zh": "花費"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 2,
+   "form": "pay",
+   "word": "pay",
+   "pos": "v.",
+   "unit_id": "III-U8",
+   "gloss_zh": "支付;付帳"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 4,
+   "form": "cash",
+   "word": "cash",
+   "pos": "v./n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "兌現;現金"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 8,
+   "form": "credit card",
+   "word": "credit card",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "信用卡"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 5,
+   "form": "dollars",
+   "word": "dollar",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "元"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 1,
+   "form": "coins",
+   "word": "coin",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "硬幣"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 3,
+   "form": "cents",
+   "word": "cent",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "一分"
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 10,
+   "form": "pound",
+   "word": "pound",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "磅(重量);英鎊"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 3,
+   "form": "charge",
+   "word": "charge",
+   "pos": "v.",
+   "unit_id": "III-U6",
+   "gloss_zh": "充電;索費"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 5,
+   "form": "fee",
+   "word": "fee",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "費用"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 14,
+   "form": "bill",
+   "word": "bill",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "帳單;紙鈔"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 6,
+   "form": "charge",
+   "word": "charge",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "收費"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 8,
+   "form": "renting",
+   "word": "rent",
+   "pos": "v./n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "出租;租金"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 3,
+   "form": "free",
+   "word": "free",
+   "pos": "adj.",
+   "unit_id": "III-U7",
+   "gloss_zh": "自由的;免費的"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 12,
+   "form": "income",
+   "word": "income",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "收入"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 6,
+   "form": "spend",
+   "word": "spend",
+   "pos": "v.",
+   "unit_id": "III-U8",
+   "gloss_zh": "花(錢、時間)"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 9,
+   "form": "discussion",
+   "word": "discussion",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "討論"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 11,
+   "form": "conversation",
+   "word": "conversation",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "對話"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 2,
+   "form": "group",
+   "word": "group",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "小組"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 4,
+   "form": "beginner",
+   "word": "beginner",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "初學者"
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Homework",
+   "word": "homework",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "功課"
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 9,
+   "form": "exam",
+   "word": "exam",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "考試"
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 1,
+   "form": "grade",
+   "word": "grade",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "成績;年級"
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 17,
+   "form": "education",
+   "word": "education",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "教育"
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 1,
+   "form": "campus",
+   "word": "campus",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "校園"
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 4,
+   "form": "club",
+   "word": "club",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "俱樂部;社團"
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 4,
+   "form": "diary",
+   "word": "diary",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "日記"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 5,
+   "form": "culture",
+   "word": "culture",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "文化"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 3,
+   "form": "customs",
+   "word": "custom",
+   "pos": "n.",
+   "unit_id": "III-U6",
+   "gloss_zh": "習俗"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 3,
+   "form": "marry",
+   "word": "marry",
+   "pos": "v.",
+   "unit_id": "III-U7",
+   "gloss_zh": "結婚"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 10,
+   "form": "wedding",
+   "word": "wedding",
+   "pos": "n.",
+   "unit_id": "III-U8",
+   "gloss_zh": "婚禮"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 9,
+   "form": "death",
+   "word": "death",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "死亡"
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 4,
+   "form": "die",
+   "word": "die",
+   "pos": "v.",
+   "unit_id": "III-U7",
+   "gloss_zh": "死"
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 5,
+   "form": "comb",
+   "word": "comb",
+   "pos": "n./v.",
+   "unit_id": "III-U6",
+   "gloss_zh": "梳子;梳"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 10,
+   "form": "college",
+   "word": "college",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "學院;大學"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 14,
+   "form": "degree",
+   "word": "degree",
+   "pos": "n.",
+   "unit_id": "III-U9",
+   "gloss_zh": "度;學位"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 7,
+   "form": "major",
+   "word": "major",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "主修"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 12,
+   "form": "minor",
+   "word": "minor",
+   "pos": "n.",
+   "unit_id": "III-U10",
+   "gloss_zh": "副修"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 11,
+   "form": "duty",
+   "word": "duty",
+   "pos": "n.",
+   "unit_id": "III-U7",
+   "gloss_zh": "義務;關稅"
+  }
+ ]
+}

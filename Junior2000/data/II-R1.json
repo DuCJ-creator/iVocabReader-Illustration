@@ -1,0 +1,986 @@
+{
+ "id": "II-R1",
+ "book": "II",
+ "units": "U1-5",
+ "unit_ids": [
+  "II-U1",
+  "II-U2",
+  "II-U3",
+  "II-U4",
+  "II-U5"
+ ],
+ "title_en": "The Great Food Adventure",
+ "title_zh": "美食大冒險",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Food is an essential part of our lives, and it often brings people together.",
+     "zh": "食物是我們生活中不可或缺的一部分，也常把人們聚在一起。"
+    },
+    {
+     "en": "Imagine a bustling cafeteria where students gather to enjoy their lunch.",
+     "zh": "想像一間熱鬧的自助餐館，學生們聚在那裡享用午餐。"
+    },
+    {
+     "en": "The aroma of freshly cooked beef and the sweetness of ripe bananas fill the air.",
+     "zh": "空氣中瀰漫著剛煮好的牛肉香氣和熟香蕉的甜味。"
+    },
+    {
+     "en": "Some students prefer a hearty breakfast, while others choose a lighter meal.",
+     "zh": "有些學生喜歡豐盛的早餐，有些則選擇清淡一點的一餐。"
+    },
+    {
+     "en": "A delicious apple or a refreshing orange makes a perfect snack.",
+     "zh": "一顆美味的蘋果或一顆清爽的柳橙，就是完美的點心。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "During lunchtime, many students choose sandwiches made with soft bread and juicy fillings.",
+     "zh": "午餐時間，許多學生會選擇用柔軟麵包和多汁內餡做成的三明治。"
+    },
+    {
+     "en": "A classic choice is the hamburger, served with lettuce, tomato, and a dollop of ketchup.",
+     "zh": "經典的選擇是漢堡，配上萵苣、番茄和一小匙番茄醬。"
+    },
+    {
+     "en": "Sometimes a hot dog is the favorite choice, especially when there is a barbecue outside.",
+     "zh": "有時候熱狗是最受歡迎的選擇，尤其是在戶外有烤肉活動的時候。"
+    },
+    {
+     "en": "On festive occasions, the cafeteria might serve a buffet with many kinds of food.",
+     "zh": "在節慶的時候，自助餐館可能會供應自助餐，有許多不同種類的食物。"
+    },
+    {
+     "en": "There could be French fries, dumplings, and even cake for dessert.",
+     "zh": "可能會有薯條、餃子，甚至還有蛋糕當甜點。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "After a satisfying meal, students might enjoy sweet treats like candy or ice cream.",
+     "zh": "吃完令人滿足的一餐後，學生可能會享用糖果或冰淇淋之類的甜食。"
+    },
+    {
+     "en": "Some prefer to sip cola or juice, while others drink a glass of milk.",
+     "zh": "有些人喜歡小口喝可樂或果汁，有些人則喝一杯牛奶。"
+    },
+    {
+     "en": "Teachers often enjoy coffee, and students might have a cookie or a doughnut with chocolate and fresh cream on top.",
+     "zh": "老師們常喝咖啡，學生則可能吃餅乾或甜甜圈，上面有巧克力和新鮮鮮奶油。"
+    },
+    {
+     "en": "The dining room can be a lively place, with laughter and chatter filling the space.",
+     "zh": "飯廳可以是個熱鬧的地方，充滿笑聲和談話聲。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The science of food is fascinating, too!",
+     "zh": "食物的科學也很有趣！"
+    },
+    {
+     "en": "Each ingredient has its own special qualities.",
+     "zh": "每種食材都有它獨特的特性。"
+    },
+    {
+     "en": "For example, carrots are rich in vitamins, beans provide plenty of protein, and corn gives us energy.",
+     "zh": "例如，紅蘿蔔富含維生素，豆類提供豐富的蛋白質，玉米則給我們能量。"
+    },
+    {
+     "en": "Fruits like grapes, mangoes, and guavas not only taste great but also provide important nutrients.",
+     "zh": "葡萄、芒果和芭樂等水果不只好吃，也提供重要的營養。"
+    },
+    {
+     "en": "Cooking is an art; when you cook, you combine different foods to create something new.",
+     "zh": "烹飪是一門藝術；當你煮東西時，你把不同的食物結合起來，創造出新的東西。"
+    },
+    {
+     "en": "You might fry onions in oil to add flavor, or use flour to make a delicious cake.",
+     "zh": "你可以用油炒洋蔥來增添風味，或用麵粉做美味的蛋糕。"
+    },
+    {
+     "en": "A good cook knows that a balanced diet needs meat, vegetables, and fruit, not just sweet things.",
+     "zh": "一位好廚師知道，均衡的飲食需要肉類、蔬菜和水果，不只是甜食。"
+    },
+    {
+     "en": "People who diet still need enough food to stay strong and healthy.",
+     "zh": "節食的人仍然需要足夠的食物，才能保持強壯健康。"
+    },
+    {
+     "en": "At snack time, a handful of nuts can be a smart choice, and some children love to lick honey from a spoon.",
+     "zh": "點心時間，一小把堅果可以是聰明的選擇，有些孩子喜歡舔湯匙上的蜂蜜。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At home, the kitchen is often the heart of the house.",
+     "zh": "在家裡，廚房常常是家中的中心。"
+    },
+    {
+     "en": "Before dinner, Mia clears her desk in the dining room and puts a napkin beside each plate.",
+     "zh": "晚餐前，米亞把飯廳裡書桌上的東西收好，並在每個盤子旁放一張餐巾紙。"
+    },
+    {
+     "en": "Families gather to eat together and share stories about their day.",
+     "zh": "家人們聚在一起吃飯，分享他們一天的故事。"
+    },
+    {
+     "en": "Dinner can be simple, like noodles with cabbage and ham served on a warm dish, or something grander, like a barbecue feast.",
+     "zh": "晚餐可以很簡單，像是盛在溫熱盤子上的高麗菜火腿麵，也可以更豐盛，像一場烤肉大餐。"
+    },
+    {
+     "en": "When you prepare a meal, it is important to plan the menu and set out a fork and a knife for everyone.",
+     "zh": "準備一餐時，規劃菜單很重要，也要為每個人擺好叉子和刀子。"
+    },
+    {
+     "en": "You might order a pizza, but cooking at home allows for more creativity.",
+     "zh": "你可以點一份披薩，但在自己家煮飯更能發揮創意。"
+    },
+    {
+     "en": "Leftovers can be warmed in the microwave the next day.",
+     "zh": "剩菜隔天可以用微波爐加熱。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On weekends, brunch is a favorite for many families.",
+     "zh": "週末時，早午餐是許多家庭的最愛。"
+    },
+    {
+     "en": "Imagine a table filled with warm buns, butter, fluffy eggs, and savory cheese.",
+     "zh": "想像桌上擺滿溫熱的小圓麵包、奶油、鬆軟的蛋和鹹香的乳酪。"
+    },
+    {
+     "en": "You could also have a bowl of cereal or a plate of fruit.",
+     "zh": "你也可以吃一碗麥片或一盤水果。"
+    },
+    {
+     "en": "The best part of brunch is the variety; you can choose what you like most, from a plain bun to a juicy burger.",
+     "zh": "早午餐最棒的地方就是選擇多樣；從原味小圓麵包到多汁的漢堡，你可以選自己最喜歡的。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the evening, after a long day, some people relax with a drink.",
+     "zh": "傍晚，經過漫長的一天後，有些人會喝杯飲料放鬆一下。"
+    },
+    {
+     "en": "Whether it is a refreshing glass of lemon juice or a warm cup of coffee, it is a nice way to unwind.",
+     "zh": "不論是清爽的一杯檸檬汁，還是溫暖的一杯咖啡，都是放鬆的好方法。"
+    },
+    {
+     "en": "On special occasions, sharing a cake or ice cream for dessert makes the meal even more enjoyable.",
+     "zh": "在特別的日子，分享蛋糕或冰淇淋當甜點，會讓這一餐更令人愉快。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Food is not just about nourishment; it is about enjoyment and connection.",
+     "zh": "食物不只是為了營養，也關乎享受與連結。"
+    },
+    {
+     "en": "When we gather around the table, we share more than a meal; we share experiences.",
+     "zh": "當我們圍坐在桌邊，我們分享的不只是一餐，還有彼此的經歷。"
+    },
+    {
+     "en": "So, whether you are cooking a simple burger at home or enjoying a fancy meal at a restaurant, remember that each bite is part of a bigger picture.",
+     "zh": "所以，不論你是在家煮一個簡單的漢堡，還是在餐廳享用精緻的一餐，都要記得每一口都是更大圖景的一部分。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Next time you sit at the dining room table, think about where all the food came from.",
+     "zh": "下次你坐在飯廳的餐桌旁時，想想桌上所有食物的來歷。"
+    },
+    {
+     "en": "From the oven to the freezer, each ingredient has its own journey.",
+     "zh": "從烤箱到冰箱，每種食材都有它自己的旅程。"
+    },
+    {
+     "en": "And remember, food is a way to express love and creativity, making every meal a memorable adventure!",
+     "zh": "還要記得，食物是表達愛與創意的方式，讓每一餐都成為難忘的冒險！"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Food",
+   "word": "food",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "食物"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "cafeteria",
+   "word": "cafeteria",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "自助餐館"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 10,
+   "form": "lunch",
+   "word": "lunch",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "午餐"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 5,
+   "form": "beef",
+   "word": "beef",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "牛肉"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 11,
+   "form": "bananas",
+   "word": "banana",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "香蕉"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 5,
+   "form": "breakfast",
+   "word": "breakfast",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "早餐"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 11,
+   "form": "meal",
+   "word": "meal",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "一餐;膳食"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 1,
+   "form": "delicious",
+   "word": "delicious",
+   "pos": "adj.",
+   "unit_id": "II-U3",
+   "gloss_zh": "美味的"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "apple",
+   "word": "apple",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "蘋果"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 6,
+   "form": "orange",
+   "word": "orange",
+   "pos": "n./adj.",
+   "unit_id": "II-U5",
+   "gloss_zh": "柳橙;橘色的"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 9,
+   "form": "bread",
+   "word": "bread",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "麵包"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 5,
+   "form": "hamburger",
+   "word": "hamburger",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "漢堡"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "lettuce",
+   "word": "lettuce",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "萵苣"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 14,
+   "form": "ketchup",
+   "word": "ketchup",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "番茄醬"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "hot dog",
+   "word": "hot dog",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "熱狗"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 13,
+   "form": "barbecue",
+   "word": "barbecue",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "烤肉"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 8,
+   "form": "buffet",
+   "word": "buffet",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "自助餐"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 3,
+   "form": "French fries",
+   "word": "French fries",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "薯條"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 5,
+   "form": "dumplings",
+   "word": "dumpling",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "餃子"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 8,
+   "form": "cake",
+   "word": "cake",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "蛋糕"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 10,
+   "form": "dessert",
+   "word": "dessert",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "甜點"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 10,
+   "form": "candy",
+   "word": "candy",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "糖果"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 12,
+   "form": "ice cream",
+   "word": "ice cream",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "冰淇淋"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 4,
+   "form": "cola",
+   "word": "cola",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "可樂"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 6,
+   "form": "juice",
+   "word": "juice",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "果汁"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "drink",
+   "word": "drink",
+   "pos": "v.",
+   "unit_id": "II-U3",
+   "gloss_zh": "喝"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 13,
+   "form": "milk",
+   "word": "milk",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "牛奶"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 3,
+   "form": "coffee",
+   "word": "coffee",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "咖啡"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "cookie",
+   "word": "cookie",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "餅乾"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 12,
+   "form": "doughnut",
+   "word": "doughnut",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "甜甜圈"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 14,
+   "form": "chocolate",
+   "word": "chocolate",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "巧克力"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 17,
+   "form": "cream",
+   "word": "cream",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "鮮奶油;護膚霜"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 1,
+   "form": "dining room",
+   "word": "dining room",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "飯廳"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 2,
+   "form": "carrots",
+   "word": "carrot",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "紅蘿蔔"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 7,
+   "form": "beans",
+   "word": "bean",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "豆"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 13,
+   "form": "corn",
+   "word": "corn",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "玉米"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Fruits",
+   "word": "fruit",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "水果"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 2,
+   "form": "grapes",
+   "word": "grape",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "葡萄"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 3,
+   "form": "mangoes",
+   "word": "mango",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "芒果"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 5,
+   "form": "guavas",
+   "word": "guava",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "芭樂"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 6,
+   "form": "cook",
+   "word": "cook",
+   "pos": "v.",
+   "unit_id": "II-U2",
+   "gloss_zh": "煮"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 2,
+   "form": "fry",
+   "word": "fry",
+   "pos": "v.",
+   "unit_id": "II-U4",
+   "gloss_zh": "油煎;油炸;炒"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 3,
+   "form": "onions",
+   "word": "onion",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "洋蔥"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 5,
+   "form": "oil",
+   "word": "oil",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "油"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 11,
+   "form": "flour",
+   "word": "flour",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "麵粉"
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 2,
+   "form": "cook",
+   "word": "cook",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "廚師"
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 7,
+   "form": "diet",
+   "word": "diet",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "飲食"
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 9,
+   "form": "meat",
+   "word": "meat",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "肉"
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 2,
+   "form": "diet",
+   "word": "diet",
+   "pos": "v.",
+   "unit_id": "II-U3",
+   "gloss_zh": "節食"
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 6,
+   "form": "nuts",
+   "word": "nut",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "堅果;瘋子"
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 17,
+   "form": "lick",
+   "word": "lick",
+   "pos": "v.",
+   "unit_id": "II-U5",
+   "gloss_zh": "舔"
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 18,
+   "form": "honey",
+   "word": "honey",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "蜂蜜"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "dinner",
+   "word": "dinner",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "晚餐"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "desk",
+   "word": "desk",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "桌子"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 13,
+   "form": "napkin",
+   "word": "napkin",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "餐巾紙"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "eat",
+   "word": "eat",
+   "pos": "v.",
+   "unit_id": "II-U4",
+   "gloss_zh": "吃"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 5,
+   "form": "noodles",
+   "word": "noodle",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "麵"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 7,
+   "form": "cabbage",
+   "word": "cabbage",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "高麗菜"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 9,
+   "form": "ham",
+   "word": "ham",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "火腿"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 14,
+   "form": "dish",
+   "word": "dish",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "盤子"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 11,
+   "form": "menu",
+   "word": "menu",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "菜單"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 16,
+   "form": "fork",
+   "word": "fork",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "叉子"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 19,
+   "form": "knife",
+   "word": "knife",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "刀子"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "order",
+   "word": "order",
+   "pos": "v.",
+   "unit_id": "II-U5",
+   "gloss_zh": "點餐"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 6,
+   "form": "microwave",
+   "word": "microwave",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "微波爐"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 2,
+   "form": "brunch",
+   "word": "brunch",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "早午餐"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 6,
+   "form": "buns",
+   "word": "bun",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "小圓麵包"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 7,
+   "form": "butter",
+   "word": "butter",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "奶油"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 9,
+   "form": "eggs",
+   "word": "egg",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "蛋"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 12,
+   "form": "cheese",
+   "word": "cheese",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "乳酪"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 7,
+   "form": "cereal",
+   "word": "cereal",
+   "pos": "n.",
+   "unit_id": "II-U2",
+   "gloss_zh": "麥片"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 22,
+   "form": "burger",
+   "word": "burger",
+   "pos": "n.",
+   "unit_id": "II-U1",
+   "gloss_zh": "漢堡"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 12,
+   "form": "drink",
+   "word": "drink",
+   "pos": "n.",
+   "unit_id": "II-U3",
+   "gloss_zh": "飲料"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 7,
+   "form": "lemon",
+   "word": "lemon",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "檸檬"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 2,
+   "form": "oven",
+   "word": "oven",
+   "pos": "n.",
+   "unit_id": "II-U5",
+   "gloss_zh": "烤箱"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 5,
+   "form": "freezer",
+   "word": "freezer",
+   "pos": "n.",
+   "unit_id": "II-U4",
+   "gloss_zh": "冰箱;冷藏箱"
+  }
+ ]
+}

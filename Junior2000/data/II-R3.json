@@ -1,0 +1,1150 @@
+{
+ "id": "II-R3",
+ "book": "II",
+ "units": "U11-15",
+ "unit_ids": [
+  "II-U11",
+  "II-U12",
+  "II-U13",
+  "II-U14",
+  "II-U15"
+ ],
+ "title_en": "The Wonders of Nature: Exploring Life in the Forest",
+ "title_zh": "大自然的奇妙：探索森林裡的生命",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Nature is a fascinating thing that surrounds us every day.",
+     "zh": "大自然是每天圍繞著我們的迷人事物。"
+    },
+    {
+     "en": "From the smallest ant to the largest elephant, the environment is filled with animals that thrive in many different habitats.",
+     "zh": "從最小的螞蟻到最大的大象，環境中充滿了在許多不同棲地茁壯成長的動物。"
+    },
+    {
+     "en": "One of the most interesting places to explore is the forest.",
+     "zh": "最值得探索的地方之一就是森林。"
+    },
+    {
+     "en": "Forests are natural ecosystems that provide homes for countless birds, insects, and other animals.",
+     "zh": "森林是自然的生態系統，為無數的鳥類、昆蟲和其他動物提供家園。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Imagine walking through a forest on a mountain, with tall trees reaching high into the sky.",
+     "zh": "想像你走在山上的森林裡，高大的樹木伸向天空。"
+    },
+    {
+     "en": "The leaves rustle gently in the breeze, and you can hear the birds chirping above their nests.",
+     "zh": "樹葉在微風中輕輕沙沙作響，你可以聽見鳥兒在鳥巢上方鳴叫。"
+    },
+    {
+     "en": "A duck might quack as it waddles beside a lake, and a goose may swim nearby.",
+     "zh": "一隻鴨子可能在湖邊搖搖擺擺地走著、嘎嘎叫，附近還有一隻鵝在游泳。"
+    },
+    {
+     "en": "At night, the water reflects the moon, creating a beautiful sight.",
+     "zh": "夜晚，水面映著月亮，形成美麗的景象。"
+    },
+    {
+     "en": "As you explore deeper, you might spot a deer grazing quietly among the grass, or a monkey swinging from branch to branch.",
+     "zh": "當你探索得更深，你可能會看到一隻鹿在草叢間安靜地吃草，或一隻猴子在樹枝間盪來盪去。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Insects also play an important role in the forest.",
+     "zh": "昆蟲在森林裡也扮演重要的角色。"
+    },
+    {
+     "en": "Bees buzz around, collecting nectar from colorful flowers.",
+     "zh": "蜜蜂嗡嗡飛舞，從色彩繽紛的花朵採集花蜜。"
+    },
+    {
+     "en": "You might even see a butterfly fluttering gracefully from one bloom to another.",
+     "zh": "你甚至可能看到一隻蝴蝶優雅地從一朵花飛到另一朵花。"
+    },
+    {
+     "en": "But not all insects are so friendly.",
+     "zh": "但不是所有昆蟲都這麼友善。"
+    },
+    {
+     "en": "Cockroaches and mosquitoes can be pesky, and they may bite you if you are not careful.",
+     "zh": "蟑螂和蚊子可能很討人厭，如果你不小心，牠們可能會咬你。"
+    },
+    {
+     "en": "A spider waits quietly in its web, while a small bug crawls under a leaf.",
+     "zh": "一隻蜘蛛安靜地在網上等待，一隻小蟲在樹葉下爬行。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Forests are home to many animals, and they also provide important resources for people.",
+     "zh": "森林是許多動物的家，也為人們提供重要的資源。"
+    },
+    {
+     "en": "Trees can be used to make paper and wooden toys, while soft cotton from cotton plants is used for clothes.",
+     "zh": "樹木可以用來做紙張和木製玩具，柔軟的棉花則來自棉花植物，用來做衣服。"
+    },
+    {
+     "en": "A package filled with toys can be sent to stores, so children can play and learn.",
+     "zh": "一個裝滿玩具的包裹可以寄到商店，讓孩子們玩耍和學習。"
+    },
+    {
+     "en": "However, we must protect our natural resources and make sure we do not harm the forest.",
+     "zh": "然而，我們必須保護自然資源，確保不傷害森林。"
+    },
+    {
+     "en": "Fire can destroy a forest quickly, so visitors must never leave a campfire burning.",
+     "zh": "火災能迅速摧毀森林，所以遊客絕不能讓營火繼續燃燒。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When it rains, a raincoat or an umbrella can keep you dry while you explore.",
+     "zh": "下雨時，雨衣或雨傘可以讓你在探索時保持乾爽。"
+    },
+    {
+     "en": "You might even buy a ticket for a boat ride on a river that winds through the forest toward the coast.",
+     "zh": "你甚至可以買一張票，乘船沿著穿過森林、流向海岸的河流遊覽。"
+    },
+    {
+     "en": "Along the way, you could see a frog hopping near the water's edge.",
+     "zh": "沿途，你可能會看到一隻青蛙在水邊跳躍。"
+    },
+    {
+     "en": "A bear may lumber through the underbrush, its fur blending with the bark of the trees.",
+     "zh": "一隻熊可能在灌木叢中緩慢行走，牠的毛色與樹皮融為一體。"
+    },
+    {
+     "en": "After the rain, your boots may sink into soft mud, so walk slowly and watch your step.",
+     "zh": "雨後，你的靴子可能會陷進柔軟的泥巴裡，所以要慢慢走、小心腳步。"
+    },
+    {
+     "en": "On a small island, a forest like this can shelter animals from wind and waves.",
+     "zh": "在一座小島上，這樣的森林可以保護動物免受風浪侵襲。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In some forests, you might find animals you do not usually see in your backyard, like a kangaroo or a koala.",
+     "zh": "在某些森林裡，你可能會發現平常在自家後院看不到的動物，像袋鼠或無尾熊。"
+    },
+    {
+     "en": "These creatures thrive in their habitats, just as people do in a city.",
+     "zh": "這些生物在牠們的棲地茁壯成長，就像人們在城市裡生活一樣。"
+    },
+    {
+     "en": "Their special environment allows them to grow and live happily.",
+     "zh": "牠們特殊的環境讓牠們能夠成長、快樂地生活。"
+    },
+    {
+     "en": "Each animal has its own role, and together they create the rich tapestry of life.",
+     "zh": "每種動物都有自己的角色，牠們一起編織出豐富的生命圖景。"
+    },
+    {
+     "en": "High above, an eagle circles in the sky, watching the land below.",
+     "zh": "高空中，一隻老鷹在天上盤旋，注視著下方的土地。"
+    },
+    {
+     "en": "At dusk, a bat flies out to hunt insects, and the forest slowly grows quiet.",
+     "zh": "黃昏時，一隻蝙蝠飛出來獵食昆蟲，森林慢慢安靜下來。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Forests are also places where you can learn about the balance of nature.",
+     "zh": "森林也是你可以學習大自然平衡的地方。"
+    },
+    {
+     "en": "Among bears, the male may wander far in search of food, while the female stays close to her cubs.",
+     "zh": "在熊群中，雄性動物可能會走得很遠尋找食物，雌性動物則留在幼熊身邊。"
+    },
+    {
+     "en": "This shows how different animals interact with one another.",
+     "zh": "這顯示了不同動物如何彼此互動。"
+    },
+    {
+     "en": "Every creature, from the largest mammal to the tiniest bug, plays a part in keeping the ecological balance.",
+     "zh": "每種生物，從最大的哺乳動物到最小的蟲子，都在維持生態平衡中扮演一個角色。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A fox might chase a mouse through the underbrush, while a lion rests on a nearby hill.",
+     "zh": "一隻狐狸可能在灌木叢中追逐一隻老鼠，一隻獅子則在附近的小山坡上休息。"
+    },
+    {
+     "en": "These interactions are essential for the health of the ecosystem.",
+     "zh": "這些互動對生態系統的健康非常重要。"
+    },
+    {
+     "en": "When you think of a forest, imagine it as a giant package filled with life.",
+     "zh": "當你想到森林時，想像它是一個裝滿生命的巨大包裹。"
+    },
+    {
+     "en": "On a sheet of paper, you could draw every layer of the forest, from the roots to the treetops.",
+     "zh": "你可以在一張紙上畫出森林的每一層，從樹根到樹梢。"
+    },
+    {
+     "en": "Each layer contributes to the whole and helps create a vibrant environment.",
+     "zh": "每一層都對整體有貢獻，幫助創造充滿活力的環境。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Forests are not limited to trees and land animals.",
+     "zh": "森林不只有樹木和陸地動物。"
+    },
+    {
+     "en": "They also contain bodies of water such as lakes and streams.",
+     "zh": "森林裡也有湖泊和溪流等水體。"
+    },
+    {
+     "en": "These waters are crucial for the survival of many species.",
+     "zh": "這些水域對許多物種的生存至關重要。"
+    },
+    {
+     "en": "Fish swim in the lake, while crabs scuttle along the shore.",
+     "zh": "魚在湖裡游泳，螃蟹則沿著岸邊快速爬行。"
+    },
+    {
+     "en": "Near the coast, you might even see dolphins jumping in the sea beyond the trees.",
+     "zh": "在海岸附近，你甚至可能看到海豚在樹林外的海裡跳躍。"
+    },
+    {
+     "en": "In winter, thin ice may cover the quiet lake in the early morning.",
+     "zh": "冬天，清晨時薄冰可能覆蓋安靜的湖面。"
+    },
+    {
+     "en": "The combination of land and water creates a diverse habitat where many organisms can live together.",
+     "zh": "陸地和水的結合創造了多樣的棲地，許多生物可以在那裡共同生活。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As you continue your journey, you might visit a dinosaur exhibit in a museum near the forest.",
+     "zh": "當你繼續旅程，你可能會參觀森林附近博物館裡的恐龍展覽。"
+    },
+    {
+     "en": "It reminds us of the ancient creatures that once roamed the Earth.",
+     "zh": "它讓我們想起曾經在地球上漫遊的古代生物。"
+    },
+    {
+     "en": "Although they no longer exist, their fossils help us understand how life has changed over millions of years.",
+     "zh": "雖然牠們已經不存在了，牠們的化石幫助我們了解生命在數百萬年間如何變化。"
+    },
+    {
+     "en": "It is a reminder that nature is always changing, unlike a dry desert where few trees can grow.",
+     "zh": "它提醒我們大自然總是在變化，不像乾燥的沙漠，那裡很少有樹木能生長。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At the edge of the forest, a small farm shows how people and nature can live side by side.",
+     "zh": "在森林邊緣，一座小農場展示了人與大自然如何比鄰而居。"
+    },
+    {
+     "en": "A cow and a goat eat grass in the field, while a horse and a donkey rest in the shade.",
+     "zh": "一頭牛和一隻山羊在田野裡吃草，一匹馬和一隻驢子在樹蔭下休息。"
+    },
+    {
+     "en": "A hen watches her chickens, and a lamb stays close to its mother.",
+     "zh": "一隻母雞看著牠的小雞，一隻小羊緊靠著媽媽。"
+    },
+    {
+     "en": "A dog barks at strangers, but the farm cat and her kitten sleep quietly by the door.",
+     "zh": "一隻狗對陌生人吠叫，農場的貓和牠的小貓卻安靜地睡在門邊。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Whether you are walking in the forest or writing on a postcard, remember the importance of protecting these natural spaces.",
+     "zh": "不論你是在森林裡散步，還是在明信片上寫字，都要記得保護這些自然空間的重要性。"
+    },
+    {
+     "en": "Put a stamp on the postcard, and use a pin to fix your forest map to the board.",
+     "zh": "在明信片上貼一張郵票，再用別針把你的森林地圖固定在板子上。"
+    },
+    {
+     "en": "We should carry a pen and paper to jot down our thoughts, just as scientists do when they study the environment.",
+     "zh": "我們應該帶著筆和紙記下想法，就像科學家研究環境時一樣。"
+    },
+    {
+     "en": "With a little paste, you can stick a fallen leaf into your notebook as a souvenir.",
+     "zh": "用一點漿糊，你可以把一片落葉貼進筆記本裡當紀念。"
+    },
+    {
+     "en": "At the visitor center, rainwater from the roof runs through a pipe into a barrel, so the garden does not waste water.",
+     "zh": "在遊客中心，屋頂的雨水透過管子流進桶子裡，這樣花園就不會浪費水。"
+    },
+    {
+     "en": "Outside, a bicycle leans against a tree, its front wheel still wet from the morning rain.",
+     "zh": "外面，一輛腳踏車靠在樹旁，前輪還帶著晨雨的水珠。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At the end of your adventure, you may need a tube of sunscreen or a rope for climbing.",
+     "zh": "冒險結束時，你可能需要一條防曬乳或一條攀爬用的繩索。"
+    },
+    {
+     "en": "These tools help us enjoy nature safely.",
+     "zh": "這些工具幫助我們安全地享受大自然。"
+    },
+    {
+     "en": "Next time you head out, think of all the wonderful experiences waiting for you in the forest.",
+     "zh": "下次出發時，想想森林裡所有等著你的美好體驗。"
+    },
+    {
+     "en": "Nature is a natural wonder that always offers something new to discover!",
+     "zh": "大自然是自然的奇蹟，總是提供新的事物讓人發現！"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, the forest is a treasure trove of biodiversity, filled with wonderful animals and plants.",
+     "zh": "總之，森林是生物多樣性的寶庫，充滿了美妙的動物和植物。"
+    },
+    {
+     "en": "Each visit helps us appreciate the beauty of our planet and the importance of protecting it.",
+     "zh": "每一次造訪都幫助我們欣賞地球的美麗，以及保護它的重要性。"
+    },
+    {
+     "en": "So grab your umbrella, put on your raincoat, and head out to explore the wonders of nature!",
+     "zh": "所以，拿起你的雨傘，穿上雨衣，出發去探索大自然的奇妙吧！"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Nature",
+   "word": "nature",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "大自然;性質"
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 4,
+   "form": "thing",
+   "word": "thing",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "東西;事物"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "ant",
+   "word": "ant",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "螞蟻"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 7,
+   "form": "elephant",
+   "word": "elephant",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "大象"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 9,
+   "form": "environment",
+   "word": "environment",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "環境"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 13,
+   "form": "animals",
+   "word": "animal",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "動物"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 10,
+   "form": "forest",
+   "word": "forest",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "森林"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 2,
+   "form": "natural",
+   "word": "natural",
+   "pos": "adj.",
+   "unit_id": "II-U15",
+   "gloss_zh": "自然的"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 9,
+   "form": "birds",
+   "word": "bird",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "鳥"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 10,
+   "form": "insects",
+   "word": "insect",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "昆蟲"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 7,
+   "form": "mountain",
+   "word": "mountain",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "山"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 1,
+   "form": "leaves",
+   "word": "leaf",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "樹葉"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 16,
+   "form": "nests",
+   "word": "nest",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "巢"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 1,
+   "form": "duck",
+   "word": "duck",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "鴨子"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 9,
+   "form": "lake",
+   "word": "lake",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "湖"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 12,
+   "form": "goose",
+   "word": "goose",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "鵝"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "moon",
+   "word": "moon",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "月亮"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 8,
+   "form": "deer",
+   "word": "deer",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "鹿"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 13,
+   "form": "grass",
+   "word": "grass",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "青草"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 16,
+   "form": "monkey",
+   "word": "monkey",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "猴子"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Bees",
+   "word": "bee",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "蜜蜂"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 7,
+   "form": "flowers",
+   "word": "flower",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "花"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 5,
+   "form": "butterfly",
+   "word": "butterfly",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "蝴蝶"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Cockroaches",
+   "word": "cockroach",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "蟑螂"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 2,
+   "form": "mosquitoes",
+   "word": "mosquito",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "蚊子"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 9,
+   "form": "bite",
+   "word": "bite",
+   "pos": "v.",
+   "unit_id": "II-U12",
+   "gloss_zh": "咬;叮"
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 10,
+   "form": "bug",
+   "word": "bug",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "蟲子"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 6,
+   "form": "paper",
+   "word": "paper",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "紙張"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 9,
+   "form": "toys",
+   "word": "toy",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "玩具"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 12,
+   "form": "cotton",
+   "word": "cotton",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "棉花"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 1,
+   "form": "package",
+   "word": "package",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "包裹"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Fire",
+   "word": "fire",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "火"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 4,
+   "form": "raincoat",
+   "word": "raincoat",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "雨衣"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 7,
+   "form": "umbrella",
+   "word": "umbrella",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "雨傘"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "ticket",
+   "word": "ticket",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "票券"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 20,
+   "form": "coast",
+   "word": "coast",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "海岸"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 7,
+   "form": "frog",
+   "word": "frog",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "青蛙"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 1,
+   "form": "bear",
+   "word": "bear",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "熊"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 12,
+   "form": "bark",
+   "word": "bark",
+   "pos": "v./n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "吠;狗叫聲"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 9,
+   "form": "mud",
+   "word": "mud",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "泥漿;泥巴"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 3,
+   "form": "island",
+   "word": "island",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "島嶼"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 17,
+   "form": "kangaroo",
+   "word": "kangaroo",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "袋鼠"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 20,
+   "form": "koala",
+   "word": "koala",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "無尾熊"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 6,
+   "form": "grow",
+   "word": "grow",
+   "pos": "v.",
+   "unit_id": "II-U14",
+   "gloss_zh": "成長;種植"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 3,
+   "form": "eagle",
+   "word": "eagle",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "老鷹"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "land",
+   "word": "land",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "陸地"
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 3,
+   "form": "bat",
+   "word": "bat",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "蝙蝠"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 3,
+   "form": "male",
+   "word": "male",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "雄性動物"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 13,
+   "form": "female",
+   "word": "female",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "雌性動物"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 1,
+   "form": "fox",
+   "word": "fox",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "狐狸"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 5,
+   "form": "mouse",
+   "word": "mouse",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "老鼠;滑鼠"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 11,
+   "form": "lion",
+   "word": "lion",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "獅子"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 16,
+   "form": "hill",
+   "word": "hill",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "小山坡"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 2,
+   "form": "sheet",
+   "word": "sheet",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "一張(紙);被單"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Fish",
+   "word": "fish",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "魚"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 6,
+   "form": "crabs",
+   "word": "crab",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "螃蟹"
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 7,
+   "form": "dolphins",
+   "word": "dolphin",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "海豚"
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 3,
+   "form": "ice",
+   "word": "ice",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "冰"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 9,
+   "form": "dinosaur",
+   "word": "dinosaur",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "恐龍"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 11,
+   "form": "Earth",
+   "word": "earth",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "地球"
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 12,
+   "form": "desert",
+   "word": "desert",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "沙漠"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 1,
+   "form": "cow",
+   "word": "cow",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "母牛;奶牛"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 4,
+   "form": "goat",
+   "word": "goat",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "山羊"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 12,
+   "form": "horse",
+   "word": "horse",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "馬"
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 15,
+   "form": "donkey",
+   "word": "donkey",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "驢子"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 1,
+   "form": "hen",
+   "word": "hen",
+   "pos": "n.",
+   "unit_id": "II-U14",
+   "gloss_zh": "母雞"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 4,
+   "form": "chickens",
+   "word": "chicken",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "小雞;雞肉"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 7,
+   "form": "lamb",
+   "word": "lamb",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "小羊"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 1,
+   "form": "dog",
+   "word": "dog",
+   "pos": "n.",
+   "unit_id": "II-U13",
+   "gloss_zh": "狗"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 8,
+   "form": "cat",
+   "word": "cat",
+   "pos": "n.",
+   "unit_id": "II-U12",
+   "gloss_zh": "貓"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 11,
+   "form": "kitten",
+   "word": "kitten",
+   "pos": "n.",
+   "unit_id": "II-U15",
+   "gloss_zh": "小貓"
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "token_index": 11,
+   "form": "postcard",
+   "word": "postcard",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "明信片"
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "token_index": 2,
+   "form": "stamp",
+   "word": "stamp",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "郵票"
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "token_index": 9,
+   "form": "pin",
+   "word": "pin",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "大頭針;別針"
+  },
+  {
+   "para": 11,
+   "sent": 2,
+   "token_index": 4,
+   "form": "pen",
+   "word": "pen",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "筆"
+  },
+  {
+   "para": 11,
+   "sent": 3,
+   "token_index": 3,
+   "form": "paste",
+   "word": "paste",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "漿糊"
+  },
+  {
+   "para": 11,
+   "sent": 4,
+   "token_index": 11,
+   "form": "pipe",
+   "word": "pipe",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "管子"
+  },
+  {
+   "para": 11,
+   "sent": 5,
+   "token_index": 9,
+   "form": "wheel",
+   "word": "wheel",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "輪胎"
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "token_index": 10,
+   "form": "tube",
+   "word": "tube",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "管子"
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "token_index": 15,
+   "form": "rope",
+   "word": "rope",
+   "pos": "n.",
+   "unit_id": "II-U11",
+   "gloss_zh": "繩索"
+  }
+ ]
+}

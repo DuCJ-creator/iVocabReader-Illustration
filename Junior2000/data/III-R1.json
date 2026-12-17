@@ -1,0 +1,1192 @@
+{
+ "id": "III-R1",
+ "book": "III",
+ "units": "U1-5",
+ "unit_ids": [
+  "III-U1",
+  "III-U2",
+  "III-U3",
+  "III-U4",
+  "III-U5"
+ ],
+ "title_en": "The Importance of Air Quality in Our Homes",
+ "title_zh": "我們家中空氣品質的重要性",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "In every room of our home, the quality of the air we breathe is important for our health.",
+     "zh": "在我們家中的每個房間裡，我們呼吸的空氣品質對健康都很重要。"
+    },
+    {
+     "en": "A hall connects the rooms and lets air move through the house.",
+     "zh": "走廊連接各個房間，也讓空氣能在房子裡流通。"
+    },
+    {
+     "en": "An air conditioner helps control the temperature and humidity, making our living spaces comfortable.",
+     "zh": "冷氣機有助於控制溫度與濕度，讓我們的生活空間舒適宜人。"
+    },
+    {
+     "en": "When the weather gets hot, we can switch it on and relax in an armchair or on the sofa in the living room.",
+     "zh": "天氣變熱時，我們可以打開冷氣，在客廳的扶手椅或沙發上放鬆休息。"
+    },
+    {
+     "en": "An electric fan mounted on the ceiling can also move the air around.",
+     "zh": "天花板上的電扇也能讓空氣流通。"
+    },
+    {
+     "en": "If we do not clean these machines regularly, dust and other harmful substances may spread through the house.",
+     "zh": "如果我們不定期清潔這些機器，灰塵和其他有害物質可能會散布到整個房子裡。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Many houses have an alarm that warns us about smoke or carbon monoxide.",
+     "zh": "許多房子都裝有警鈴，能警告我們煙霧或一氧化碳的危險。"
+    },
+    {
+     "en": "We should test it regularly to keep everyone safe.",
+     "zh": "我們應該定期測試它，以確保每個人的安全。"
+    },
+    {
+     "en": "In the kitchen, we bake bread and cookies, and we boil water for tea.",
+     "zh": "在廚房裡，我們烤麵包和餅乾，也煮開水泡茶。"
+    },
+    {
+     "en": "We slice bread and vegetables on a board, and a lid on the pot keeps the steam in while food cooks.",
+     "zh": "我們在砧板上切麵包和蔬菜，鍋蓋則能在食物烹煮時留住蒸氣。"
+    },
+    {
+     "en": "A gas stove must be checked carefully so that it does not leak.",
+     "zh": "瓦斯爐必須仔細檢查，以免漏氣。"
+    },
+    {
+     "en": "After dinner, we may sit on the balcony and watch the sunset over the garden.",
+     "zh": "晚餐後，我們可以坐在陽臺上，欣賞花園上方的夕陽。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The bathroom is where we bathe and get ready for the day.",
+     "zh": "浴室是我們洗澡和為一天做準備的地方。"
+    },
+    {
+     "en": "After a long day, a warm bath in the tub or a quick shower helps us relax.",
+     "zh": "漫長的一天之後，在浴缸裡泡個溫水澡或快速淋浴，能幫助我們放鬆。"
+    },
+    {
+     "en": "We brush our teeth with a toothbrush, wash with soap, and dry our hands with a towel.",
+     "zh": "我們用牙刷刷牙、用肥皂洗手，再用毛巾擦乾雙手。"
+    },
+    {
+     "en": "Keeping this room clean is part of our housework, from scrubbing the sink to wiping the mirror.",
+     "zh": "保持這個房間清潔是家事的一部分，從刷洗水槽到擦拭鏡子都是。"
+    },
+    {
+     "en": "A clean toilet and a dry floor also make the room safer and more pleasant.",
+     "zh": "乾淨的馬桶和乾燥的地板，也讓這個房間更安全、更舒適。"
+    },
+    {
+     "en": "Guests may ask where the restroom is, so it should always be clean and ready.",
+     "zh": "客人可能會問洗手間在哪裡，所以它應該隨時保持乾淨、準備好使用。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Each bedroom should be quiet and comfortable for sleep.",
+     "zh": "每間臥室都應該安靜舒適，適合睡眠。"
+    },
+    {
+     "en": "A bed with soft blankets and pillows helps us rest well.",
+     "zh": "一張鋪著柔軟毯子和枕頭的床，能幫助我們好好休息。"
+    },
+    {
+     "en": "Before sleep, some people take a book from the bookcase or listen to the radio.",
+     "zh": "睡前，有些人會從書架上拿一本書，或聽收音機。"
+    },
+    {
+     "en": "Clothes hang in the closet, and small things are kept in a drawer of the dresser.",
+     "zh": "衣服掛在衣櫥裡，小東西則收在梳妝臺的抽屜裡。"
+    },
+    {
+     "en": "In the morning, sunlight comes through the window, and we open the curtain to let in fresh air.",
+     "zh": "早上，陽光從窗戶照進來，我們拉開窗簾，讓新鮮空氣進入。"
+    },
+    {
+     "en": "A clock on the wall tells us when it is time to get up.",
+     "zh": "牆上的時鐘告訴我們起床的時間到了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The basement can be used to store boxes, tools, and other things we do not use every day.",
+     "zh": "地下室可以用來存放箱子、工具和其他不常使用的東西。"
+    },
+    {
+     "en": "A locker there keeps important items safe.",
+     "zh": "那裡的置物櫃能妥善保管重要物品。"
+    },
+    {
+     "en": "We may keep a bucket and a mop in a corner for cleaning.",
+     "zh": "我們可以在角落放一個水桶和一把拖把，方便打掃。"
+    },
+    {
+     "en": "When the floor gets dirty, we sweep it first and then mop it.",
+     "zh": "地板變髒時，我們先清掃，再拖地。"
+    },
+    {
+     "en": "Old boxes should not block the stairs or the door.",
+     "zh": "舊箱子不應該擋住樓梯或門。"
+    },
+    {
+     "en": "A small lamp gives us light when we go down to look for something.",
+     "zh": "我們下樓找東西時，一盞小檯燈能提供光線。"
+    },
+    {
+     "en": "In a tall building, a lift carries heavy boxes between floors.",
+     "zh": "在高樓裡，電梯能載著沉重的箱子上下樓層。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Outside, the yard is a space for play and relaxation.",
+     "zh": "戶外的庭院是玩耍和放鬆的空間。"
+    },
+    {
+     "en": "Some families build a fence with a gate to keep children and pets safe.",
+     "zh": "有些家庭會蓋一道有大門的柵欄，以保護孩子和寵物的安全。"
+    },
+    {
+     "en": "On a fine day, we can eat lunch on a bench under a tree, using chopsticks for noodles or rice.",
+     "zh": "天氣好的日子，我們可以坐在樹下的長椅上吃午餐，用筷子吃麵或飯。"
+    },
+    {
+     "en": "We carry the food out in a basket, with bowls, plates, cups, and glasses of water.",
+     "zh": "我們用籃子把食物帶出去，還帶著碗、盤子、杯子和幾杯水。"
+    },
+    {
+     "en": "The garage is where we keep our car and tools.",
+     "zh": "車庫是我們停放汽車和存放工具的地方。"
+    },
+    {
+     "en": "From the roof, rainwater should flow away from the walls.",
+     "zh": "雨水應該從屋頂流走，遠離牆壁。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Air quality is not only about the air outside; it is also about the air inside.",
+     "zh": "空氣品質不只是戶外空氣的問題，也關係到室內的空氣。"
+    },
+    {
+     "en": "A heater keeps us warm in winter, but it must be used safely and checked often.",
+     "zh": "暖氣機讓我們在冬天保持溫暖，但必須安全使用並經常檢查。"
+    },
+    {
+     "en": "Cooking smoke should go out through a window or a fan.",
+     "zh": "烹飪的油煙應該經由窗戶或電扇排出。"
+    },
+    {
+     "en": "If we smell gas, we should leave at once and use a telephone outside to call for help.",
+     "zh": "如果聞到瓦斯味，我們應該立刻離開，並在戶外用電話求助。"
+    },
+    {
+     "en": "We can also decorate our rooms with green plants, which make the space feel fresh and alive.",
+     "zh": "我們也可以用綠色植物裝飾房間，讓空間感覺清新而有生氣。"
+    },
+    {
+     "en": "Plants do not replace fresh air, however, so we should still open the windows every day.",
+     "zh": "不過，植物不能取代新鮮空氣，所以我們每天仍應打開窗戶。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Good furniture makes each room useful and comfortable.",
+     "zh": "好的家具讓每個房間都實用又舒適。"
+    },
+    {
+     "en": "In the living room, a couch, lamps, and a television (TV) are common.",
+     "zh": "在客廳裡，沙發、檯燈和電視都很常見。"
+    },
+    {
+     "en": "A carpet on the floor makes the room warmer and quieter.",
+     "zh": "地板上的地毯讓房間更溫暖、更安靜。"
+    },
+    {
+     "en": "Books and photos can stand on a shelf near the sofa.",
+     "zh": "書和照片可以放在沙發旁的架子上。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the kitchen, a faucet over the sink gives us clean water for cooking and washing.",
+     "zh": "在廚房裡，水槽上方的水龍頭提供我們烹飪和洗滌用的乾淨水。"
+    },
+    {
+     "en": "Wet clothes can go into a dryer, but they dry more naturally in fresh air on the balcony.",
+     "zh": "濕衣服可以放進烘乾機，但在陽臺的新鮮空氣中晾乾更自然。"
+    },
+    {
+     "en": "Empty cans and bottles should be recycled, not left on the counter.",
+     "zh": "空罐頭和空瓶子應該回收，不應留在流理臺上。"
+    },
+    {
+     "en": "The design of a room should help air and light move freely.",
+     "zh": "房間的設計應該有助於空氣和光線自由流通。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Cleaning also protects the air we breathe.",
+     "zh": "打掃也能保護我們呼吸的空氣。"
+    },
+    {
+     "en": "Dust on the floor can make some people cough or sneeze.",
+     "zh": "地板上的灰塵會讓有些人咳嗽或打噴嚏。"
+    },
+    {
+     "en": "We sweep up crumbs and put garbage and trash in covered bins.",
+     "zh": "我們掃起碎屑，把垃圾和廢棄物放進有蓋的垃圾桶裡。"
+    },
+    {
+     "en": "Soap and water help us wash dirty surfaces.",
+     "zh": "肥皂和水能幫助我們清洗骯髒的表面。"
+    },
+    {
+     "en": "We should empty the bins often so that bad smells do not stay in the house.",
+     "zh": "我們應該經常倒垃圾，以免難聞的氣味留在房子裡。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At the end of the day, our home is a place of comfort, safety, and love.",
+     "zh": "一天結束時，我們的家是充滿舒適、安全與愛的地方。"
+    },
+    {
+     "en": "With good design and daily care, we can keep the air clean and healthy.",
+     "zh": "只要有好的設計和日常的照顧，我們就能保持空氣乾淨健康。"
+    },
+    {
+     "en": "Whether we watch a movie in the living room, eat dinner in the kitchen, or rest in the bedroom, we should feel relaxed.",
+     "zh": "無論我們在客廳看電影、在廚房吃晚餐，還是在臥室休息，都應該感到放鬆。"
+    },
+    {
+     "en": "Clean air, safe rooms, and a little housework each day can turn a house into a true home.",
+     "zh": "乾淨的空氣、安全的房間，以及每天做一點家事，就能讓一棟房子成為真正的家。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 2,
+   "form": "room",
+   "word": "room",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "房間"
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 5,
+   "form": "home",
+   "word": "home",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 1,
+   "form": "hall",
+   "word": "hall",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "大廳;走廊"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "house",
+   "word": "house",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "房子"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 1,
+   "form": "air conditioner",
+   "word": "air conditioner",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "冷氣機"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 14,
+   "form": "armchair",
+   "word": "armchair",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "扶手椅"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 18,
+   "form": "sofa",
+   "word": "sofa",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "沙發"
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 21,
+   "form": "living room",
+   "word": "living room",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "客廳"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 1,
+   "form": "electric",
+   "word": "electric",
+   "pos": "adj.",
+   "unit_id": "III-U3",
+   "gloss_zh": "電的"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "fan",
+   "word": "fan",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "電扇;歌迷;粉絲"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 6,
+   "form": "ceiling",
+   "word": "ceiling",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "天花板"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 4,
+   "form": "alarm",
+   "word": "alarm",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "鬧鐘;警鈴"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "kitchen",
+   "word": "kitchen",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "廚房"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bake",
+   "word": "bake",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "烤"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 10,
+   "form": "boil",
+   "word": "boil",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "沸騰;煮沸"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 1,
+   "form": "slice",
+   "word": "slice",
+   "pos": "v./n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "(切成)薄片"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 10,
+   "form": "lid",
+   "word": "lid",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "蓋子"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 1,
+   "form": "gas",
+   "word": "gas",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "瓦斯;氣體"
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 7,
+   "form": "balcony",
+   "word": "balcony",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "陽臺"
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 14,
+   "form": "garden",
+   "word": "garden",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "花園"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 1,
+   "form": "bathroom",
+   "word": "bathroom",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "浴室"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 5,
+   "form": "bathe",
+   "word": "bathe",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "把…浸入;為…洗澡"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 6,
+   "form": "bath",
+   "word": "bath",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "沐浴"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "tub",
+   "word": "tub",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "浴缸;澡盆"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 13,
+   "form": "shower",
+   "word": "shower",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "陣雨;淋浴"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 1,
+   "form": "brush",
+   "word": "brush",
+   "pos": "v./n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "刷(子)"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 6,
+   "form": "toothbrush",
+   "word": "toothbrush",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "牙刷"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "soap",
+   "word": "soap",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "肥皂"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 16,
+   "form": "towel",
+   "word": "towel",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "毛巾"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 8,
+   "form": "housework",
+   "word": "housework",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家事"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 12,
+   "form": "sink",
+   "word": "sink",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "水槽"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 16,
+   "form": "mirror",
+   "word": "mirror",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "鏡子"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 2,
+   "form": "toilet",
+   "word": "toilet",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "馬桶"
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 6,
+   "form": "floor",
+   "word": "floor",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "地板"
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 5,
+   "form": "restroom",
+   "word": "restroom",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "洗手間"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 1,
+   "form": "bedroom",
+   "word": "bedroom",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "臥室"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 1,
+   "form": "bed",
+   "word": "bed",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "床"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 4,
+   "form": "blankets",
+   "word": "blanket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "毯子"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 6,
+   "form": "pillows",
+   "word": "pillow",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "枕頭"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 9,
+   "form": "bookcase",
+   "word": "bookcase",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "書架"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 14,
+   "form": "radio",
+   "word": "radio",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "收音機"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 4,
+   "form": "closet",
+   "word": "closet",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "衣櫥"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 12,
+   "form": "drawer",
+   "word": "drawer",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "抽屜"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 15,
+   "form": "dresser",
+   "word": "dresser",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "梳妝臺"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 7,
+   "form": "window",
+   "word": "window",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "窗戶"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 12,
+   "form": "curtain",
+   "word": "curtain",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "窗簾;(舞臺上的)幕"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 1,
+   "form": "clock",
+   "word": "clock",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "時鐘"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 4,
+   "form": "wall",
+   "word": "wall",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "牆壁"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "basement",
+   "word": "basement",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "地下室"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 6,
+   "form": "store",
+   "word": "store",
+   "pos": "v.",
+   "unit_id": "III-U5",
+   "gloss_zh": "貯存"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "locker",
+   "word": "locker",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "(加鎖的)置物櫃"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bucket",
+   "word": "bucket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "水桶"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 7,
+   "form": "mop",
+   "word": "mop",
+   "pos": "v./n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "拖地;拖把"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 4,
+   "form": "dirty",
+   "word": "dirty",
+   "pos": "adj.",
+   "unit_id": "III-U2",
+   "gloss_zh": "骯髒的"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 6,
+   "form": "sweep",
+   "word": "sweep",
+   "pos": "v./n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "清掃"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 6,
+   "form": "stairs",
+   "word": "stairs",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "樓梯"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 9,
+   "form": "door",
+   "word": "door",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "門"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "lamp",
+   "word": "lamp",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "檯燈"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 5,
+   "form": "light",
+   "word": "light",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "燈光;光線"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 3,
+   "form": "building",
+   "word": "building",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "建築物;房屋"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 5,
+   "form": "lift",
+   "word": "lift",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "電梯"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 2,
+   "form": "yard",
+   "word": "yard",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "庭院"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 2,
+   "form": "build",
+   "word": "build",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "蓋(房子)"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 4,
+   "form": "fence",
+   "word": "fence",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "柵欄;籬笆"
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 7,
+   "form": "gate",
+   "word": "gate",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "大門"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 10,
+   "form": "bench",
+   "word": "bench",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "長椅"
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 15,
+   "form": "chopsticks",
+   "word": "chopsticks",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "筷子"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 7,
+   "form": "basket",
+   "word": "basket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "籃子"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 9,
+   "form": "bowls",
+   "word": "bowl",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "碗"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 10,
+   "form": "plates",
+   "word": "plate",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "盤子"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 11,
+   "form": "cups",
+   "word": "cup",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "杯子"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 13,
+   "form": "glasses",
+   "word": "glass",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "玻璃杯"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 1,
+   "form": "garage",
+   "word": "garage",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "車庫"
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 2,
+   "form": "roof",
+   "word": "roof",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "屋頂"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 1,
+   "form": "heater",
+   "word": "heater",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "暖氣機"
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 12,
+   "form": "telephone",
+   "word": "telephone",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "電話"
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "decorate",
+   "word": "decorate",
+   "pos": "v.",
+   "unit_id": "III-U2",
+   "gloss_zh": "裝飾;布置"
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 1,
+   "form": "furniture",
+   "word": "furniture",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家具"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 5,
+   "form": "couch",
+   "word": "couch",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "沙發"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 9,
+   "form": "television (TV)",
+   "word": "television (TV)",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "電視"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 1,
+   "form": "carpet",
+   "word": "carpet",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "地毯"
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 7,
+   "form": "shelf",
+   "word": "shelf",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "架子"
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 4,
+   "form": "faucet",
+   "word": "faucet",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "水龍頭"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 6,
+   "form": "dryer",
+   "word": "dryer",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "烘乾機"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 1,
+   "form": "cans",
+   "word": "can",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "罐頭;桶子"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 3,
+   "form": "bottles",
+   "word": "bottle",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "瓶子"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 1,
+   "form": "design",
+   "word": "design",
+   "pos": "v./n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "設計"
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 6,
+   "form": "garbage",
+   "word": "garbage",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "垃圾"
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 8,
+   "form": "trash",
+   "word": "trash",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "垃圾"
+  }
+ ]
+}

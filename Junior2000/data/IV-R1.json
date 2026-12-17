@@ -1,0 +1,1070 @@
+{
+ "id": "IV-R1",
+ "book": "IV",
+ "units": "U1-5",
+ "unit_ids": [
+  "IV-U1",
+  "IV-U2",
+  "IV-U3",
+  "IV-U4",
+  "IV-U5"
+ ],
+ "title_en": "The Journey of Transportation in Our World",
+ "title_zh": "我們世界中的交通之旅",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Transportation plays a crucial role in our everyday lives, connecting us to different areas and allowing us to explore the world around us.",
+     "zh": "交通在我們的日常生活中扮演關鍵角色，把我們和不同的地區連結起來，讓我們能探索周遭的世界。"
+    },
+    {
+     "en": "Whether we are riding a bicycle to school or boarding an airplane for a flight abroad, transportation shapes our experiences.",
+     "zh": "無論是騎單車上學，還是登上飛機搭乘出國的航班，交通都形塑了我們的經驗。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In a bustling city, the traffic is heavy, and the roads are crowded.",
+     "zh": "在繁忙的城市裡，交通繁忙，道路擁擠。"
+    },
+    {
+     "en": "Cars, buses, and trucks fill the streets, each trying to reach its destination.",
+     "zh": "汽車、公車和卡車擠滿街道，每一輛都想抵達目的地。"
+    },
+    {
+     "en": "If you take a bus, you will notice that it stops at every bus stop to pick up passengers before it finally reaches the station.",
+     "zh": "如果你搭公車，你會注意到它在抵達車站之前，會在每個公車站牌停下來載客。"
+    },
+    {
+     "en": "Sometimes, however, an accident blocks the way and causes long delays, so some people call a taxi instead.",
+     "zh": "然而，有時一場車禍會擋住道路，造成長時間延誤，於是有些人改搭計程車。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Imagine you pack your bags and get in a car on your way to the beach.",
+     "zh": "想像你打包好行李，坐上汽車，前往海灘。"
+    },
+    {
+     "en": "You drive east on the highway, enjoying the speed of the journey.",
+     "zh": "你沿著公路向東行駛，享受旅途的速度感。"
+    },
+    {
+     "en": "Road signs show the direction, and soon you cross a bridge over a river and pass a quiet farm.",
+     "zh": "路標指示著方向，不久你越過一座跨河的橋，經過一座寧靜的農場。"
+    },
+    {
+     "en": "However, if you get a flat tire, you have to pull over and change it.",
+     "zh": "然而，如果車子爆胎，你就必須靠邊停車，把輪胎換掉。"
+    },
+    {
+     "en": "Such moments can teach us patience and remind us to drive safely.",
+     "zh": "這樣的時刻能教我們耐心，也提醒我們安全駕駛。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In contrast, if you choose to ride a motorcycle or a scooter, the experience is different.",
+     "zh": "相對地，如果你選擇騎摩托車或機車，體驗就很不一樣。"
+    },
+    {
+     "en": "These vehicles let you feel the wind on your face and move through traffic more easily.",
+     "zh": "這些交通工具讓你感受到風吹在臉上，也能更輕鬆地穿梭於車陣中。"
+    },
+    {
+     "en": "In Taipei, many people park their vehicles in a parking lot and take the MRT; in other cities, a similar system may be called the subway or the metro.",
+     "zh": "在臺北，許多人把車停在停車場，改搭捷運；在其他城市，類似的系統可能稱為地鐵。"
+    },
+    {
+     "en": "On the platform, people gather and wait for their train to arrive.",
+     "zh": "人們聚集在月臺上，等待火車到站。"
+    },
+    {
+     "en": "If you are lucky, you may even find a seat.",
+     "zh": "如果你運氣好，甚至還能找到座位。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Air travel is an exciting way to explore distant countries.",
+     "zh": "搭飛機旅行是探索遙遠國家的刺激方式。"
+    },
+    {
+     "en": "When you arrive at the airport, you see airlines preparing their airplanes for takeoff.",
+     "zh": "當你抵達機場時，會看到航空公司正在為飛機做起飛準備。"
+    },
+    {
+     "en": "Inside, a big board shows the times of international flights to America and other foreign lands.",
+     "zh": "機場裡，一塊大看板顯示著飛往美國和其他外國的國際航班時刻。"
+    },
+    {
+     "en": "Signs point you to the right entrance, and after you land, other signs lead you to the exit.",
+     "zh": "標誌會指引你到正確的入口；降落之後，其他標誌則帶你走向出口。"
+    },
+    {
+     "en": "Outside, the sound of a helicopter flying overhead reminds you of busy downtown life.",
+     "zh": "機場外，直昇機飛過頭頂的聲音，讓人想起市區忙碌的生活。"
+    },
+    {
+     "en": "After all, flying is one of the fastest ways to cover long distances.",
+     "zh": "畢竟，搭飛機是跨越長距離最快的方式之一。"
+    },
+    {
+     "en": "Many travelers stay in a hotel near the airport, and some airline companies even offer a free bus to take them there.",
+     "zh": "許多旅客住在機場附近的旅館，有些航空公司甚至提供免費接駁車載他們前往。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Many places have railways and railroads that connect different areas.",
+     "zh": "許多地方都有鐵路，連結不同的地區。"
+    },
+    {
+     "en": "You can take a train to visit a nearby city or even a foreign country.",
+     "zh": "你可以搭火車去附近的城市，甚至去外國。"
+    },
+    {
+     "en": "Trains are often comfortable, with spacious seats and a dining car.",
+     "zh": "火車通常很舒適，有寬敞的座位和餐車。"
+    },
+    {
+     "en": "As you ride, you may see beautiful landscapes, and in the United Kingdom you might even spot an old castle from the window.",
+     "zh": "乘車時，你可能會看到美麗的風景；在英國，你甚至可能從窗外瞥見一座古老的城堡。"
+    },
+    {
+     "en": "Sit in the front row, and you can watch the ground rush past below you.",
+     "zh": "坐在前排，你就能看著地面在腳下飛快掠過。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "For those who prefer a more leisurely experience, taking a boat or a ship can be enjoyable.",
+     "zh": "對於喜歡悠閒體驗的人來說，搭小船或大船是種享受。"
+    },
+    {
+     "en": "You can sail across a lake or an ocean, feeling the gentle waves beneath you.",
+     "zh": "你可以航行穿越湖泊或海洋，感受腳下輕柔的波浪。"
+    },
+    {
+     "en": "Some people even take a ferry to reach an island or a beach.",
+     "zh": "有些人甚至搭渡輪前往島嶼或海灘。"
+    },
+    {
+     "en": "On a small lake, you might even row a little boat yourself.",
+     "zh": "在小湖上，你甚至可以自己划一艘小船。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In addition to traditional transportation, new technologies such as electric scooters and bicycles offer eco-friendly options.",
+     "zh": "除了傳統交通工具，電動機車和電動單車等新科技也提供了環保的選擇。"
+    },
+    {
+     "en": "You can easily park these outside a convenience store or a department store after your ride.",
+     "zh": "騎乘結束後，你可以輕鬆地把車停在便利商店或百貨公司外面。"
+    },
+    {
+     "en": "Many cities are also building dedicated bike lanes next to their sidewalks to ensure the safety of cyclists.",
+     "zh": "許多城市也在人行道旁設置專用自行車道，以確保騎士的安全。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Transportation is not only about long trips; most days, we simply walk around our own neighborhood.",
+     "zh": "交通不只是長途旅行；大多數日子，我們只是在自己的社區裡走動。"
+    },
+    {
+     "en": "I live in an apartment two blocks from my school.",
+     "zh": "我住在離學校兩個街區的公寓裡。"
+    },
+    {
+     "en": "On the corner there is a bakery, and across the street are a bank and a bookstore.",
+     "zh": "街角有一家麵包店，街對面則有銀行和書店。"
+    },
+    {
+     "en": "Next to them, a drugstore and a gym are always full of people, and behind the gym is a tennis court.",
+     "zh": "它們旁邊的藥妝店和體育館總是擠滿人，體育館後面則有一座網球場。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In China, transportation has also changed a great deal over the years.",
+     "zh": "在中國，交通多年來也發生了很大的變化。"
+    },
+    {
+     "en": "You can find tunnels and underpasses that help reduce traffic and make travel smoother.",
+     "zh": "你可以看到隧道和地下道，幫助減少交通壅塞，讓出行更順暢。"
+    },
+    {
+     "en": "In urban areas, it is common to see jeeps and ambulances rushing through the streets, always ready to help when needed.",
+     "zh": "在都市地區，常見吉普車和救護車在街上疾駛，隨時準備在需要時伸出援手。"
+    },
+    {
+     "en": "Hospitals rely on quick transportation for emergencies.",
+     "zh": "醫院仰賴快速的交通來處理緊急狀況。"
+    },
+    {
+     "en": "Trucks, too, carry goods from factories to stores in every city.",
+     "zh": "卡車也把貨物從工廠運送到各城市的商店。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As you can see, transportation is an essential part of our lives.",
+     "zh": "由此可見，交通是我們生活中不可或缺的一部分。"
+    },
+    {
+     "en": "Whether you are taking a bus to school, an airplane on vacation, or a train to visit friends, each mode of transport plays a significant role in how we connect with the world.",
+     "zh": "無論是搭公車上學、搭飛機度假，還是搭火車探訪朋友，每種交通方式都在我們與世界的連結中扮演重要角色。"
+    },
+    {
+     "en": "Next time you step outside, take a moment to appreciate the many ways we reach our destinations, whether near or far.",
+     "zh": "下次出門時，花一點時間欣賞我們抵達目的地——無論遠近——的各種方式吧。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 13,
+   "form": "areas",
+   "word": "area",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "區域"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 5,
+   "form": "bicycle",
+   "word": "bicycle",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "單車"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 9,
+   "form": "boarding",
+   "word": "board",
+   "pos": "v.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "上(交通工具);"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "airplane",
+   "word": "airplane",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "飛機"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 14,
+   "form": "flight",
+   "word": "flight",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "飛機班次"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 15,
+   "form": "abroad",
+   "word": "abroad",
+   "pos": "adv.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "到國外"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "traffic",
+   "word": "traffic",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "交通"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 10,
+   "form": "roads",
+   "word": "road",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "道路"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 12,
+   "form": "crowded",
+   "word": "crowded",
+   "pos": "adj.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "擁擠的"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 3,
+   "form": "trucks",
+   "word": "truck",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "卡車"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bus",
+   "word": "bus",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "公車"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 14,
+   "form": "stop",
+   "word": "stop",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "公車站牌"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 24,
+   "form": "station",
+   "word": "station",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "車站"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 3,
+   "form": "accident",
+   "word": "accident",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "車禍;意外事件"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "way",
+   "word": "way",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "道路"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 16,
+   "form": "taxi",
+   "word": "taxi",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "計程車"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 2,
+   "form": "pack",
+   "word": "pack",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "打包;裝箱"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 9,
+   "form": "car",
+   "word": "car",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "汽車"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 15,
+   "form": "beach",
+   "word": "beach",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "海灘"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 1,
+   "form": "drive",
+   "word": "drive",
+   "pos": "v.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "駕駛"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 2,
+   "form": "east",
+   "word": "east",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "東方"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 5,
+   "form": "highway",
+   "word": "highway",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "公路;幹道"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 8,
+   "form": "speed",
+   "word": "speed",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "速度"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "direction",
+   "word": "direction",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "方向;說明"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 10,
+   "form": "bridge",
+   "word": "bridge",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "橋"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 18,
+   "form": "farm",
+   "word": "farm",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "農場;飼養場"
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 5,
+   "form": "flat tire",
+   "word": "flat tire",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "爆胎"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 6,
+   "form": "ride",
+   "word": "ride",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "騎"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 8,
+   "form": "motorcycle",
+   "word": "motorcycle",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "摩託車"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 11,
+   "form": "scooter",
+   "word": "scooter",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "機車"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 4,
+   "form": "park",
+   "word": "park",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "停車"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 9,
+   "form": "parking lot",
+   "word": "parking lot",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "停車場"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 14,
+   "form": "MRT",
+   "word": "MRT",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "捷運"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 25,
+   "form": "subway",
+   "word": "subway",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "地鐵;地下道"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 28,
+   "form": "metro",
+   "word": "metro",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "地鐵"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 2,
+   "form": "platform",
+   "word": "platform",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "月臺;平臺"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 9,
+   "form": "train",
+   "word": "train",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "火車"
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 11,
+   "form": "arrive",
+   "word": "arrive",
+   "pos": "v.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "到達"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 9,
+   "form": "seat",
+   "word": "seat",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "座位"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 9,
+   "form": "countries",
+   "word": "country",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "國家"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "airport",
+   "word": "airport",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "機場"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 8,
+   "form": "airlines",
+   "word": "airlines",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "航線;航空公司"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "board",
+   "word": "board",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "木板"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 8,
+   "form": "international",
+   "word": "international",
+   "pos": "adj.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "國際的"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 11,
+   "form": "America",
+   "word": "America",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "美國"
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 14,
+   "form": "foreign",
+   "word": "foreign",
+   "pos": "adj.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "外國的"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 6,
+   "form": "entrance",
+   "word": "entrance",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "入口"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 17,
+   "form": "exit",
+   "word": "exit",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "出口"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 5,
+   "form": "helicopter",
+   "word": "helicopter",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "直昇機"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 12,
+   "form": "downtown",
+   "word": "downtown",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "市區;鬧區"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 12,
+   "form": "distances",
+   "word": "distance",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "距離"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 5,
+   "form": "hotel",
+   "word": "hotel",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "旅館;飯店"
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 12,
+   "form": "companies",
+   "word": "company",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "公司"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 3,
+   "form": "railways",
+   "word": "railway",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "鐵路"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 5,
+   "form": "railroads",
+   "word": "railroad",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "鐵路"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 12,
+   "form": "Kingdom",
+   "word": "kingdom",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "王國"
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 19,
+   "form": "castle",
+   "word": "castle",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "城堡"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 4,
+   "form": "row",
+   "word": "row",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "排;列"
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "ground",
+   "word": "ground",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "地面"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 10,
+   "form": "boat",
+   "word": "boat",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "小船"
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 13,
+   "form": "ship",
+   "word": "ship",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "大船"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 2,
+   "form": "sail",
+   "word": "sail",
+   "pos": "v.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "揚帆;航行"
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 7,
+   "form": "row",
+   "word": "row",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "劃(船)"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 7,
+   "form": "convenience store",
+   "word": "convenience store",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "便利商店"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 11,
+   "form": "department store",
+   "word": "department store",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "百貨公司"
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 11,
+   "form": "sidewalks",
+   "word": "sidewalk",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "人行道"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 4,
+   "form": "apartment",
+   "word": "apartment",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "公寓"
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 6,
+   "form": "blocks",
+   "word": "block",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "街道"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 2,
+   "form": "corner",
+   "word": "corner",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "轉角處;街角"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 6,
+   "form": "bakery",
+   "word": "bakery",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "麵包店"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 13,
+   "form": "bank",
+   "word": "bank",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "銀行"
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 16,
+   "form": "bookstore",
+   "word": "bookstore",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "書店"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 4,
+   "form": "drugstore",
+   "word": "drugstore",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "藥妝店"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 7,
+   "form": "gym",
+   "word": "gym",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "體育館"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 20,
+   "form": "court",
+   "word": "court",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "法庭;(網球等的)場地"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 1,
+   "form": "China",
+   "word": "China",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "中國"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 3,
+   "form": "tunnels",
+   "word": "tunnel",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "隧道"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 5,
+   "form": "underpasses",
+   "word": "underpass",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "地下道"
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 8,
+   "form": "jeeps",
+   "word": "jeep",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "吉普車"
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 10,
+   "form": "ambulances",
+   "word": "ambulance",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "救護車"
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Hospitals",
+   "word": "hospital",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "醫院"
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 5,
+   "form": "factories",
+   "word": "factory",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "工廠"
+  }
+ ]
+}
