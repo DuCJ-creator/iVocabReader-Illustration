@@ -529,8 +529,8 @@
    "pos": "n.",
    "unit_id": "III-U10",
    "gloss_zh": "功課;課業",
-   "example_en": "She learned an important lesson from her mistake.",
-   "example_zh": "她從自己的錯誤中學到了重要的教訓。",
+   "example_en": "We have an English lesson today.",
+   "example_zh": "我們今天有一堂英文課。",
    "n": 11
   },
   {
@@ -1399,7 +1399,7 @@
    "word": "comb",
    "pos": "n./v.",
    "unit_id": "III-U6",
-   "gloss_zh": "梳子;梳",
+   "gloss_zh": "梳子; 梳",
    "example_en": "She combed her hair before the party.",
    "example_zh": "她在派對前梳了梳頭。",
    "n": 16
@@ -1439,8 +1439,8 @@
    "pos": "n.",
    "unit_id": "III-U10",
    "gloss_zh": "主修",
-   "example_en": "She's majoring in psychology.",
-   "example_zh": "她主修心理學。",
+   "example_en": "Her major is psychology.",
+   "example_zh": "她的主修是心理學。",
    "n": 12
   },
   {
@@ -1452,8 +1452,8 @@
    "pos": "n.",
    "unit_id": "III-U10",
    "gloss_zh": "副修",
-   "example_en": "She's minoring in art history.",
-   "example_zh": "她副修藝術史。",
+   "example_en": "Her minor is art history.",
+   "example_zh": "她的副修是藝術史。",
    "n": 15
   },
   {
@@ -1626,7 +1626,7 @@
    "n": 16,
    "word": "comb",
    "pos": "n./v.",
-   "gloss_zh": "梳子;梳",
+   "gloss_zh": "梳子; 梳",
    "example_en": "She combed her hair before the party.",
    "example_zh": "她在派對前梳了梳頭。",
    "used": true
@@ -2337,8 +2337,8 @@
    "word": "lesson",
    "pos": "n.",
    "gloss_zh": "功課;課業",
-   "example_en": "She learned an important lesson from her mistake.",
-   "example_zh": "她從自己的錯誤中學到了重要的教訓。",
+   "example_en": "We have an English lesson today.",
+   "example_zh": "我們今天有一堂英文課。",
    "used": true
   },
   {
@@ -2347,8 +2347,8 @@
    "word": "major",
    "pos": "n.",
    "gloss_zh": "主修",
-   "example_en": "She's majoring in psychology.",
-   "example_zh": "她主修心理學。",
+   "example_en": "Her major is psychology.",
+   "example_zh": "她的主修是心理學。",
    "used": true
   },
   {
@@ -2377,8 +2377,8 @@
    "word": "minor",
    "pos": "n.",
    "gloss_zh": "副修",
-   "example_en": "She's minoring in art history.",
-   "example_zh": "她副修藝術史。",
+   "example_en": "Her minor is art history.",
+   "example_zh": "她的副修是藝術史。",
    "used": true
   }
  ]

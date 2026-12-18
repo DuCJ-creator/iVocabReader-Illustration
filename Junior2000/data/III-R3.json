@@ -341,8 +341,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "號碼",
-   "example_en": "The number of books in the library is over 10,000.",
-   "example_zh": "圖書館裡的書籍數量超過了一萬本。",
+   "example_en": "Please write your phone number here.",
+   "example_zh": "請把你的電話號碼寫在這裡。",
    "n": 12
   },
   {
@@ -537,7 +537,7 @@
    "unit_id": "III-U11",
    "gloss_zh": "複習",
    "example_en": "She spent the weekend reviewing for the test.",
-   "example_zh": "她花了周末時間複習考試。",
+   "example_zh": "她花了週末時間複習考試。",
    "n": 11
   },
   {
@@ -614,8 +614,8 @@
    "pos": "v./n.",
    "unit_id": "III-U15",
    "gloss_zh": "測量;尺寸",
-   "example_en": "The tailor took her measurements for the dress.",
-   "example_zh": "裁縫給她量身打造了這條裙子。",
+   "example_en": "We measure the room before buying a table.",
+   "example_zh": "我們在買桌子前先測量房間。",
    "n": 3
   },
   {
@@ -627,8 +627,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "九十(90)",
-   "example_en": "The temperature dropped to ninety degrees below zero.",
-   "example_zh": "溫度下降到零下九十度。",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
    "n": 11
   },
   {
@@ -666,8 +666,8 @@
    "pos": "n.",
    "unit_id": "III-U13",
    "gloss_zh": "曲線",
-   "example_en": "The road curves gently to the left.",
-   "example_zh": "路線向左輕輕彎曲。",
+   "example_en": "Draw a curve on the paper.",
+   "example_zh": "在紙上畫一條曲線。",
    "n": 5
   },
   {
@@ -692,8 +692,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "五（5）",
-   "example_en": "There are five fingers on each hand.",
-   "example_zh": "每隻手上有五根手指。",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
    "n": 5
   },
   {
@@ -705,8 +705,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "四（4）",
-   "example_en": "There are four seasons in a year.",
-   "example_zh": "一年有四個季節。",
+   "example_en": "Four is an even number.",
+   "example_zh": "四是偶數。",
    "n": 7
   },
   {
@@ -718,8 +718,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "九（9）",
-   "example_en": "There are nine planets in our solar system.",
-   "example_zh": "我們太陽系裡有九個行星。",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
    "n": 9
   },
   {
@@ -741,12 +741,12 @@
    "token_index": 8,
    "form": "equals",
    "word": "equal",
-   "pos": "v.",
+   "pos": "adj.",
    "unit_id": "III-U13",
-   "gloss_zh": "等於",
-   "example_en": "Let's divide the candies equally among the children.",
-   "example_zh": "讓我們將糖果平均分給孩子們。",
-   "n": 13
+   "gloss_zh": "相等的",
+   "example_en": "The weights of the two boxes are equal.",
+   "example_zh": "這兩個盒子的重量相等。",
+   "n": 12
   },
   {
    "para": 2,
@@ -767,12 +767,12 @@
    "token_index": 4,
    "form": "equal",
    "word": "equal",
-   "pos": "adj.",
+   "pos": "v.",
    "unit_id": "III-U13",
-   "gloss_zh": "相等的",
-   "example_en": "The weights of the two boxes are equal.",
-   "example_zh": "這兩個盒子的重量相等。",
-   "n": 12
+   "gloss_zh": "等於",
+   "example_en": "Five plus five equals ten.",
+   "example_zh": "五加五等於十。",
+   "n": 13
   },
   {
    "para": 2,
@@ -783,8 +783,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "正號",
-   "example_en": "She got a score of plus five on the English test.",
-   "example_zh": "她在英語考試中得了加五分。",
+   "example_en": "Please write a plus before the number.",
+   "example_zh": "請在數字前面寫一個正號。",
    "n": 15
   },
   {
@@ -809,8 +809,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "負號",
-   "example_en": "She got a score of minus five on the math test.",
-   "example_zh": "她在數學考試中得了負五分。",
+   "example_en": "Please write a minus before the number.",
+   "example_zh": "請在數字前面寫一個負號。",
    "n": 8
   },
   {
@@ -965,8 +965,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "一（1）",
-   "example_en": "There is only one apple left on the tree.",
-   "example_zh": "樹上只剩下一個蘋果。",
+   "example_en": "One is the first number.",
+   "example_zh": "一是第一個數字。",
    "n": 13
   },
   {
@@ -991,8 +991,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "百",
-   "example_en": "There are one hundred stars in the sky.",
-   "example_zh": "天空中有一百顆星星。",
+   "example_en": "One hundred is a big number.",
+   "example_zh": "一百是一個很大的數字。",
    "n": 12
   },
   {
@@ -1004,8 +1004,8 @@
    "pos": "n.",
    "unit_id": "III-U13",
    "gloss_zh": "十八(18)",
-   "example_en": "She celebrated her eighteenth birthday last week.",
-   "example_zh": "她上週慶祝了她的十八歲生日。",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
    "n": 9
   },
   {
@@ -1030,8 +1030,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "五十(50)",
-   "example_en": "My grandmother just turned fifty years old.",
-   "example_zh": "我奶奶剛滿五十歲。",
+   "example_en": "Fifty is half of one hundred.",
+   "example_zh": "五十是一百的一半。",
    "n": 2
   },
   {
@@ -1094,7 +1094,7 @@
    "word": "kilometer",
    "pos": "n.",
    "unit_id": "III-U14",
-   "gloss_zh": "公裡",
+   "gloss_zh": "公里",
    "example_en": "The distance between the two cities is 100 kilometers.",
    "example_zh": "這兩個城市之間的距離是100公裡。",
    "n": 15
@@ -1160,8 +1160,8 @@
    "pos": "n.",
    "unit_id": "III-U13",
    "gloss_zh": "十一（11）",
-   "example_en": "There are eleven students in the classroom.",
-   "example_zh": "教室裡有十一個學生。",
+   "example_en": "Eleven comes after ten.",
+   "example_zh": "十一在十的後面。",
    "n": 11
   },
   {
@@ -1173,8 +1173,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "十五（15）",
-   "example_en": "She bought fifteen apples at the market.",
-   "example_zh": "她在市場買了十五個蘋果。",
+   "example_en": "Fifteen is five plus ten.",
+   "example_zh": "十五是五加十。",
    "n": 1
   },
   {
@@ -1186,8 +1186,8 @@
    "pos": "n.",
    "unit_id": "III-U13",
    "gloss_zh": "八十(80)",
-   "example_en": "The temperature today is eighty degrees Fahrenheit.",
-   "example_zh": "今天的溫度是華氏八十度。",
+   "example_en": "Eighty is ten times eight.",
+   "example_zh": "八十是八的十倍。",
    "n": 10
   },
   {
@@ -1199,8 +1199,8 @@
    "pos": "n.",
    "unit_id": "III-U13",
    "gloss_zh": "八（8）",
-   "example_en": "I need eight eggs to make this omelette.",
-   "example_zh": "我需要八個雞蛋來做這個煎蛋卷。",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
    "n": 8
   },
   {
@@ -1225,8 +1225,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "十四（14）",
-   "example_en": "There are fourteen students in my class.",
-   "example_zh": "我班上有十四個學生。",
+   "example_en": "Fourteen comes after thirteen.",
+   "example_zh": "十四在十三的後面。",
    "n": 8
   },
   {
@@ -1238,8 +1238,8 @@
    "pos": "n.",
    "unit_id": "III-U14",
    "gloss_zh": "四十(40)",
-   "example_en": "He ran forty kilometers yesterday.",
-   "example_zh": "他昨天跑了四十公裡。",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
    "n": 6
   },
   {
@@ -1251,8 +1251,8 @@
    "pos": "n.",
    "unit_id": "III-U12",
    "gloss_zh": "高中",
-   "example_en": "She's a senior in high school.",
-   "example_zh": "她是一名高中畢業生。",
+   "example_en": "She studies at a senior high school.",
+   "example_zh": "她就讀於一所高中。",
    "n": 5
   },
   {
@@ -1277,8 +1277,8 @@
    "pos": "n.",
    "unit_id": "III-U15",
    "gloss_zh": "百萬",
-   "example_en": "There are over one million people living in this city.",
-   "example_zh": "這個城市有一百多萬人口。",
+   "example_en": "One million is a very big number.",
+   "example_zh": "一百萬是一個非常大的數字。",
    "n": 6
   }
  ],
@@ -1390,7 +1390,7 @@
    "pos": "v./n.",
    "gloss_zh": "複習",
    "example_en": "She spent the weekend reviewing for the test.",
-   "example_zh": "她花了周末時間複習考試。",
+   "example_zh": "她花了週末時間複習考試。",
    "used": true
   },
   {
@@ -1449,8 +1449,8 @@
    "word": "senior high school",
    "pos": "n.",
    "gloss_zh": "高中",
-   "example_en": "She's a senior in high school.",
-   "example_zh": "她是一名高中畢業生。",
+   "example_en": "She studies at a senior high school.",
+   "example_zh": "她就讀於一所高中。",
    "used": true
   },
   {
@@ -1659,8 +1659,8 @@
    "word": "curve",
    "pos": "n.",
    "gloss_zh": "曲線",
-   "example_en": "The road curves gently to the left.",
-   "example_zh": "路線向左輕輕彎曲。",
+   "example_en": "Draw a curve on the paper.",
+   "example_zh": "在紙上畫一條曲線。",
    "used": true
   },
   {
@@ -1689,8 +1689,8 @@
    "word": "eight",
    "pos": "n.",
    "gloss_zh": "八（8）",
-   "example_en": "I need eight eggs to make this omelette.",
-   "example_zh": "我需要八個雞蛋來做這個煎蛋卷。",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
    "used": true
   },
   {
@@ -1699,8 +1699,8 @@
    "word": "eighteen",
    "pos": "n.",
    "gloss_zh": "十八(18)",
-   "example_en": "She celebrated her eighteenth birthday last week.",
-   "example_zh": "她上週慶祝了她的十八歲生日。",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
    "used": true
   },
   {
@@ -1709,8 +1709,8 @@
    "word": "eighty",
    "pos": "n.",
    "gloss_zh": "八十(80)",
-   "example_en": "The temperature today is eighty degrees Fahrenheit.",
-   "example_zh": "今天的溫度是華氏八十度。",
+   "example_en": "Eighty is ten times eight.",
+   "example_zh": "八十是八的十倍。",
    "used": true
   },
   {
@@ -1719,8 +1719,8 @@
    "word": "eleven",
    "pos": "n.",
    "gloss_zh": "十一（11）",
-   "example_en": "There are eleven students in the classroom.",
-   "example_zh": "教室裡有十一個學生。",
+   "example_en": "Eleven comes after ten.",
+   "example_zh": "十一在十的後面。",
    "used": true
   },
   {
@@ -1739,8 +1739,8 @@
    "word": "equal",
    "pos": "v.",
    "gloss_zh": "等於",
-   "example_en": "Let's divide the candies equally among the children.",
-   "example_zh": "讓我們將糖果平均分給孩子們。",
+   "example_en": "Five plus five equals ten.",
+   "example_zh": "五加五等於十。",
    "used": true
   },
   {
@@ -1749,8 +1749,8 @@
    "word": "fifteen",
    "pos": "n.",
    "gloss_zh": "十五（15）",
-   "example_en": "She bought fifteen apples at the market.",
-   "example_zh": "她在市場買了十五個蘋果。",
+   "example_en": "Fifteen is five plus ten.",
+   "example_zh": "十五是五加十。",
    "used": true
   },
   {
@@ -1759,8 +1759,8 @@
    "word": "fifty",
    "pos": "n.",
    "gloss_zh": "五十(50)",
-   "example_en": "My grandmother just turned fifty years old.",
-   "example_zh": "我奶奶剛滿五十歲。",
+   "example_en": "Fifty is half of one hundred.",
+   "example_zh": "五十是一百的一半。",
    "used": true
   },
   {
@@ -1789,8 +1789,8 @@
    "word": "five",
    "pos": "n.",
    "gloss_zh": "五（5）",
-   "example_en": "There are five fingers on each hand.",
-   "example_zh": "每隻手上有五根手指。",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
    "used": true
   },
   {
@@ -1799,8 +1799,8 @@
    "word": "forty",
    "pos": "n.",
    "gloss_zh": "四十(40)",
-   "example_en": "He ran forty kilometers yesterday.",
-   "example_zh": "他昨天跑了四十公裡。",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
    "used": true
   },
   {
@@ -1809,8 +1809,8 @@
    "word": "four",
    "pos": "n.",
    "gloss_zh": "四（4）",
-   "example_en": "There are four seasons in a year.",
-   "example_zh": "一年有四個季節。",
+   "example_en": "Four is an even number.",
+   "example_zh": "四是偶數。",
    "used": true
   },
   {
@@ -1819,8 +1819,8 @@
    "word": "fourteen",
    "pos": "n.",
    "gloss_zh": "十四（14）",
-   "example_en": "There are fourteen students in my class.",
-   "example_zh": "我班上有十四個學生。",
+   "example_en": "Fourteen comes after thirteen.",
+   "example_zh": "十四在十三的後面。",
    "used": true
   },
   {
@@ -1859,8 +1859,8 @@
    "word": "hundred",
    "pos": "n.",
    "gloss_zh": "百",
-   "example_en": "There are one hundred stars in the sky.",
-   "example_zh": "天空中有一百顆星星。",
+   "example_en": "One hundred is a big number.",
+   "example_zh": "一百是一個很大的數字。",
    "used": true
   },
   {
@@ -1888,7 +1888,7 @@
    "n": 15,
    "word": "kilometer",
    "pos": "n.",
-   "gloss_zh": "公裡",
+   "gloss_zh": "公里",
    "example_en": "The distance between the two cities is 100 kilometers.",
    "example_zh": "這兩個城市之間的距離是100公裡。",
    "used": true
@@ -1919,8 +1919,8 @@
    "word": "measure",
    "pos": "v./n.",
    "gloss_zh": "測量;尺寸",
-   "example_en": "The tailor took her measurements for the dress.",
-   "example_zh": "裁縫給她量身打造了這條裙子。",
+   "example_en": "We measure the room before buying a table.",
+   "example_zh": "我們在買桌子前先測量房間。",
    "used": true
   },
   {
@@ -1949,8 +1949,8 @@
    "word": "million",
    "pos": "n.",
    "gloss_zh": "百萬",
-   "example_en": "There are over one million people living in this city.",
-   "example_zh": "這個城市有一百多萬人口。",
+   "example_en": "One million is a very big number.",
+   "example_zh": "一百萬是一個非常大的數字。",
    "used": true
   },
   {
@@ -1969,8 +1969,8 @@
    "word": "minus",
    "pos": "n.",
    "gloss_zh": "負號",
-   "example_en": "She got a score of minus five on the math test.",
-   "example_zh": "她在數學考試中得了負五分。",
+   "example_en": "Please write a minus before the number.",
+   "example_zh": "請在數字前面寫一個負號。",
    "used": true
   },
   {
@@ -1979,8 +1979,8 @@
    "word": "nine",
    "pos": "n.",
    "gloss_zh": "九（9）",
-   "example_en": "There are nine planets in our solar system.",
-   "example_zh": "我們太陽系裡有九個行星。",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
    "used": true
   },
   {
@@ -1999,8 +1999,8 @@
    "word": "ninety",
    "pos": "n.",
    "gloss_zh": "九十(90)",
-   "example_en": "The temperature dropped to ninety degrees below zero.",
-   "example_zh": "溫度下降到零下九十度。",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
    "used": true
   },
   {
@@ -2009,8 +2009,8 @@
    "word": "number",
    "pos": "n.",
    "gloss_zh": "號碼",
-   "example_en": "The number of books in the library is over 10,000.",
-   "example_zh": "圖書館裡的書籍數量超過了一萬本。",
+   "example_en": "Please write your phone number here.",
+   "example_zh": "請把你的電話號碼寫在這裡。",
    "used": true
   },
   {
@@ -2019,8 +2019,8 @@
    "word": "one",
    "pos": "n.",
    "gloss_zh": "一（1）",
-   "example_en": "There is only one apple left on the tree.",
-   "example_zh": "樹上只剩下一個蘋果。",
+   "example_en": "One is the first number.",
+   "example_zh": "一是第一個數字。",
    "used": true
   },
   {
@@ -2039,8 +2039,8 @@
    "word": "plus",
    "pos": "n.",
    "gloss_zh": "正號",
-   "example_en": "She got a score of plus five on the English test.",
-   "example_zh": "她在英語考試中得了加五分。",
+   "example_en": "Please write a plus before the number.",
+   "example_zh": "請在數字前面寫一個正號。",
    "used": true
   },
   {

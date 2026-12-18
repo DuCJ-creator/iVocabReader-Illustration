@@ -524,8 +524,8 @@
    "pos": "n.",
    "unit_id": "II-U13",
    "gloss_zh": "鴨子",
-   "example_en": "The ducklings followed their mother into the pond.",
-   "example_zh": "小鴨跟著媽媽進入池塘。",
+   "example_en": "A duck swam across the pond.",
+   "example_zh": "一隻鴨子游過池塘。",
    "n": 7
   },
   {
@@ -940,8 +940,8 @@
    "pos": "n.",
    "unit_id": "II-U15",
    "gloss_zh": "陸地",
-   "example_en": "The airplane landed safely at the airport.",
-   "example_zh": "飛機在機場安全降落。",
+   "example_en": "We saw land after two days at sea.",
+   "example_zh": "在海上兩天後，我們看到了陸地。",
    "n": 9
   },
   {
@@ -966,8 +966,8 @@
    "pos": "n.",
    "unit_id": "II-U15",
    "gloss_zh": "雄性動物",
-   "example_en": "The male peacock displays his colorful feathers.",
-   "example_zh": "雄孔雀展示著它多彩的羽毛。",
+   "example_en": "The male is bigger than the female.",
+   "example_zh": "這隻雄性動物比雌性動物大。",
    "n": 12
   },
   {
@@ -979,8 +979,8 @@
    "pos": "n.",
    "unit_id": "II-U14",
    "gloss_zh": "雌性動物",
-   "example_en": "The female bird sat patiently on her nest.",
-   "example_zh": "雌鳥耐心地坐在她的巢上。",
+   "example_en": "The female is smaller than the male.",
+   "example_zh": "這隻雌性動物比雄性動物小。",
    "n": 1
   },
   {
@@ -1794,8 +1794,8 @@
    "word": "duck",
    "pos": "n.",
    "gloss_zh": "鴨子",
-   "example_en": "The ducklings followed their mother into the pond.",
-   "example_zh": "小鴨跟著媽媽進入池塘。",
+   "example_en": "A duck swam across the pond.",
+   "example_zh": "一隻鴨子游過池塘。",
    "used": true
   },
   {
@@ -1854,8 +1854,8 @@
    "word": "female",
    "pos": "n.",
    "gloss_zh": "雌性動物",
-   "example_en": "The female bird sat patiently on her nest.",
-   "example_zh": "雌鳥耐心地坐在她的巢上。",
+   "example_en": "The female is smaller than the male.",
+   "example_zh": "這隻雌性動物比雄性動物小。",
    "used": true
   },
   {
@@ -2084,8 +2084,8 @@
    "word": "land",
    "pos": "n.",
    "gloss_zh": "陸地",
-   "example_en": "The airplane landed safely at the airport.",
-   "example_zh": "飛機在機場安全降落。",
+   "example_en": "We saw land after two days at sea.",
+   "example_zh": "在海上兩天後，我們看到了陸地。",
    "used": true
   },
   {
@@ -2114,8 +2114,8 @@
    "word": "male",
    "pos": "n.",
    "gloss_zh": "雄性動物",
-   "example_en": "The male peacock displays his colorful feathers.",
-   "example_zh": "雄孔雀展示著它多彩的羽毛。",
+   "example_en": "The male is bigger than the female.",
+   "example_zh": "這隻雄性動物比雌性動物大。",
    "used": true
   },
   {

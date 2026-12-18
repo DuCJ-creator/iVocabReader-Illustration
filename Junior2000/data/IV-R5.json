@@ -348,12 +348,12 @@
    "token_index": 4,
    "form": "human",
    "word": "human",
-   "pos": "adj.",
+   "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "人類的",
-   "example_en": "It's a human error, not a machine error.",
-   "example_zh": "這是人為失誤，不是機器錯誤。",
-   "n": 17
+   "gloss_zh": "人",
+   "example_en": "Humans are the only species that can build cities.",
+   "example_zh": "人類是唯一能建造城市的物種。",
+   "n": 16
   },
   {
    "para": 0,
@@ -569,12 +569,12 @@
    "token_index": 1,
    "form": "human",
    "word": "human",
-   "pos": "n.",
+   "pos": "adj.",
    "unit_id": "IV-U21",
-   "gloss_zh": "人",
-   "example_en": "Humans are the only species that can build cities.",
-   "example_zh": "人類是唯一能建造城市的物種。",
-   "n": 16
+   "gloss_zh": "人類的",
+   "example_en": "It's a human error, not a machine error.",
+   "example_zh": "這是人為失誤，不是機器錯誤。",
+   "n": 17
   },
   {
    "para": 1,
@@ -845,8 +845,8 @@
    "pos": "v.",
    "unit_id": "IV-U25",
    "gloss_zh": "治療;對待;看待",
-   "example_en": "He liked to treat himself to ice cream after a hard day.",
-   "example_zh": "辛苦一天後，他喜歡給自己吃冰淇淋。",
+   "example_en": "The doctor treated her cold with medicine.",
+   "example_zh": "醫生用藥治療她的感冒。",
    "n": 13
   },
   {
@@ -1898,8 +1898,8 @@
    "pos": "adj.",
    "unit_id": "IV-U23",
    "gloss_zh": "愚笨的;啞的",
-   "example_en": "The mute boy communicated through sign language.",
-   "example_zh": "這個啞巴男孩通過手語溝通。",
+   "example_en": "That was a dumb mistake.",
+   "example_zh": "那是一個愚笨的錯誤。",
    "n": 16
   },
   {
@@ -1976,8 +1976,8 @@
    "pos": "v.",
    "unit_id": "IV-U24",
    "gloss_zh": "擠;夾傷",
-   "example_en": "The train was jam-packed with commuters.",
-   "example_zh": "火車擁擠地滿載著通勤者。",
+   "example_en": "Too many people jammed into the small elevator.",
+   "example_zh": "太多人擠進了那部小電梯。",
    "n": 2
   },
   {
@@ -3142,8 +3142,8 @@
    "word": "dumb",
    "pos": "adj.",
    "gloss_zh": "愚笨的;啞的",
-   "example_en": "The mute boy communicated through sign language.",
-   "example_zh": "這個啞巴男孩通過手語溝通。",
+   "example_en": "That was a dumb mistake.",
+   "example_zh": "那是一個愚笨的錯誤。",
    "used": true
   },
   {
@@ -3362,8 +3362,8 @@
    "word": "jam",
    "pos": "v.",
    "gloss_zh": "擠;夾傷",
-   "example_en": "The train was jam-packed with commuters.",
-   "example_zh": "火車擁擠地滿載著通勤者。",
+   "example_en": "Too many people jammed into the small elevator.",
+   "example_zh": "太多人擠進了那部小電梯。",
    "used": true
   },
   {
@@ -3812,8 +3812,8 @@
    "word": "treat",
    "pos": "v.",
    "gloss_zh": "治療;對待;看待",
-   "example_en": "He liked to treat himself to ice cream after a hard day.",
-   "example_zh": "辛苦一天後，他喜歡給自己吃冰淇淋。",
+   "example_en": "The doctor treated her cold with medicine.",
+   "example_zh": "醫生用藥治療她的感冒。",
    "used": true
   },
   {

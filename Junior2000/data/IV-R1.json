@@ -553,7 +553,7 @@
    "word": "direction",
    "pos": "n.",
    "unit_id": "IV-U5",
-   "gloss_zh": "方向;說明",
+   "gloss_zh": "方向; 說明",
    "example_en": "Can you give me directions to the nearest gas station?",
    "example_zh": "你能告訴我去最近的加油站的路嗎？",
    "n": 2
@@ -618,7 +618,7 @@
    "word": "motorcycle",
    "pos": "n.",
    "unit_id": "IV-U2",
-   "gloss_zh": "摩託車",
+   "gloss_zh": "摩托車",
    "example_en": "He rides his motorcycle to work.",
    "example_zh": "他騎摩託車上班。",
    "n": 2
@@ -709,7 +709,7 @@
    "word": "platform",
    "pos": "n.",
    "unit_id": "IV-U2",
-   "gloss_zh": "月臺;平臺",
+   "gloss_zh": "月台;平台",
    "example_en": "We're waiting on the platform.",
    "example_zh": "我們在月臺等待。",
    "n": 7
@@ -784,7 +784,7 @@
    "sent": 1,
    "token_index": 8,
    "form": "airlines",
-   "word": "airlines",
+   "word": "airline",
    "pos": "n.",
    "unit_id": "IV-U1",
    "gloss_zh": "航線;航空公司",
@@ -892,8 +892,8 @@
    "pos": "n.",
    "unit_id": "IV-U5",
    "gloss_zh": "市區;鬧區",
-   "example_en": "They went shopping downtown.",
-   "example_zh": "他們在市中心購物。",
+   "example_en": "Downtown is busy on weekends.",
+   "example_zh": "市區在週末很熱鬧。",
    "n": 4
   },
   {
@@ -993,12 +993,12 @@
    "token_index": 4,
    "form": "row",
    "word": "row",
-   "pos": "n.",
+   "pos": "v.",
    "unit_id": "IV-U2",
-   "gloss_zh": "排;列",
-   "example_en": "She sat in the front row.",
-   "example_zh": "她坐在前排。",
-   "n": 13
+   "gloss_zh": "划(船)",
+   "example_en": "They rowed across the lake.",
+   "example_zh": "他們划船穿過湖泊。",
+   "n": 12
   },
   {
    "para": 5,
@@ -1058,12 +1058,12 @@
    "token_index": 7,
    "form": "row",
    "word": "row",
-   "pos": "v.",
+   "pos": "n.",
    "unit_id": "IV-U2",
-   "gloss_zh": "劃(船)",
-   "example_en": "They rowed across the lake.",
-   "example_zh": "他們划船穿過湖泊。",
-   "n": 12
+   "gloss_zh": "排;列",
+   "example_en": "She sat in the front row.",
+   "example_zh": "她坐在前排。",
+   "n": 13
   },
   {
    "para": 7,
@@ -1327,7 +1327,7 @@
   {
    "unit_id": "IV-U1",
    "n": 2,
-   "word": "airlines",
+   "word": "airline",
    "pos": "n.",
    "gloss_zh": "航線;航空公司",
    "example_en": "She works for a major airline.",
@@ -1479,7 +1479,7 @@
    "n": 2,
    "word": "motorcycle",
    "pos": "n.",
-   "gloss_zh": "摩託車",
+   "gloss_zh": "摩托車",
    "example_en": "He rides his motorcycle to work.",
    "example_zh": "他騎摩託車上班。",
    "used": true
@@ -1529,7 +1529,7 @@
    "n": 7,
    "word": "platform",
    "pos": "n.",
-   "gloss_zh": "月臺;平臺",
+   "gloss_zh": "月台;平台",
    "example_en": "We're waiting on the platform.",
    "example_zh": "我們在月臺等待。",
    "used": true
@@ -1579,7 +1579,7 @@
    "n": 12,
    "word": "row",
    "pos": "v.",
-   "gloss_zh": "劃(船)",
+   "gloss_zh": "划(船)",
    "example_en": "They rowed across the lake.",
    "example_zh": "他們划船穿過湖泊。",
    "used": true
@@ -1969,7 +1969,7 @@
    "n": 2,
    "word": "direction",
    "pos": "n.",
-   "gloss_zh": "方向;說明",
+   "gloss_zh": "方向; 說明",
    "example_en": "Can you give me directions to the nearest gas station?",
    "example_zh": "你能告訴我去最近的加油站的路嗎？",
    "used": true
@@ -1990,8 +1990,8 @@
    "word": "downtown",
    "pos": "n.",
    "gloss_zh": "市區;鬧區",
-   "example_en": "They went shopping downtown.",
-   "example_zh": "他們在市中心購物。",
+   "example_en": "Downtown is busy on weekends.",
+   "example_zh": "市區在週末很熱鬧。",
    "used": true
   },
   {

@@ -275,8 +275,8 @@
    "pos": "adj.",
    "unit_id": "IV-U8",
    "gloss_zh": "現行的",
-   "example_en": "She swam against the current in the river.",
-   "example_zh": "她在河裡逆流而遊。",
+   "example_en": "The current rules are easy to follow.",
+   "example_zh": "現行的規定很容易遵守。",
    "n": 17
   },
   {
@@ -457,8 +457,8 @@
    "pos": "n.",
    "unit_id": "IV-U6",
    "gloss_zh": "北方",
-   "example_en": "They traveled north for the winter.",
-   "example_zh": "他們冬天去了北方。",
+   "example_en": "The north of Taiwan is cooler in winter.",
+   "example_zh": "台灣北部冬天比較涼爽。",
    "n": 9
   },
   {
@@ -470,8 +470,8 @@
    "pos": "n./adj.",
    "unit_id": "IV-U7",
    "gloss_zh": "南方(的)",
-   "example_en": "They traveled south for the winter.",
-   "example_zh": "他們冬天去了南方。",
+   "example_en": "The south of Taiwan is warm in winter.",
+   "example_zh": "台灣南部冬天很溫暖。",
    "n": 3
   },
   {
@@ -482,9 +482,9 @@
    "word": "west",
    "pos": "n./adj.",
    "unit_id": "IV-U7",
-   "gloss_zh": "西方;西邊的",
-   "example_en": "They traveled west for their vacation.",
-   "example_zh": "他們為了度假而向西旅行。",
+   "gloss_zh": "西方; 西邊的",
+   "example_en": "The sun sets in the west.",
+   "example_zh": "太陽從西方落下。",
    "n": 17
   },
   {
@@ -640,7 +640,7 @@
    "unit_id": "IV-U7",
    "gloss_zh": "臺灣",
    "example_en": "He's traveling to Taiwan next week.",
-   "example_zh": "他下周將前往臺灣旅行。",
+   "example_zh": "他下週將前往臺灣旅行。",
    "n": 11
   },
   {
@@ -717,8 +717,8 @@
    "pos": "n.",
    "unit_id": "IV-U9",
    "gloss_zh": "未來",
-   "example_en": "She's uncertain about her future career.",
-   "example_zh": "她對自己未來的職業很不確定。",
+   "example_en": "We should plan for the future.",
+   "example_zh": "我們應該為未來做規劃。",
    "n": 9
   },
   {
@@ -730,8 +730,8 @@
    "pos": "n.",
    "unit_id": "IV-U9",
    "gloss_zh": "秋天",
-   "example_en": "She tripped and fell on the sidewalk.",
-   "example_zh": "她絆了一下，摔倒在人行道上。",
+   "example_en": "Leaves turn red in fall.",
+   "example_zh": "秋天樹葉會變紅。",
    "n": 5
   },
   {
@@ -770,7 +770,7 @@
    "unit_id": "IV-U9",
    "gloss_zh": "假日",
    "example_en": "They're going on holiday next week.",
-   "example_zh": "他們下周去度假了。",
+   "example_zh": "他們下週去度假了。",
    "n": 12
   },
   {
@@ -974,12 +974,12 @@
    "token_index": 5,
    "form": "daily",
    "word": "daily",
-   "pos": "adj.",
+   "pos": "adv.",
    "unit_id": "IV-U8",
-   "gloss_zh": "每日的",
-   "example_en": "He follows a strict daily routine.",
-   "example_zh": "他遵循著嚴格的日常生活習慣。",
-   "n": 19
+   "gloss_zh": "每日",
+   "example_en": "She exercises daily.",
+   "example_zh": "她每天運動。",
+   "n": 18
   },
   {
    "para": 5,
@@ -1132,7 +1132,7 @@
    "word": "overseas",
    "pos": "adj./adv.",
    "unit_id": "IV-U6",
-   "gloss_zh": "國外的;在國外",
+   "gloss_zh": "國外的; 在國外",
    "example_en": "He works for an overseas company.",
    "example_zh": "他在一家海外公司工作。",
    "n": 11
@@ -1689,12 +1689,12 @@
    "token_index": 4,
    "form": "daily",
    "word": "daily",
-   "pos": "adv.",
+   "pos": "adj.",
    "unit_id": "IV-U8",
-   "gloss_zh": "每日",
-   "example_en": "She writes in her journal on a daily basis.",
-   "example_zh": "她每天都寫日記。",
-   "n": 18
+   "gloss_zh": "每日的",
+   "example_en": "He follows a strict daily routine.",
+   "example_zh": "他遵循著嚴格的日常生活習慣。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1731,8 +1731,8 @@
    "pos": "n.",
    "unit_id": "IV-U10",
    "gloss_zh": "明天",
-   "example_en": "They're leaving for their trip tomorrow.",
-   "example_zh": "他們明天出發去旅行。",
+   "example_en": "Tomorrow is my birthday.",
+   "example_zh": "明天是我的生日。",
    "n": 17
   },
   {
@@ -1875,8 +1875,8 @@
    "word": "north",
    "pos": "n.",
    "gloss_zh": "北方",
-   "example_en": "They traveled north for the winter.",
-   "example_zh": "他們冬天去了北方。",
+   "example_en": "The north of Taiwan is cooler in winter.",
+   "example_zh": "台灣北部冬天比較涼爽。",
    "used": true
   },
   {
@@ -1894,7 +1894,7 @@
    "n": 11,
    "word": "overseas",
    "pos": "adj./adv.",
-   "gloss_zh": "國外的;在國外",
+   "gloss_zh": "國外的; 在國外",
    "example_en": "He works for an overseas company.",
    "example_zh": "他在一家海外公司工作。",
    "used": true
@@ -2005,8 +2005,8 @@
    "word": "south",
    "pos": "n./adj.",
    "gloss_zh": "南方(的)",
-   "example_en": "They traveled south for the winter.",
-   "example_zh": "他們冬天去了南方。",
+   "example_en": "The south of Taiwan is warm in winter.",
+   "example_zh": "台灣南部冬天很溫暖。",
    "used": true
   },
   {
@@ -2086,7 +2086,7 @@
    "pos": "n.",
    "gloss_zh": "臺灣",
    "example_en": "He's traveling to Taiwan next week.",
-   "example_zh": "他下周將前往臺灣旅行。",
+   "example_zh": "他下週將前往臺灣旅行。",
    "used": true
   },
   {
@@ -2144,9 +2144,9 @@
    "n": 17,
    "word": "west",
    "pos": "n./adj.",
-   "gloss_zh": "西方;西邊的",
-   "example_en": "They traveled west for their vacation.",
-   "example_zh": "他們為了度假而向西旅行。",
+   "gloss_zh": "西方; 西邊的",
+   "example_en": "The sun sets in the west.",
+   "example_zh": "太陽從西方落下。",
    "used": true
   },
   {
@@ -2335,8 +2335,8 @@
    "word": "current",
    "pos": "adj.",
    "gloss_zh": "現行的",
-   "example_en": "She swam against the current in the river.",
-   "example_zh": "她在河裡逆流而遊。",
+   "example_en": "The current rules are easy to follow.",
+   "example_zh": "現行的規定很容易遵守。",
    "used": true
   },
   {
@@ -2345,8 +2345,8 @@
    "word": "daily",
    "pos": "adv.",
    "gloss_zh": "每日",
-   "example_en": "She writes in her journal on a daily basis.",
-   "example_zh": "她每天都寫日記。",
+   "example_en": "She exercises daily.",
+   "example_zh": "她每天運動。",
    "used": true
   },
   {
@@ -2445,8 +2445,8 @@
    "word": "fall",
    "pos": "n.",
    "gloss_zh": "秋天",
-   "example_en": "She tripped and fell on the sidewalk.",
-   "example_zh": "她絆了一下，摔倒在人行道上。",
+   "example_en": "Leaves turn red in fall.",
+   "example_zh": "秋天樹葉會變紅。",
    "used": true
   },
   {
@@ -2485,8 +2485,8 @@
    "word": "future",
    "pos": "n.",
    "gloss_zh": "未來",
-   "example_en": "She's uncertain about her future career.",
-   "example_zh": "她對自己未來的職業很不確定。",
+   "example_en": "We should plan for the future.",
+   "example_zh": "我們應該為未來做規劃。",
    "used": true
   },
   {
@@ -2516,7 +2516,7 @@
    "pos": "n.",
    "gloss_zh": "假日",
    "example_en": "They're going on holiday next week.",
-   "example_zh": "他們下周去度假了。",
+   "example_zh": "他們下週去度假了。",
    "used": true
   },
   {
@@ -2845,8 +2845,8 @@
    "word": "tomorrow",
    "pos": "n.",
    "gloss_zh": "明天",
-   "example_en": "They're leaving for their trip tomorrow.",
-   "example_zh": "他們明天出發去旅行。",
+   "example_en": "Tomorrow is my birthday.",
+   "example_zh": "明天是我的生日。",
    "used": true
   },
   {

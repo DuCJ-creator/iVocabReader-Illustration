@@ -748,12 +748,12 @@
    "token_index": 6,
    "form": "cook",
    "word": "cook",
-   "pos": "v.",
+   "pos": "n.",
    "unit_id": "II-U2",
-   "gloss_zh": "煮",
-   "example_en": "She loves to cook Italian food.",
-   "example_zh": "她喜歡做義大利食物。",
-   "n": 12
+   "gloss_zh": "廚師",
+   "example_en": "The cook prepared a delicious meal.",
+   "example_zh": "廚師準備了一頓美味的飯菜。",
+   "n": 11
   },
   {
    "para": 3,
@@ -813,12 +813,12 @@
    "token_index": 2,
    "form": "cook",
    "word": "cook",
-   "pos": "n.",
+   "pos": "v.",
    "unit_id": "II-U2",
-   "gloss_zh": "廚師",
-   "example_en": "The cook prepared a delicious meal.",
-   "example_zh": "廚師準備了一頓美味的飯菜。",
-   "n": 11
+   "gloss_zh": "煮",
+   "example_en": "She loves to cook Italian food.",
+   "example_zh": "她喜歡做義大利食物。",
+   "n": 12
   },
   {
    "para": 3,
@@ -826,12 +826,12 @@
    "token_index": 7,
    "form": "diet",
    "word": "diet",
-   "pos": "n.",
+   "pos": "v.",
    "unit_id": "II-U3",
-   "gloss_zh": "飲食",
-   "example_en": "She's on a strict diet to control her weight.",
-   "example_zh": "她正在嚴格節食控制體重。",
-   "n": 5
+   "gloss_zh": "節食",
+   "example_en": "She needs to diet and exercise to lose weight.",
+   "example_zh": "她需要節食和運動減肥。",
+   "n": 4
   },
   {
    "para": 3,
@@ -852,12 +852,12 @@
    "token_index": 2,
    "form": "diet",
    "word": "diet",
-   "pos": "v.",
+   "pos": "n.",
    "unit_id": "II-U3",
-   "gloss_zh": "節食",
-   "example_en": "She needs to diet and exercise to lose weight.",
-   "example_zh": "她需要節食和運動減肥。",
-   "n": 4
+   "gloss_zh": "飲食",
+   "example_en": "She's on a strict diet to control her weight.",
+   "example_zh": "她正在嚴格節食控制體重。",
+   "n": 5
   },
   {
    "para": 3,
@@ -998,8 +998,8 @@
    "pos": "n.",
    "unit_id": "II-U3",
    "gloss_zh": "盤子",
-   "example_en": "She prepared a delicious dish for the party.",
-   "example_zh": "她為派對準備了一道美味的菜。",
+   "example_en": "Please put the rice on a clean dish.",
+   "example_zh": "請把飯放在一個乾淨的盤子上。",
    "n": 8
   },
   {
@@ -1154,8 +1154,8 @@
    "pos": "n.",
    "unit_id": "II-U1",
    "gloss_zh": "漢堡",
-   "example_en": "He ordered a cheeseburger with fries.",
-   "example_zh": "他點了一個芝士漢堡配薯條。",
+   "example_en": "He ordered a burger with fries.",
+   "example_zh": "他點了一個漢堡和薯條。",
    "n": 12
   },
   {
@@ -1328,8 +1328,8 @@
    "word": "burger",
    "pos": "n.",
    "gloss_zh": "漢堡",
-   "example_en": "He ordered a cheeseburger with fries.",
-   "example_zh": "他點了一個芝士漢堡配薯條。",
+   "example_en": "He ordered a burger with fries.",
+   "example_zh": "他點了一個漢堡和薯條。",
    "used": true
   },
   {
@@ -1568,8 +1568,8 @@
    "word": "dish",
    "pos": "n.",
    "gloss_zh": "盤子",
-   "example_en": "She prepared a delicious dish for the party.",
-   "example_zh": "她為派對準備了一道美味的菜。",
+   "example_en": "Please put the rice on a clean dish.",
+   "example_zh": "請把飯放在一個乾淨的盤子上。",
    "used": true
   },
   {

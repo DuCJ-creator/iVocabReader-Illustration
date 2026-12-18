@@ -335,7 +335,7 @@
    "gloss_zh": "有價值的",
    "example_en": "The necklace was very valuable.",
    "example_zh": "這條項鍊非常有價值。",
-   "n": 13
+   "n": 12
   },
   {
    "para": 0,
@@ -452,7 +452,7 @@
    "gloss_zh": "獨特的",
    "example_en": "Each snowflake is unique.",
    "example_zh": "每一片雪花都是獨一無二的。",
-   "n": 9
+   "n": 8
   },
   {
    "para": 1,
@@ -736,8 +736,8 @@
    "pos": "adj.",
    "unit_id": "III-U22",
    "gloss_zh": "近的",
-   "example_en": "The store is near the park.",
-   "example_zh": "商店在公園附近。",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
    "n": 11
   },
   {
@@ -829,7 +829,7 @@
    "gloss_zh": "錯誤的",
    "example_en": "She realized she had made the wrong choice.",
    "example_zh": "她意識到自己做出了錯誤的選擇。",
-   "n": 19
+   "n": 18
   },
   {
    "para": 3,
@@ -842,7 +842,7 @@
    "gloss_zh": "完整的",
    "example_en": "She ate the whole pizza by herself.",
    "example_zh": "她一個人吃掉了整個披薩。",
-   "n": 16
+   "n": 15
   },
   {
    "para": 3,
@@ -907,7 +907,7 @@
    "gloss_zh": "潮濕的",
    "example_en": "She got caught in the rain and got wet.",
    "example_zh": "她被雨淋濕了。",
-   "n": 15
+   "n": 14
   },
   {
    "para": 4,
@@ -972,7 +972,7 @@
    "gloss_zh": "受歡迎的",
    "example_en": "You're always welcome here.",
    "example_zh": "你隨時都歡迎來這裡。",
-   "n": 14
+   "n": 13
   },
   {
    "para": 4,
@@ -1011,7 +1011,7 @@
    "gloss_zh": "較高的",
    "example_en": "The upper floor is off-limits.",
    "example_zh": "樓上是禁止進入的。",
-   "n": 10
+   "n": 9
   },
   {
    "para": 5,
@@ -1035,8 +1035,8 @@
    "pos": "adj.",
    "unit_id": "III-U24",
    "gloss_zh": "超級的",
-   "example_en": "She's a super talented artist.",
-   "example_zh": "她是一位超級有才華的藝術家。",
+   "example_en": "She is a super artist.",
+   "example_zh": "她是一位超級藝術家。",
    "n": 18
   },
   {
@@ -1048,8 +1048,8 @@
    "pos": "adj.",
    "unit_id": "III-U22",
    "gloss_zh": "大多數的",
-   "example_en": "She chose to study a major in biology.",
-   "example_zh": "她選擇了主修生物學。",
+   "example_en": "The major part of the work is done.",
+   "example_zh": "這項工作的大部分已經完成了。",
    "n": 3
   },
   {
@@ -1063,7 +1063,7 @@
    "gloss_zh": "有用的;有益的",
    "example_en": "She found the information very useful.",
    "example_zh": "她發現這些信息非常有用。",
-   "n": 11
+   "n": 10
   },
   {
    "para": 5,
@@ -1227,7 +1227,7 @@
    "token_index": 0,
    "form": "Such",
    "word": "such",
-   "pos": "adj.",
+   "pos": "det.",
    "unit_id": "III-U24",
    "gloss_zh": "如此的",
    "example_en": "She's never faced such a challenge before.",
@@ -1256,8 +1256,8 @@
    "pos": "adj.",
    "unit_id": "III-U21",
    "gloss_zh": "左邊的",
-   "example_en": "There are only a few pieces left.",
-   "example_zh": "只剩下幾塊了。",
+   "example_en": "Turn at the left corner.",
+   "example_zh": "在左邊的轉角處轉彎。",
    "n": 7
   },
   {
@@ -1271,7 +1271,7 @@
    "gloss_zh": "寬的",
    "example_en": "The river is wide at this point.",
    "example_zh": "這個地方的河流很寬。",
-   "n": 17
+   "n": 16
   },
   {
    "para": 7,
@@ -1340,19 +1340,6 @@
   },
   {
    "para": 7,
-   "sent": 4,
-   "token_index": 17,
-   "form": "touch",
-   "word": "touch",
-   "pos": "adj.",
-   "unit_id": "III-U25",
-   "gloss_zh": "接觸;感動",
-   "example_en": "The fabric felt soft to the touch.",
-   "example_zh": "這種布料觸感柔軟。",
-   "n": 7
-  },
-  {
-   "para": 7,
    "sent": 5,
    "token_index": 1,
    "form": "sharp",
@@ -1373,8 +1360,8 @@
    "pos": "adj.",
    "unit_id": "III-U24",
    "gloss_zh": "直的",
-   "example_en": "The road goes straight ahead.",
-   "example_zh": "這條路直走。",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
    "n": 14
   },
   {
@@ -1412,7 +1399,7 @@
    "pos": "adj.",
    "unit_id": "III-U21",
    "gloss_zh": "遲到的",
-   "example_en": "He arrived late for the meeting.",
+   "example_en": "He was late for the meeting.",
    "example_zh": "他開會遲到了。",
    "n": 3
   },
@@ -1479,7 +1466,7 @@
    "gloss_zh": "真的;真實的",
    "example_en": "His words rang true in her ears.",
    "example_zh": "他的話在她耳邊回響。",
-   "n": 8
+   "n": 7
   },
   {
    "para": 8,
@@ -1505,7 +1492,7 @@
    "gloss_zh": "通常的",
    "example_en": "He arrived at his usual time.",
    "example_zh": "他按照他通常的時間到達。",
-   "n": 12
+   "n": 11
   },
   {
    "para": 9,
@@ -1518,7 +1505,7 @@
    "gloss_zh": "極好的",
    "example_en": "The weather was wonderful on their wedding day.",
    "example_zh": "婚禮當天的天氣非常好。",
-   "n": 18
+   "n": 17
   },
   {
    "para": 9,
@@ -1561,7 +1548,7 @@
    "word": "late",
    "pos": "adj.",
    "gloss_zh": "遲到的",
-   "example_en": "He arrived late for the meeting.",
+   "example_en": "He was late for the meeting.",
    "example_zh": "他開會遲到了。",
    "used": true
   },
@@ -1601,8 +1588,8 @@
    "word": "left",
    "pos": "adj.",
    "gloss_zh": "左邊的",
-   "example_en": "There are only a few pieces left.",
-   "example_zh": "只剩下幾塊了。",
+   "example_en": "Turn at the left corner.",
+   "example_zh": "在左邊的轉角處轉彎。",
    "used": true
   },
   {
@@ -1691,8 +1678,8 @@
    "word": "major",
    "pos": "adj.",
    "gloss_zh": "大多數的",
-   "example_en": "She chose to study a major in biology.",
-   "example_zh": "她選擇了主修生物學。",
+   "example_en": "The major part of the work is done.",
+   "example_zh": "這項工作的大部分已經完成了。",
    "used": true
   },
   {
@@ -1771,8 +1758,8 @@
    "word": "near",
    "pos": "adj.",
    "gloss_zh": "近的",
-   "example_en": "The store is near the park.",
-   "example_zh": "商店在公園附近。",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
    "used": true
   },
   {
@@ -2241,8 +2228,8 @@
    "word": "straight",
    "pos": "adj.",
    "gloss_zh": "直的",
-   "example_en": "The road goes straight ahead.",
-   "example_zh": "這條路直走。",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
    "used": true
   },
   {
@@ -2259,7 +2246,7 @@
    "unit_id": "III-U24",
    "n": 16,
    "word": "such",
-   "pos": "adj.",
+   "pos": "det.",
    "gloss_zh": "如此的",
    "example_en": "She's never faced such a challenge before.",
    "example_zh": "她以前從未遇到過這樣的挑戰。",
@@ -2281,8 +2268,8 @@
    "word": "super",
    "pos": "adj.",
    "gloss_zh": "超級的",
-   "example_en": "She's a super talented artist.",
-   "example_zh": "她是一位超級有才華的藝術家。",
+   "example_en": "She is a super artist.",
+   "example_zh": "她是一位超級藝術家。",
    "used": true
   },
   {
@@ -2358,16 +2345,6 @@
   {
    "unit_id": "III-U25",
    "n": 7,
-   "word": "touch",
-   "pos": "adj.",
-   "gloss_zh": "接觸;感動",
-   "example_en": "The fabric felt soft to the touch.",
-   "example_zh": "這種布料觸感柔軟。",
-   "used": true
-  },
-  {
-   "unit_id": "III-U25",
-   "n": 8,
    "word": "true",
    "pos": "adj.",
    "gloss_zh": "真的;真實的",
@@ -2377,7 +2354,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 9,
+   "n": 8,
    "word": "unique",
    "pos": "adj.",
    "gloss_zh": "獨特的",
@@ -2387,7 +2364,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 10,
+   "n": 9,
    "word": "upper",
    "pos": "adj.",
    "gloss_zh": "較高的",
@@ -2397,7 +2374,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 11,
+   "n": 10,
    "word": "useful",
    "pos": "adj.",
    "gloss_zh": "有用的;有益的",
@@ -2407,7 +2384,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 12,
+   "n": 11,
    "word": "usual",
    "pos": "adj.",
    "gloss_zh": "通常的",
@@ -2417,7 +2394,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 13,
+   "n": 12,
    "word": "valuable",
    "pos": "adj.",
    "gloss_zh": "有價值的",
@@ -2427,7 +2404,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 14,
+   "n": 13,
    "word": "welcome",
    "pos": "adj.",
    "gloss_zh": "受歡迎的",
@@ -2437,7 +2414,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 15,
+   "n": 14,
    "word": "wet",
    "pos": "adj.",
    "gloss_zh": "潮濕的",
@@ -2447,7 +2424,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 16,
+   "n": 15,
    "word": "whole",
    "pos": "adj.",
    "gloss_zh": "完整的",
@@ -2457,7 +2434,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 17,
+   "n": 16,
    "word": "wide",
    "pos": "adj.",
    "gloss_zh": "寬的",
@@ -2467,7 +2444,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 18,
+   "n": 17,
    "word": "wonderful",
    "pos": "adj.",
    "gloss_zh": "極好的",
@@ -2477,7 +2454,7 @@
   },
   {
    "unit_id": "III-U25",
-   "n": 19,
+   "n": 18,
    "word": "wrong",
    "pos": "adj.",
    "gloss_zh": "錯誤的",

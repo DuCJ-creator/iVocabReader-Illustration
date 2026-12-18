@@ -252,7 +252,7 @@ window.JUNIOR2000_CATALOG = [
   "titleZh": "自然界中黃金的奇妙世界",
   "paragraphCount": 10,
   "sentenceCount": 61,
-  "vocabCount": 95
+  "vocabCount": 94
  },
  {
   "id": "IV-R1",

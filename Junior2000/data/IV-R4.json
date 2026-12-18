@@ -409,7 +409,7 @@
    "word": "elect",
    "pos": "v.",
    "unit_id": "IV-U16",
-   "gloss_zh": "選舉;選擇",
+   "gloss_zh": "選舉; 選擇",
    "example_en": "They will elect a new president.",
    "example_zh": "他們將選舉一位新總統。",
    "n": 8
@@ -422,7 +422,7 @@
    "word": "form",
    "pos": "v./n.",
    "unit_id": "IV-U16",
-   "gloss_zh": "形成;表",
+   "gloss_zh": "形成;表格",
    "example_en": "Please fill out this form.",
    "example_zh": "請填寫這份表格。",
    "n": 14
@@ -514,8 +514,8 @@
    "pos": "n.",
    "unit_id": "IV-U16",
    "gloss_zh": "文件夾",
-   "example_en": "Please file these documents.",
-   "example_zh": "請歸檔這些文件。",
+   "example_en": "She put the papers in a blue file.",
+   "example_zh": "她把文件放進一個藍色文件夾裡。",
    "n": 12
   },
   {
@@ -992,12 +992,12 @@
    "token_index": 18,
    "form": "elder",
    "word": "elder",
-   "pos": "n.",
+   "pos": "adj.",
    "unit_id": "IV-U20",
-   "gloss_zh": "長輩",
-   "example_en": "The village elder is respected by all.",
-   "example_zh": "村裡的長者受到大家的尊敬。",
-   "n": 17
+   "gloss_zh": "年長的",
+   "example_en": "She is the elder sister in the family.",
+   "example_zh": "她是家裡的年長姐姐。",
+   "n": 16
   },
   {
    "para": 5,
@@ -1031,12 +1031,12 @@
    "token_index": 1,
    "form": "elder",
    "word": "elder",
-   "pos": "adj.",
+   "pos": "n.",
    "unit_id": "IV-U20",
-   "gloss_zh": "年長的",
-   "example_en": "She is the elder sister in the family.",
-   "example_zh": "她是家裡的年長姐姐。",
-   "n": 16
+   "gloss_zh": "長輩",
+   "example_en": "The village elder is respected by all.",
+   "example_zh": "村裡的長者受到大家的尊敬。",
+   "n": 17
   },
   {
    "para": 5,
@@ -1059,7 +1059,7 @@
    "word": "model",
    "pos": "n.",
    "unit_id": "IV-U17",
-   "gloss_zh": "模範;模特",
+   "gloss_zh": "模範;模特兒",
    "example_en": "She's a famous model.",
    "example_zh": "她是一位著名的模特。",
    "n": 23
@@ -1674,7 +1674,7 @@
    "n": 8,
    "word": "elect",
    "pos": "v.",
-   "gloss_zh": "選舉;選擇",
+   "gloss_zh": "選舉; 選擇",
    "example_en": "They will elect a new president.",
    "example_zh": "他們將選舉一位新總統。",
    "used": true
@@ -1715,8 +1715,8 @@
    "word": "file",
    "pos": "n.",
    "gloss_zh": "文件夾",
-   "example_en": "Please file these documents.",
-   "example_zh": "請歸檔這些文件。",
+   "example_en": "She put the papers in a blue file.",
+   "example_zh": "她把文件放進一個藍色文件夾裡。",
    "used": true
   },
   {
@@ -1734,7 +1734,7 @@
    "n": 14,
    "word": "form",
    "pos": "v./n.",
-   "gloss_zh": "形成;表",
+   "gloss_zh": "形成;表格",
    "example_en": "Please fill out this form.",
    "example_zh": "請填寫這份表格。",
    "used": true
@@ -2014,7 +2014,7 @@
    "n": 23,
    "word": "model",
    "pos": "n.",
-   "gloss_zh": "模範;模特",
+   "gloss_zh": "模範;模特兒",
    "example_en": "She's a famous model.",
    "example_zh": "她是一位著名的模特。",
    "used": true

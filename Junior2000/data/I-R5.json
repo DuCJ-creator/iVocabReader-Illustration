@@ -291,8 +291,8 @@
      "zh": "一些家庭在假期到湖邊露營，睡在星空下的帳篷裡。"
     },
     {
-     "en": "We can hike through beautiful landscapes, surf in the ocean, or enjoy a swim in a lake, all while appreciating nature’s treasure.",
-     "zh": "我們可以健行穿越美麗的風景、在海裡衝浪，或在湖裡享受游泳，同時欣賞大自然的寶藏。"
+     "en": "We can hike through beautiful landscapes, surf in the ocean, or swim in a lake, all while appreciating nature’s treasure.",
+     "zh": "我們可以健行穿越美麗的風景、在海裡衝浪，或在湖裡游泳，同時欣賞大自然的寶藏。"
     },
     {
      "en": "By participating in these activities, we teach others to value and protect the environment.",
@@ -422,8 +422,8 @@
    "pos": "v.",
    "unit_id": "I-U21",
    "gloss_zh": "抵達;達到",
-   "example_en": "He reached for the top shelf.",
-   "example_zh": "他伸手去拿頂層的架子。",
+   "example_en": "We reached the top of the mountain at noon.",
+   "example_zh": "我們中午抵達了山頂。",
    "n": 2
   },
   {
@@ -447,10 +447,10 @@
    "word": "waste",
    "pos": "v./n.",
    "unit_id": "I-U23",
-   "gloss_zh": "浪費;廢棄物",
+   "gloss_zh": "浪費; 廢棄物",
    "example_en": "Don't waste your time on trivial things.",
    "example_zh": "不要浪費你的時間在瑣事上。",
-   "n": 23
+   "n": 24
   },
   {
    "para": 0,
@@ -526,8 +526,8 @@
    "pos": "v.",
    "unit_id": "I-U21",
    "gloss_zh": "拒絕",
-   "example_en": "He felt rejected when they didn't choose his idea.",
-   "example_zh": "當他們沒有選擇他的想法時，他感到被拒絕。",
+   "example_en": "She rejected his invitation politely.",
+   "example_zh": "她禮貌地拒絕了他的邀請。",
    "n": 9
   },
   {
@@ -682,8 +682,8 @@
    "pos": "v.",
    "unit_id": "I-U21",
    "gloss_zh": "修訂;改編",
-   "example_en": "I need to revise for my exams.",
-   "example_zh": "我需要為考試做準備。",
+   "example_en": "Please revise your essay before you hand it in.",
+   "example_zh": "交作文之前，請先修訂你的文章。",
    "n": 16
   },
   {
@@ -864,8 +864,8 @@
    "pos": "v.",
    "unit_id": "I-U22",
    "gloss_zh": "蔓延;擴散",
-   "example_en": "She spread the butter on the bread.",
-   "example_zh": "她在麵包上抹了黃油。",
+   "example_en": "The fire spread quickly through the forest.",
+   "example_zh": "火勢在森林裡迅速蔓延。",
    "n": 22
   },
   {
@@ -1048,7 +1048,7 @@
    "gloss_zh": "想要",
    "example_en": "I want to buy a new car.",
    "example_zh": "我想買一輛新車。",
-   "n": 21
+   "n": 22
   },
   {
    "para": 6,
@@ -1087,7 +1087,7 @@
    "gloss_zh": "拜訪;參觀",
    "example_en": "We're planning to visit Paris next summer.",
    "example_zh": "我們打算明年夏天去巴黎旅遊。",
-   "n": 17
+   "n": 18
   },
   {
    "para": 6,
@@ -1100,7 +1100,7 @@
    "gloss_zh": "追蹤;描繪",
    "example_en": "Can you trace the outline of your hand?",
    "example_zh": "你能描繪你手的輪廓嗎？",
-   "n": 8
+   "n": 9
   },
   {
    "para": 6,
@@ -1113,7 +1113,7 @@
    "gloss_zh": "(設)陷阱",
    "example_en": "The mouse got caught in the trap.",
    "example_zh": "老鼠被困在陷阱裡。",
-   "n": 9
+   "n": 10
   },
   {
    "para": 6,
@@ -1126,7 +1126,7 @@
    "gloss_zh": "使用",
    "example_en": "Please use the back entrance.",
    "example_zh": "請使用後門。",
-   "n": 16
+   "n": 17
   },
   {
    "para": 6,
@@ -1139,7 +1139,7 @@
    "gloss_zh": "上傳",
    "example_en": "Can you upload these files to the server?",
    "example_zh": "你能把這些文件上傳到服務器嗎？",
-   "n": 15
+   "n": 16
   },
   {
    "para": 6,
@@ -1204,7 +1204,7 @@
    "gloss_zh": "信任",
    "example_en": "I trust you to keep this secret.",
    "example_zh": "我相信你能保守這個秘密。",
-   "n": 12
+   "n": 13
   },
   {
    "para": 6,
@@ -1294,7 +1294,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "棒球",
    "example_en": "He plays baseball every weekend.",
-   "example_zh": "他每個周末都打棒球。",
+   "example_zh": "他每個週末都打棒球。",
    "n": 5
   },
   {
@@ -1346,7 +1346,7 @@
    "unit_id": "I-U25",
    "gloss_zh": "網球",
    "example_en": "He plays tennis with his friends every weekend.",
-   "example_zh": "他每個周末和朋友一起打網球。",
+   "example_zh": "他每個週末和朋友一起打網球。",
    "n": 23
   },
   {
@@ -1396,7 +1396,7 @@
    "word": "table tennis",
    "pos": "n.",
    "unit_id": "I-U25",
-   "gloss_zh": "桌球",
+   "gloss_zh": "乒乓球",
    "example_en": "They play table tennis in the garage.",
    "example_zh": "他們在車庫裡打桌球。",
    "n": 21
@@ -1541,7 +1541,7 @@
    "unit_id": "I-U25",
    "gloss_zh": "溜冰",
    "example_en": "They skate at the ice rink every weekend.",
-   "example_zh": "他們每個周末都在溜冰場溜冰。",
+   "example_zh": "他們每個週末都在溜冰場溜冰。",
    "n": 10
   },
   {
@@ -1553,8 +1553,8 @@
    "pos": "n.",
    "unit_id": "I-U25",
    "gloss_zh": "輪式溜冰鞋",
-   "example_en": "We used to roller skate together as kids.",
-   "example_zh": "我們小時候一起溜滑板。",
+   "example_en": "He put on his roller skates and went to the park.",
+   "example_zh": "他穿上輪式溜冰鞋，去了公園。",
    "n": 6
   },
   {
@@ -1906,7 +1906,7 @@
    "gloss_zh": "旅行",
    "example_en": "They love to travel to exotic places.",
    "example_zh": "他們喜歡去異國他鄉旅遊。",
-   "n": 10
+   "n": 11
   },
   {
    "para": 9,
@@ -1981,7 +1981,7 @@
    "word": "hike",
    "pos": "v./n.",
    "unit_id": "I-U24",
-   "gloss_zh": "健行;遠足",
+   "gloss_zh": "健行; 遠足",
    "example_en": "They went for a hike in the mountains.",
    "example_zh": "他們去山上遠足了。",
    "n": 26
@@ -2002,14 +2002,14 @@
   {
    "para": 9,
    "sent": 3,
-   "token_index": 13,
+   "token_index": 11,
    "form": "swim",
    "word": "swim",
-   "pos": "n.",
+   "pos": "v.",
    "unit_id": "I-U25",
-   "gloss_zh": "遊泳",
-   "example_en": "She enjoys a swim in the pool.",
-   "example_zh": "她喜歡在遊泳池遊泳。",
+   "gloss_zh": "游泳",
+   "example_en": "She likes to swim in the pool.",
+   "example_zh": "她喜歡在游泳池游泳。",
    "n": 19
   },
   {
@@ -2023,7 +2023,7 @@
    "gloss_zh": "珍愛;寶藏",
    "example_en": "She treasures her grandmother's ring.",
    "example_zh": "她珍惜她祖母的戒指。",
-   "n": 11
+   "n": 12
   },
   {
    "para": 9,
@@ -2049,7 +2049,7 @@
    "gloss_zh": "洗",
    "example_en": "Can you wash the dishes, please?",
    "example_zh": "你能洗一下碗碟嗎？",
-   "n": 22
+   "n": 23
   },
   {
    "para": 10,
@@ -2062,7 +2062,7 @@
    "gloss_zh": "澆水",
    "example_en": "Don't forget to water the plants.",
    "example_zh": "別忘了給植物澆水。",
-   "n": 24
+   "n": 25
   },
   {
    "para": 10,
@@ -2075,7 +2075,7 @@
    "gloss_zh": "揮舞;揮動",
    "example_en": "She waved goodbye as the train pulled away.",
    "example_zh": "火車駛離時，她揮手告別。",
-   "n": 25
+   "n": 26
   },
   {
    "para": 10,
@@ -2101,7 +2101,7 @@
    "gloss_zh": "獲勝;贏",
    "example_en": "They won the championship last year.",
    "example_zh": "他們去年贏得了錦標賽。",
-   "n": 26
+   "n": 27
   },
   {
    "para": 10,
@@ -2127,7 +2127,7 @@
    "gloss_zh": "希望",
    "example_en": "I wish you all the best in your new job.",
    "example_zh": "祝你在新工作中一切順利。",
-   "n": 27
+   "n": 28
   },
   {
    "para": 11,
@@ -2140,7 +2140,7 @@
    "gloss_zh": "吼叫",
    "example_en": "Please don't yell, it's rude.",
    "example_zh": "請不要大聲喊叫，這是不禮貌的。",
-   "n": 28
+   "n": 29
   },
   {
    "para": 11,
@@ -2153,7 +2153,7 @@
    "gloss_zh": "嘗試",
    "example_en": "I'll try my best to finish it on time.",
    "example_zh": "我會盡我最大的努力按時完成它。",
-   "n": 13
+   "n": 14
   },
   {
    "para": 11,
@@ -2164,9 +2164,9 @@
    "pos": "v.",
    "unit_id": "I-U23",
    "gloss_zh": "轉動",
-   "example_en": "Can you turn off the lights, please?",
-   "example_zh": "你能請關燈嗎？",
-   "n": 14
+   "example_en": "Turn the key to open the door.",
+   "example_zh": "轉動鑰匙來開門。",
+   "n": 15
   },
   {
    "para": 12,
@@ -2179,7 +2179,7 @@
    "gloss_zh": "等待",
    "example_en": "Please wait for me outside the store.",
    "example_zh": "請在店外等我。",
-   "n": 18
+   "n": 19
   },
   {
    "para": 12,
@@ -2192,7 +2192,7 @@
    "gloss_zh": "醒來",
    "example_en": "She wakes up early every morning.",
    "example_zh": "她每天早上都早早起床。",
-   "n": 19
+   "n": 20
   },
   {
    "para": 12,
@@ -2205,7 +2205,7 @@
    "gloss_zh": "走路",
    "example_en": "Let's walk to the park.",
    "example_zh": "讓我們走去公園。",
-   "n": 20
+   "n": 21
   }
  ],
  "vocabulary": [
@@ -2225,8 +2225,8 @@
    "word": "reach",
    "pos": "v.",
    "gloss_zh": "抵達;達到",
-   "example_en": "He reached for the top shelf.",
-   "example_zh": "他伸手去拿頂層的架子。",
+   "example_en": "We reached the top of the mountain at noon.",
+   "example_zh": "我們中午抵達了山頂。",
    "used": true
   },
   {
@@ -2295,8 +2295,8 @@
    "word": "reject",
    "pos": "v.",
    "gloss_zh": "拒絕",
-   "example_en": "He felt rejected when they didn't choose his idea.",
-   "example_zh": "當他們沒有選擇他的想法時，他感到被拒絕。",
+   "example_en": "She rejected his invitation politely.",
+   "example_zh": "她禮貌地拒絕了他的邀請。",
    "used": true
   },
   {
@@ -2365,8 +2365,8 @@
    "word": "revise",
    "pos": "v.",
    "gloss_zh": "修訂;改編",
-   "example_en": "I need to revise for my exams.",
-   "example_zh": "我需要為考試做準備。",
+   "example_en": "Please revise your essay before you hand it in.",
+   "example_zh": "交作文之前，請先修訂你的文章。",
    "used": true
   },
   {
@@ -2645,8 +2645,8 @@
    "word": "spread",
    "pos": "v.",
    "gloss_zh": "蔓延;擴散",
-   "example_en": "She spread the butter on the bread.",
-   "example_zh": "她在麵包上抹了黃油。",
+   "example_en": "The fire spread quickly through the forest.",
+   "example_zh": "火勢在森林裡迅速蔓延。",
    "used": true
   },
   {
@@ -2832,6 +2832,16 @@
   {
    "unit_id": "I-U23",
    "n": 8,
+   "word": "touch",
+   "pos": "v.",
+   "gloss_zh": "感動",
+   "example_en": "Her kind words touched me deeply.",
+   "example_zh": "她親切的話深深感動了我。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U23",
+   "n": 9,
    "word": "trace",
    "pos": "v.",
    "gloss_zh": "追蹤;描繪",
@@ -2841,7 +2851,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 9,
+   "n": 10,
    "word": "trap",
    "pos": "n./v.",
    "gloss_zh": "(設)陷阱",
@@ -2851,7 +2861,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 10,
+   "n": 11,
    "word": "travel",
    "pos": "v./n.",
    "gloss_zh": "旅行",
@@ -2861,7 +2871,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 11,
+   "n": 12,
    "word": "treasure",
    "pos": "v./n.",
    "gloss_zh": "珍愛;寶藏",
@@ -2871,7 +2881,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 12,
+   "n": 13,
    "word": "trust",
    "pos": "v.",
    "gloss_zh": "信任",
@@ -2881,7 +2891,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 13,
+   "n": 14,
    "word": "try",
    "pos": "v.",
    "gloss_zh": "嘗試",
@@ -2891,17 +2901,17 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 14,
+   "n": 15,
    "word": "turn",
    "pos": "v.",
    "gloss_zh": "轉動",
-   "example_en": "Can you turn off the lights, please?",
-   "example_zh": "你能請關燈嗎？",
+   "example_en": "Turn the key to open the door.",
+   "example_zh": "轉動鑰匙來開門。",
    "used": true
   },
   {
    "unit_id": "I-U23",
-   "n": 15,
+   "n": 16,
    "word": "upload",
    "pos": "v.",
    "gloss_zh": "上傳",
@@ -2911,7 +2921,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 16,
+   "n": 17,
    "word": "use",
    "pos": "v.",
    "gloss_zh": "使用",
@@ -2921,7 +2931,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 17,
+   "n": 18,
    "word": "visit",
    "pos": "v.",
    "gloss_zh": "拜訪;參觀",
@@ -2931,7 +2941,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 18,
+   "n": 19,
    "word": "wait",
    "pos": "v.",
    "gloss_zh": "等待",
@@ -2941,7 +2951,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 19,
+   "n": 20,
    "word": "wake",
    "pos": "v.",
    "gloss_zh": "醒來",
@@ -2951,7 +2961,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 20,
+   "n": 21,
    "word": "walk",
    "pos": "v.",
    "gloss_zh": "走路",
@@ -2961,7 +2971,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 21,
+   "n": 22,
    "word": "want",
    "pos": "v.",
    "gloss_zh": "想要",
@@ -2971,7 +2981,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 22,
+   "n": 23,
    "word": "wash",
    "pos": "v.",
    "gloss_zh": "洗",
@@ -2981,17 +2991,17 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 23,
+   "n": 24,
    "word": "waste",
    "pos": "v./n.",
-   "gloss_zh": "浪費;廢棄物",
+   "gloss_zh": "浪費; 廢棄物",
    "example_en": "Don't waste your time on trivial things.",
    "example_zh": "不要浪費你的時間在瑣事上。",
    "used": true
   },
   {
    "unit_id": "I-U23",
-   "n": 24,
+   "n": 25,
    "word": "water",
    "pos": "v.",
    "gloss_zh": "澆水",
@@ -3001,7 +3011,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 25,
+   "n": 26,
    "word": "wave",
    "pos": "v.",
    "gloss_zh": "揮舞;揮動",
@@ -3011,7 +3021,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 26,
+   "n": 27,
    "word": "win",
    "pos": "v.",
    "gloss_zh": "獲勝;贏",
@@ -3021,7 +3031,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 27,
+   "n": 28,
    "word": "wish",
    "pos": "v.",
    "gloss_zh": "希望",
@@ -3031,7 +3041,7 @@
   },
   {
    "unit_id": "I-U23",
-   "n": 28,
+   "n": 29,
    "word": "yell",
    "pos": "v.",
    "gloss_zh": "吼叫",
@@ -3086,7 +3096,7 @@
    "pos": "n.",
    "gloss_zh": "棒球",
    "example_en": "He plays baseball every weekend.",
-   "example_zh": "他每個周末都打棒球。",
+   "example_zh": "他每個週末都打棒球。",
    "used": true
   },
   {
@@ -3106,7 +3116,7 @@
    "pos": "n.",
    "gloss_zh": "保齡球",
    "example_en": "Let's go bowling this weekend.",
-   "example_zh": "這個周末我們去打保齡球吧。",
+   "example_zh": "這個週末我們去打保齡球吧。",
    "used": false
   },
   {
@@ -3294,7 +3304,7 @@
    "n": 26,
    "word": "hike",
    "pos": "v./n.",
-   "gloss_zh": "健行;遠足",
+   "gloss_zh": "健行; 遠足",
    "example_en": "They went for a hike in the mountains.",
    "example_zh": "他們去山上遠足了。",
    "used": true
@@ -3435,8 +3445,8 @@
    "word": "roller blade",
    "pos": "n.",
    "gloss_zh": "直排輪",
-   "example_en": "They enjoy roller blading in the park.",
-   "example_zh": "他們喜歡在公園裡溜直排輪。",
+   "example_en": "She bought a new pair of roller blades yesterday.",
+   "example_zh": "她昨天買了一雙新的直排輪。",
    "used": false
   },
   {
@@ -3445,8 +3455,8 @@
    "word": "roller skate",
    "pos": "n.",
    "gloss_zh": "輪式溜冰鞋",
-   "example_en": "We used to roller skate together as kids.",
-   "example_zh": "我們小時候一起溜滑板。",
+   "example_en": "He put on his roller skates and went to the park.",
+   "example_zh": "他穿上輪式溜冰鞋，去了公園。",
    "used": true
   },
   {
@@ -3486,7 +3496,7 @@
    "pos": "v.",
    "gloss_zh": "溜冰",
    "example_en": "They skate at the ice rink every weekend.",
-   "example_zh": "他們每個周末都在溜冰場溜冰。",
+   "example_zh": "他們每個週末都在溜冰場溜冰。",
    "used": true
   },
   {
@@ -3573,10 +3583,10 @@
    "unit_id": "I-U25",
    "n": 19,
    "word": "swim",
-   "pos": "n.",
-   "gloss_zh": "遊泳",
-   "example_en": "She enjoys a swim in the pool.",
-   "example_zh": "她喜歡在遊泳池遊泳。",
+   "pos": "v.",
+   "gloss_zh": "游泳",
+   "example_en": "She likes to swim in the pool.",
+   "example_zh": "她喜歡在游泳池游泳。",
    "used": true
   },
   {
@@ -3594,7 +3604,7 @@
    "n": 21,
    "word": "table tennis",
    "pos": "n.",
-   "gloss_zh": "桌球",
+   "gloss_zh": "乒乓球",
    "example_en": "They play table tennis in the garage.",
    "example_zh": "他們在車庫裡打桌球。",
    "used": true
@@ -3616,7 +3626,7 @@
    "pos": "n.",
    "gloss_zh": "網球",
    "example_en": "He plays tennis with his friends every weekend.",
-   "example_zh": "他每個周末和朋友一起打網球。",
+   "example_zh": "他每個週末和朋友一起打網球。",
    "used": true
   },
   {

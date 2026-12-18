@@ -477,7 +477,7 @@
    "unit_id": "III-U1",
    "gloss_zh": "烤",
    "example_en": "She loves to bake cookies on weekends.",
-   "example_zh": "她喜歡在周末烤餅乾。",
+   "example_zh": "她喜歡在週末烤餅乾。",
    "n": 4
   },
   {
@@ -540,7 +540,7 @@
    "word": "balcony",
    "pos": "n.",
    "unit_id": "III-U1",
-   "gloss_zh": "陽臺",
+   "gloss_zh": "陽台",
    "example_en": "They enjoy breakfast on the balcony.",
    "example_zh": "他們喜歡在陽臺上吃早餐。",
    "n": 5
@@ -865,7 +865,7 @@
    "word": "dresser",
    "pos": "n.",
    "unit_id": "III-U2",
-   "gloss_zh": "梳妝臺",
+   "gloss_zh": "梳妝台",
    "example_en": "She keeps her clothes in the dresser.",
    "example_zh": "她把衣服放在梳妝臺上。",
    "n": 15
@@ -1494,7 +1494,7 @@
    "pos": "v.",
    "gloss_zh": "烤",
    "example_en": "She loves to bake cookies on weekends.",
-   "example_zh": "她喜歡在周末烤餅乾。",
+   "example_zh": "她喜歡在週末烤餅乾。",
    "used": true
   },
   {
@@ -1502,7 +1502,7 @@
    "n": 5,
    "word": "balcony",
    "pos": "n.",
-   "gloss_zh": "陽臺",
+   "gloss_zh": "陽台",
    "example_en": "They enjoy breakfast on the balcony.",
    "example_zh": "他們喜歡在陽臺上吃早餐。",
    "used": true
@@ -1822,7 +1822,7 @@
    "n": 15,
    "word": "dresser",
    "pos": "n.",
-   "gloss_zh": "梳妝臺",
+   "gloss_zh": "梳妝台",
    "example_en": "She keeps her clothes in the dresser.",
    "example_zh": "她把衣服放在梳妝臺上。",
    "used": true

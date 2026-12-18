@@ -851,8 +851,8 @@
    "pos": "v.",
    "unit_id": "I-U15",
    "gloss_zh": "進入",
-   "example_en": "Please enter your password to access the system.",
-   "example_zh": "請輸入您的密碼以訪問系統。",
+   "example_en": "Please enter the classroom quietly.",
+   "example_zh": "請安靜地進入教室。",
    "n": 5
   },
   {
@@ -1098,8 +1098,8 @@
    "pos": "v.",
    "unit_id": "I-U13",
    "gloss_zh": "覆蓋",
-   "example_en": "Can you cover for me while I'm on vacation?",
-   "example_zh": "在我休假期間，你能替我看看嗎？",
+   "example_en": "Please cover the pot with a lid.",
+   "example_zh": "請用蓋子蓋住鍋子。",
    "n": 19
   },
   {
@@ -1501,8 +1501,8 @@
    "pos": "v.",
    "unit_id": "I-U14",
    "gloss_zh": "指揮",
-   "example_en": "Please direct your questions to the supervisor.",
-   "example_zh": "請把你的問題交給主管。",
+   "example_en": "She directed the school band at the concert.",
+   "example_zh": "她在音樂會上指揮學校樂團。",
    "n": 14
   },
   {
@@ -2244,8 +2244,8 @@
    "word": "cover",
    "pos": "v.",
    "gloss_zh": "覆蓋",
-   "example_en": "Can you cover for me while I'm on vacation?",
-   "example_zh": "在我休假期間，你能替我看看嗎？",
+   "example_en": "Please cover the pot with a lid.",
+   "example_zh": "請用蓋子蓋住鍋子。",
    "used": true
   },
   {
@@ -2414,8 +2414,8 @@
    "word": "direct",
    "pos": "v.",
    "gloss_zh": "指揮",
-   "example_en": "Please direct your questions to the supervisor.",
-   "example_zh": "請把你的問題交給主管。",
+   "example_en": "She directed the school band at the concert.",
+   "example_zh": "她在音樂會上指揮學校樂團。",
    "used": true
   },
   {
@@ -2534,8 +2534,8 @@
    "word": "enter",
    "pos": "v.",
    "gloss_zh": "進入",
-   "example_en": "Please enter your password to access the system.",
-   "example_zh": "請輸入您的密碼以訪問系統。",
+   "example_en": "Please enter the classroom quietly.",
+   "example_zh": "請安靜地進入教室。",
    "used": true
   },
   {

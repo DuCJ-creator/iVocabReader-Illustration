@@ -437,12 +437,12 @@
    "token_index": 9,
    "form": "plants",
    "word": "plant",
-   "pos": "n.",
+   "pos": "v.",
    "unit_id": "II-U16",
-   "gloss_zh": "植物",
-   "example_en": "The plant needs sunlight and water to grow.",
-   "example_zh": "植物需要陽光和水才能生長。",
-   "n": 11
+   "gloss_zh": "栽種",
+   "example_en": "We decided to plant some flowers in the garden.",
+   "example_zh": "我們決定在花園裡種些花。",
+   "n": 10
   },
   {
    "para": 0,
@@ -479,8 +479,8 @@
    "pos": "adv.",
    "unit_id": "II-U19",
    "gloss_zh": "大量;許多",
-   "example_en": "She has a lot of work to do.",
-   "example_zh": "她有很多工作要做。",
+   "example_en": "She reads a lot every day.",
+   "example_zh": "她每天讀很多書。",
    "n": 5
   },
   {
@@ -489,7 +489,7 @@
    "token_index": 4,
    "form": "do",
    "word": "do",
-   "pos": "aux.",
+   "pos": "Aux.",
    "unit_id": "II-U20",
    "gloss_zh": "做",
    "example_en": "Do you like ice cream?",
@@ -518,8 +518,8 @@
    "pos": "adv.",
    "unit_id": "II-U19",
    "gloss_zh": "少量;一點",
-   "example_en": "Could you add a little sugar, please?",
-   "example_zh": "請你加一點糖好嗎？",
+   "example_en": "I am a little tired today.",
+   "example_zh": "我今天有一點累。",
    "n": 4
   },
   {
@@ -528,9 +528,9 @@
    "token_index": 17,
    "form": "every",
    "word": "every",
-   "pos": "determ.",
+   "pos": "adj.",
    "unit_id": "II-U20",
-   "gloss_zh": "每一個",
+   "gloss_zh": "每個",
    "example_en": "He goes to the gym every day.",
    "example_zh": "他每天都去健身房。",
    "n": 24
@@ -609,8 +609,8 @@
    "pos": "prep.",
    "unit_id": "II-U19",
    "gloss_zh": "反對",
-   "example_en": "He leaned against the wall.",
-   "example_zh": "他靠在牆上。",
+   "example_en": "Are you against the plan?",
+   "example_zh": "你反對這個計畫嗎？",
    "n": 12
   },
   {
@@ -713,8 +713,8 @@
    "pos": "prep.",
    "unit_id": "II-U19",
    "gloss_zh": "在…的對面",
-   "example_en": "We walked across the bridge.",
-   "example_zh": "我們走過了橋。",
+   "example_en": "The bank is across the street.",
+   "example_zh": "銀行在街道的對面。",
    "n": 8
   },
   {
@@ -827,7 +827,7 @@
    "token_index": 0,
    "form": "Each",
    "word": "each",
-   "pos": "determ.",
+   "pos": "adj.",
    "unit_id": "II-U20",
    "gloss_zh": "每個",
    "example_en": "Each student received a certificate.",
@@ -1258,7 +1258,7 @@
    "word": "everyone",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "每個",
+   "gloss_zh": "每個人",
    "example_en": "Everyone attended the meeting.",
    "example_zh": "每個人都參加了會議。",
    "n": 25
@@ -1298,8 +1298,8 @@
    "pos": "adv.",
    "unit_id": "II-U20",
    "gloss_zh": "在…之前",
-   "example_en": "Please arrive before 9 AM.",
-   "example_zh": "請在早上九點之前到達。",
+   "example_en": "I have seen this movie before.",
+   "example_zh": "我以前看過這部電影。",
    "n": 2
   },
   {
@@ -1399,7 +1399,7 @@
    "token_index": 0,
    "form": "Anyone",
    "word": "anyone",
-   "pos": "n.",
+   "pos": "pron.",
    "unit_id": "II-U19",
    "gloss_zh": "任何人",
    "example_en": "Is anyone home?",
@@ -1454,8 +1454,8 @@
    "pos": "adv.",
    "unit_id": "II-U19",
    "gloss_zh": "像…一樣",
-   "example_en": "He worked as a teacher before.",
-   "example_zh": "他以前是個老師。",
+   "example_en": "He is as tall as his brother.",
+   "example_zh": "他和他哥哥一樣高。",
    "n": 29
   },
   {
@@ -1467,8 +1467,8 @@
    "pos": "n.",
    "unit_id": "II-U17",
    "gloss_zh": "空間",
-   "example_en": "Space exploration has led to many technological advances.",
-   "example_zh": "太空探索帶來了許多技術進步。",
+   "example_en": "There is enough space in the room for a desk.",
+   "example_zh": "房間裡有足夠的空間放一張書桌。",
    "n": 14
   },
   {
@@ -1493,8 +1493,8 @@
    "pos": "prep.",
    "unit_id": "II-U20",
    "gloss_zh": "在...旁邊",
-   "example_en": "He goes to work by bus.",
-   "example_zh": "他乘公車去上班。",
+   "example_en": "She sat by the window.",
+   "example_zh": "她坐在窗戶旁邊。",
    "n": 11
   },
   {
@@ -1532,8 +1532,8 @@
    "pos": "n.",
    "unit_id": "II-U18",
    "gloss_zh": "木材",
-   "example_en": "The cabin was nestled in the woods, surrounded by trees.",
-   "example_zh": "小屋坐落在樹林裡，被樹木環繞著。",
+   "example_en": "The table is made of wood.",
+   "example_zh": "這張桌子是用木材做的。",
    "n": 15
   },
   {
@@ -1584,8 +1584,8 @@
    "pos": "adv.",
    "unit_id": "II-U20",
    "gloss_zh": "也(不)",
-   "example_en": "You can have either tea or coffee.",
-   "example_zh": "你可以喝茶或咖啡。",
+   "example_en": "I don't like coffee, either.",
+   "example_zh": "我也不喜歡咖啡。",
    "n": 21
   },
   {
@@ -1594,7 +1594,7 @@
    "token_index": 0,
    "form": "A few",
    "word": "a few",
-   "pos": "adv.",
+   "pos": "adj.",
    "unit_id": "II-U19",
    "gloss_zh": "一些;幾個",
    "example_en": "She has a few friends.",
@@ -1672,12 +1672,12 @@
    "token_index": 6,
    "form": "plant",
    "word": "plant",
-   "pos": "v.",
+   "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "栽種",
-   "example_en": "We decided to plant some flowers in the garden.",
-   "example_zh": "我們決定在花園裡種些花。",
-   "n": 10
+   "gloss_zh": "植物",
+   "example_en": "The plant needs sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "n": 11
   },
   {
    "para": 7,
@@ -1737,7 +1737,7 @@
    "token_index": 6,
    "form": "could",
    "word": "could",
-   "pos": "aux.",
+   "pos": "Aux.",
    "unit_id": "II-U20",
    "gloss_zh": "能;可以",
    "example_en": "Could you please pass the salt?",
@@ -2102,8 +2102,8 @@
    "word": "space",
    "pos": "n.",
    "gloss_zh": "空間",
-   "example_en": "Space exploration has led to many technological advances.",
-   "example_zh": "太空探索帶來了許多技術進步。",
+   "example_en": "There is enough space in the room for a desk.",
+   "example_zh": "房間裡有足夠的空間放一張書桌。",
    "used": true
   },
   {
@@ -2322,8 +2322,8 @@
    "word": "wood",
    "pos": "n.",
    "gloss_zh": "木材",
-   "example_en": "The cabin was nestled in the woods, surrounded by trees.",
-   "example_zh": "小屋坐落在樹林裡，被樹木環繞著。",
+   "example_en": "The table is made of wood.",
+   "example_zh": "這張桌子是用木材做的。",
    "used": true
   },
   {
@@ -2390,7 +2390,7 @@
    "unit_id": "II-U19",
    "n": 3,
    "word": "a few",
-   "pos": "adv.",
+   "pos": "adj.",
    "gloss_zh": "一些;幾個",
    "example_en": "She has a few friends.",
    "example_zh": "她有一些朋友。",
@@ -2402,8 +2402,8 @@
    "word": "a little",
    "pos": "adv.",
    "gloss_zh": "少量;一點",
-   "example_en": "Could you add a little sugar, please?",
-   "example_zh": "請你加一點糖好嗎？",
+   "example_en": "I am a little tired today.",
+   "example_zh": "我今天有一點累。",
    "used": true
   },
   {
@@ -2412,8 +2412,8 @@
    "word": "a lot",
    "pos": "adv.",
    "gloss_zh": "大量;許多",
-   "example_en": "She has a lot of work to do.",
-   "example_zh": "她有很多工作要做。",
+   "example_en": "She reads a lot every day.",
+   "example_zh": "她每天讀很多書。",
    "used": true
   },
   {
@@ -2442,8 +2442,8 @@
    "word": "across",
    "pos": "prep.",
    "gloss_zh": "在…的對面",
-   "example_en": "We walked across the bridge.",
-   "example_zh": "我們走過了橋。",
+   "example_en": "The bank is across the street.",
+   "example_zh": "銀行在街道的對面。",
    "used": true
   },
   {
@@ -2482,8 +2482,8 @@
    "word": "against",
    "pos": "prep.",
    "gloss_zh": "反對",
-   "example_en": "He leaned against the wall.",
-   "example_zh": "他靠在牆上。",
+   "example_en": "Are you against the plan?",
+   "example_zh": "你反對這個計畫嗎？",
    "used": true
   },
   {
@@ -2610,7 +2610,7 @@
    "unit_id": "II-U19",
    "n": 25,
    "word": "anyone",
-   "pos": "n.",
+   "pos": "pron.",
    "gloss_zh": "任何人",
    "example_en": "Is anyone home?",
    "example_zh": "有人在家嗎？",
@@ -2652,8 +2652,8 @@
    "word": "as",
    "pos": "adv.",
    "gloss_zh": "像…一樣",
-   "example_en": "He worked as a teacher before.",
-   "example_zh": "他以前是個老師。",
+   "example_en": "He is as tall as his brother.",
+   "example_zh": "他和他哥哥一樣高。",
    "used": true
   },
   {
@@ -2682,8 +2682,8 @@
    "word": "before",
    "pos": "adv.",
    "gloss_zh": "在…之前",
-   "example_en": "Please arrive before 9 AM.",
-   "example_zh": "請在早上九點之前到達。",
+   "example_en": "I have seen this movie before.",
+   "example_zh": "我以前看過這部電影。",
    "used": true
   },
   {
@@ -2772,15 +2772,15 @@
    "word": "by",
    "pos": "prep.",
    "gloss_zh": "在...旁邊",
-   "example_en": "He goes to work by bus.",
-   "example_zh": "他乘公車去上班。",
+   "example_en": "She sat by the window.",
+   "example_zh": "她坐在窗戶旁邊。",
    "used": true
   },
   {
    "unit_id": "II-U20",
    "n": 12,
    "word": "could",
-   "pos": "aux.",
+   "pos": "Aux.",
    "gloss_zh": "能;可以",
    "example_en": "Could you please pass the salt?",
    "example_zh": "你可以請遞一下鹽嗎？",
@@ -2800,7 +2800,7 @@
    "unit_id": "II-U20",
    "n": 14,
    "word": "do",
-   "pos": "aux.",
+   "pos": "Aux.",
    "gloss_zh": "做",
    "example_en": "Do you like ice cream?",
    "example_zh": "你喜歡冰淇淋嗎？",
@@ -2860,7 +2860,7 @@
    "unit_id": "II-U20",
    "n": 20,
    "word": "each",
-   "pos": "determ.",
+   "pos": "adj.",
    "gloss_zh": "每個",
    "example_en": "Each student received a certificate.",
    "example_zh": "每個學生都收到了證書。",
@@ -2872,8 +2872,8 @@
    "word": "either",
    "pos": "adv.",
    "gloss_zh": "也(不)",
-   "example_en": "You can have either tea or coffee.",
-   "example_zh": "你可以喝茶或咖啡。",
+   "example_en": "I don't like coffee, either.",
+   "example_zh": "我也不喜歡咖啡。",
    "used": true
   },
   {
@@ -2900,8 +2900,8 @@
    "unit_id": "II-U20",
    "n": 24,
    "word": "every",
-   "pos": "determ.",
-   "gloss_zh": "每一個",
+   "pos": "adj.",
+   "gloss_zh": "每個",
    "example_en": "He goes to the gym every day.",
    "example_zh": "他每天都去健身房。",
    "used": true
@@ -2911,7 +2911,7 @@
    "n": 25,
    "word": "everyone",
    "pos": "n.",
-   "gloss_zh": "每個",
+   "gloss_zh": "每個人",
    "example_en": "Everyone attended the meeting.",
    "example_zh": "每個人都參加了會議。",
    "used": true

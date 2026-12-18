@@ -511,8 +511,8 @@
    "pos": "v.",
    "unit_id": "I-U18",
    "gloss_zh": "離開",
-   "example_en": "Don't leave your belongings unattended.",
-   "example_zh": "不要把你的物品無人看管。",
+   "example_en": "We leave home at seven every morning.",
+   "example_zh": "我們每天早上七點離開家。",
    "n": 10
   },
   {
@@ -693,8 +693,8 @@
    "pos": "v.",
    "unit_id": "I-U19",
    "gloss_zh": "錯過",
-   "example_en": "I miss my family when I'm away.",
-   "example_zh": "我離開時想念我的家人。",
+   "example_en": "Hurry up, or you will miss the bus.",
+   "example_zh": "快一點，不然你會錯過公車。",
    "n": 7
   },
   {
@@ -1161,8 +1161,8 @@
    "pos": "v.",
    "unit_id": "I-U16",
    "gloss_zh": "保衛;看守",
-   "example_en": "Security guards patrol the building at night.",
-   "example_zh": "保安在夜間巡邏建築物。",
+   "example_en": "Two soldiers guard the gate at night.",
+   "example_zh": "兩名士兵在夜間看守大門。",
    "n": 7
   },
   {
@@ -1187,8 +1187,8 @@
    "pos": "v.",
    "unit_id": "I-U20",
    "gloss_zh": "摘取;挑選",
-   "example_en": "He picked up the pen from the floor.",
-   "example_zh": "他從地板上撿起筆。",
+   "example_en": "She picked some apples from the tree.",
+   "example_zh": "她從樹上摘了一些蘋果。",
    "n": 4
   },
   {
@@ -1304,8 +1304,8 @@
    "pos": "v.",
    "unit_id": "I-U20",
    "gloss_zh": "取悅;請",
-   "example_en": "Could you please turn off the lights?",
-   "example_zh": "你能請關燈嗎？",
+   "example_en": "Her singing pleased everyone at the party.",
+   "example_zh": "她的歌聲讓派對上的每個人都很開心。",
    "n": 5
   },
   {
@@ -1382,8 +1382,8 @@
    "pos": "v.",
    "unit_id": "I-U16",
    "gloss_zh": "狩獵",
-   "example_en": "They went out to hunt for treasure.",
-   "example_zh": "他們出去尋找寶藏。",
+   "example_en": "People hunt deer in the forest in autumn.",
+   "example_zh": "人們在秋天到森林裡獵鹿。",
    "n": 22
   },
   {
@@ -1408,8 +1408,8 @@
    "pos": "v.",
    "unit_id": "I-U20",
    "gloss_zh": "通過",
-   "example_en": "Can you pass the salt, please?",
-   "example_zh": "你能請過鹽嗎？",
+   "example_en": "We pass a park on our way to school.",
+   "example_zh": "我們上學途中會經過一座公園。",
    "n": 2
   },
   {
@@ -1472,7 +1472,7 @@
    "word": "pump",
    "pos": "v./n.",
    "unit_id": "I-U20",
-   "gloss_zh": "抽送;打氣筒;抽水機",
+   "gloss_zh": "抽送; 打氣筒;抽水機",
    "example_en": "You need to pump up the bicycle tires.",
    "example_zh": "你需要給自行車輪子打氣。",
    "n": 16
@@ -1649,8 +1649,8 @@
    "word": "guard",
    "pos": "v.",
    "gloss_zh": "保衛;看守",
-   "example_en": "Security guards patrol the building at night.",
-   "example_zh": "保安在夜間巡邏建築物。",
+   "example_en": "Two soldiers guard the gate at night.",
+   "example_zh": "兩名士兵在夜間看守大門。",
    "used": true
   },
   {
@@ -1799,8 +1799,8 @@
    "word": "hunt",
    "pos": "v.",
    "gloss_zh": "狩獵",
-   "example_en": "They went out to hunt for treasure.",
-   "example_zh": "他們出去尋找寶藏。",
+   "example_en": "People hunt deer in the forest in autumn.",
+   "example_zh": "人們在秋天到森林裡獵鹿。",
    "used": true
   },
   {
@@ -2039,8 +2039,8 @@
    "word": "leave",
    "pos": "v.",
    "gloss_zh": "離開",
-   "example_en": "Don't leave your belongings unattended.",
-   "example_zh": "不要把你的物品無人看管。",
+   "example_en": "We leave home at seven every morning.",
+   "example_zh": "我們每天早上七點離開家。",
    "used": true
   },
   {
@@ -2179,8 +2179,8 @@
    "word": "miss",
    "pos": "v.",
    "gloss_zh": "錯過",
-   "example_en": "I miss my family when I'm away.",
-   "example_zh": "我離開時想念我的家人。",
+   "example_en": "Hurry up, or you will miss the bus.",
+   "example_zh": "快一點，不然你會錯過公車。",
    "used": true
   },
   {
@@ -2309,8 +2309,8 @@
    "word": "pass",
    "pos": "v.",
    "gloss_zh": "通過",
-   "example_en": "Can you pass the salt, please?",
-   "example_zh": "你能請過鹽嗎？",
+   "example_en": "We pass a park on our way to school.",
+   "example_zh": "我們上學途中會經過一座公園。",
    "used": true
   },
   {
@@ -2329,8 +2329,8 @@
    "word": "pick",
    "pos": "v.",
    "gloss_zh": "摘取;挑選",
-   "example_en": "He picked up the pen from the floor.",
-   "example_zh": "他從地板上撿起筆。",
+   "example_en": "She picked some apples from the tree.",
+   "example_zh": "她從樹上摘了一些蘋果。",
    "used": true
   },
   {
@@ -2339,8 +2339,8 @@
    "word": "please",
    "pos": "v.",
    "gloss_zh": "取悅;請",
-   "example_en": "Could you please turn off the lights?",
-   "example_zh": "你能請關燈嗎？",
+   "example_en": "Her singing pleased everyone at the party.",
+   "example_zh": "她的歌聲讓派對上的每個人都很開心。",
    "used": true
   },
   {
@@ -2448,7 +2448,7 @@
    "n": 16,
    "word": "pump",
    "pos": "v./n.",
-   "gloss_zh": "抽送;打氣筒;抽水機",
+   "gloss_zh": "抽送; 打氣筒;抽水機",
    "example_en": "You need to pump up the bicycle tires.",
    "example_zh": "你需要給自行車輪子打氣。",
    "used": true

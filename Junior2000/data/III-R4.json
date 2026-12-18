@@ -339,8 +339,8 @@
    "pos": "adj.",
    "unit_id": "III-U19",
    "gloss_zh": "早的",
-   "example_en": "He arrived early for the meeting.",
-   "example_zh": "他提早到達了會議室。",
+   "example_en": "He took an early bus to school.",
+   "example_zh": "他搭早班公車去學校。",
    "n": 1
   },
   {
@@ -443,8 +443,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "三（3）",
-   "example_en": "There are three apples on the table.",
-   "example_zh": "桌上有三個蘋果。",
+   "example_en": "Three is a small number.",
+   "example_zh": "三是一個小數字。",
    "n": 16
   },
   {
@@ -456,8 +456,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "七十(70)",
-   "example_en": "The temperature today is seventy degrees Fahrenheit.",
-   "example_zh": "今天的溫度是華氏七十度。",
+   "example_en": "Seventy is seven times ten.",
+   "example_zh": "七十是七的十倍。",
    "n": 5
   },
   {
@@ -544,12 +544,12 @@
    "token_index": 1,
    "form": "second",
    "word": "second",
-   "pos": "adj.",
+   "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "第二的",
-   "example_en": "Give me a second chance, please.",
-   "example_zh": "請給我一次機會。",
-   "n": 2
+   "gloss_zh": "秒",
+   "example_en": "Please wait a second.",
+   "example_zh": "請等一秒。",
+   "n": 1
   },
   {
    "para": 1,
@@ -612,8 +612,8 @@
    "pos": "adj.",
    "unit_id": "III-U19",
    "gloss_zh": "快的",
-   "example_en": "He drives too fast on the highway.",
-   "example_zh": "他在高速公路上開得太快。",
+   "example_en": "He drives a fast car.",
+   "example_zh": "他開一輛很快的車。",
    "n": 12
   },
   {
@@ -677,8 +677,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "七（7）",
-   "example_en": "There are seven days in a week.",
-   "example_zh": "一周有七天。",
+   "example_en": "Seven is my lucky number.",
+   "example_zh": "七是我的幸運數字。",
    "n": 3
   },
   {
@@ -781,8 +781,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "二（2）",
-   "example_en": "There are two dogs in the yard.",
-   "example_zh": "園子裡有兩隻狗。",
+   "example_en": "Two is the smallest even number.",
+   "example_zh": "二是最小的偶數。",
    "n": 20
   },
   {
@@ -846,8 +846,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "十二（12）",
-   "example_en": "There are twelve months in a year.",
-   "example_zh": "一年有十二個月。",
+   "example_en": "Twelve is one dozen.",
+   "example_zh": "十二就是一打。",
    "n": 18
   },
   {
@@ -859,8 +859,8 @@
    "pos": "adj.",
    "unit_id": "III-U16",
    "gloss_zh": "第三的",
-   "example_en": "He finished third in the swimming competition.",
-   "example_zh": "他在遊泳比賽中得了第三名。",
+   "example_en": "He won third place in the swimming competition.",
+   "example_zh": "他在游泳比賽中得到第三名。",
    "n": 12
   },
   {
@@ -872,8 +872,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "十六(16)",
-   "example_en": "There are sixteen candles on the cake.",
-   "example_zh": "蛋糕上有十六根蠟燭。",
+   "example_en": "Sixteen is an even number.",
+   "example_zh": "十六是偶數。",
    "n": 8
   },
   {
@@ -885,8 +885,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "六（6）",
-   "example_en": "There are six people in my family.",
-   "example_zh": "我的家裡有六個人。",
+   "example_en": "Six is my lucky number.",
+   "example_zh": "六是我的幸運數字。",
    "n": 7
   },
   {
@@ -898,8 +898,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "十（10）",
-   "example_en": "My brother is ten years old.",
-   "example_zh": "我弟弟十歲了。",
+   "example_en": "Ten is my favorite number.",
+   "example_zh": "十是我最喜歡的數字。",
    "n": 11
   },
   {
@@ -911,8 +911,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "二十(20)",
-   "example_en": "She bought twenty books at the bookstore.",
-   "example_zh": "她在書店買了二十本書。",
+   "example_en": "Twenty is two times ten.",
+   "example_zh": "二十是十的兩倍。",
    "n": 19
   },
   {
@@ -924,8 +924,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "十七(17)",
-   "example_en": "He celebrated his seventeenth birthday last week.",
-   "example_zh": "他上週慶祝了他的十七歲生日。",
+   "example_en": "Seventeen comes after sixteen.",
+   "example_zh": "十七在十六的後面。",
    "n": 4
   },
   {
@@ -1015,8 +1015,8 @@
    "pos": "adj.",
    "unit_id": "III-U19",
    "gloss_zh": "充足的",
-   "example_en": "She has had enough of his excuses.",
-   "example_zh": "她受夠了他的藉口。",
+   "example_en": "We have enough time to finish.",
+   "example_zh": "我們有足夠的時間完成。",
    "n": 5
   },
   {
@@ -1054,8 +1054,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "六十(60)",
-   "example_en": "She just turned sixty years old.",
-   "example_zh": "她剛滿六十歲。",
+   "example_en": "Sixty is ten more than fifty.",
+   "example_zh": "六十比五十多十。",
    "n": 9
   },
   {
@@ -1105,7 +1105,7 @@
    "word": "instant",
    "pos": "n./adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "瞬間;即時的",
+   "gloss_zh": "瞬間; 即時的",
    "example_en": "She made coffee in an instant.",
    "example_zh": "她立刻泡了咖啡。",
    "n": 12
@@ -1145,8 +1145,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "三十(30)",
-   "example_en": "The price of the shoes is thirty dollars.",
-   "example_zh": "這雙鞋的價格是三十美元。",
+   "example_en": "Thirty is three times ten.",
+   "example_zh": "三十是十的三倍。",
    "n": 14
   },
   {
@@ -1326,7 +1326,7 @@
    "word": "double",
    "pos": "adj./n.",
    "unit_id": "III-U18",
-   "gloss_zh": "雙重的;兩倍",
+   "gloss_zh": "雙重的; 兩倍",
    "example_en": "He ordered a double espresso.",
    "example_zh": "他點了一份雙份濃縮咖啡。",
    "n": 19
@@ -1402,9 +1402,9 @@
    "token_index": 1,
    "form": "else",
    "word": "else",
-   "pos": "adj.",
+   "pos": "adv.",
    "unit_id": "III-U19",
-   "gloss_zh": "另外的",
+   "gloss_zh": "其他",
    "example_en": "Do you have anything else to add?",
    "example_zh": "你還有其他要補充的嗎？",
    "n": 3
@@ -1522,8 +1522,8 @@
    "pos": "n.",
    "unit_id": "III-U16",
    "gloss_zh": "零（0）",
-   "example_en": "The temperature outside is zero degrees Celsius.",
-   "example_zh": "外面的溫度是零度。",
+   "example_en": "Zero means nothing.",
+   "example_zh": "零表示什麼都沒有。",
    "n": 22
   },
   {
@@ -1532,12 +1532,12 @@
    "token_index": 4,
    "form": "second",
    "word": "second",
-   "pos": "n.",
+   "pos": "adj.",
    "unit_id": "III-U16",
-   "gloss_zh": "秒",
-   "example_en": "He finished the race in second place.",
-   "example_zh": "他以第二名完成了比賽。",
-   "n": 1
+   "gloss_zh": "第二的",
+   "example_en": "Give me a second chance, please.",
+   "example_zh": "請給我一次機會。",
+   "n": 2
   },
   {
    "para": 10,
@@ -1560,8 +1560,8 @@
    "word": "second",
    "pos": "n.",
    "gloss_zh": "秒",
-   "example_en": "He finished the race in second place.",
-   "example_zh": "他以第二名完成了比賽。",
+   "example_en": "Please wait a second.",
+   "example_zh": "請等一秒。",
    "used": true
   },
   {
@@ -1580,8 +1580,8 @@
    "word": "seven",
    "pos": "n.",
    "gloss_zh": "七（7）",
-   "example_en": "There are seven days in a week.",
-   "example_zh": "一周有七天。",
+   "example_en": "Seven is my lucky number.",
+   "example_zh": "七是我的幸運數字。",
    "used": true
   },
   {
@@ -1590,8 +1590,8 @@
    "word": "seventeen",
    "pos": "n.",
    "gloss_zh": "十七(17)",
-   "example_en": "He celebrated his seventeenth birthday last week.",
-   "example_zh": "他上週慶祝了他的十七歲生日。",
+   "example_en": "Seventeen comes after sixteen.",
+   "example_zh": "十七在十六的後面。",
    "used": true
   },
   {
@@ -1600,8 +1600,8 @@
    "word": "seventy",
    "pos": "n.",
    "gloss_zh": "七十(70)",
-   "example_en": "The temperature today is seventy degrees Fahrenheit.",
-   "example_zh": "今天的溫度是華氏七十度。",
+   "example_en": "Seventy is seven times ten.",
+   "example_zh": "七十是七的十倍。",
    "used": true
   },
   {
@@ -1620,8 +1620,8 @@
    "word": "six",
    "pos": "n.",
    "gloss_zh": "六（6）",
-   "example_en": "There are six people in my family.",
-   "example_zh": "我的家裡有六個人。",
+   "example_en": "Six is my lucky number.",
+   "example_zh": "六是我的幸運數字。",
    "used": true
   },
   {
@@ -1630,8 +1630,8 @@
    "word": "sixteen",
    "pos": "n.",
    "gloss_zh": "十六(16)",
-   "example_en": "There are sixteen candles on the cake.",
-   "example_zh": "蛋糕上有十六根蠟燭。",
+   "example_en": "Sixteen is an even number.",
+   "example_zh": "十六是偶數。",
    "used": true
   },
   {
@@ -1640,8 +1640,8 @@
    "word": "sixty",
    "pos": "n.",
    "gloss_zh": "六十(60)",
-   "example_en": "She just turned sixty years old.",
-   "example_zh": "她剛滿六十歲。",
+   "example_en": "Sixty is ten more than fifty.",
+   "example_zh": "六十比五十多十。",
    "used": true
   },
   {
@@ -1660,8 +1660,8 @@
    "word": "ten",
    "pos": "n.",
    "gloss_zh": "十（10）",
-   "example_en": "My brother is ten years old.",
-   "example_zh": "我弟弟十歲了。",
+   "example_en": "Ten is my favorite number.",
+   "example_zh": "十是我最喜歡的數字。",
    "used": true
   },
   {
@@ -1670,8 +1670,8 @@
    "word": "third",
    "pos": "adj.",
    "gloss_zh": "第三的",
-   "example_en": "He finished third in the swimming competition.",
-   "example_zh": "他在遊泳比賽中得了第三名。",
+   "example_en": "He won third place in the swimming competition.",
+   "example_zh": "他在游泳比賽中得到第三名。",
    "used": true
   },
   {
@@ -1690,8 +1690,8 @@
    "word": "thirty",
    "pos": "n.",
    "gloss_zh": "三十(30)",
-   "example_en": "The price of the shoes is thirty dollars.",
-   "example_zh": "這雙鞋的價格是三十美元。",
+   "example_en": "Thirty is three times ten.",
+   "example_zh": "三十是十的三倍。",
    "used": true
   },
   {
@@ -1710,8 +1710,8 @@
    "word": "three",
    "pos": "n.",
    "gloss_zh": "三（3）",
-   "example_en": "There are three apples on the table.",
-   "example_zh": "桌上有三個蘋果。",
+   "example_en": "Three is a small number.",
+   "example_zh": "三是一個小數字。",
    "used": true
   },
   {
@@ -1730,8 +1730,8 @@
    "word": "twelve",
    "pos": "n.",
    "gloss_zh": "十二（12）",
-   "example_en": "There are twelve months in a year.",
-   "example_zh": "一年有十二個月。",
+   "example_en": "Twelve is one dozen.",
+   "example_zh": "十二就是一打。",
    "used": true
   },
   {
@@ -1740,8 +1740,8 @@
    "word": "twenty",
    "pos": "n.",
    "gloss_zh": "二十(20)",
-   "example_en": "She bought twenty books at the bookstore.",
-   "example_zh": "她在書店買了二十本書。",
+   "example_en": "Twenty is two times ten.",
+   "example_zh": "二十是十的兩倍。",
    "used": true
   },
   {
@@ -1750,8 +1750,8 @@
    "word": "two",
    "pos": "n.",
    "gloss_zh": "二（2）",
-   "example_en": "There are two dogs in the yard.",
-   "example_zh": "園子裡有兩隻狗。",
+   "example_en": "Two is the smallest even number.",
+   "example_zh": "二是最小的偶數。",
    "used": true
   },
   {
@@ -1770,8 +1770,8 @@
    "word": "zero",
    "pos": "n.",
    "gloss_zh": "零（0）",
-   "example_en": "The temperature outside is zero degrees Celsius.",
-   "example_zh": "外面的溫度是零度。",
+   "example_en": "Zero means nothing.",
+   "example_zh": "零表示什麼都沒有。",
    "used": true
   },
   {
@@ -2139,7 +2139,7 @@
    "n": 19,
    "word": "double",
    "pos": "adj./n.",
-   "gloss_zh": "雙重的;兩倍",
+   "gloss_zh": "雙重的; 兩倍",
    "example_en": "He ordered a double espresso.",
    "example_zh": "他點了一份雙份濃縮咖啡。",
    "used": true
@@ -2150,8 +2150,8 @@
    "word": "early",
    "pos": "adj.",
    "gloss_zh": "早的",
-   "example_en": "He arrived early for the meeting.",
-   "example_zh": "他提早到達了會議室。",
+   "example_en": "He took an early bus to school.",
+   "example_zh": "他搭早班公車去學校。",
    "used": true
   },
   {
@@ -2168,8 +2168,8 @@
    "unit_id": "III-U19",
    "n": 3,
    "word": "else",
-   "pos": "adj.",
-   "gloss_zh": "另外的",
+   "pos": "adv.",
+   "gloss_zh": "其他",
    "example_en": "Do you have anything else to add?",
    "example_zh": "你還有其他要補充的嗎？",
    "used": true
@@ -2190,8 +2190,8 @@
    "word": "enough",
    "pos": "adj.",
    "gloss_zh": "充足的",
-   "example_en": "She has had enough of his excuses.",
-   "example_zh": "她受夠了他的藉口。",
+   "example_en": "We have enough time to finish.",
+   "example_zh": "我們有足夠的時間完成。",
    "used": true
   },
   {
@@ -2260,8 +2260,8 @@
    "word": "fast",
    "pos": "adj.",
    "gloss_zh": "快的",
-   "example_en": "He drives too fast on the highway.",
-   "example_zh": "他在高速公路上開得太快。",
+   "example_en": "He drives a fast car.",
+   "example_zh": "他開一輛很快的車。",
    "used": true
   },
   {
@@ -2469,7 +2469,7 @@
    "n": 12,
    "word": "instant",
    "pos": "n./adj.",
-   "gloss_zh": "瞬間;即時的",
+   "gloss_zh": "瞬間; 即時的",
    "example_en": "She made coffee in an instant.",
    "example_zh": "她立刻泡了咖啡。",
    "used": true
