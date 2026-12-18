@@ -209,7 +209,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "convenient",
-    "zh": "方便的"
+    "zh": "方便的",
+    "example_en": "The new smartphone is very convenient to use.",
+    "example_zh": "新的智慧手機使用起來非常方便。"
    },
    {
     "marks": [
@@ -224,7 +226,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "magic",
-    "zh": "不可思議的；有魔力的"
+    "zh": "不可思議的；有魔力的",
+    "example_en": "The magician performed amazing tricks that seemed like real magic.",
+    "example_zh": "魔術師施展了驚人的把戲，看起來就像真正的魔術一樣。"
    },
    {
     "marks": [
@@ -239,7 +243,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "modern",
-    "zh": "現代的"
+    "zh": "現代的",
+    "example_en": "The modern technology has transformed our lives in many ways.",
+    "example_zh": "現代技術以多種方式改變了我們的生活。"
    },
    {
     "marks": [
@@ -254,7 +260,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "ordinary",
-    "zh": "平常的"
+    "zh": "平常的",
+    "example_en": "She led an ordinary life, going about her daily routines.",
+    "example_zh": "她過著平凡的生活，過著自己的日常生活。"
    },
    {
     "marks": [
@@ -269,7 +277,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "painful",
-    "zh": "痛的"
+    "zh": "痛的",
+    "example_en": "He suffered from a painful injury and needed medical attention.",
+    "example_zh": "他受了重傷，需要就醫。"
    },
    {
     "marks": [
@@ -284,7 +294,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "regular",
-    "zh": "通常的；定期的"
+    "zh": "通常的；定期的",
+    "example_en": "Regular exercise is important for maintaining good health.",
+    "example_zh": "定期鍛煉對於保持身體健康很重要。"
    },
    {
     "marks": [
@@ -299,7 +311,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "skinny",
-    "zh": "很瘦的"
+    "zh": "很瘦的",
+    "example_en": "She has a naturally skinny figure and doesn't need to watch her weight.",
+    "example_zh": "天生骨瘦如柴的她，根本不需要注意自己的體重。"
    },
    {
     "marks": [
@@ -314,7 +328,9 @@
     "n": 8,
     "pos": "v.",
     "word": "cart",
-    "zh": "用運貨車裝運"
+    "zh": "用運貨車裝運",
+    "example_en": "The warehouse worker carted the boxes to the loading dock for shipment.",
+    "example_zh": "倉庫工人將箱子推到裝卸碼頭裝運。"
    },
    {
     "marks": [
@@ -329,7 +345,9 @@
     "n": 9,
     "pos": "v.",
     "word": "charge",
-    "zh": "索價；充電"
+    "zh": "索價；充電",
+    "example_en": "The manager will charge the team with the responsibility of completing the project on time.",
+    "example_zh": "經理將責成團隊按時完成專案。"
    },
    {
     "marks": [
@@ -344,7 +362,9 @@
     "n": 10,
     "pos": "v.",
     "word": "debate",
-    "zh": "辯論"
+    "zh": "辯論",
+    "example_en": "The candidates will debate their positions on the key issues during the televised event.",
+    "example_zh": "候選人將在電視轉播的活動中辯論他們在關鍵問題上的立場。"
    },
    {
     "marks": [
@@ -359,7 +379,9 @@
     "n": 11,
     "pos": "v.",
     "word": "improve",
-    "zh": "改善"
+    "zh": "改善",
+    "example_en": "He worked hard to improve his skills and achieve success.",
+    "example_zh": "他努力工作以提高自己的技能並取得成功。"
    },
    {
     "marks": [
@@ -374,7 +396,9 @@
     "n": 12,
     "pos": "v.",
     "word": "tunnel",
-    "zh": "挖掘隧道"
+    "zh": "挖掘隧道",
+    "example_en": "The construction crew will tunnel through the mountain to create a new transportation route.",
+    "example_zh": "施工人員將在山上開挖隧道，開闢一條新的運輸線。"
    },
    {
     "marks": [
@@ -389,7 +413,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "anyway",
-    "zh": "不管怎樣"
+    "zh": "不管怎樣",
+    "example_en": "She decided to go anyway, despite the bad weather.",
+    "example_zh": "儘管天氣不好，她還是決定去。"
    },
    {
     "marks": [
@@ -404,7 +430,9 @@
     "n": 14,
     "pos": "prep.",
     "word": "minus",
-    "zh": "減（去）；零下"
+    "zh": "減（去）；零下",
+    "example_en": "The temperature dropped to minus 28 degrees centigrade.",
+    "example_zh": "氣溫降至負28攝氏度。"
    },
    {
     "marks": [
@@ -419,7 +447,9 @@
     "n": 15,
     "pos": "n.",
     "word": "beef",
-    "zh": "牛肉"
+    "zh": "牛肉",
+    "example_en": "He ordered a juicy beef steak for dinner.",
+    "example_zh": "晚餐他點了一份多汁的牛排。"
    },
    {
     "marks": [
@@ -434,7 +464,9 @@
     "n": 16,
     "pos": "n.",
     "word": "chin",
-    "zh": "下巴"
+    "zh": "下巴",
+    "example_en": "He had a dimple on his chin, which added to his charm.",
+    "example_zh": "他下巴上有個酒窩，更增添了他的魅力。"
    },
    {
     "marks": [
@@ -449,7 +481,9 @@
     "n": 17,
     "pos": "n.",
     "word": "debate",
-    "zh": "辯論"
+    "zh": "辯論",
+    "example_en": "The candidates engaged in a lively debate during the election campaign.",
+    "example_zh": "競選期間，候選人進行了熱烈的辯論。"
    },
    {
     "marks": [
@@ -464,7 +498,9 @@
     "n": 18,
     "pos": "n.",
     "word": "freedom",
-    "zh": "自由"
+    "zh": "自由",
+    "example_en": "Freedom of speech is a fundamental right in a democratic society.",
+    "example_zh": "言論自由是民主社會的一項基本權利。"
    },
    {
     "marks": [
@@ -479,7 +515,9 @@
     "n": 19,
     "pos": "n.",
     "word": "main",
-    "zh": "總管道；主要部分；要點"
+    "zh": "總管道；主要部分；要點",
+    "example_en": "The house is not yet connected to the mains.",
+    "example_zh": "這房子還沒有通水電。"
    },
    {
     "marks": [
@@ -494,7 +532,9 @@
     "n": 20,
     "pos": "n.",
     "word": "mask",
-    "zh": "面具"
+    "zh": "面具",
+    "example_en": "She wore a mask to protect herself from the dust.",
+    "example_zh": "她戴著口罩以防灰塵進入。"
    },
    {
     "marks": [
@@ -509,7 +549,9 @@
     "n": 21,
     "pos": "n.",
     "word": "musician",
-    "zh": "音樂家"
+    "zh": "音樂家",
+    "example_en": "He is a talented musician who plays multiple instruments.",
+    "example_zh": "他是一位才華橫溢的音樂家，會演奏多種樂器。"
    },
    {
     "marks": [
@@ -524,7 +566,9 @@
     "n": 22,
     "pos": "n.",
     "word": "package",
-    "zh": "包裹"
+    "zh": "包裹",
+    "example_en": "She received a package in the mail, eagerly opening it.",
+    "example_zh": "她收到郵寄來的包裹，迫不及待地開啟。"
    },
    {
     "marks": [
@@ -539,7 +583,9 @@
     "n": 23,
     "pos": "n.",
     "word": "partner",
-    "zh": "夥伴"
+    "zh": "夥伴",
+    "example_en": "He worked closely with his business partner to achieve their goals.",
+    "example_zh": "他與他的商業夥伴密切合作以實現他們的目標。"
    },
    {
     "marks": [
@@ -554,7 +600,9 @@
     "n": 24,
     "pos": "n.",
     "word": "storm",
-    "zh": "暴風雨"
+    "zh": "暴風雨",
+    "example_en": "The storm brought heavy rain and strong winds.",
+    "example_zh": "風暴帶來了大雨和強風。"
    },
    {
     "marks": [
@@ -569,7 +617,9 @@
     "n": 25,
     "pos": "n.",
     "word": "vocabulary",
-    "zh": "字彙"
+    "zh": "字彙",
+    "example_en": "Building a strong vocabulary is essential for effective communication.",
+    "example_zh": "建立強大的詞彙量對於有效溝通至關重要。"
    }
   ]
  }

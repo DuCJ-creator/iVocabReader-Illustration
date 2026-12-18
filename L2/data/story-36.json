@@ -205,7 +205,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "chemical",
-    "zh": "化學的"
+    "zh": "化學的",
+    "example_en": "The chemical reaction produced a strong smell in the laboratory.",
+    "example_zh": "化學反應在實驗室裡產生了強烈的氣味。"
    },
    {
     "marks": [
@@ -220,7 +222,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "neat",
-    "zh": "整潔的；整齊的"
+    "zh": "整潔的；整齊的",
+    "example_en": "She keeps her desk neat and organized.",
+    "example_zh": "她保持辦公桌整潔有序。"
    },
    {
     "marks": [
@@ -235,7 +239,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "willing",
-    "zh": "願意的"
+    "zh": "願意的",
+    "example_en": "He is always willing to lend a helping hand to others.",
+    "example_zh": "他總是願意向別人伸出援助之手。"
    },
    {
     "marks": [
@@ -250,7 +256,9 @@
     "n": 4,
     "pos": "v.",
     "word": "insist",
-    "zh": "堅持"
+    "zh": "堅持",
+    "example_en": "Despite the objections, she insisted on her decision.",
+    "example_zh": "儘管遭到反對，她還是堅持自己的決定。"
    },
    {
     "marks": [
@@ -265,7 +273,9 @@
     "n": 5,
     "pos": "v.",
     "word": "pat",
-    "zh": "輕拍"
+    "zh": "輕拍",
+    "example_en": "He patted the dog on its head gently as a gesture of affection.",
+    "example_zh": "他拍了拍狗的頭，以示關愛。"
    },
    {
     "marks": [
@@ -280,7 +290,9 @@
     "n": 6,
     "pos": "v.",
     "word": "pipe",
-    "zh": "用管道輸送；吹奏管樂；尖聲叫嚷"
+    "zh": "用管道輸送；吹奏管樂；尖聲叫嚷",
+    "example_en": "The plumber will pipe the new water line into the house.",
+    "example_zh": "水管工會將新的供水管線輸送到房屋中。"
    },
    {
     "marks": [
@@ -295,7 +307,9 @@
     "n": 7,
     "pos": "v.",
     "word": "sink",
-    "zh": "沉下；陷於"
+    "zh": "沉下；陷於",
+    "example_en": "The ship sank in the storm.",
+    "example_zh": "在暴風雨中，船沈沒了。"
    },
    {
     "marks": [
@@ -310,7 +324,9 @@
     "n": 8,
     "pos": "v.",
     "word": "target",
-    "zh": "把……作為目標（或對象）"
+    "zh": "把……作為目標（或對象）",
+    "example_en": "The archer carefully targeted the dartboard and released the dart.",
+    "example_zh": "弓箭手小心翼翼地瞄準飛鏢靶，放出了飛鏢。"
    },
    {
     "marks": [
@@ -325,7 +341,9 @@
     "n": 9,
     "pos": "v.",
     "word": "trust",
-    "zh": "信任"
+    "zh": "信任",
+    "example_en": "I trust my best friend to always be there for me.",
+    "example_zh": "我相信我最好的朋友會一直在我身邊。"
    },
    {
     "marks": [
@@ -340,7 +358,9 @@
     "n": 10,
     "pos": "n.",
     "word": "amount",
-    "zh": "數量；總數"
+    "zh": "數量；總數",
+    "example_en": "The recipe requires a small amount of sugar.",
+    "example_zh": "該食譜需要少量糖。"
    },
    {
     "marks": [
@@ -355,7 +375,9 @@
     "n": 11,
     "pos": "n.",
     "word": "bill",
-    "zh": "帳單；鈔票"
+    "zh": "帳單；鈔票",
+    "example_en": "He received a bill for the services rendered.",
+    "example_zh": "他收到了所提供服務的賬單。"
    },
    {
     "marks": [
@@ -370,7 +392,9 @@
     "n": 12,
     "pos": "n.",
     "word": "climate",
-    "zh": "氣候"
+    "zh": "氣候",
+    "example_en": "The climate in this region is characterized by hot summers and mild winters.",
+    "example_zh": "該地區的氣候特點是夏季炎熱，冬季溫和。"
    },
    {
     "marks": [
@@ -385,7 +409,9 @@
     "n": 13,
     "pos": "n.",
     "word": "curtain",
-    "zh": "窗簾；（舞台上的）幕"
+    "zh": "窗簾；（舞台上的）幕",
+    "example_en": "She pulled the curtain to block out the sunlight.",
+    "example_zh": "她拉上窗簾擋住陽光。"
    },
    {
     "marks": [
@@ -400,7 +426,9 @@
     "n": 14,
     "pos": "n.",
     "word": "doubt",
-    "zh": "懷疑"
+    "zh": "懷疑",
+    "example_en": "He had some doubt about the validity of the information.",
+    "example_zh": "他對這些資訊的真實性有些懷疑。"
    },
    {
     "marks": [
@@ -415,7 +443,9 @@
     "n": 15,
     "pos": "n.",
     "word": "eyebrow",
-    "zh": "眉；眉毛"
+    "zh": "眉；眉毛",
+    "example_en": "She raised an eyebrow in surprise at the unexpected news.",
+    "example_zh": "聽到這突如其來的訊息，她驚訝地挑了挑眉毛。"
    },
    {
     "marks": [
@@ -430,7 +460,9 @@
     "n": 16,
     "pos": "n.",
     "word": "ladybug",
-    "zh": "瓢蟲"
+    "zh": "瓢蟲",
+    "example_en": "The little ladybug crawled along the leaf.",
+    "example_zh": "小瓢蟲沿著樹葉爬行。"
    },
    {
     "marks": [
@@ -445,7 +477,9 @@
     "n": 17,
     "pos": "n.",
     "word": "language",
-    "zh": "語言"
+    "zh": "語言",
+    "example_en": "Learning a new language can be challenging but rewarding.",
+    "example_zh": "學習一門新語言可能具有挑戰性，但也是有益的。"
    },
    {
     "marks": [
@@ -460,7 +494,9 @@
     "n": 18,
     "pos": "n.",
     "word": "limit",
-    "zh": "限度"
+    "zh": "限度",
+    "example_en": "There is a limit to how much one person can handle.",
+    "example_zh": "一個人的承受能力是有限度的。"
    },
    {
     "marks": [
@@ -475,7 +511,9 @@
     "n": 19,
     "pos": "n.",
     "word": "team",
-    "zh": "隊；團隊"
+    "zh": "隊；團隊",
+    "example_en": "They worked together as a team to achieve their goals.",
+    "example_zh": "他們作為一個團隊一起工作以實現他們的目標。"
    }
   ]
  }

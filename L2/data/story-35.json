@@ -218,7 +218,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "naughty",
-    "zh": "頑皮的"
+    "zh": "頑皮的",
+    "example_en": "The naughty child was always getting into trouble.",
+    "example_zh": "這個調皮的孩子總是惹麻煩。"
    },
    {
     "marks": [
@@ -233,7 +235,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "sunny",
-    "zh": "晴朗的"
+    "zh": "晴朗的",
+    "example_en": "It's a sunny day, perfect for a picnic.",
+    "example_zh": "這是一個陽光明媚的日子，非常適合野餐。"
    },
    {
     "marks": [
@@ -248,7 +252,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "talkative",
-    "zh": "健談的；好說話的"
+    "zh": "健談的；好說話的",
+    "example_en": "She is a talkative person who enjoys engaging in conversations.",
+    "example_zh": "她是一個健談的人，喜歡參與對話。"
    },
    {
     "marks": [
@@ -263,7 +269,9 @@
     "n": 4,
     "pos": "v.",
     "word": "button",
-    "zh": "扣鈕扣"
+    "zh": "扣鈕扣",
+    "example_en": "She buttoned up her coat to keep warm in the chilly weather.",
+    "example_zh": "她扣好外套的釦子，以在寒冷的天氣裡保暖。"
    },
    {
     "marks": [
@@ -278,7 +286,9 @@
     "n": 5,
     "pos": "v.",
     "word": "contact",
-    "zh": "接觸；聯繫"
+    "zh": "接觸；聯繫",
+    "example_en": "I will contact you as soon as I have more information about the meeting.",
+    "example_zh": "一旦我獲得有關會議的更多資訊，我會盡快與您聯絡。"
    },
    {
     "marks": [
@@ -293,7 +303,9 @@
     "n": 6,
     "pos": "v.",
     "word": "hunt",
-    "zh": "追獵"
+    "zh": "追獵",
+    "example_en": "The predator stealthily hunts its prey in the dense forest.",
+    "example_zh": "捕食者在茂密的森林中偷偷捕獵。"
    },
    {
     "marks": [
@@ -308,7 +320,9 @@
     "n": 7,
     "pos": "v.",
     "word": "lick",
-    "zh": "舔"
+    "zh": "舔",
+    "example_en": "The dog licked my hand as a sign of affection.",
+    "example_zh": "狗舔我的手，表示愛意。"
    },
    {
     "marks": [
@@ -323,7 +337,9 @@
     "n": 8,
     "pos": "v.",
     "word": "organize",
-    "zh": "使有條理；安排"
+    "zh": "使有條理；安排",
+    "example_en": "She likes to organize her belongings in neat and tidy arrangements.",
+    "example_zh": "她喜歡把自己的東西整理得井井有條。"
    },
    {
     "marks": [
@@ -338,7 +354,9 @@
     "n": 9,
     "pos": "v.",
     "word": "photograph",
-    "zh": "拍照"
+    "zh": "拍照",
+    "example_en": "The photographer will photograph the stunning sunset at the beach.",
+    "example_zh": "攝影師將在海灘上拍攝令人驚嘆的日落。"
    },
    {
     "marks": [
@@ -353,7 +371,9 @@
     "n": 10,
     "pos": "v.",
     "word": "quit",
-    "zh": "放棄；停止"
+    "zh": "放棄；停止",
+    "example_en": "She decided to quit her job and pursue her passion.",
+    "example_zh": "她決定辭掉工作，追求自己的熱情。"
    },
    {
     "marks": [
@@ -368,7 +388,9 @@
     "n": 11,
     "pos": "v.",
     "word": "reply",
-    "zh": "回答"
+    "zh": "回答",
+    "example_en": "I will reply to your email as soon as possible.",
+    "example_zh": "我會盡快回復您的郵件。"
    },
    {
     "marks": [
@@ -383,7 +405,9 @@
     "n": 12,
     "pos": "v.",
     "word": "sandwich",
-    "zh": "將……夾在中間"
+    "zh": "將……夾在中間",
+    "example_en": "She skillfully sandwiched the layers of cake with creamy frosting.",
+    "example_zh": "她巧妙地將蛋糕層層夾在奶油糖霜中。"
    },
    {
     "marks": [
@@ -398,7 +422,9 @@
     "n": 13,
     "pos": "v.",
     "word": "tour",
-    "zh": "參觀；巡迴演出"
+    "zh": "參觀；巡迴演出",
+    "example_en": "The band will tour around the country, performing in different cities.",
+    "example_zh": "樂隊將在全國巡迴演出，在不同的城市演出。"
    },
    {
     "marks": [
@@ -413,7 +439,9 @@
     "n": 14,
     "pos": "n.",
     "word": "clay",
-    "zh": "黏土"
+    "zh": "黏土",
+    "example_en": "She sculpted a vase out of clay.",
+    "example_zh": "她用粘土雕刻了一個花瓶。"
    },
    {
     "marks": [
@@ -428,7 +456,9 @@
     "n": 15,
     "pos": "n.",
     "word": "corner",
-    "zh": "角落"
+    "zh": "角落",
+    "example_en": "He sat in the corner of the room, quietly reading a book.",
+    "example_zh": "他坐在房間的角落裡，靜靜地看書。"
    },
    {
     "marks": [
@@ -443,7 +473,9 @@
     "n": 16,
     "pos": "n.",
     "word": "direction",
-    "zh": "方向；指示"
+    "zh": "方向；指示",
+    "example_en": "Can you give me directions to the nearest post office?",
+    "example_zh": "你能告訴我去最近的郵局的路嗎？"
    },
    {
     "marks": [
@@ -458,7 +490,9 @@
     "n": 17,
     "pos": "n.",
     "word": "ending",
-    "zh": "結局"
+    "zh": "結局",
+    "example_en": "The book had a surprising ending that left readers in awe.",
+    "example_zh": "這本書有一個出人意料的結局，讓讀者驚嘆不已。"
    },
    {
     "marks": [
@@ -473,7 +507,9 @@
     "n": 18,
     "pos": "n.",
     "word": "expert",
-    "zh": "專家；能手"
+    "zh": "專家；能手",
+    "example_en": "He is an expert in his field and has extensive knowledge.",
+    "example_zh": "他是所在領域的專家，知識淵博。"
    },
    {
     "marks": [
@@ -488,7 +524,9 @@
     "n": 19,
     "pos": "n.",
     "word": "festival",
-    "zh": "節日；慶典"
+    "zh": "節日；慶典",
+    "example_en": "The town celebrated the annual festival with music and dancing.",
+    "example_zh": "該鎮以音樂和舞蹈慶祝一年一度的節日。"
    },
    {
     "marks": [
@@ -503,7 +541,9 @@
     "n": 20,
     "pos": "n.",
     "word": "giraffe",
-    "zh": "長頸鹿"
+    "zh": "長頸鹿",
+    "example_en": "The giraffe gracefully stretched its long neck to reach the leaves.",
+    "example_zh": "長頸鹿優雅地伸長脖子去夠樹葉。"
    },
    {
     "marks": [
@@ -518,7 +558,9 @@
     "n": 21,
     "pos": "n.",
     "word": "goal",
-    "zh": "目標；球門"
+    "zh": "目標；球門",
+    "example_en": "His goal is to become a successful entrepreneur.",
+    "example_zh": "他的目標是成為一名成功的企業家。"
    },
    {
     "marks": [
@@ -533,7 +575,9 @@
     "n": 22,
     "pos": "n.",
     "word": "instance",
-    "zh": "例子"
+    "zh": "例子",
+    "example_en": "For instance, let's consider the case of a student studying abroad.",
+    "example_zh": "例如，讓我們考慮一個學生出國留學的情況。"
    },
    {
     "marks": [
@@ -548,7 +592,9 @@
     "n": 23,
     "pos": "n.",
     "word": "mango",
-    "zh": "芒果"
+    "zh": "芒果",
+    "example_en": "The ripe mango was juicy and sweet.",
+    "example_zh": "成熟的芒果多汁甜美。"
    },
    {
     "marks": [
@@ -563,7 +609,9 @@
     "n": 24,
     "pos": "n.",
     "word": "meaning",
-    "zh": "意義"
+    "zh": "意義",
+    "example_en": "What is the meaning behind this ancient symbol?",
+    "example_zh": "這個古老符號背後的含義是什麼？"
    },
    {
     "marks": [
@@ -578,7 +626,9 @@
     "n": 25,
     "pos": "n.",
     "word": "metal",
-    "zh": "金屬"
+    "zh": "金屬",
+    "example_en": "The sculpture was made of shiny metal.",
+    "example_zh": "雕塑是由閃亮的金屬製成的。"
    },
    {
     "marks": [
@@ -593,7 +643,9 @@
     "n": 26,
     "pos": "n.",
     "word": "organization",
-    "zh": "組織"
+    "zh": "組織",
+    "example_en": "The organization is committed to helping those in need.",
+    "example_zh": "該組織致力於幫助有需要的人。"
    },
    {
     "marks": [
@@ -608,7 +660,9 @@
     "n": 27,
     "pos": "n.",
     "word": "pepper",
-    "zh": "胡椒；辣椒"
+    "zh": "胡椒；辣椒",
+    "example_en": "She added a sprinkle of pepper to enhance the flavor of the dish.",
+    "example_zh": "她加了一點胡椒粉來增加這道菜的味道。"
    },
    {
     "marks": [
@@ -623,7 +677,9 @@
     "n": 28,
     "pos": "n.",
     "word": "plate",
-    "zh": "盤；碟"
+    "zh": "盤；碟",
+    "example_en": "The waiter placed the delicious meal on the plate.",
+    "example_zh": "服務員把美味的飯菜放在盤子裡。"
    },
    {
     "marks": [
@@ -638,7 +694,9 @@
     "n": 29,
     "pos": "n.",
     "word": "stamp",
-    "zh": "郵票；印章"
+    "zh": "郵票；印章",
+    "example_en": "He collected stamps from different countries as a hobby.",
+    "example_zh": "他的愛好是收集不同國家的郵票。"
    },
    {
     "marks": [
@@ -653,7 +711,9 @@
     "n": 30,
     "pos": "n.",
     "word": "vote",
-    "zh": "選舉；表決；選票"
+    "zh": "選舉；表決；選票",
+    "example_en": "The candidate got more than 20,000 votes in the local elections.",
+    "example_zh": "這個候選人在地方選舉中獲得超過兩萬張選票。"
    },
    {
     "marks": [
@@ -668,7 +728,9 @@
     "n": 31,
     "pos": "n.",
     "word": "wolf",
-    "zh": "狼"
+    "zh": "狼",
+    "example_en": "The wolf howled at the moon in the distance.",
+    "example_zh": "狼對著遠處的月亮嚎叫。"
    }
   ]
  }

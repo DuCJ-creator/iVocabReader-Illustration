@@ -222,7 +222,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "golden",
-    "zh": "金色的"
+    "zh": "金色的",
+    "example_en": "She received a golden medal for her outstanding performance.",
+    "example_zh": "她因出色的表現獲得了金牌。"
    },
    {
     "marks": [
@@ -237,7 +239,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "serious",
-    "zh": "嚴肅的；嚴重的；認真的"
+    "zh": "嚴肅的；嚴重的；認真的",
+    "example_en": "He had a serious expression on his face as he discussed the issue.",
+    "example_zh": "談起這個問題時，他臉上的表情很嚴肅。"
    },
    {
     "marks": [
@@ -252,7 +256,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "wonderful",
-    "zh": "很棒的；奇妙的"
+    "zh": "很棒的；奇妙的",
+    "example_en": "It was a wonderful experience to explore the beautiful countryside.",
+    "example_zh": "探索美麗的鄉村是一次美妙的經歷。"
    },
    {
     "marks": [
@@ -267,7 +273,9 @@
     "n": 4,
     "pos": "v.",
     "word": "club",
-    "zh": "募集；捐獻；集資；用棍棒打"
+    "zh": "募集；捐獻；集資；用棍棒打",
+    "example_en": "They clubbed together to buy a new computer for the class.",
+    "example_zh": "他們集資為班級買了一個新的電腦。"
    },
    {
     "marks": [
@@ -282,7 +290,9 @@
     "n": 5,
     "pos": "v.",
     "word": "detect",
-    "zh": "查出"
+    "zh": "查出",
+    "example_en": "The detective used his skills to detect the hidden clues.",
+    "example_zh": "偵探利用他的技能偵破了隱藏的線索。"
    },
    {
     "marks": [
@@ -297,7 +307,9 @@
     "n": 6,
     "pos": "v.",
     "word": "dial",
-    "zh": "撥(電話號碼)"
+    "zh": "撥(電話號碼)",
+    "example_en": "She dialed the phone number to make a call.",
+    "example_zh": "她撥通了電話號碼。"
    },
    {
     "marks": [
@@ -312,7 +324,9 @@
     "n": 7,
     "pos": "v.",
     "word": "glue",
-    "zh": "黏住；緊附"
+    "zh": "黏住；緊附",
+    "example_en": "He glued the pieces of paper together.",
+    "example_zh": "他用膠水把紙片粘在一起。"
    },
    {
     "marks": [
@@ -327,7 +341,9 @@
     "n": 8,
     "pos": "v.",
     "word": "hang",
-    "zh": "把…掛起；吊"
+    "zh": "把…掛起；吊",
+    "example_en": "They hung the painting on the wall for everyone to see.",
+    "example_zh": "他們把這幅畫掛在牆上，讓每個人都能看到。"
    },
    {
     "marks": [
@@ -342,7 +358,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "neither",
-    "zh": "也不"
+    "zh": "也不",
+    "example_en": "I neither knew nor cared what he had done.",
+    "example_zh": "我既不知道，也不關係他做了什麼。"
    },
    {
     "marks": [
@@ -357,7 +375,9 @@
     "n": 10,
     "pos": "n.",
     "word": "basement",
-    "zh": "地下室"
+    "zh": "地下室",
+    "example_en": "They stored their belongings in the basement for safekeeping.",
+    "example_zh": "他們將自己的財物存放在地下室以便妥善保管。"
    },
    {
     "marks": [
@@ -372,7 +392,9 @@
     "n": 11,
     "pos": "n.",
     "word": "café",
-    "zh": "咖啡館"
+    "zh": "咖啡館",
+    "example_en": "They met at the café for a cup of coffee and a chat.",
+    "example_zh": "他們在咖啡館見面喝咖啡聊天。"
    },
    {
     "marks": [
@@ -387,7 +409,9 @@
     "n": 12,
     "pos": "n.",
     "word": "cooker",
-    "zh": "炊具"
+    "zh": "炊具",
+    "example_en": "She used the cooker to prepare a delicious meal.",
+    "example_zh": "她用炊具準備了一頓可口的飯菜。"
    },
    {
     "marks": [
@@ -402,7 +426,9 @@
     "n": 13,
     "pos": "n.",
     "word": "copy",
-    "zh": "拷貝；副本"
+    "zh": "拷貝；副本",
+    "example_en": "He made a copy of the document for his records.",
+    "example_zh": "他復印了一份檔案作為記錄。"
    },
    {
     "marks": [
@@ -417,7 +443,9 @@
     "n": 14,
     "pos": "n.",
     "word": "envelope",
-    "zh": "信封"
+    "zh": "信封",
+    "example_en": "She sealed the letter in an envelope before sending it.",
+    "example_zh": "寄出前，她把信封在信封裡。"
    },
    {
     "marks": [
@@ -432,7 +460,9 @@
     "n": 15,
     "pos": "n.",
     "word": "hostess",
-    "zh": "女主人"
+    "zh": "女主人",
+    "example_en": "The hostess greeted the guests with a warm smile.",
+    "example_zh": "女主人帶著溫暖的微笑迎接客人。"
    },
    {
     "marks": [
@@ -447,7 +477,9 @@
     "n": 16,
     "pos": "n.",
     "word": "loaf",
-    "zh": "一條(麵包)"
+    "zh": "一條(麵包)",
+    "example_en": "They bought a fresh loaf of bread from the bakery.",
+    "example_zh": "他們從麵包店買了一條新鮮的麵包。"
    },
    {
     "marks": [
@@ -462,7 +494,9 @@
     "n": 17,
     "pos": "n.",
     "word": "painter",
-    "zh": "油漆匠；畫家"
+    "zh": "油漆匠；畫家",
+    "example_en": "The painter created a beautiful artwork on the canvas.",
+    "example_zh": "畫家在畫布上創作了一幅美麗的藝術品。"
    },
    {
     "marks": [
@@ -477,7 +511,9 @@
     "n": 18,
     "pos": "n.",
     "word": "pile",
-    "zh": "一堆"
+    "zh": "一堆",
+    "example_en": "They stacked a pile of books on the shelf.",
+    "example_zh": "他們在書架上堆放了一堆書。"
    },
    {
     "marks": [
@@ -492,7 +528,9 @@
     "n": 19,
     "pos": "n.",
     "word": "rabbit",
-    "zh": "兔子"
+    "zh": "兔子",
+    "example_en": "They spotted a cute rabbit hopping in the garden.",
+    "example_zh": "他們發現一隻可愛的兔子在花園裡跳來跳去。"
    },
    {
     "marks": [
@@ -507,7 +545,9 @@
     "n": 20,
     "pos": "n.",
     "word": "repeat",
-    "zh": "重複；重播；複寫；副本"
+    "zh": "重複；重播；複寫；副本",
+    "example_en": "The actor doesn't want a repeat performance of his famous play.",
+    "example_zh": "這個演員不想重演他最著名的劇。"
    },
    {
     "marks": [
@@ -522,7 +562,9 @@
     "n": 21,
     "pos": "n.",
     "word": "role",
-    "zh": "角色"
+    "zh": "角色",
+    "example_en": "She played a crucial role in the success of the project.",
+    "example_zh": "她對專案的成功起到了至關重要的作用。"
    },
    {
     "marks": [
@@ -537,7 +579,9 @@
     "n": 22,
     "pos": "n.",
     "word": "spring",
-    "zh": "春天；泉；彈簧；發條；跳躍；朝氣"
+    "zh": "春天；泉；彈簧；發條；跳躍；朝氣",
+    "example_en": "The flowers bloomed beautifully in the spring.",
+    "example_zh": "春天的花朵開得很漂亮。"
    },
    {
     "marks": [
@@ -552,7 +596,9 @@
     "n": 23,
     "pos": "n.",
     "word": "struggle",
-    "zh": "使勁；掙扎"
+    "zh": "使勁；掙扎",
+    "example_en": "Many young people experience a struggle for independence.",
+    "example_zh": "很多年輕人都會經歷爭取獨立的鬥爭。"
    },
    {
     "marks": [
@@ -567,7 +613,9 @@
     "n": 24,
     "pos": "n.",
     "word": "talent",
-    "zh": "天才"
+    "zh": "天才",
+    "example_en": "She showcased her talent through her mesmerizing performance.",
+    "example_zh": "她透過迷人的表演展示了她的才華。"
    },
    {
     "marks": [
@@ -582,7 +630,9 @@
     "n": 25,
     "pos": "n.",
     "word": "teen",
-    "zh": "青少年"
+    "zh": "青少年",
+    "example_en": "He was a talented teen musician who played multiple instruments.",
+    "example_zh": "他是一位才華橫溢的青少年音樂家，會演奏多種樂器。"
    },
    {
     "marks": [
@@ -597,7 +647,9 @@
     "n": 26,
     "pos": "n.",
     "word": "weapon",
-    "zh": "武器"
+    "zh": "武器",
+    "example_en": "The weapon was carefully handled by the trained professionals.",
+    "example_zh": "該武器由訓練有素的專業人員小心處理。"
    }
   ]
  }

@@ -274,7 +274,10 @@
    "word": "current",
    "pos": "adj.",
    "unit_id": "IV-U8",
-   "gloss_zh": "現行的"
+   "gloss_zh": "現行的",
+   "example_en": "She swam against the current in the river.",
+   "example_zh": "她在河裡逆流而遊。",
+   "n": 17
   },
   {
    "para": 0,
@@ -284,7 +287,10 @@
    "word": "ever",
    "pos": "adv.",
    "unit_id": "IV-U9",
-   "gloss_zh": "曾經"
+   "gloss_zh": "曾經",
+   "example_en": "Have you ever been to Paris?",
+   "example_zh": "你曾經去過巴黎嗎？",
+   "n": 4
   },
   {
    "para": 0,
@@ -294,7 +300,10 @@
    "word": "day",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "天"
+   "gloss_zh": "天",
+   "example_en": "She had a busy day at work.",
+   "example_zh": "她在工作中度過了一個忙碌的一天。",
+   "n": 22
   },
   {
    "para": 0,
@@ -304,7 +313,10 @@
    "word": "state",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "狀態;(美國的)州"
+   "gloss_zh": "狀態;(美國的)州",
+   "example_en": "He lives in the state of California.",
+   "example_zh": "他住在加利福尼亞州。",
+   "n": 6
   },
   {
    "para": 0,
@@ -314,7 +326,10 @@
    "word": "town",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "城鎮;市鎮"
+   "gloss_zh": "城鎮;市鎮",
+   "example_en": "They live in a small town in the mountains.",
+   "example_zh": "他們住在山區的一個小鎮裡。",
+   "n": 14
   },
   {
    "para": 0,
@@ -324,7 +339,10 @@
    "word": "U. S. A.",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "美國"
+   "gloss_zh": "美國",
+   "example_en": "She's from the U. S. A.",
+   "example_zh": "她來自美國。",
+   "n": 15
   },
   {
    "para": 0,
@@ -334,7 +352,10 @@
    "word": "local",
    "pos": "adj.",
    "unit_id": "IV-U6",
-   "gloss_zh": "本地的"
+   "gloss_zh": "本地的",
+   "example_en": "They're supporting local businesses.",
+   "example_zh": "他們支持當地的企業。",
+   "n": 2
   },
   {
    "para": 0,
@@ -344,7 +365,10 @@
    "word": "market",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "市場;市集"
+   "gloss_zh": "市場;市集",
+   "example_en": "They visited the local market.",
+   "example_zh": "他們參觀了當地的市場。",
+   "n": 4
   },
   {
    "para": 0,
@@ -354,7 +378,10 @@
    "word": "supermarket",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "超市"
+   "gloss_zh": "超市",
+   "example_en": "They went to the supermarket to buy groceries.",
+   "example_zh": "他們去超市買食品。",
+   "n": 10
   },
   {
    "para": 1,
@@ -364,7 +391,10 @@
    "word": "park",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "公園"
+   "gloss_zh": "公園",
+   "example_en": "They had a picnic in the park.",
+   "example_zh": "他們在公園野餐。",
+   "n": 12
   },
   {
    "para": 1,
@@ -374,7 +404,10 @@
    "word": "playground",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "操場"
+   "gloss_zh": "操場",
+   "example_en": "The children played on the playground.",
+   "example_zh": "孩子們在遊樂場玩耍。",
+   "n": 15
   },
   {
    "para": 1,
@@ -384,7 +417,10 @@
    "word": "public",
    "pos": "adj.",
    "unit_id": "IV-U6",
-   "gloss_zh": "公共的"
+   "gloss_zh": "公共的",
+   "example_en": "They traveled by public transportation.",
+   "example_zh": "他們乘坐公共運輸工具出行。",
+   "n": 18
   },
   {
    "para": 1,
@@ -394,7 +430,10 @@
    "word": "place",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "地方"
+   "gloss_zh": "地方",
+   "example_en": "This is a great place for a vacation.",
+   "example_zh": "這是一個度假的好地方。",
+   "n": 14
   },
   {
    "para": 1,
@@ -404,7 +443,10 @@
    "word": "national",
    "pos": "adj.",
    "unit_id": "IV-U6",
-   "gloss_zh": "國家的"
+   "gloss_zh": "國家的",
+   "example_en": "He's a national hero in his country.",
+   "example_zh": "他是他國的民族英雄。",
+   "n": 8
   },
   {
    "para": 1,
@@ -414,7 +456,10 @@
    "word": "north",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "北方"
+   "gloss_zh": "北方",
+   "example_en": "They traveled north for the winter.",
+   "example_zh": "他們冬天去了北方。",
+   "n": 9
   },
   {
    "para": 1,
@@ -424,7 +469,10 @@
    "word": "south",
    "pos": "n./adj.",
    "unit_id": "IV-U7",
-   "gloss_zh": "南方(的)"
+   "gloss_zh": "南方(的)",
+   "example_en": "They traveled south for the winter.",
+   "example_zh": "他們冬天去了南方。",
+   "n": 3
   },
   {
    "para": 1,
@@ -434,7 +482,10 @@
    "word": "west",
    "pos": "n./adj.",
    "unit_id": "IV-U7",
-   "gloss_zh": "西方;西邊的"
+   "gloss_zh": "西方;西邊的",
+   "example_en": "They traveled west for their vacation.",
+   "example_zh": "他們為了度假而向西旅行。",
+   "n": 17
   },
   {
    "para": 1,
@@ -444,7 +495,10 @@
    "word": "R. O. C.",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "中華民國"
+   "gloss_zh": "中華民國",
+   "example_en": "He's a citizen of the R. O. C.",
+   "example_zh": "他是中華民國的公民。",
+   "n": 19
   },
   {
    "para": 1,
@@ -454,7 +508,10 @@
    "word": "ancient",
    "pos": "adj.",
    "unit_id": "IV-U8",
-   "gloss_zh": "古代的"
+   "gloss_zh": "古代的",
+   "example_en": "The ruins date back to ancient times.",
+   "example_zh": "這些遺址可以追溯到古代。",
+   "n": 4
   },
   {
    "para": 1,
@@ -464,7 +521,10 @@
    "word": "temple",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "寺廟"
+   "gloss_zh": "寺廟",
+   "example_en": "They visited an ancient temple.",
+   "example_zh": "他們參觀了一座古老的寺廟。",
+   "n": 12
   },
   {
    "para": 1,
@@ -474,7 +534,10 @@
    "word": "path",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "小徑;小路"
+   "gloss_zh": "小徑;小路",
+   "example_en": "They followed the path through the forest.",
+   "example_zh": "他們沿著小徑穿過森林。",
+   "n": 13
   },
   {
    "para": 2,
@@ -484,7 +547,10 @@
    "word": "spot",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "斑點;場所"
+   "gloss_zh": "斑點;場所",
+   "example_en": "This is a popular spot for tourists.",
+   "example_zh": "這是一個受遊客歡迎的地方。",
+   "n": 4
   },
   {
    "para": 2,
@@ -494,7 +560,10 @@
    "word": "zoo",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "動物園"
+   "gloss_zh": "動物園",
+   "example_en": "They took the kids to the zoo to see the animals.",
+   "example_zh": "他們帶孩子們去動物園看動物。",
+   "n": 19
   },
   {
    "para": 2,
@@ -504,7 +573,10 @@
    "word": "Saturday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期六"
+   "gloss_zh": "星期六",
+   "example_en": "They usually go hiking on Saturdays.",
+   "example_zh": "他們通常在星期六去遠足。",
+   "n": 8
   },
   {
    "para": 2,
@@ -514,7 +586,10 @@
    "word": "afternoon",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "下午"
+   "gloss_zh": "下午",
+   "example_en": "She enjoys taking walks in the afternoon.",
+   "example_zh": "她喜歡在下午散步。",
+   "n": 2
   },
   {
    "para": 2,
@@ -524,7 +599,10 @@
    "word": "stop",
    "pos": "v.",
    "unit_id": "IV-U7",
-   "gloss_zh": "停止"
+   "gloss_zh": "停止",
+   "example_en": "The bus stopped in front of the library.",
+   "example_zh": "公交車在圖書館前停了下來。",
+   "n": 7
   },
   {
    "para": 3,
@@ -534,7 +612,10 @@
    "word": "museum",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "博物館"
+   "gloss_zh": "博物館",
+   "example_en": "They spent the afternoon at the museum.",
+   "example_zh": "他們在博物館度過了下午。",
+   "n": 6
   },
   {
    "para": 3,
@@ -544,7 +625,10 @@
    "word": "traditional",
    "pos": "adj.",
    "unit_id": "IV-U10",
-   "gloss_zh": "傳統的"
+   "gloss_zh": "傳統的",
+   "example_en": "They celebrate the Lunar New Year in a traditional way.",
+   "example_zh": "他們用傳統的方式來慶祝農曆新年。",
+   "n": 19
   },
   {
    "para": 3,
@@ -554,7 +638,10 @@
    "word": "Taiwan",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "臺灣"
+   "gloss_zh": "臺灣",
+   "example_en": "He's traveling to Taiwan next week.",
+   "example_zh": "他下周將前往臺灣旅行。",
+   "n": 11
   },
   {
    "para": 3,
@@ -564,7 +651,10 @@
    "word": "sign",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "符號;標誌"
+   "gloss_zh": "符號;標誌",
+   "example_en": "They saw a sign pointing to the beach.",
+   "example_zh": "他們看到了一個指向海灘的標誌。",
+   "n": 2
   },
   {
    "para": 3,
@@ -574,7 +664,10 @@
    "word": "position",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "位置"
+   "gloss_zh": "位置",
+   "example_en": "He's in a high-ranking position at the company.",
+   "example_zh": "他在公司擁有高級職位。",
+   "n": 16
   },
   {
    "para": 3,
@@ -584,7 +677,10 @@
    "word": "men's room",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "男廁"
+   "gloss_zh": "男廁",
+   "example_en": "The men's room is down the hall on the left.",
+   "example_zh": "男洗手間在走廊盡頭的左邊。",
+   "n": 5
   },
   {
    "para": 3,
@@ -594,7 +690,10 @@
    "word": "women's room",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "女廁"
+   "gloss_zh": "女廁",
+   "example_en": "The women's room is on the right.",
+   "example_zh": "女洗手間在右邊。",
+   "n": 18
   },
   {
    "para": 3,
@@ -604,7 +703,10 @@
    "word": "past",
    "pos": "adj.",
    "unit_id": "IV-U10",
-   "gloss_zh": "過去的;以前的"
+   "gloss_zh": "過去的;以前的",
+   "example_en": "She reminisced about her past travels.",
+   "example_zh": "她回憶起她過去的旅行。",
+   "n": 5
   },
   {
    "para": 3,
@@ -614,7 +716,10 @@
    "word": "future",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "未來"
+   "gloss_zh": "未來",
+   "example_en": "She's uncertain about her future career.",
+   "example_zh": "她對自己未來的職業很不確定。",
+   "n": 9
   },
   {
    "para": 4,
@@ -624,7 +729,10 @@
    "word": "fall",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "秋天"
+   "gloss_zh": "秋天",
+   "example_en": "She tripped and fell on the sidewalk.",
+   "example_zh": "她絆了一下，摔倒在人行道上。",
+   "n": 5
   },
   {
    "para": 4,
@@ -634,7 +742,10 @@
    "word": "celebrate",
    "pos": "v.",
    "unit_id": "IV-U8",
-   "gloss_zh": "慶祝"
+   "gloss_zh": "慶祝",
+   "example_en": "They celebrate Christmas with a big dinner.",
+   "example_zh": "他們用一頓豐盛的晚餐來慶祝聖誕節。",
+   "n": 13
   },
   {
    "para": 4,
@@ -644,7 +755,10 @@
    "word": "festival",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "節日"
+   "gloss_zh": "節日",
+   "example_en": "They celebrate the festival with fireworks.",
+   "example_zh": "他們用煙火來慶祝這個節日。",
+   "n": 7
   },
   {
    "para": 4,
@@ -654,7 +768,10 @@
    "word": "holiday",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "假日"
+   "gloss_zh": "假日",
+   "example_en": "They're going on holiday next week.",
+   "example_zh": "他們下周去度假了。",
+   "n": 12
   },
   {
    "para": 4,
@@ -664,7 +781,10 @@
    "word": "birthday",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "生日"
+   "gloss_zh": "生日",
+   "example_en": "They celebrated her birthday with a cake.",
+   "example_zh": "他們用蛋糕慶祝她的生日。",
+   "n": 9
   },
   {
    "para": 4,
@@ -674,7 +794,10 @@
    "word": "party",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "派對"
+   "gloss_zh": "派對",
+   "example_en": "They're planning a birthday party for her.",
+   "example_zh": "他們正在為她計劃一個生日派對。",
+   "n": 4
   },
   {
    "para": 4,
@@ -684,7 +807,10 @@
    "word": "balloon",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "汽球"
+   "gloss_zh": "汽球",
+   "example_en": "The children played with balloons at the party.",
+   "example_zh": "孩子們在派對上玩氣球。",
+   "n": 8
   },
   {
    "para": 4,
@@ -694,7 +820,10 @@
    "word": "candle",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "蠟燭"
+   "gloss_zh": "蠟燭",
+   "example_en": "She lit a candle to create a cozy atmosphere.",
+   "example_zh": "她點燃了一根蠟燭，營造了一種溫馨的氛圍。",
+   "n": 11
   },
   {
    "para": 4,
@@ -704,7 +833,10 @@
    "word": "card",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "卡片"
+   "gloss_zh": "卡片",
+   "example_en": "She received a beautiful card on her birthday.",
+   "example_zh": "她在生日時收到了一張漂亮的卡片。",
+   "n": 12
   },
   {
    "para": 4,
@@ -714,7 +846,10 @@
    "word": "gift",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "禮物"
+   "gloss_zh": "禮物",
+   "example_en": "She received a beautiful gift for her birthday.",
+   "example_zh": "她生日收到了一份漂亮的禮物。",
+   "n": 10
   },
   {
    "para": 4,
@@ -724,7 +859,10 @@
    "word": "cheer",
    "pos": "v.",
    "unit_id": "IV-U8",
-   "gloss_zh": "為…歡呼、鼓舞"
+   "gloss_zh": "為…歡呼、鼓舞",
+   "example_en": "The crowd cheered when their team scored a goal.",
+   "example_zh": "當他們的隊進球時，人群歡呼起來。",
+   "n": 15
   },
   {
    "para": 4,
@@ -734,7 +872,10 @@
    "word": "bless",
    "pos": "v.",
    "unit_id": "IV-U8",
-   "gloss_zh": "祝福;保佑"
+   "gloss_zh": "祝福;保佑",
+   "example_en": "May God bless you on your journey.",
+   "example_zh": "願上帝保佑你的旅途。",
+   "n": 10
   },
   {
    "para": 4,
@@ -744,7 +885,10 @@
    "word": "year",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "年"
+   "gloss_zh": "年",
+   "example_en": "They've been married for over twenty years.",
+   "example_zh": "他們已經結婚二十多年了。",
+   "n": 26
   },
   {
    "para": 4,
@@ -754,7 +898,10 @@
    "word": "season",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "季節"
+   "gloss_zh": "季節",
+   "example_en": "Summer is her favorite season.",
+   "example_zh": "夏天是她最喜歡的季節。",
+   "n": 9
   },
   {
    "para": 4,
@@ -764,7 +911,10 @@
    "word": "Easter",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "復活節"
+   "gloss_zh": "復活節",
+   "example_en": "They celebrate Easter with a family gathering.",
+   "example_zh": "他們用家庭聚會來慶祝復活節。",
+   "n": 1
   },
   {
    "para": 4,
@@ -774,7 +924,10 @@
    "word": "spring",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "春天"
+   "gloss_zh": "春天",
+   "example_en": "They plant flowers in the spring.",
+   "example_zh": "他們在春天種花。",
+   "n": 11
   },
   {
    "para": 4,
@@ -784,7 +937,10 @@
    "word": "Halloween",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "萬聖節"
+   "gloss_zh": "萬聖節",
+   "example_en": "They dress up in costumes for Halloween.",
+   "example_zh": "他們為萬聖節穿上了服裝。",
+   "n": 11
   },
   {
    "para": 4,
@@ -794,7 +950,10 @@
    "word": "eve",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "前夕"
+   "gloss_zh": "前夕",
+   "example_en": "They have a party on Christmas Eve.",
+   "example_zh": "他們在聖誕前夕舉辦派對。",
+   "n": 2
   },
   {
    "para": 4,
@@ -804,7 +963,10 @@
    "word": "November",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "十一月"
+   "gloss_zh": "十一月",
+   "example_en": "They're planning a trip for November.",
+   "example_zh": "他們正計劃十一月份去旅行。",
+   "n": 27
   },
   {
    "para": 5,
@@ -814,7 +976,10 @@
    "word": "daily",
    "pos": "adj.",
    "unit_id": "IV-U8",
-   "gloss_zh": "每日的"
+   "gloss_zh": "每日的",
+   "example_en": "He follows a strict daily routine.",
+   "example_zh": "他遵循著嚴格的日常生活習慣。",
+   "n": 19
   },
   {
    "para": 5,
@@ -824,7 +989,10 @@
    "word": "evening",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "傍晚"
+   "gloss_zh": "傍晚",
+   "example_en": "They went for a walk in the evening.",
+   "example_zh": "他們在晚上去散步了。",
+   "n": 3
   },
   {
    "para": 5,
@@ -834,7 +1002,10 @@
    "word": "theater",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "戲院;劇場"
+   "gloss_zh": "戲院;劇場",
+   "example_en": "They went to the theater to watch a play.",
+   "example_zh": "他們去劇院看戲。",
+   "n": 13
   },
   {
    "para": 5,
@@ -844,7 +1015,10 @@
    "word": "nation",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "國家"
+   "gloss_zh": "國家",
+   "example_en": "Their nation celebrates Independence Day in July.",
+   "example_zh": "他們的國家在七月慶祝獨立日。",
+   "n": 7
   },
   {
    "para": 5,
@@ -854,7 +1028,10 @@
    "word": "village",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "村落"
+   "gloss_zh": "村落",
+   "example_en": "They visited a quaint village in the countryside.",
+   "example_zh": "他們參觀了鄉村裡一個古樸的村莊。",
+   "n": 16
   },
   {
    "para": 5,
@@ -864,7 +1041,10 @@
    "word": "square",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "廣場;正方形"
+   "gloss_zh": "廣場;正方形",
+   "example_en": "They walked around the town square.",
+   "example_zh": "他們在城鎮廣場上走來走去。",
+   "n": 5
   },
   {
    "para": 5,
@@ -874,7 +1054,10 @@
    "word": "street",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "街道"
+   "gloss_zh": "街道",
+   "example_en": "They parked their car on the street.",
+   "example_zh": "他們把車停在了街上。",
+   "n": 9
   },
   {
    "para": 5,
@@ -884,7 +1067,10 @@
    "word": "shop",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "商店"
+   "gloss_zh": "商店",
+   "example_en": "She went to the flower shop to buy roses.",
+   "example_zh": "她去花店買玫瑰花。",
+   "n": 1
   },
   {
    "para": 5,
@@ -894,7 +1080,10 @@
    "word": "overpass",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "天橋"
+   "gloss_zh": "天橋",
+   "example_en": "They crossed the overpass to reach the other side of the highway.",
+   "example_zh": "他們穿過立交橋到達高速公路的另一邊。",
+   "n": 10
   },
   {
    "para": 5,
@@ -904,7 +1093,10 @@
    "word": "mall",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "購物中心;商場"
+   "gloss_zh": "購物中心;商場",
+   "example_en": "She went shopping at the mall.",
+   "example_zh": "她去商場購物。",
+   "n": 3
   },
   {
    "para": 5,
@@ -914,7 +1106,10 @@
    "word": "store",
    "pos": "n.",
    "unit_id": "IV-U7",
-   "gloss_zh": "商店"
+   "gloss_zh": "商店",
+   "example_en": "She bought groceries at the store.",
+   "example_zh": "她在商店買了食品。",
+   "n": 8
   },
   {
    "para": 5,
@@ -924,7 +1119,10 @@
    "word": "post office",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "郵局"
+   "gloss_zh": "郵局",
+   "example_en": "She mailed the package at the post office.",
+   "example_zh": "她在郵局寄了包裹。",
+   "n": 17
   },
   {
    "para": 5,
@@ -934,7 +1132,10 @@
    "word": "overseas",
    "pos": "adj./adv.",
    "unit_id": "IV-U6",
-   "gloss_zh": "國外的;在國外"
+   "gloss_zh": "國外的;在國外",
+   "example_en": "He works for an overseas company.",
+   "example_zh": "他在一家海外公司工作。",
+   "n": 11
   },
   {
    "para": 6,
@@ -944,7 +1145,10 @@
    "word": "March",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "三月"
+   "gloss_zh": "三月",
+   "example_en": "They're expecting a baby in March.",
+   "example_zh": "他們預計三月份會有一個嬰兒。",
+   "n": 17
   },
   {
    "para": 6,
@@ -954,7 +1158,10 @@
    "word": "April",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "四月"
+   "gloss_zh": "四月",
+   "example_en": "Her birthday is in April.",
+   "example_zh": "她的生日在四月份。",
+   "n": 5
   },
   {
    "para": 6,
@@ -964,7 +1171,10 @@
    "word": "May",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "五月"
+   "gloss_zh": "五月",
+   "example_en": "May is her favorite month of the year.",
+   "example_zh": "五月是她一年中最喜歡的月份。",
+   "n": 18
   },
   {
    "para": 6,
@@ -974,7 +1184,10 @@
    "word": "summer",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "夏天"
+   "gloss_zh": "夏天",
+   "example_en": "They're planning a beach vacation for summer.",
+   "example_zh": "他們正計劃夏季去海灘度假。",
+   "n": 12
   },
   {
    "para": 6,
@@ -984,7 +1197,10 @@
    "word": "June",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "六月"
+   "gloss_zh": "六月",
+   "example_en": "Her wedding anniversary is in June.",
+   "example_zh": "她的結婚紀念日在六月份。",
+   "n": 16
   },
   {
    "para": 6,
@@ -994,7 +1210,10 @@
    "word": "July",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "七月"
+   "gloss_zh": "七月",
+   "example_en": "They're planning a beach trip for July.",
+   "example_zh": "他們正計劃七月份去海灘旅行。",
+   "n": 15
   },
   {
    "para": 6,
@@ -1004,7 +1223,10 @@
    "word": "August",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "八月"
+   "gloss_zh": "八月",
+   "example_en": "They're planning a vacation for August.",
+   "example_zh": "他們正在計劃八月份去度假。",
+   "n": 6
   },
   {
    "para": 6,
@@ -1014,7 +1236,10 @@
    "word": "autumn",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "秋天"
+   "gloss_zh": "秋天",
+   "example_en": "The leaves change color in autumn.",
+   "example_zh": "葉子在秋天變色。",
+   "n": 7
   },
   {
    "para": 6,
@@ -1024,7 +1249,10 @@
    "word": "September",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "九月"
+   "gloss_zh": "九月",
+   "example_en": "She's starting school in September.",
+   "example_zh": "她九月份開始上學。",
+   "n": 10
   },
   {
    "para": 6,
@@ -1034,7 +1262,10 @@
    "word": "October",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "十月"
+   "gloss_zh": "十月",
+   "example_en": "They're getting married in October.",
+   "example_zh": "他們十月結婚。",
+   "n": 2
   },
   {
    "para": 6,
@@ -1044,7 +1275,10 @@
    "word": "winter",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "冬天"
+   "gloss_zh": "冬天",
+   "example_en": "They're planning a ski trip for winter.",
+   "example_zh": "他們正計劃冬天去滑雪。",
+   "n": 25
   },
   {
    "para": 6,
@@ -1054,7 +1288,10 @@
    "word": "December",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "十二月"
+   "gloss_zh": "十二月",
+   "example_en": "They're planning a trip for December.",
+   "example_zh": "他們正計劃十二月份去旅行。",
+   "n": 23
   },
   {
    "para": 6,
@@ -1064,7 +1301,10 @@
    "word": "January",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "一月"
+   "gloss_zh": "一月",
+   "example_en": "She starts her new job in January.",
+   "example_zh": "她一月份開始她的新工作。",
+   "n": 14
   },
   {
    "para": 6,
@@ -1074,7 +1314,10 @@
    "word": "February",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "二月"
+   "gloss_zh": "二月",
+   "example_en": "Her birthday is in February.",
+   "example_zh": "她的生日在二月份。",
+   "n": 6
   },
   {
    "para": 6,
@@ -1084,7 +1327,10 @@
    "word": "month",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "月"
+   "gloss_zh": "月",
+   "example_en": "She's going on vacation for a month.",
+   "example_zh": "她要度假一個月。",
+   "n": 23
   },
   {
    "para": 6,
@@ -1094,7 +1340,10 @@
    "word": "century",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "世紀"
+   "gloss_zh": "世紀",
+   "example_en": "The house has stood for over a century.",
+   "example_zh": "這所房子已經立了一個多世紀了。",
+   "n": 14
   },
   {
    "para": 6,
@@ -1104,7 +1353,10 @@
    "word": "ago",
    "pos": "adv.",
    "unit_id": "IV-U8",
-   "gloss_zh": "以前"
+   "gloss_zh": "以前",
+   "example_en": "They moved to the city a year ago.",
+   "example_zh": "他們一年前搬到了這個城市。",
+   "n": 3
   },
   {
    "para": 6,
@@ -1114,7 +1366,10 @@
    "word": "childhood",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "童年時期"
+   "gloss_zh": "童年時期",
+   "example_en": "Her childhood memories are filled with joy.",
+   "example_zh": "她的童年回憶充滿了歡樂。",
+   "n": 16
   },
   {
    "para": 6,
@@ -1124,7 +1379,10 @@
    "word": "modern",
    "pos": "adj.",
    "unit_id": "IV-U9",
-   "gloss_zh": "現代的"
+   "gloss_zh": "現代的",
+   "example_en": "The house has a modern design.",
+   "example_zh": "這所房子具有現代設計風格。",
+   "n": 21
   },
   {
    "para": 6,
@@ -1134,7 +1392,10 @@
    "word": "youth",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "青少年時期"
+   "gloss_zh": "青少年時期",
+   "example_en": "He reminisced about his youth.",
+   "example_zh": "他回憶起自己的青春時光。",
+   "n": 28
   },
   {
    "para": 6,
@@ -1144,7 +1405,10 @@
    "word": "time",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "時間"
+   "gloss_zh": "時間",
+   "example_en": "Time flies when you're having fun.",
+   "example_zh": "當你玩得開心時，時間過得很快。",
+   "n": 15
   },
   {
    "para": 6,
@@ -1154,7 +1418,10 @@
    "word": "date",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "日期"
+   "gloss_zh": "日期",
+   "example_en": "What's the date today?",
+   "example_zh": "今天是幾號？",
+   "n": 20
   },
   {
    "para": 6,
@@ -1164,7 +1431,10 @@
    "word": "period",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "期間;句點"
+   "gloss_zh": "期間;句點",
+   "example_en": "They're studying the Romantic period in class.",
+   "example_zh": "他們正在學習課上浪漫時期。",
+   "n": 6
   },
   {
    "para": 7,
@@ -1174,7 +1444,10 @@
    "word": "week",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期"
+   "gloss_zh": "星期",
+   "example_en": "They plan their meals for the week on Sundays.",
+   "example_zh": "他們每週日計劃他們一周的食譜。",
+   "n": 22
   },
   {
    "para": 7,
@@ -1184,7 +1457,10 @@
    "word": "weekday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "週間"
+   "gloss_zh": "週間",
+   "example_en": "She's busy with work on weekdays.",
+   "example_zh": "她平日裡工作很忙。",
+   "n": 23
   },
   {
    "para": 7,
@@ -1194,7 +1470,10 @@
    "word": "Monday",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "星期一"
+   "gloss_zh": "星期一",
+   "example_en": "She has a meeting every Monday morning.",
+   "example_zh": "她每個星期一上午都有一次會議。",
+   "n": 22
   },
   {
    "para": 7,
@@ -1204,7 +1483,10 @@
    "word": "Tuesday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期二"
+   "gloss_zh": "星期二",
+   "example_en": "She has a meeting every Tuesday afternoon.",
+   "example_zh": "她每個星期二下午都有一次會議。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1214,7 +1496,10 @@
    "word": "Wednesday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期三"
+   "gloss_zh": "星期三",
+   "example_en": "They usually go grocery shopping on Wednesdays.",
+   "example_zh": "他們通常星期三去購物。",
+   "n": 21
   },
   {
    "para": 7,
@@ -1224,7 +1509,10 @@
    "word": "Thursday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期四"
+   "gloss_zh": "星期四",
+   "example_en": "She has a dentist appointment on Thursday.",
+   "example_zh": "她星期四有一個牙醫預約。",
+   "n": 14
   },
   {
    "para": 7,
@@ -1234,7 +1522,10 @@
    "word": "Friday",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "星期五"
+   "gloss_zh": "星期五",
+   "example_en": "They usually go out for dinner on Fridays.",
+   "example_zh": "他們通常星期五出去吃飯。",
+   "n": 8
   },
   {
    "para": 7,
@@ -1244,7 +1535,10 @@
    "word": "Sunday",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "星期日"
+   "gloss_zh": "星期日",
+   "example_en": "They usually have brunch together on Sundays.",
+   "example_zh": "他們通常在星期天一起吃早午餐。",
+   "n": 13
   },
   {
    "para": 7,
@@ -1254,7 +1548,10 @@
    "word": "weekend",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "週末"
+   "gloss_zh": "週末",
+   "example_en": "They're going camping this weekend.",
+   "example_zh": "他們這個週末去露營。",
+   "n": 24
   },
   {
    "para": 7,
@@ -1264,7 +1561,10 @@
    "word": "dawn",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "黎明"
+   "gloss_zh": "黎明",
+   "example_en": "They watched the sun rise at dawn.",
+   "example_zh": "他們在黎明時分看日出。",
+   "n": 21
   },
   {
    "para": 7,
@@ -1274,7 +1574,10 @@
    "word": "morning",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "早上"
+   "gloss_zh": "早上",
+   "example_en": "She likes to go for a run in the morning.",
+   "example_zh": "她喜歡早上去跑步。",
+   "n": 24
   },
   {
    "para": 7,
@@ -1284,7 +1587,10 @@
    "word": "noon",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "中午"
+   "gloss_zh": "中午",
+   "example_en": "They usually have lunch at noon.",
+   "example_zh": "他們通常在中午吃午飯。",
+   "n": 26
   },
   {
    "para": 7,
@@ -1294,7 +1600,10 @@
    "word": "night",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "晚上"
+   "gloss_zh": "晚上",
+   "example_en": "They went stargazing at night.",
+   "example_zh": "他們在晚上去觀星。",
+   "n": 25
   },
   {
    "para": 7,
@@ -1304,7 +1613,10 @@
    "word": "midnight",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "午夜"
+   "gloss_zh": "午夜",
+   "example_en": "They stayed up until midnight to celebrate.",
+   "example_zh": "他們熬夜到午夜來慶祝。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1314,7 +1626,10 @@
    "word": "o' clock",
    "pos": "adv.",
    "unit_id": "IV-U10",
-   "gloss_zh": "點鐘"
+   "gloss_zh": "點鐘",
+   "example_en": "The train departs at nine o'clock.",
+   "example_zh": "火車九點鐘發車。",
+   "n": 1
   },
   {
    "para": 7,
@@ -1324,7 +1639,10 @@
    "word": "a.m.",
    "pos": "adv.",
    "unit_id": "IV-U8",
-   "gloss_zh": "上午"
+   "gloss_zh": "上午",
+   "example_en": "The meeting is scheduled for 10 a.m.",
+   "example_zh": "會議定於上午十點舉行。",
+   "n": 1
   },
   {
    "para": 7,
@@ -1334,7 +1652,10 @@
    "word": "p.m.",
    "pos": "adv.",
    "unit_id": "IV-U10",
-   "gloss_zh": "午後"
+   "gloss_zh": "午後",
+   "example_en": "The movie starts at 8 p.m.",
+   "example_zh": "電影晚上八點開始。",
+   "n": 3
   },
   {
    "para": 7,
@@ -1344,7 +1665,10 @@
    "word": "hour",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "小時"
+   "gloss_zh": "小時",
+   "example_en": "They talked for hours.",
+   "example_zh": "他們聊了好幾個小時。",
+   "n": 13
   },
   {
    "para": 7,
@@ -1354,7 +1678,10 @@
    "word": "minute",
    "pos": "n.",
    "unit_id": "IV-U9",
-   "gloss_zh": "分鐘"
+   "gloss_zh": "分鐘",
+   "example_en": "She'll be back in a few minutes.",
+   "example_zh": "她幾分鐘後就回來了。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1364,7 +1691,10 @@
    "word": "daily",
    "pos": "adv.",
    "unit_id": "IV-U8",
-   "gloss_zh": "每日"
+   "gloss_zh": "每日",
+   "example_en": "She writes in her journal on a daily basis.",
+   "example_zh": "她每天都寫日記。",
+   "n": 18
   },
   {
    "para": 7,
@@ -1374,7 +1704,10 @@
    "word": "yesterday",
    "pos": "adv.",
    "unit_id": "IV-U10",
-   "gloss_zh": "昨天"
+   "gloss_zh": "昨天",
+   "example_en": "They went for a hike yesterday.",
+   "example_zh": "他們昨天去遠足了。",
+   "n": 27
   },
   {
    "para": 7,
@@ -1384,7 +1717,10 @@
    "word": "today",
    "pos": "adv.",
    "unit_id": "IV-U10",
-   "gloss_zh": "今天"
+   "gloss_zh": "今天",
+   "example_en": "She's meeting her friend for lunch today.",
+   "example_zh": "今天她要和朋友一起吃午餐。",
+   "n": 16
   },
   {
    "para": 7,
@@ -1394,7 +1730,10 @@
    "word": "tomorrow",
    "pos": "n.",
    "unit_id": "IV-U10",
-   "gloss_zh": "明天"
+   "gloss_zh": "明天",
+   "example_en": "They're leaving for their trip tomorrow.",
+   "example_zh": "他們明天出發去旅行。",
+   "n": 17
   },
   {
    "para": 7,
@@ -1404,7 +1743,10 @@
    "word": "present",
    "pos": "adj.",
    "unit_id": "IV-U10",
-   "gloss_zh": "現在的;出席的"
+   "gloss_zh": "現在的;出席的",
+   "example_en": "She's focused on her present tasks.",
+   "example_zh": "她專注於她現在的任務。",
+   "n": 7
   },
   {
    "para": 7,
@@ -1414,7 +1756,10 @@
    "word": "now",
    "pos": "adv.",
    "unit_id": "IV-U9",
-   "gloss_zh": "現在"
+   "gloss_zh": "現在",
+   "example_en": "She's busy with work right now.",
+   "example_zh": "她現在正忙於工作。",
+   "n": 28
   },
   {
    "para": 7,
@@ -1424,7 +1769,10 @@
    "word": "tonight",
    "pos": "adv.",
    "unit_id": "IV-U10",
-   "gloss_zh": "今晚"
+   "gloss_zh": "今晚",
+   "example_en": "They're going to the movies tonight.",
+   "example_zh": "他們今晚要去看電影。",
+   "n": 18
   },
   {
    "para": 9,
@@ -1434,7 +1782,1182 @@
    "word": "library",
    "pos": "n.",
    "unit_id": "IV-U6",
-   "gloss_zh": "圖書館"
+   "gloss_zh": "圖書館",
+   "example_en": "She borrowed a book from the library.",
+   "example_zh": "她從圖書館借了一本書。",
+   "n": 1
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "IV-U6",
+   "n": 1,
+   "word": "library",
+   "pos": "n.",
+   "gloss_zh": "圖書館",
+   "example_en": "She borrowed a book from the library.",
+   "example_zh": "她從圖書館借了一本書。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 2,
+   "word": "local",
+   "pos": "adj.",
+   "gloss_zh": "本地的",
+   "example_en": "They're supporting local businesses.",
+   "example_zh": "他們支持當地的企業。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 3,
+   "word": "mall",
+   "pos": "n.",
+   "gloss_zh": "購物中心;商場",
+   "example_en": "She went shopping at the mall.",
+   "example_zh": "她去商場購物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 4,
+   "word": "market",
+   "pos": "n.",
+   "gloss_zh": "市場;市集",
+   "example_en": "They visited the local market.",
+   "example_zh": "他們參觀了當地的市場。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 5,
+   "word": "men's room",
+   "pos": "n.",
+   "gloss_zh": "男廁",
+   "example_en": "The men's room is down the hall on the left.",
+   "example_zh": "男洗手間在走廊盡頭的左邊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 6,
+   "word": "museum",
+   "pos": "n.",
+   "gloss_zh": "博物館",
+   "example_en": "They spent the afternoon at the museum.",
+   "example_zh": "他們在博物館度過了下午。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 7,
+   "word": "nation",
+   "pos": "n.",
+   "gloss_zh": "國家",
+   "example_en": "Their nation celebrates Independence Day in July.",
+   "example_zh": "他們的國家在七月慶祝獨立日。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 8,
+   "word": "national",
+   "pos": "adj.",
+   "gloss_zh": "國家的",
+   "example_en": "He's a national hero in his country.",
+   "example_zh": "他是他國的民族英雄。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 9,
+   "word": "north",
+   "pos": "n.",
+   "gloss_zh": "北方",
+   "example_en": "They traveled north for the winter.",
+   "example_zh": "他們冬天去了北方。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 10,
+   "word": "overpass",
+   "pos": "n.",
+   "gloss_zh": "天橋",
+   "example_en": "They crossed the overpass to reach the other side of the highway.",
+   "example_zh": "他們穿過立交橋到達高速公路的另一邊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 11,
+   "word": "overseas",
+   "pos": "adj./adv.",
+   "gloss_zh": "國外的;在國外",
+   "example_en": "He works for an overseas company.",
+   "example_zh": "他在一家海外公司工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 12,
+   "word": "park",
+   "pos": "n.",
+   "gloss_zh": "公園",
+   "example_en": "They had a picnic in the park.",
+   "example_zh": "他們在公園野餐。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 13,
+   "word": "path",
+   "pos": "n.",
+   "gloss_zh": "小徑;小路",
+   "example_en": "They followed the path through the forest.",
+   "example_zh": "他們沿著小徑穿過森林。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 14,
+   "word": "place",
+   "pos": "n.",
+   "gloss_zh": "地方",
+   "example_en": "This is a great place for a vacation.",
+   "example_zh": "這是一個度假的好地方。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 15,
+   "word": "playground",
+   "pos": "n.",
+   "gloss_zh": "操場",
+   "example_en": "The children played on the playground.",
+   "example_zh": "孩子們在遊樂場玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 16,
+   "word": "position",
+   "pos": "n.",
+   "gloss_zh": "位置",
+   "example_en": "He's in a high-ranking position at the company.",
+   "example_zh": "他在公司擁有高級職位。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 17,
+   "word": "post office",
+   "pos": "n.",
+   "gloss_zh": "郵局",
+   "example_en": "She mailed the package at the post office.",
+   "example_zh": "她在郵局寄了包裹。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 18,
+   "word": "public",
+   "pos": "adj.",
+   "gloss_zh": "公共的",
+   "example_en": "They traveled by public transportation.",
+   "example_zh": "他們乘坐公共運輸工具出行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U6",
+   "n": 19,
+   "word": "R. O. C.",
+   "pos": "n.",
+   "gloss_zh": "中華民國",
+   "example_en": "He's a citizen of the R. O. C.",
+   "example_zh": "他是中華民國的公民。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 1,
+   "word": "shop",
+   "pos": "n.",
+   "gloss_zh": "商店",
+   "example_en": "She went to the flower shop to buy roses.",
+   "example_zh": "她去花店買玫瑰花。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 2,
+   "word": "sign",
+   "pos": "n.",
+   "gloss_zh": "符號;標誌",
+   "example_en": "They saw a sign pointing to the beach.",
+   "example_zh": "他們看到了一個指向海灘的標誌。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 3,
+   "word": "south",
+   "pos": "n./adj.",
+   "gloss_zh": "南方(的)",
+   "example_en": "They traveled south for the winter.",
+   "example_zh": "他們冬天去了南方。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 4,
+   "word": "spot",
+   "pos": "n.",
+   "gloss_zh": "斑點;場所",
+   "example_en": "This is a popular spot for tourists.",
+   "example_zh": "這是一個受遊客歡迎的地方。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 5,
+   "word": "square",
+   "pos": "n.",
+   "gloss_zh": "廣場;正方形",
+   "example_en": "They walked around the town square.",
+   "example_zh": "他們在城鎮廣場上走來走去。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 6,
+   "word": "state",
+   "pos": "n.",
+   "gloss_zh": "狀態;(美國的)州",
+   "example_en": "He lives in the state of California.",
+   "example_zh": "他住在加利福尼亞州。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 7,
+   "word": "stop",
+   "pos": "v.",
+   "gloss_zh": "停止",
+   "example_en": "The bus stopped in front of the library.",
+   "example_zh": "公交車在圖書館前停了下來。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 8,
+   "word": "store",
+   "pos": "n.",
+   "gloss_zh": "商店",
+   "example_en": "She bought groceries at the store.",
+   "example_zh": "她在商店買了食品。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 9,
+   "word": "street",
+   "pos": "n.",
+   "gloss_zh": "街道",
+   "example_en": "They parked their car on the street.",
+   "example_zh": "他們把車停在了街上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 10,
+   "word": "supermarket",
+   "pos": "n.",
+   "gloss_zh": "超市",
+   "example_en": "They went to the supermarket to buy groceries.",
+   "example_zh": "他們去超市買食品。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 11,
+   "word": "Taiwan",
+   "pos": "n.",
+   "gloss_zh": "臺灣",
+   "example_en": "He's traveling to Taiwan next week.",
+   "example_zh": "他下周將前往臺灣旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 12,
+   "word": "temple",
+   "pos": "n.",
+   "gloss_zh": "寺廟",
+   "example_en": "They visited an ancient temple.",
+   "example_zh": "他們參觀了一座古老的寺廟。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 13,
+   "word": "theater",
+   "pos": "n.",
+   "gloss_zh": "戲院;劇場",
+   "example_en": "They went to the theater to watch a play.",
+   "example_zh": "他們去劇院看戲。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 14,
+   "word": "town",
+   "pos": "n.",
+   "gloss_zh": "城鎮;市鎮",
+   "example_en": "They live in a small town in the mountains.",
+   "example_zh": "他們住在山區的一個小鎮裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 15,
+   "word": "U. S. A.",
+   "pos": "n.",
+   "gloss_zh": "美國",
+   "example_en": "She's from the U. S. A.",
+   "example_zh": "她來自美國。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 16,
+   "word": "village",
+   "pos": "n.",
+   "gloss_zh": "村落",
+   "example_en": "They visited a quaint village in the countryside.",
+   "example_zh": "他們參觀了鄉村裡一個古樸的村莊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 17,
+   "word": "west",
+   "pos": "n./adj.",
+   "gloss_zh": "西方;西邊的",
+   "example_en": "They traveled west for their vacation.",
+   "example_zh": "他們為了度假而向西旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 18,
+   "word": "women's room",
+   "pos": "n.",
+   "gloss_zh": "女廁",
+   "example_en": "The women's room is on the right.",
+   "example_zh": "女洗手間在右邊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U7",
+   "n": 19,
+   "word": "zoo",
+   "pos": "n.",
+   "gloss_zh": "動物園",
+   "example_en": "They took the kids to the zoo to see the animals.",
+   "example_zh": "他們帶孩子們去動物園看動物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 1,
+   "word": "a.m.",
+   "pos": "adv.",
+   "gloss_zh": "上午",
+   "example_en": "The meeting is scheduled for 10 a.m.",
+   "example_zh": "會議定於上午十點舉行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 2,
+   "word": "afternoon",
+   "pos": "n.",
+   "gloss_zh": "下午",
+   "example_en": "She enjoys taking walks in the afternoon.",
+   "example_zh": "她喜歡在下午散步。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 3,
+   "word": "ago",
+   "pos": "adv.",
+   "gloss_zh": "以前",
+   "example_en": "They moved to the city a year ago.",
+   "example_zh": "他們一年前搬到了這個城市。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 4,
+   "word": "ancient",
+   "pos": "adj.",
+   "gloss_zh": "古代的",
+   "example_en": "The ruins date back to ancient times.",
+   "example_zh": "這些遺址可以追溯到古代。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 5,
+   "word": "April",
+   "pos": "n.",
+   "gloss_zh": "四月",
+   "example_en": "Her birthday is in April.",
+   "example_zh": "她的生日在四月份。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 6,
+   "word": "August",
+   "pos": "n.",
+   "gloss_zh": "八月",
+   "example_en": "They're planning a vacation for August.",
+   "example_zh": "他們正在計劃八月份去度假。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 7,
+   "word": "autumn",
+   "pos": "n.",
+   "gloss_zh": "秋天",
+   "example_en": "The leaves change color in autumn.",
+   "example_zh": "葉子在秋天變色。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 8,
+   "word": "balloon",
+   "pos": "n.",
+   "gloss_zh": "汽球",
+   "example_en": "The children played with balloons at the party.",
+   "example_zh": "孩子們在派對上玩氣球。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 9,
+   "word": "birthday",
+   "pos": "n.",
+   "gloss_zh": "生日",
+   "example_en": "They celebrated her birthday with a cake.",
+   "example_zh": "他們用蛋糕慶祝她的生日。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 10,
+   "word": "bless",
+   "pos": "v.",
+   "gloss_zh": "祝福;保佑",
+   "example_en": "May God bless you on your journey.",
+   "example_zh": "願上帝保佑你的旅途。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 11,
+   "word": "candle",
+   "pos": "n.",
+   "gloss_zh": "蠟燭",
+   "example_en": "She lit a candle to create a cozy atmosphere.",
+   "example_zh": "她點燃了一根蠟燭，營造了一種溫馨的氛圍。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 12,
+   "word": "card",
+   "pos": "n.",
+   "gloss_zh": "卡片",
+   "example_en": "She received a beautiful card on her birthday.",
+   "example_zh": "她在生日時收到了一張漂亮的卡片。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 13,
+   "word": "celebrate",
+   "pos": "v.",
+   "gloss_zh": "慶祝",
+   "example_en": "They celebrate Christmas with a big dinner.",
+   "example_zh": "他們用一頓豐盛的晚餐來慶祝聖誕節。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 14,
+   "word": "century",
+   "pos": "n.",
+   "gloss_zh": "世紀",
+   "example_en": "The house has stood for over a century.",
+   "example_zh": "這所房子已經立了一個多世紀了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 15,
+   "word": "cheer",
+   "pos": "v.",
+   "gloss_zh": "為…歡呼、鼓舞",
+   "example_en": "The crowd cheered when their team scored a goal.",
+   "example_zh": "當他們的隊進球時，人群歡呼起來。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 16,
+   "word": "childhood",
+   "pos": "n.",
+   "gloss_zh": "童年時期",
+   "example_en": "Her childhood memories are filled with joy.",
+   "example_zh": "她的童年回憶充滿了歡樂。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 17,
+   "word": "current",
+   "pos": "adj.",
+   "gloss_zh": "現行的",
+   "example_en": "She swam against the current in the river.",
+   "example_zh": "她在河裡逆流而遊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 18,
+   "word": "daily",
+   "pos": "adv.",
+   "gloss_zh": "每日",
+   "example_en": "She writes in her journal on a daily basis.",
+   "example_zh": "她每天都寫日記。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 19,
+   "word": "daily",
+   "pos": "adj.",
+   "gloss_zh": "每日的",
+   "example_en": "He follows a strict daily routine.",
+   "example_zh": "他遵循著嚴格的日常生活習慣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 20,
+   "word": "date",
+   "pos": "n.",
+   "gloss_zh": "日期",
+   "example_en": "What's the date today?",
+   "example_zh": "今天是幾號？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 21,
+   "word": "dawn",
+   "pos": "n.",
+   "gloss_zh": "黎明",
+   "example_en": "They watched the sun rise at dawn.",
+   "example_zh": "他們在黎明時分看日出。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 22,
+   "word": "day",
+   "pos": "n.",
+   "gloss_zh": "天",
+   "example_en": "She had a busy day at work.",
+   "example_zh": "她在工作中度過了一個忙碌的一天。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U8",
+   "n": 23,
+   "word": "December",
+   "pos": "n.",
+   "gloss_zh": "十二月",
+   "example_en": "They're planning a trip for December.",
+   "example_zh": "他們正計劃十二月份去旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 1,
+   "word": "Easter",
+   "pos": "n.",
+   "gloss_zh": "復活節",
+   "example_en": "They celebrate Easter with a family gathering.",
+   "example_zh": "他們用家庭聚會來慶祝復活節。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 2,
+   "word": "eve",
+   "pos": "n.",
+   "gloss_zh": "前夕",
+   "example_en": "They have a party on Christmas Eve.",
+   "example_zh": "他們在聖誕前夕舉辦派對。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 3,
+   "word": "evening",
+   "pos": "n.",
+   "gloss_zh": "傍晚",
+   "example_en": "They went for a walk in the evening.",
+   "example_zh": "他們在晚上去散步了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 4,
+   "word": "ever",
+   "pos": "adv.",
+   "gloss_zh": "曾經",
+   "example_en": "Have you ever been to Paris?",
+   "example_zh": "你曾經去過巴黎嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 5,
+   "word": "fall",
+   "pos": "n.",
+   "gloss_zh": "秋天",
+   "example_en": "She tripped and fell on the sidewalk.",
+   "example_zh": "她絆了一下，摔倒在人行道上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 6,
+   "word": "February",
+   "pos": "n.",
+   "gloss_zh": "二月",
+   "example_en": "Her birthday is in February.",
+   "example_zh": "她的生日在二月份。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 7,
+   "word": "festival",
+   "pos": "n.",
+   "gloss_zh": "節日",
+   "example_en": "They celebrate the festival with fireworks.",
+   "example_zh": "他們用煙火來慶祝這個節日。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 8,
+   "word": "Friday",
+   "pos": "n.",
+   "gloss_zh": "星期五",
+   "example_en": "They usually go out for dinner on Fridays.",
+   "example_zh": "他們通常星期五出去吃飯。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 9,
+   "word": "future",
+   "pos": "n.",
+   "gloss_zh": "未來",
+   "example_en": "She's uncertain about her future career.",
+   "example_zh": "她對自己未來的職業很不確定。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 10,
+   "word": "gift",
+   "pos": "n.",
+   "gloss_zh": "禮物",
+   "example_en": "She received a beautiful gift for her birthday.",
+   "example_zh": "她生日收到了一份漂亮的禮物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 11,
+   "word": "Halloween",
+   "pos": "n.",
+   "gloss_zh": "萬聖節",
+   "example_en": "They dress up in costumes for Halloween.",
+   "example_zh": "他們為萬聖節穿上了服裝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 12,
+   "word": "holiday",
+   "pos": "n.",
+   "gloss_zh": "假日",
+   "example_en": "They're going on holiday next week.",
+   "example_zh": "他們下周去度假了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 13,
+   "word": "hour",
+   "pos": "n.",
+   "gloss_zh": "小時",
+   "example_en": "They talked for hours.",
+   "example_zh": "他們聊了好幾個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 14,
+   "word": "January",
+   "pos": "n.",
+   "gloss_zh": "一月",
+   "example_en": "She starts her new job in January.",
+   "example_zh": "她一月份開始她的新工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 15,
+   "word": "July",
+   "pos": "n.",
+   "gloss_zh": "七月",
+   "example_en": "They're planning a beach trip for July.",
+   "example_zh": "他們正計劃七月份去海灘旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 16,
+   "word": "June",
+   "pos": "n.",
+   "gloss_zh": "六月",
+   "example_en": "Her wedding anniversary is in June.",
+   "example_zh": "她的結婚紀念日在六月份。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 17,
+   "word": "March",
+   "pos": "n.",
+   "gloss_zh": "三月",
+   "example_en": "They're expecting a baby in March.",
+   "example_zh": "他們預計三月份會有一個嬰兒。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 18,
+   "word": "May",
+   "pos": "n.",
+   "gloss_zh": "五月",
+   "example_en": "May is her favorite month of the year.",
+   "example_zh": "五月是她一年中最喜歡的月份。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 19,
+   "word": "midnight",
+   "pos": "n.",
+   "gloss_zh": "午夜",
+   "example_en": "They stayed up until midnight to celebrate.",
+   "example_zh": "他們熬夜到午夜來慶祝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 20,
+   "word": "minute",
+   "pos": "n.",
+   "gloss_zh": "分鐘",
+   "example_en": "She'll be back in a few minutes.",
+   "example_zh": "她幾分鐘後就回來了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 21,
+   "word": "modern",
+   "pos": "adj.",
+   "gloss_zh": "現代的",
+   "example_en": "The house has a modern design.",
+   "example_zh": "這所房子具有現代設計風格。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 22,
+   "word": "Monday",
+   "pos": "n.",
+   "gloss_zh": "星期一",
+   "example_en": "She has a meeting every Monday morning.",
+   "example_zh": "她每個星期一上午都有一次會議。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 23,
+   "word": "month",
+   "pos": "n.",
+   "gloss_zh": "月",
+   "example_en": "She's going on vacation for a month.",
+   "example_zh": "她要度假一個月。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 24,
+   "word": "morning",
+   "pos": "n.",
+   "gloss_zh": "早上",
+   "example_en": "She likes to go for a run in the morning.",
+   "example_zh": "她喜歡早上去跑步。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 25,
+   "word": "night",
+   "pos": "n.",
+   "gloss_zh": "晚上",
+   "example_en": "They went stargazing at night.",
+   "example_zh": "他們在晚上去觀星。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 26,
+   "word": "noon",
+   "pos": "n.",
+   "gloss_zh": "中午",
+   "example_en": "They usually have lunch at noon.",
+   "example_zh": "他們通常在中午吃午飯。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 27,
+   "word": "November",
+   "pos": "n.",
+   "gloss_zh": "十一月",
+   "example_en": "They're planning a trip for November.",
+   "example_zh": "他們正計劃十一月份去旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U9",
+   "n": 28,
+   "word": "now",
+   "pos": "adv.",
+   "gloss_zh": "現在",
+   "example_en": "She's busy with work right now.",
+   "example_zh": "她現在正忙於工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 1,
+   "word": "o' clock",
+   "pos": "adv.",
+   "gloss_zh": "點鐘",
+   "example_en": "The train departs at nine o'clock.",
+   "example_zh": "火車九點鐘發車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 2,
+   "word": "October",
+   "pos": "n.",
+   "gloss_zh": "十月",
+   "example_en": "They're getting married in October.",
+   "example_zh": "他們十月結婚。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 3,
+   "word": "p.m.",
+   "pos": "adv.",
+   "gloss_zh": "午後",
+   "example_en": "The movie starts at 8 p.m.",
+   "example_zh": "電影晚上八點開始。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 4,
+   "word": "party",
+   "pos": "n.",
+   "gloss_zh": "派對",
+   "example_en": "They're planning a birthday party for her.",
+   "example_zh": "他們正在為她計劃一個生日派對。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 5,
+   "word": "past",
+   "pos": "adj.",
+   "gloss_zh": "過去的;以前的",
+   "example_en": "She reminisced about her past travels.",
+   "example_zh": "她回憶起她過去的旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 6,
+   "word": "period",
+   "pos": "n.",
+   "gloss_zh": "期間;句點",
+   "example_en": "They're studying the Romantic period in class.",
+   "example_zh": "他們正在學習課上浪漫時期。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 7,
+   "word": "present",
+   "pos": "adj.",
+   "gloss_zh": "現在的;出席的",
+   "example_en": "She's focused on her present tasks.",
+   "example_zh": "她專注於她現在的任務。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 8,
+   "word": "Saturday",
+   "pos": "n.",
+   "gloss_zh": "星期六",
+   "example_en": "They usually go hiking on Saturdays.",
+   "example_zh": "他們通常在星期六去遠足。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 9,
+   "word": "season",
+   "pos": "n.",
+   "gloss_zh": "季節",
+   "example_en": "Summer is her favorite season.",
+   "example_zh": "夏天是她最喜歡的季節。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 10,
+   "word": "September",
+   "pos": "n.",
+   "gloss_zh": "九月",
+   "example_en": "She's starting school in September.",
+   "example_zh": "她九月份開始上學。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 11,
+   "word": "spring",
+   "pos": "n.",
+   "gloss_zh": "春天",
+   "example_en": "They plant flowers in the spring.",
+   "example_zh": "他們在春天種花。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 12,
+   "word": "summer",
+   "pos": "n.",
+   "gloss_zh": "夏天",
+   "example_en": "They're planning a beach vacation for summer.",
+   "example_zh": "他們正計劃夏季去海灘度假。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 13,
+   "word": "Sunday",
+   "pos": "n.",
+   "gloss_zh": "星期日",
+   "example_en": "They usually have brunch together on Sundays.",
+   "example_zh": "他們通常在星期天一起吃早午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 14,
+   "word": "Thursday",
+   "pos": "n.",
+   "gloss_zh": "星期四",
+   "example_en": "She has a dentist appointment on Thursday.",
+   "example_zh": "她星期四有一個牙醫預約。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 15,
+   "word": "time",
+   "pos": "n.",
+   "gloss_zh": "時間",
+   "example_en": "Time flies when you're having fun.",
+   "example_zh": "當你玩得開心時，時間過得很快。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 16,
+   "word": "today",
+   "pos": "adv.",
+   "gloss_zh": "今天",
+   "example_en": "She's meeting her friend for lunch today.",
+   "example_zh": "今天她要和朋友一起吃午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 17,
+   "word": "tomorrow",
+   "pos": "n.",
+   "gloss_zh": "明天",
+   "example_en": "They're leaving for their trip tomorrow.",
+   "example_zh": "他們明天出發去旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 18,
+   "word": "tonight",
+   "pos": "adv.",
+   "gloss_zh": "今晚",
+   "example_en": "They're going to the movies tonight.",
+   "example_zh": "他們今晚要去看電影。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 19,
+   "word": "traditional",
+   "pos": "adj.",
+   "gloss_zh": "傳統的",
+   "example_en": "They celebrate the Lunar New Year in a traditional way.",
+   "example_zh": "他們用傳統的方式來慶祝農曆新年。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 20,
+   "word": "Tuesday",
+   "pos": "n.",
+   "gloss_zh": "星期二",
+   "example_en": "She has a meeting every Tuesday afternoon.",
+   "example_zh": "她每個星期二下午都有一次會議。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 21,
+   "word": "Wednesday",
+   "pos": "n.",
+   "gloss_zh": "星期三",
+   "example_en": "They usually go grocery shopping on Wednesdays.",
+   "example_zh": "他們通常星期三去購物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 22,
+   "word": "week",
+   "pos": "n.",
+   "gloss_zh": "星期",
+   "example_en": "They plan their meals for the week on Sundays.",
+   "example_zh": "他們每週日計劃他們一周的食譜。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 23,
+   "word": "weekday",
+   "pos": "n.",
+   "gloss_zh": "週間",
+   "example_en": "She's busy with work on weekdays.",
+   "example_zh": "她平日裡工作很忙。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 24,
+   "word": "weekend",
+   "pos": "n.",
+   "gloss_zh": "週末",
+   "example_en": "They're going camping this weekend.",
+   "example_zh": "他們這個週末去露營。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 25,
+   "word": "winter",
+   "pos": "n.",
+   "gloss_zh": "冬天",
+   "example_en": "They're planning a ski trip for winter.",
+   "example_zh": "他們正計劃冬天去滑雪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 26,
+   "word": "year",
+   "pos": "n.",
+   "gloss_zh": "年",
+   "example_en": "They've been married for over twenty years.",
+   "example_zh": "他們已經結婚二十多年了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 27,
+   "word": "yesterday",
+   "pos": "adv.",
+   "gloss_zh": "昨天",
+   "example_en": "They went for a hike yesterday.",
+   "example_zh": "他們昨天去遠足了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U10",
+   "n": 28,
+   "word": "youth",
+   "pos": "n.",
+   "gloss_zh": "青少年時期",
+   "example_en": "He reminisced about his youth.",
+   "example_zh": "他回憶起自己的青春時光。",
+   "used": true
   }
  ]
 }

@@ -214,7 +214,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "absent",
-    "zh": "缺席的"
+    "zh": "缺席的",
+    "example_en": "He was absent from school due to illness.",
+    "example_zh": "他因病缺課。"
    },
    {
     "marks": [
@@ -229,7 +231,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "elder",
-    "zh": "年紀較長的"
+    "zh": "年紀較長的",
+    "example_en": "The elder members of the family offered their wisdom and guidance.",
+    "example_zh": "家裡的長輩們提供了他們的智慧和指導。"
    },
    {
     "marks": [
@@ -244,7 +248,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "private",
-    "zh": "私人的"
+    "zh": "私人的",
+    "example_en": "He preferred to keep his personal life private.",
+    "example_zh": "他寧願將個人生活保密。"
    },
    {
     "marks": [
@@ -259,7 +265,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "whatever",
-    "zh": "無論何種的"
+    "zh": "無論何種的",
+    "example_en": "She can do whatever she wants with her free time.",
+    "example_zh": "她可以利用空閒時間做任何她想做的事。"
    },
    {
     "marks": [
@@ -274,7 +282,9 @@
     "n": 5,
     "pos": "v.",
     "word": "absent",
-    "zh": "缺席；不在"
+    "zh": "缺席；不在",
+    "example_en": "He had absented himself from the office for the day.",
+    "example_zh": "他這一天都沒去辦公室上班。"
    },
    {
     "marks": [
@@ -289,7 +299,9 @@
     "n": 6,
     "pos": "v.",
     "word": "arrive",
-    "zh": "到達"
+    "zh": "到達",
+    "example_en": "The train is scheduled to arrive at the station in 10 minutes.",
+    "example_zh": "按表定時間，火車在十分鐘之後會到站。"
    },
    {
     "marks": [
@@ -304,7 +316,9 @@
     "n": 7,
     "pos": "v.",
     "word": "crane",
-    "zh": "伸（頸）"
+    "zh": "伸（頸）",
+    "example_en": "The construction workers had to crane their necks to see the top of the tall building they were working on.",
+    "example_zh": "建築工人不得不伸長脖子才能看到他們正在施工的高樓頂部。"
    },
    {
     "marks": [
@@ -319,7 +333,9 @@
     "n": 8,
     "pos": "v.",
     "word": "crop",
-    "zh": "收成"
+    "zh": "收成",
+    "example_en": "The farmers will soon crop the field and harvest the ripe fruits.",
+    "example_zh": "農民們很快就要收割田地並收穫成熟的果實。"
    },
    {
     "marks": [
@@ -334,7 +350,9 @@
     "n": 9,
     "pos": "v.",
     "word": "elect",
-    "zh": "選出"
+    "zh": "選出",
+    "example_en": "The citizens had the power to elect their leaders through voting.",
+    "example_zh": "公民有權透過投票選舉他們的領導人。"
    },
    {
     "marks": [
@@ -349,7 +367,9 @@
     "n": 10,
     "pos": "v.",
     "word": "mark",
-    "zh": "做記號"
+    "zh": "做記號",
+    "example_en": "He marked on the paper to indicate his answer.",
+    "example_zh": "他在紙上作了記號以表明他的答案。"
    },
    {
     "marks": [
@@ -364,7 +384,9 @@
     "n": 11,
     "pos": "v.",
     "word": "parrot",
-    "zh": "機械地模仿"
+    "zh": "機械地模仿",
+    "example_en": "The child couldn't help but parrot back everything their older sibling said.",
+    "example_zh": "孩子忍不住鸚鵡學舌地重複著哥哥姐姐說的每一句話。"
    },
    {
     "marks": [
@@ -379,7 +401,9 @@
     "n": 12,
     "pos": "v.",
     "word": "record",
-    "zh": "記錄；錄音"
+    "zh": "記錄；錄音",
+    "example_en": "He recorded his voice on the audio record for future reference.",
+    "example_zh": "他把自己的聲音錄在錄音機上，以備日後參考。"
    },
    {
     "marks": [
@@ -394,7 +418,9 @@
     "n": 13,
     "pos": "v.",
     "word": "sample",
-    "zh": "取……的樣品；抽樣檢查"
+    "zh": "取……的樣品；抽樣檢查",
+    "example_en": "The researcher will sample the water from various locations to assess its quality.",
+    "example_zh": "研究人員將從不同地點採集水樣，以評估其質量。"
    },
    {
     "marks": [
@@ -409,7 +435,9 @@
     "n": 14,
     "pos": "v.",
     "word": "telephone",
-    "zh": "打電話"
+    "zh": "打電話",
+    "example_en": "I will telephone my grandmother later to check on her.",
+    "example_zh": "我等一下會打電話問候一下我阿婆。"
    },
    {
     "marks": [
@@ -424,7 +452,9 @@
     "n": 15,
     "pos": "v.",
     "word": "trumpet",
-    "zh": "吹喇叭"
+    "zh": "吹喇叭",
+    "example_en": "The musician skillfully trumpeted a melodic tune during the jazz performance.",
+    "example_zh": "音樂家在爵士樂表演中巧妙地吹奏了一段旋律。"
    },
    {
     "marks": [
@@ -439,7 +469,9 @@
     "n": 16,
     "pos": "adv.",
     "word": "ill",
-    "zh": "惡劣地；困難地；不利地"
+    "zh": "惡劣地；困難地；不利地",
+    "example_en": "The animals were grossly ill-treated.",
+    "example_zh": "那些動物受到了恣意虐待。"
    },
    {
     "marks": [
@@ -454,7 +486,9 @@
     "n": 17,
     "pos": "n.",
     "word": "alarm",
-    "zh": "警鈴；警報；驚慌"
+    "zh": "警鈴；警報；驚慌",
+    "example_en": "The alarm went off, signaling the start of the day.",
+    "example_zh": "鬧鐘響了，標誌著一天的開始。"
    },
    {
     "marks": [
@@ -469,7 +503,9 @@
     "n": 18,
     "pos": "n.",
     "word": "chemical",
-    "zh": "化學製品；化學藥品"
+    "zh": "化學製品；化學藥品",
+    "example_en": "Salt is an inorganic chemical.",
+    "example_zh": "食鹽是一種非有機化學物。"
    },
    {
     "marks": [
@@ -484,7 +520,9 @@
     "n": 19,
     "pos": "n.",
     "word": "club",
-    "zh": "俱樂部；夜總會；社團"
+    "zh": "俱樂部；夜總會；社團",
+    "example_en": "They joined a club to pursue their common interests.",
+    "example_zh": "他們加入了一個俱樂部來追求共同的興趣。"
    },
    {
     "marks": [
@@ -499,7 +537,9 @@
     "n": 20,
     "pos": "n.",
     "word": "debt",
-    "zh": "債"
+    "zh": "債",
+    "example_en": "He had to pay off his debt to the bank.",
+    "example_zh": "他不得不還清欠銀行的債。"
    },
    {
     "marks": [
@@ -514,7 +554,9 @@
     "n": 21,
     "pos": "n.",
     "word": "drawing",
-    "zh": "繪畫；描繪"
+    "zh": "繪畫；描繪",
+    "example_en": "She enjoyed drawing and often sketched in her free time.",
+    "example_zh": "她喜歡畫畫，經常在空閒時間畫素描。"
    },
    {
     "marks": [
@@ -529,7 +571,9 @@
     "n": 22,
     "pos": "n.",
     "word": "guard",
-    "zh": "警衛"
+    "zh": "警衛",
+    "example_en": "The guard stood at the entrance, ensuring security.",
+    "example_zh": "守衛站在入口處，確保安全。"
    },
    {
     "marks": [
@@ -544,7 +588,9 @@
     "n": 23,
     "pos": "n.",
     "word": "pork",
-    "zh": "豬肉"
+    "zh": "豬肉",
+    "example_en": "They cooked a delicious pork dish for dinner.",
+    "example_zh": "他們做了一道美味的豬肉作為晚餐。"
    },
    {
     "marks": [
@@ -559,7 +605,9 @@
     "n": 24,
     "pos": "n.",
     "word": "quality",
-    "zh": "品質"
+    "zh": "品質",
+    "example_en": "The company was known for its high-quality products.",
+    "example_zh": "該公司以其高質量的產品而聞名。"
    },
    {
     "marks": [
@@ -574,7 +622,9 @@
     "n": 25,
     "pos": "n.",
     "word": "score",
-    "zh": "得分；二十；刻痕；樂譜"
+    "zh": "得分；二十；刻痕；樂譜",
+    "example_en": "He received a high score on his exam, reflecting his hard work.",
+    "example_zh": "他在考試中得了高分，這反映了他的努力。"
    },
    {
     "marks": [
@@ -589,7 +639,9 @@
     "n": 26,
     "pos": "n.",
     "word": "telephone",
-    "zh": "電話"
+    "zh": "電話",
+    "example_en": "She answered the telephone call with a smile.",
+    "example_zh": "她微笑著接聽了電話。"
    },
    {
     "marks": [
@@ -604,7 +656,9 @@
     "n": 27,
     "pos": "n.",
     "word": "theater",
-    "zh": "戲院；劇院"
+    "zh": "戲院；劇院",
+    "example_en": "They went to the theater to watch a live performance.",
+    "example_zh": "他們去劇院看現場表演。"
    },
    {
     "marks": [
@@ -619,7 +673,9 @@
     "n": 28,
     "pos": "n.",
     "word": "trade",
-    "zh": "貿易"
+    "zh": "貿易",
+    "example_en": "They engaged in international trade, importing and exporting goods.",
+    "example_zh": "他們從事國際貿易，進出口貨物。"
    },
    {
     "marks": [
@@ -634,7 +690,9 @@
     "n": 29,
     "pos": "n.",
     "word": "triangle",
-    "zh": "三角形"
+    "zh": "三角形",
+    "example_en": "The triangle has three sides and three angles.",
+    "example_zh": "三角形有三個邊和三個角。"
    },
    {
     "marks": [
@@ -649,7 +707,9 @@
     "n": 30,
     "pos": "n.",
     "word": "wave",
-    "zh": "波浪；風潮；心潮；揮手"
+    "zh": "波浪；風潮；心潮；揮手",
+    "example_en": "A wave of fear swept over him.",
+    "example_zh": "一陣恐懼感傳遍他的全身。"
    }
   ]
  }

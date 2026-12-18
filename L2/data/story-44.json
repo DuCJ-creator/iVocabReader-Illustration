@@ -197,7 +197,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "cheap",
-    "zh": "便宜的"
+    "zh": "便宜的",
+    "example_en": "I bought a cheap pair of sunglasses at the dollar store.",
+    "example_zh": "我在一元店買了一副便宜的太陽鏡。"
    },
    {
     "marks": [
@@ -212,7 +214,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "select",
-    "zh": "精選的；卓越的"
+    "zh": "精選的；卓越的",
+    "example_en": "Only a select few were invited to his wedding.",
+    "example_zh": "他的婚禮只邀請了少數至親好友。"
    },
    {
     "marks": [
@@ -227,7 +231,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "thin",
-    "zh": "瘦的"
+    "zh": "瘦的",
+    "example_en": "She had a thin frame and could easily fit into small sizes.",
+    "example_zh": "她有一個瘦弱的骨架，可以很容易地適應小尺寸。"
    },
    {
     "marks": [
@@ -242,7 +248,9 @@
     "n": 4,
     "pos": "v.",
     "word": "bear",
-    "zh": "承受"
+    "zh": "承受",
+    "example_en": "She had to bear the weight of her responsibilities and carry on with determination.",
+    "example_zh": "她必須肩負重任，毅然前行。"
    },
    {
     "marks": [
@@ -257,7 +265,9 @@
     "n": 5,
     "pos": "v.",
     "word": "broadcast",
-    "zh": "廣播"
+    "zh": "廣播",
+    "example_en": "The radio station broadcasted the live concert to its listeners.",
+    "example_zh": "廣播電臺向聽眾直播了這場音樂會。"
    },
    {
     "marks": [
@@ -272,7 +282,9 @@
     "n": 6,
     "pos": "v.",
     "word": "comb",
-    "zh": "用梳子梳理"
+    "zh": "用梳子梳理",
+    "example_en": "Don't forget to comb your hair before going out.",
+    "example_zh": "出門前，別忘了梳一下頭。"
    },
    {
     "marks": [
@@ -287,7 +299,9 @@
     "n": 7,
     "pos": "v.",
     "word": "jam",
-    "zh": "擠；夾傷"
+    "zh": "擠；夾傷",
+    "example_en": "The traffic jammed up the highway, causing delays for commuters.",
+    "example_zh": "高速公路上交通擁堵，導致通勤者延誤。"
    },
    {
     "marks": [
@@ -302,7 +316,9 @@
     "n": 8,
     "pos": "v.",
     "word": "omit",
-    "zh": "略過；省略"
+    "zh": "略過；省略",
+    "example_en": "Please omit the unnecessary details from the report.",
+    "example_zh": "請省略報告中不必要的細節。"
    },
    {
     "marks": [
@@ -317,7 +333,9 @@
     "n": 9,
     "pos": "v.",
     "word": "operate",
-    "zh": "運作；運轉；動手術"
+    "zh": "運作；運轉；動手術",
+    "example_en": "The surgeon was about to operate on the patient.",
+    "example_zh": "外科醫生正要為病人動手術。"
    },
    {
     "marks": [
@@ -332,7 +350,9 @@
     "n": 10,
     "pos": "v.",
     "word": "slide",
-    "zh": "滑動"
+    "zh": "滑動",
+    "example_en": "The children had fun sliding down the playground slide.",
+    "example_zh": "孩子們滑下操場滑梯玩得很開心。"
    },
    {
     "marks": [
@@ -347,7 +367,9 @@
     "n": 11,
     "pos": "v.",
     "word": "subtract",
-    "zh": "減"
+    "zh": "減",
+    "example_en": "Subtracting one from ten gives you a result of nine.",
+    "example_zh": "從十中減去一得到九的結果。"
    },
    {
     "marks": [
@@ -362,7 +384,9 @@
     "n": 12,
     "pos": "v.",
     "word": "trade",
-    "zh": "交換；做買賣"
+    "zh": "交換；做買賣",
+    "example_en": "The countries agreed to trade goods and services to promote economic growth.",
+    "example_zh": "各國同意透過商品和服務貿易促進經濟增長。"
    },
    {
     "marks": [
@@ -377,7 +401,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "anyhow",
-    "zh": "無論如何"
+    "zh": "無論如何",
+    "example_en": "Anyhow, we managed to complete the project on time.",
+    "example_zh": "總之，我們設法按時完成了專案。"
    },
    {
     "marks": [
@@ -392,7 +418,9 @@
     "n": 14,
     "pos": "n.",
     "word": "claw",
-    "zh": "（動物的）爪；（蝦等的）鉗、螯"
+    "zh": "（動物的）爪；（蝦等的）鉗、螯",
+    "example_en": "The cat used its sharp claw to catch the mouse.",
+    "example_zh": "貓用它鋒利的爪子抓住了老鼠。"
    },
    {
     "marks": [
@@ -407,7 +435,9 @@
     "n": 15,
     "pos": "n.",
     "word": "fellow",
-    "zh": "夥伴；同事"
+    "zh": "夥伴；同事",
+    "example_en": "She has a very good reputation among her fellows.",
+    "example_zh": "她在同事中有很好的口碑。"
    },
    {
     "marks": [
@@ -422,7 +452,9 @@
     "n": 16,
     "pos": "n.",
     "word": "liquid",
-    "zh": "液體"
+    "zh": "液體",
+    "example_en": "The liquid spilled from the bottle onto the floor.",
+    "example_zh": "液體從瓶子裡灑到地板上。"
    },
    {
     "marks": [
@@ -437,7 +469,9 @@
     "n": 17,
     "pos": "n.",
     "word": "project",
-    "zh": "計畫；專案"
+    "zh": "計畫；專案",
+    "example_en": "The team worked together to complete the project successfully.",
+    "example_zh": "團隊齊心協力，成功完成了該專案。"
    },
    {
     "marks": [
@@ -452,7 +486,9 @@
     "n": 18,
     "pos": "n.",
     "word": "sample",
-    "zh": "樣品"
+    "zh": "樣品",
+    "example_en": "The interviews were given to a random sample of students.",
+    "example_zh": "隨機抽取一部分學生進行了訪談。"
    },
    {
     "marks": [
@@ -467,7 +503,9 @@
     "n": 19,
     "pos": "n.",
     "word": "scientist",
-    "zh": "科學家"
+    "zh": "科學家",
+    "example_en": "The scientist conducted experiments to test his hypothesis.",
+    "example_zh": "這位科學家進行了實驗來驗證他的假設。"
    },
    {
     "marks": [
@@ -482,7 +520,9 @@
     "n": 20,
     "pos": "n.",
     "word": "secret",
-    "zh": "秘密"
+    "zh": "秘密",
+    "example_en": "He whispered a secret into her ear, asking her not to tell anyone.",
+    "example_zh": "他在她耳邊低聲說了一個秘密，要她不要告訴任何人。"
    },
    {
     "marks": [
@@ -497,7 +537,9 @@
     "n": 21,
     "pos": "n.",
     "word": "temple",
-    "zh": "廟宇；神殿"
+    "zh": "廟宇；神殿",
+    "example_en": "The temple was a place of worship and tranquility.",
+    "example_zh": "寺廟是一個禮拜和寧靜的地方。"
    },
    {
     "marks": [
@@ -512,7 +554,9 @@
     "n": 22,
     "pos": "n.",
     "word": "user",
-    "zh": "使用者"
+    "zh": "使用者",
+    "example_en": "The user logged into the website using their credentials.",
+    "example_zh": "使用者使用他們的憑據登入網站。"
    },
    {
     "marks": [
@@ -527,7 +571,9 @@
     "n": 23,
     "pos": "n.",
     "word": "volleyball",
-    "zh": "排球"
+    "zh": "排球",
+    "example_en": "They played volleyball on the sandy beach.",
+    "example_zh": "他們在沙灘上打排球。"
    },
    {
     "marks": [
@@ -542,7 +588,9 @@
     "n": 24,
     "pos": "n.",
     "word": "youth",
-    "zh": "青少年；青少年時代"
+    "zh": "青少年；青少年時代",
+    "example_en": "The youth of today face various challenges in the modern world.",
+    "example_zh": "今天的年輕人在現代世介面臨著各種挑戰。"
    }
   ]
  }

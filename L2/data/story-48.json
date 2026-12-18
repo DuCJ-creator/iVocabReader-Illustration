@@ -246,7 +246,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "alike",
-    "zh": "相似的"
+    "zh": "相似的",
+    "example_en": "The twins looked so alike that it was hard to tell them apart.",
+    "example_zh": "這對雙胞胎長得很像，很難區分。"
    },
    {
     "marks": [
@@ -261,7 +263,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "bitter",
-    "zh": "苦的；嚴酷的"
+    "zh": "苦的；嚴酷的",
+    "example_en": "The medicine had a bitter taste, but it helped with the cough.",
+    "example_zh": "這藥有苦味，但對止咳有幫助。"
    },
    {
     "marks": [
@@ -276,7 +280,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "costly",
-    "zh": "昂貴的；代價高的"
+    "zh": "昂貴的；代價高的",
+    "example_en": "Buying a luxury car can be quite costly.",
+    "example_zh": "購買豪華車可能會非常昂貴。"
    },
    {
     "marks": [
@@ -291,7 +297,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "handsome",
-    "zh": "英俊的"
+    "zh": "英俊的",
+    "example_en": "He was a handsome man with charming features.",
+    "example_zh": "他是一個英俊的男人，五官迷人。"
    },
    {
     "marks": [
@@ -306,7 +314,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "neither",
-    "zh": "兩者都不"
+    "zh": "兩者都不",
+    "example_en": "Neither option seemed appealing to me.",
+    "example_zh": "這兩種選擇似乎都不吸引我。"
    },
    {
     "marks": [
@@ -321,7 +331,9 @@
     "n": 6,
     "pos": "n.",
     "word": "barbecue",
-    "zh": "（在戶外）烤；燒烤"
+    "zh": "（在戶外）烤；燒烤",
+    "example_en": "We had a delicious barbecue in the backyard.",
+    "example_zh": "我們在後院吃了一頓美味的燒烤。"
    },
    {
     "marks": [
@@ -336,7 +348,9 @@
     "n": 7,
     "pos": "v.",
     "word": "claw",
-    "zh": "用爪子抓"
+    "zh": "用爪子抓",
+    "example_en": "The cat was clawing at the leg of the chair.",
+    "example_zh": "貓在抓椅子腿。"
    },
    {
     "marks": [
@@ -351,7 +365,9 @@
     "n": 8,
     "pos": "v.",
     "word": "describe",
-    "zh": "描述"
+    "zh": "描述",
+    "example_en": "He used vivid words to describe the magnificent sunset.",
+    "example_zh": "他用生動的文字描述了壯麗的日落。"
    },
    {
     "marks": [
@@ -366,7 +382,9 @@
     "n": 9,
     "pos": "v.",
     "word": "exist",
-    "zh": "存在"
+    "zh": "存在",
+    "example_en": "Unicorns exist only in myths and legends.",
+    "example_zh": "獨角獸只存在於神話傳說中。"
    },
    {
     "marks": [
@@ -381,7 +399,9 @@
     "n": 10,
     "pos": "v.",
     "word": "invent",
-    "zh": "發明"
+    "zh": "發明",
+    "example_en": "Thomas Edison is credited with inventing the electric light bulb.",
+    "example_zh": "託馬斯·愛迪生（Thomas Edison）因發明電燈泡而受到讚譽。"
    },
    {
     "marks": [
@@ -396,7 +416,9 @@
     "n": 11,
     "pos": "v.",
     "word": "present",
-    "zh": "提出；把……交給；呈現"
+    "zh": "提出；把……交給；呈現",
+    "example_en": "She presented her findings to the audience at the conference.",
+    "example_zh": "她在會議上向聽眾展示了她的發現。"
    },
    {
     "marks": [
@@ -411,7 +433,9 @@
     "n": 12,
     "pos": "n.",
     "word": "calm",
-    "zh": "安靜；鎮定；平靜；無風"
+    "zh": "安靜；鎮定；平靜；無風",
+    "example_en": "It was the calm before the storm.",
+    "example_zh": "那是暴風雨前的寧靜。"
    },
    {
     "marks": [
@@ -426,7 +450,9 @@
     "n": 13,
     "pos": "n.",
     "word": "crane",
-    "zh": "起重機；鶴"
+    "zh": "起重機；鶴",
+    "example_en": "The crane stood tall against the skyline, gracefully lifting heavy loads.",
+    "example_zh": "起重機高高聳立在天際線的映襯下，優雅地舉起重物。"
    },
    {
     "marks": [
@@ -441,7 +467,9 @@
     "n": 14,
     "pos": "n.",
     "word": "crowd",
-    "zh": "群眾"
+    "zh": "群眾",
+    "example_en": "The crowd cheered and applauded at the end of the performance.",
+    "example_zh": "表演結束時，人群歡呼鼓掌。"
    },
    {
     "marks": [
@@ -456,7 +484,9 @@
     "n": 15,
     "pos": "n.",
     "word": "dessert",
-    "zh": "餐後甜點"
+    "zh": "餐後甜點",
+    "example_en": "For dessert, we had a scrumptious chocolate cake.",
+    "example_zh": "作為甜點，我們吃了美味的巧克力蛋糕。"
    },
    {
     "marks": [
@@ -471,7 +501,9 @@
     "n": 16,
     "pos": "n.",
     "word": "flu",
-    "zh": "流行性感冒"
+    "zh": "流行性感冒",
+    "example_en": "He caught the flu while traveling abroad.",
+    "example_zh": "他在國外旅行時感染了流感。"
    },
    {
     "marks": [
@@ -486,7 +518,9 @@
     "n": 17,
     "pos": "n.",
     "word": "foreigner",
-    "zh": "外國人"
+    "zh": "外國人",
+    "example_en": "The city welcomed many foreigners who came to explore its beauty.",
+    "example_zh": "這座城市歡迎許多前來探索其美景的外國人。"
    },
    {
     "marks": [
@@ -501,7 +535,9 @@
     "n": 18,
     "pos": "n.",
     "word": "general",
-    "zh": "將軍"
+    "zh": "將軍",
+    "example_en": "The general shared his strategic knowledge with the troops.",
+    "example_zh": "將軍與部隊分享他的戰略知識。"
    },
    {
     "marks": [
@@ -516,7 +552,9 @@
     "n": 19,
     "pos": "n.",
     "word": "knowledge",
-    "zh": "學問；知識"
+    "zh": "學問；知識",
+    "example_en": "There is a lack of knowledge about investment.",
+    "example_zh": "大家對投資缺乏瞭解。"
    },
    {
     "marks": [
@@ -531,7 +569,9 @@
     "n": 20,
     "pos": "n.",
     "word": "net",
-    "zh": "網子"
+    "zh": "網子",
+    "example_en": "The basketball player caught the ball in the net.",
+    "example_zh": "籃球運動員把球接在網裡。"
    },
    {
     "marks": [
@@ -546,7 +586,9 @@
     "n": 21,
     "pos": "n.",
     "word": "presence",
-    "zh": "出席；到場"
+    "zh": "出席；到場",
+    "example_en": "Her presence in the room brought a sense of tranquility.",
+    "example_zh": "她出現在房間裡，給人一種寧靜的感覺。"
    },
    {
     "marks": [
@@ -561,7 +603,9 @@
     "n": 22,
     "pos": "n.",
     "word": "riches",
-    "zh": "財富；豐饒"
+    "zh": "財富；豐饒",
+    "example_en": "The wealthy man enjoyed his riches and lived a lavish lifestyle.",
+    "example_zh": "有錢人享受著他的財富，過著奢侈的生活。"
    },
    {
     "marks": [
@@ -576,7 +620,9 @@
     "n": 23,
     "pos": "n.",
     "word": "screen",
-    "zh": "屏；銀幕；螢幕"
+    "zh": "屏；銀幕；螢幕",
+    "example_en": "She watched a movie on the big screen at the cinema.",
+    "example_zh": "她在電影院的大螢幕上看了一部電影。"
    },
    {
     "marks": [
@@ -591,7 +637,9 @@
     "n": 24,
     "pos": "n.",
     "word": "secretary",
-    "zh": "秘書"
+    "zh": "秘書",
+    "example_en": "The secretary efficiently managed the office tasks.",
+    "example_zh": "秘書高效地處理辦公室事務。"
    },
    {
     "marks": [
@@ -606,7 +654,9 @@
     "n": 25,
     "pos": "n.",
     "word": "servant",
-    "zh": "僱工；僕人"
+    "zh": "僱工；僕人",
+    "example_en": "The servant diligently served the guests at the party.",
+    "example_zh": "僕人在聚會上殷勤地為客人服務。"
    },
    {
     "marks": [
@@ -621,7 +671,9 @@
     "n": 26,
     "pos": "n.",
     "word": "stove",
-    "zh": "爐灶"
+    "zh": "爐灶",
+    "example_en": "She cooked a delicious meal on the stove.",
+    "example_zh": "她在爐子上做了一頓可口的飯菜。"
    },
    {
     "marks": [
@@ -636,7 +688,9 @@
     "n": 27,
     "pos": "n.",
     "word": "thumb",
-    "zh": "拇指"
+    "zh": "拇指",
+    "example_en": "He accidentally hit his thumb with a hammer.",
+    "example_zh": "他不小心用錘子砸到了他的拇指。"
    },
    {
     "marks": [
@@ -651,7 +705,9 @@
     "n": 28,
     "pos": "n.",
     "word": "tofu",
-    "zh": "豆腐"
+    "zh": "豆腐",
+    "example_en": "The vegetarian dish was made with tofu as a protein substitute.",
+    "example_zh": "素菜是用豆腐作為蛋白質替代品製成的。"
    }
   ]
  }

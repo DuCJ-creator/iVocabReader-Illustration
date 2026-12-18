@@ -250,7 +250,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "classic",
-    "zh": "典型的；古典的"
+    "zh": "典型的；古典的",
+    "example_en": "The classic novel continues to captivate readers with its timeless story.",
+    "example_zh": "這本經典小說以其永恆的故事仍然吸引著讀者。"
    },
    {
     "marks": [
@@ -265,7 +267,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "frank",
-    "zh": "坦白的"
+    "zh": "坦白的",
+    "example_en": "He was known for his frank and honest communication style.",
+    "example_zh": "他以坦率和誠實的溝通方式而聞名。"
    },
    {
     "marks": [
@@ -280,7 +284,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "particular",
-    "zh": "特殊的；特指的；挑剔的"
+    "zh": "特殊的；特指的；挑剔的",
+    "example_en": "She has a particular taste for vintage fashion.",
+    "example_zh": "她對復古時尚有著特殊的品味。"
    },
    {
     "marks": [
@@ -295,7 +301,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "proud",
-    "zh": "感到光榮的；驕傲的"
+    "zh": "感到光榮的；驕傲的",
+    "example_en": "I am proud of my achievements and the progress I've made.",
+    "example_zh": "我對自己的成就和取得的進步感到自豪。"
    },
    {
     "marks": [
@@ -310,7 +318,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "slender",
-    "zh": "纖細的"
+    "zh": "纖細的",
+    "example_en": "She had a slender figure and walked with grace.",
+    "example_zh": "她身材苗條，走路優雅。"
    },
    {
     "marks": [
@@ -325,7 +335,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "wise",
-    "zh": "有智慧的"
+    "zh": "有智慧的",
+    "example_en": "His wise advice guided me through difficult decisions.",
+    "example_zh": "他的智慧建議在我面臨困難的決策中指點迷津。"
    },
    {
     "marks": [
@@ -340,7 +352,9 @@
     "n": 7,
     "pos": "v.",
     "word": "circle",
-    "zh": "畫圓圈；圈出；盤旋；流傳"
+    "zh": "畫圓圈；圈出；盤旋；流傳",
+    "example_en": "The teacher circled all his spelling mistakes.",
+    "example_zh": "老師圈出了他所有的拼寫錯誤。"
    },
    {
     "marks": [
@@ -355,7 +369,9 @@
     "n": 8,
     "pos": "v.",
     "word": "influence",
-    "zh": "影響"
+    "zh": "影響",
+    "example_en": "His latest book has influenced many of his readers.",
+    "example_zh": "他的新書影響了他的很多書迷。"
    },
    {
     "marks": [
@@ -370,7 +386,9 @@
     "n": 9,
     "pos": "v.",
     "word": "locate",
-    "zh": "把……設置在；使……座落於；找到"
+    "zh": "把……設置在；使……座落於；找到",
+    "example_en": "Can you locate the nearest gas station on the map?",
+    "example_zh": "你能在地圖上找到最近的加油站嗎？"
    },
    {
     "marks": [
@@ -385,7 +403,9 @@
     "n": 10,
     "pos": "v.",
     "word": "pile",
-    "zh": "堆起"
+    "zh": "堆起",
+    "example_en": "Work piled up at the end of the month.",
+    "example_zh": "月底，工作都堆積起來了。"
    },
    {
     "marks": [
@@ -400,7 +420,9 @@
     "n": 11,
     "pos": "v.",
     "word": "refuse",
-    "zh": "拒絕"
+    "zh": "拒絕",
+    "example_en": "Despite the temptation, she refused to give in to unhealthy habits.",
+    "example_zh": "儘管誘惑，她拒絕了不健康的習慣。"
    },
    {
     "marks": [
@@ -415,7 +437,9 @@
     "n": 12,
     "pos": "v.",
     "word": "solve",
-    "zh": "解決"
+    "zh": "解決",
+    "example_en": "They worked together to solve the complex problem.",
+    "example_zh": "他們共同努力解決了這個複雜的問題。"
    },
    {
     "marks": [
@@ -430,7 +454,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "altogether",
-    "zh": "完全地；總共；總的來說"
+    "zh": "完全地；總共；總的來說",
+    "example_en": "Altogether, there were ten people attending the meeting.",
+    "example_zh": "總計，會議有十個人參加。"
    },
    {
     "marks": [
@@ -445,7 +471,9 @@
     "n": 14,
     "pos": "adv.",
     "word": "beyond",
-    "zh": "在更遠處"
+    "zh": "在更遠處",
+    "example_en": "His ambitions went beyond what anyone expected.",
+    "example_zh": "他的野心超越了任何人的預期。"
    },
    {
     "marks": [
@@ -460,7 +488,9 @@
     "n": 15,
     "pos": "adv.",
     "word": "downtown",
-    "zh": "往城市商業區；往市中心"
+    "zh": "往城市商業區；往市中心",
+    "example_en": "They enjoyed a night out in downtown, exploring the vibrant city.",
+    "example_zh": "他們在市中心度過了一個愉快的夜晚，探索著充滿活力的城市。"
    },
    {
     "marks": [
@@ -475,7 +505,9 @@
     "n": 16,
     "pos": "prep.",
     "word": "following",
-    "zh": "在……以後"
+    "zh": "在……以後",
+    "example_en": "He took charge of the family business following his father's death.",
+    "example_zh": "父親去世後，他接管了家族生意。"
    },
    {
     "marks": [
@@ -490,7 +522,9 @@
     "n": 17,
     "pos": "n.",
     "word": "boss",
-    "zh": "老闆"
+    "zh": "老闆",
+    "example_en": "The boss commended her for the excellent work she had done.",
+    "example_zh": "老闆讚揚她做得出色的工作。"
    },
    {
     "marks": [
@@ -505,7 +539,9 @@
     "n": 18,
     "pos": "n.",
     "word": "bow",
-    "zh": "弓；鞠躬；蝴蝶結"
+    "zh": "弓；鞠躬；蝴蝶結",
+    "example_en": "He nodded his head with a bow to show respect.",
+    "example_zh": "他點頭鞠躬以示尊重。"
    },
    {
     "marks": [
@@ -520,7 +556,9 @@
     "n": 19,
     "pos": "n.",
     "word": "conversation",
-    "zh": "會話；對話"
+    "zh": "會話；對話",
+    "example_en": "They engaged in a deep and meaningful conversation.",
+    "example_zh": "他們進行了一次深入而有意義的對話。"
    },
    {
     "marks": [
@@ -535,7 +573,9 @@
     "n": 20,
     "pos": "n.",
     "word": "crop",
-    "zh": "作物"
+    "zh": "作物",
+    "example_en": "The farmers harvested a bountiful crop of wheat.",
+    "example_zh": "農民收穫了豐富的小麥。"
    },
    {
     "marks": [
@@ -550,7 +590,9 @@
     "n": 21,
     "pos": "n.",
     "word": "hen",
-    "zh": "母雞"
+    "zh": "母雞",
+    "example_en": "The hen laid an egg in the coop.",
+    "example_zh": "母雞在養雞場下了一個蛋。"
    },
    {
     "marks": [
@@ -565,7 +607,9 @@
     "n": 22,
     "pos": "n.",
     "word": "penguin",
-    "zh": "企鵝"
+    "zh": "企鵝",
+    "example_en": "The adorable penguin waddled across the ice.",
+    "example_zh": "可愛的企鵝在冰上搖搖擺擺地走著。"
    },
    {
     "marks": [
@@ -580,7 +624,9 @@
     "n": 23,
     "pos": "n.",
     "word": "pitch",
-    "zh": "投；投球；音高"
+    "zh": "投；投球；音高",
+    "example_en": "The singer delivered a pitch-perfect performance.",
+    "example_zh": "歌手完美地演繹了他的演唱。"
    },
    {
     "marks": [
@@ -595,7 +641,9 @@
     "n": 24,
     "pos": "n.",
     "word": "policy",
-    "zh": "政策；策略"
+    "zh": "政策；策略",
+    "example_en": "The company implemented a new policy to improve efficiency.",
+    "example_zh": "公司實施了一項新政策以提高效率。"
    },
    {
     "marks": [
@@ -610,7 +658,9 @@
     "n": 25,
     "pos": "n.",
     "word": "praise",
-    "zh": "讚揚"
+    "zh": "讚揚",
+    "example_en": "They received praise for their outstanding achievements.",
+    "example_zh": "他們因出色的成就而受到讚揚。"
    },
    {
     "marks": [
@@ -625,7 +675,9 @@
     "n": 26,
     "pos": "n.",
     "word": "principal",
-    "zh": "（中小學）校長"
+    "zh": "（中小學）校長",
+    "example_en": "The principal addressed the students during the assembly.",
+    "example_zh": "校長在集會上對學生們發表了演講。"
    },
    {
     "marks": [
@@ -640,7 +692,9 @@
     "n": 27,
     "pos": "n.",
     "word": "quantity",
-    "zh": "量；數量"
+    "zh": "量；數量",
+    "example_en": "The quantity of products in stock was quickly dwindling.",
+    "example_zh": "庫存產品的數量迅速減少。"
    },
    {
     "marks": [
@@ -655,7 +709,9 @@
     "n": 28,
     "pos": "n.",
     "word": "snack",
-    "zh": "點心"
+    "zh": "點心",
+    "example_en": "She grabbed a quick snack before heading to the meeting.",
+    "example_zh": "她在去會議之前快速地抓了點小點心。"
    },
    {
     "marks": [
@@ -670,7 +726,9 @@
     "n": 29,
     "pos": "n.",
     "word": "stress",
-    "zh": "壓力"
+    "zh": "壓力",
+    "example_en": "Excessive stress can negatively impact our health.",
+    "example_zh": "過多的壓力會對我們的健康造成負面影響。"
    },
    {
     "marks": [
@@ -685,7 +743,9 @@
     "n": 30,
     "pos": "n.",
     "word": "waitress",
-    "zh": "女服務生"
+    "zh": "女服務生",
+    "example_en": "The friendly waitress took their orders with a smile.",
+    "example_zh": "那位友善的服務生笑著給顧客點了餐。"
    }
   ]
  }

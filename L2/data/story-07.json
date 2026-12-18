@@ -230,7 +230,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "active",
-    "zh": "活躍的"
+    "zh": "活躍的",
+    "example_en": "The active child ran around the playground with boundless energy.",
+    "example_zh": "活潑好動的孩子在操場上奔跑，活力十足。"
    },
    {
     "marks": [
@@ -245,7 +247,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "alive",
-    "zh": "活著的；活躍的"
+    "zh": "活著的；活躍的",
+    "example_en": "The hiker felt alive as she breathed in the fresh mountain air.",
+    "example_zh": "她深吸著新鮮的山間空氣，覺得自己格外有活力。"
    },
    {
     "marks": [
@@ -260,7 +264,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "female",
-    "zh": "女性的"
+    "zh": "女性的",
+    "example_en": "The female CEO successfully led the company to record-breaking profits.",
+    "example_zh": "女性執行長成功地帶領公司創下破紀錄的獲利。"
    },
    {
     "marks": [
@@ -275,7 +281,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "plus",
-    "zh": "正的；外加的；有益的；陽性的；正電的"
+    "zh": "正的；外加的；有益的；陽性的；正電的",
+    "example_en": "On the plus side, he shows respect to everyone, although he is not good at studying.",
+    "example_zh": "雖然他課業不佳，但他的優點是對每個人都很尊重。"
    },
    {
     "marks": [
@@ -290,7 +298,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "silent",
-    "zh": "寂靜的"
+    "zh": "寂靜的",
+    "example_en": "The library was silent except for the sound of turning pages.",
+    "example_zh": "圖書館裡一片寂靜，只聽見翻頁聲。"
    },
    {
     "marks": [
@@ -305,7 +315,9 @@
     "n": 6,
     "pos": "v.",
     "word": "clothe",
-    "zh": "給……穿衣；為……提供衣服"
+    "zh": "給……穿衣；為……提供衣服",
+    "example_en": "She decided to clothe herself in a stunning black dress for the party.",
+    "example_zh": "她決定穿上一件迷人的黑色洋裝參加派對。"
    },
    {
     "marks": [
@@ -320,7 +332,9 @@
     "n": 7,
     "pos": "v.",
     "word": "couple",
-    "zh": "連接；結合；成婚"
+    "zh": "連接；結合；成婚",
+    "example_en": "Low birth rates, coupled with ageing, lead to a shortage of workforce.",
+    "example_zh": "低生育率加上人口老化，導致勞動力短缺。"
    },
    {
     "marks": [
@@ -335,7 +349,9 @@
     "n": 8,
     "pos": "v.",
     "word": "crowd",
-    "zh": "擠滿；聚集"
+    "zh": "擠滿；聚集",
+    "example_en": "Hundreds of students crowded in the auditorium to watch the performance.",
+    "example_zh": "數百名學生擠滿禮堂觀看演出。"
    },
    {
     "marks": [
@@ -350,7 +366,9 @@
     "n": 9,
     "pos": "v.",
     "word": "model",
-    "zh": "塑像；當模特兒；做成模型；仿照"
+    "zh": "塑像；當模特兒；做成模型；仿照",
+    "example_en": "This program can model the process of air pollution.",
+    "example_zh": "這個程式可以模擬空氣汙染的過程。"
    },
    {
     "marks": [
@@ -365,7 +383,9 @@
     "n": 10,
     "pos": "v.",
     "word": "speed",
-    "zh": "加速；促進；超速行駛"
+    "zh": "加速；促進；超速行駛",
+    "example_en": "He was fined for speeding.",
+    "example_zh": "他因超速被罰款。"
    },
    {
     "marks": [
@@ -380,7 +400,9 @@
     "n": 11,
     "pos": "v.",
     "word": "swing",
-    "zh": "搖擺；揮動；突然轉向"
+    "zh": "搖擺；揮動；突然轉向",
+    "example_en": "The monkey swung from one tree to another.",
+    "example_zh": "猴子在樹間盪來盪去。"
    },
    {
     "marks": [
@@ -395,7 +417,9 @@
     "n": 12,
     "pos": "n.",
     "word": "airline",
-    "zh": "航空公司"
+    "zh": "航空公司",
+    "example_en": "The airline announced a new route to a popular tourist destination.",
+    "example_zh": "航空公司宣佈開設一條通往熱門旅遊目的地的新航線。"
    },
    {
     "marks": [
@@ -410,7 +434,9 @@
     "n": 13,
     "pos": "n.",
     "word": "design",
-    "zh": "圖案；設計"
+    "zh": "圖案；設計",
+    "example_en": "The designer came up with a new design for the dress.",
+    "example_zh": "設計師為這條裙子提出了一個新的設計。"
    },
    {
     "marks": [
@@ -425,7 +451,9 @@
     "n": 14,
     "pos": "n.",
     "word": "drugstore",
-    "zh": "（常兼售雜貨的）藥房"
+    "zh": "（常兼售雜貨的）藥房",
+    "example_en": "She bought some toiletries from the drugstore on her way home.",
+    "example_zh": "她在回家的路上從藥妝店買了一些盥洗用品。"
    },
    {
     "marks": [
@@ -440,7 +468,9 @@
     "n": 15,
     "pos": "n.",
     "word": "flag",
-    "zh": "旗子"
+    "zh": "旗子",
+    "example_en": "The flag proudly waved in the wind atop the flagpole.",
+    "example_zh": "國旗自豪地在旗桿上迎風飄揚。"
    },
    {
     "marks": [
@@ -455,7 +485,9 @@
     "n": 16,
     "pos": "n.",
     "word": "flood",
-    "zh": "洪水"
+    "zh": "洪水",
+    "example_en": "The heavy rain caused a flood in the low-lying areas.",
+    "example_zh": "大雨導致低窪地區發生洪水。"
    },
    {
     "marks": [
@@ -470,7 +502,9 @@
     "n": 17,
     "pos": "n.",
     "word": "instant",
-    "zh": "瞬間"
+    "zh": "瞬間",
+    "example_en": "I'll be back in an instant.",
+    "example_zh": "我很快回來。"
    },
    {
     "marks": [
@@ -485,7 +519,9 @@
     "n": 18,
     "pos": "n.",
     "word": "jam",
-    "zh": "果醬；擁塞"
+    "zh": "果醬；擁塞",
+    "example_en": "She spread jam on her toast for breakfast.",
+    "example_zh": "她在麵包片上塗抹果醬作為早餐。"
    },
    {
     "marks": [
@@ -500,7 +536,9 @@
     "n": 19,
     "pos": "n.",
     "word": "lover",
-    "zh": "情人；情侶；愛好者"
+    "zh": "情人；情侶；愛好者",
+    "example_en": "The park was full of young lovers holding hands.",
+    "example_zh": "公園裡擠滿了手牽手的年輕情侶。"
    },
    {
     "marks": [
@@ -515,7 +553,9 @@
     "n": 20,
     "pos": "n.",
     "word": "meeting",
-    "zh": "集會"
+    "zh": "集會",
+    "example_en": "The participants gathered for the meeting in the conference room.",
+    "example_zh": "參與者在會議室集合開會。"
    },
    {
     "marks": [
@@ -530,7 +570,9 @@
     "n": 21,
     "pos": "n.",
     "word": "member",
-    "zh": "會員"
+    "zh": "會員",
+    "example_en": "He became a member of the exclusive country club.",
+    "example_zh": "他成為了高階鄉村俱樂部成員。"
    },
    {
     "marks": [
@@ -545,7 +587,9 @@
     "n": 22,
     "pos": "n.",
     "word": "message",
-    "zh": "消息；音信"
+    "zh": "消息；音信",
+    "example_en": "She received a heartfelt message from her best friend.",
+    "example_zh": "她收到了來自她最好的朋友的衷心祝福。"
    },
    {
     "marks": [
@@ -560,7 +604,9 @@
     "n": 23,
     "pos": "n.",
     "word": "mix",
-    "zh": "混合；混合料"
+    "zh": "混合；混合料",
+    "example_en": "The DJ played a mix of popular songs at the party.",
+    "example_zh": "DJ在聚會上播放了多首流行歌曲。"
    },
    {
     "marks": [
@@ -575,7 +621,9 @@
     "n": 24,
     "pos": "n.",
     "word": "moth",
-    "zh": "蛾；蠹"
+    "zh": "蛾；蠹",
+    "example_en": "A small moth fluttered around the porch light.",
+    "example_zh": "一隻小蛾圍繞在燈光周圍飛舞。"
    },
    {
     "marks": [
@@ -590,7 +638,9 @@
     "n": 25,
     "pos": "n.",
     "word": "motion",
-    "zh": "移動"
+    "zh": "移動",
+    "example_en": "The slow motion replay showed the athlete's incredible skill.",
+    "example_zh": "慢動作回放展示了運動員令人難以置信的技巧。"
    },
    {
     "marks": [
@@ -605,7 +655,9 @@
     "n": 26,
     "pos": "n.",
     "word": "patient",
-    "zh": "病人"
+    "zh": "病人",
+    "example_en": "The doctor attended to the patient's needs with care.",
+    "example_zh": "醫生細心照顧病人的需求。"
    },
    {
     "marks": [
@@ -620,7 +672,9 @@
     "n": 27,
     "pos": "n.",
     "word": "pipe",
-    "zh": "管子；菸鬥"
+    "zh": "管子；菸鬥",
+    "example_en": "He smoked a pipe while relaxing in his armchair.",
+    "example_zh": "他一邊在扶手椅上抽著菸鬥，以便放鬆身心。"
    },
    {
     "marks": [
@@ -635,7 +689,9 @@
     "n": 28,
     "pos": "n.",
     "word": "pizza",
-    "zh": "披薩"
+    "zh": "披薩",
+    "example_en": "They ordered a large pizza with extra toppings for dinner.",
+    "example_zh": "他們訂了一個加了額外配料的大披薩作為晚餐。"
    },
    {
     "marks": [
@@ -650,7 +706,9 @@
     "n": 29,
     "pos": "n.",
     "word": "pose",
-    "zh": "姿勢；裝腔作勢"
+    "zh": "姿勢；裝腔作勢",
+    "example_en": "The yoga instructor guided the class through a challenging pose.",
+    "example_zh": "瑜珈教練引導著班上的學生進行具有挑戰性的姿勢。"
    },
    {
     "marks": [
@@ -665,7 +723,9 @@
     "n": 30,
     "pos": "n.",
     "word": "share",
-    "zh": "股份；市場佔有率；分攤；貢獻"
+    "zh": "股份；市場佔有率；分攤；貢獻",
+    "example_en": "He did his share in the event.",
+    "example_zh": "他為活動貢獻了自己的一份心力。"
    },
    {
     "marks": [
@@ -680,7 +740,9 @@
     "n": 31,
     "pos": "n.",
     "word": "tour",
-    "zh": "旅行"
+    "zh": "旅行",
+    "example_en": "They embarked on a guided tour of the historic city.",
+    "example_zh": "他們展開了一場導遊帶領的歷史城市之旅。"
    },
    {
     "marks": [
@@ -695,7 +757,9 @@
     "n": 32,
     "pos": "n.",
     "word": "vacation",
-    "zh": "假期"
+    "zh": "假期",
+    "example_en": "They enjoyed a relaxing vacation by the beach.",
+    "example_zh": "他們享受著沿著海灘度過的輕鬆假期。"
    },
    {
     "marks": [
@@ -710,7 +774,9 @@
     "n": 33,
     "pos": "n.",
     "word": "watermelon",
-    "zh": "西瓜"
+    "zh": "西瓜",
+    "example_en": "The juicy watermelon was the perfect refreshing snack for a hot summer day.",
+    "example_zh": "多汁的西瓜是炎熱夏日的完美清涼小吃。"
    }
   ]
  }

@@ -350,7 +350,10 @@
    "word": "human",
    "pos": "adj.",
    "unit_id": "IV-U21",
-   "gloss_zh": "人類的"
+   "gloss_zh": "人類的",
+   "example_en": "It's a human error, not a machine error.",
+   "example_zh": "這是人為失誤，不是機器錯誤。",
+   "n": 17
   },
   {
    "para": 0,
@@ -360,7 +363,10 @@
    "word": "health",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "健康"
+   "gloss_zh": "健康",
+   "example_en": "Good nutrition is essential for maintaining good health.",
+   "example_zh": "良好的營養對保持健康至關重要。",
+   "n": 30
   },
   {
    "para": 0,
@@ -370,7 +376,10 @@
    "word": "person",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "個人"
+   "gloss_zh": "個人",
+   "example_en": "She's a very kind and caring person.",
+   "example_zh": "她是一個非常善良和關心他人的人。",
+   "n": 10
   },
   {
    "para": 0,
@@ -380,7 +389,10 @@
    "word": "role",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "角色"
+   "gloss_zh": "角色",
+   "example_en": "What is your role in this project?",
+   "example_zh": "你在這個項目中扮演的角色是什麼？",
+   "n": 17
   },
   {
    "para": 0,
@@ -390,7 +402,10 @@
    "word": "gentleman",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "紳士"
+   "gloss_zh": "紳士",
+   "example_en": "He is a true gentleman.",
+   "example_zh": "他是一個真正的先生。",
+   "n": 2
   },
   {
    "para": 0,
@@ -400,7 +415,10 @@
    "word": "lady",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "淑女"
+   "gloss_zh": "淑女",
+   "example_en": "The lady is waiting for her friend.",
+   "example_zh": "這位女士正在等她的朋友。",
+   "n": 22
   },
   {
    "para": 0,
@@ -410,7 +428,10 @@
    "word": "kid",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "孩子"
+   "gloss_zh": "孩子",
+   "example_en": "The kids are playing in the yard.",
+   "example_zh": "孩子們正在院子裡玩。",
+   "n": 20
   },
   {
    "para": 0,
@@ -420,7 +441,10 @@
    "word": "teenager",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "青少年"
+   "gloss_zh": "青少年",
+   "example_en": "Many teenagers spend hours on social media.",
+   "example_zh": "許多青少年花費了許多時間在社交媒體上。",
+   "n": 23
   },
   {
    "para": 0,
@@ -430,7 +454,10 @@
    "word": "body",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "身體"
+   "gloss_zh": "身體",
+   "example_en": "Yoga helps to relax the body and mind.",
+   "example_zh": "瑜伽有助於放鬆身心。",
+   "n": 7
   },
   {
    "para": 0,
@@ -440,7 +467,10 @@
    "word": "ghost",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "鬼"
+   "gloss_zh": "鬼",
+   "example_en": "Some people believe in ghosts.",
+   "example_zh": "有些人相信鬼魂存在。",
+   "n": 3
   },
   {
    "para": 0,
@@ -450,7 +480,10 @@
    "word": "male",
    "pos": "adj.",
    "unit_id": "IV-U21",
-   "gloss_zh": "男性的"
+   "gloss_zh": "男性的",
+   "example_en": "The male population is outnumbered by females.",
+   "example_zh": "男性人口被女性人口所壓倒。",
+   "n": 27
   },
   {
    "para": 1,
@@ -460,7 +493,10 @@
    "word": "girl",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "女孩"
+   "gloss_zh": "女孩",
+   "example_en": "The little girl is playing in the park.",
+   "example_zh": "小女孩正在公園裡玩耍。",
+   "n": 5
   },
   {
    "para": 1,
@@ -470,7 +506,10 @@
    "word": "hero",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "英雄"
+   "gloss_zh": "英雄",
+   "example_en": "The firefighter was hailed as a hero.",
+   "example_zh": "消防員被譽為英雄。",
+   "n": 14
   },
   {
    "para": 1,
@@ -480,7 +519,10 @@
    "word": "healthy",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "健康的"
+   "gloss_zh": "健康的",
+   "example_en": "She leads a healthy lifestyle with regular exercise.",
+   "example_zh": "她過著健康的生活方式，定期鍛煉。",
+   "n": 31
   },
   {
    "para": 1,
@@ -490,7 +532,10 @@
    "word": "master",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "主人"
+   "gloss_zh": "主人",
+   "example_en": "The dog obeyed its master's command.",
+   "example_zh": "這隻狗服從了它主人的命令。",
+   "n": 29
   },
   {
    "para": 1,
@@ -500,7 +545,10 @@
    "word": "king",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "國王"
+   "gloss_zh": "國王",
+   "example_en": "The king ruled his kingdom with wisdom.",
+   "example_zh": "國王以智慧統治他的王國。",
+   "n": 21
   },
   {
    "para": 1,
@@ -510,7 +558,10 @@
    "word": "queen",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "皇后"
+   "gloss_zh": "皇后",
+   "example_en": "The queen ruled with grace and wisdom.",
+   "example_zh": "女王以優雅和智慧統治。",
+   "n": 15
   },
   {
    "para": 1,
@@ -520,7 +571,10 @@
    "word": "human",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "人"
+   "gloss_zh": "人",
+   "example_en": "Humans are the only species that can build cities.",
+   "example_zh": "人類是唯一能建造城市的物種。",
+   "n": 16
   },
   {
    "para": 1,
@@ -530,7 +584,10 @@
    "word": "giant",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "巨人"
+   "gloss_zh": "巨人",
+   "example_en": "The giant towered over the tiny village.",
+   "example_zh": "這位巨人高高地站在小村莊上。",
+   "n": 4
   },
   {
    "para": 1,
@@ -540,7 +597,10 @@
    "word": "genius",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "天才"
+   "gloss_zh": "天才",
+   "example_en": "He is a genius in mathematics.",
+   "example_zh": "他在數學方面是個天才。",
+   "n": 1
   },
   {
    "para": 1,
@@ -550,7 +610,10 @@
    "word": "leader",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "領導者"
+   "gloss_zh": "領導者",
+   "example_en": "He was chosen as the leader of the group.",
+   "example_zh": "他被選為該組織的領導者。",
+   "n": 23
   },
   {
    "para": 2,
@@ -560,7 +623,10 @@
    "word": "grandfather",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "祖父（外公）"
+   "gloss_zh": "祖父（外公）",
+   "example_en": "My grandfather fought in the war.",
+   "example_zh": "我的祖父參加過戰爭。",
+   "n": 8
   },
   {
    "para": 2,
@@ -570,7 +636,10 @@
    "word": "tell",
    "pos": "v.",
    "unit_id": "IV-U25",
-   "gloss_zh": "告訴"
+   "gloss_zh": "告訴",
+   "example_en": "She couldn't tell if he was joking or serious.",
+   "example_zh": "她無法判斷他是在開玩笑還是認真的。",
+   "n": 4
   },
   {
    "para": 2,
@@ -580,7 +649,10 @@
    "word": "man",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "男人"
+   "gloss_zh": "男人",
+   "example_en": "He is a hardworking man who provides for his family.",
+   "example_zh": "他是一個辛勤工作的男人，為他的家人提供生活。",
+   "n": 28
   },
   {
    "para": 2,
@@ -590,7 +662,10 @@
    "word": "granddaughter",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "(外)孫女"
+   "gloss_zh": "(外)孫女",
+   "example_en": "His granddaughter is his pride and joy.",
+   "example_zh": "他的孫女是他的驕傲和快樂。",
+   "n": 7
   },
   {
    "para": 2,
@@ -600,7 +675,10 @@
    "word": "listen",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "聽"
+   "gloss_zh": "聽",
+   "example_en": "He listened attentively to her explanation.",
+   "example_zh": "他專心聽她的解釋。",
+   "n": 6
   },
   {
    "para": 2,
@@ -610,7 +688,10 @@
    "word": "say",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "說;講"
+   "gloss_zh": "說;講",
+   "example_en": "She didn't know what to say in response.",
+   "example_zh": "她不知道如何回答。",
+   "n": 17
   },
   {
    "para": 2,
@@ -620,7 +701,10 @@
    "word": "sick",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "生病的"
+   "gloss_zh": "生病的",
+   "example_en": "She's feeling sick and needs to go home.",
+   "example_zh": "她感覺不舒服，需要回家。",
+   "n": 22
   },
   {
    "para": 2,
@@ -630,7 +714,10 @@
    "word": "grandmother",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "祖母（外婆）"
+   "gloss_zh": "祖母（外婆）",
+   "example_en": "She learned how to bake from her grandmother.",
+   "example_zh": "她從她的祖母那裡學會了烘焙。",
+   "n": 9
   },
   {
    "para": 2,
@@ -640,7 +727,10 @@
    "word": "grandson",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "(外)孫子"
+   "gloss_zh": "(外)孫子",
+   "example_en": "Her grandson gave her a handmade card.",
+   "example_zh": "她的孫子送給她一張手工製作的卡片。",
+   "n": 10
   },
   {
    "para": 2,
@@ -650,7 +740,10 @@
    "word": "uncle",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "伯父;叔叔"
+   "gloss_zh": "伯父;叔叔",
+   "example_en": "His uncle lives in the countryside.",
+   "example_zh": "他的叔叔住在鄉下。",
+   "n": 25
   },
   {
    "para": 2,
@@ -660,7 +753,10 @@
    "word": "nephew",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "侄子;外甥"
+   "gloss_zh": "侄子;外甥",
+   "example_en": "His nephew looks just like him.",
+   "example_zh": "他的侄子長得和他一樣。",
+   "n": 3
   },
   {
    "para": 2,
@@ -670,7 +766,10 @@
    "word": "niece",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "侄女;外甥女"
+   "gloss_zh": "侄女;外甥女",
+   "example_en": "His niece wants to become a doctor.",
+   "example_zh": "他的侄女想成為一名醫生。",
+   "n": 4
   },
   {
    "para": 2,
@@ -680,7 +779,10 @@
    "word": "relative",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "親戚;親屬"
+   "gloss_zh": "親戚;親屬",
+   "example_en": "He has many relatives living abroad.",
+   "example_zh": "他有很多親戚住在國外。",
+   "n": 16
   },
   {
    "para": 3,
@@ -690,7 +792,10 @@
    "word": "hunter",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "獵人"
+   "gloss_zh": "獵人",
+   "example_en": "The hunter tracked the deer through the forest.",
+   "example_zh": "獵人在森林中追蹤鹿。",
+   "n": 18
   },
   {
    "para": 3,
@@ -700,7 +805,10 @@
    "word": "wound",
    "pos": "v./n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "使受傷/傷口"
+   "gloss_zh": "使受傷/傷口",
+   "example_en": "He cleaned the wound and put a bandage on it.",
+   "example_zh": "他清理了傷口並貼上了創可貼。",
+   "n": 19
   },
   {
    "para": 3,
@@ -710,7 +818,10 @@
    "word": "skin",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "皮膚"
+   "gloss_zh": "皮膚",
+   "example_en": "She had soft, smooth skin.",
+   "example_zh": "她的皮膚柔軟光滑。",
+   "n": 24
   },
   {
    "para": 3,
@@ -720,7 +831,10 @@
    "word": "blood",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "血液"
+   "gloss_zh": "血液",
+   "example_en": "The nurse drew some blood for testing.",
+   "example_zh": "護士抽了一些血進行檢測。",
+   "n": 6
   },
   {
    "para": 3,
@@ -730,7 +844,10 @@
    "word": "treat",
    "pos": "v.",
    "unit_id": "IV-U25",
-   "gloss_zh": "治療;對待;看待"
+   "gloss_zh": "治療;對待;看待",
+   "example_en": "He liked to treat himself to ice cream after a hard day.",
+   "example_zh": "辛苦一天後，他喜歡給自己吃冰淇淋。",
+   "n": 13
   },
   {
    "para": 3,
@@ -740,7 +857,10 @@
    "word": "well",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "健康的;安好的"
+   "gloss_zh": "健康的;安好的",
+   "example_en": "She wasn't feeling well, so she stayed home.",
+   "example_zh": "她感覺不舒服，所以待在家裡。",
+   "n": 18
   },
   {
    "para": 3,
@@ -750,7 +870,10 @@
    "word": "hurt",
    "pos": "v.",
    "unit_id": "IV-U23",
-   "gloss_zh": "受傷"
+   "gloss_zh": "受傷",
+   "example_en": "She hurt her knee while playing soccer.",
+   "example_zh": "她在踢足球時傷了膝蓋。",
+   "n": 36
   },
   {
    "para": 3,
@@ -760,7 +883,10 @@
    "word": "pain",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "疼痛;痛苦"
+   "gloss_zh": "疼痛;痛苦",
+   "example_en": "She felt a sharp pain in her side.",
+   "example_zh": "她感到腹部一陣劇痛。",
+   "n": 14
   },
   {
    "para": 3,
@@ -770,7 +896,10 @@
    "word": "painful",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "痛苦的"
+   "gloss_zh": "痛苦的",
+   "example_en": "The injury was so painful he couldn't walk.",
+   "example_zh": "傷痛如此之重，他無法行走。",
+   "n": 15
   },
   {
    "para": 4,
@@ -780,7 +909,10 @@
    "word": "monster",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "怪物"
+   "gloss_zh": "怪物",
+   "example_en": "The monster roared loudly.",
+   "example_zh": "怪獸大聲地吼叫著。",
+   "n": 31
   },
   {
    "para": 4,
@@ -790,7 +922,10 @@
    "word": "cancer",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "癌症"
+   "gloss_zh": "癌症",
+   "example_en": "She's undergoing treatment for breast cancer.",
+   "example_zh": "她正在接受乳腺癌治療。",
+   "n": 9
   },
   {
    "para": 4,
@@ -800,7 +935,10 @@
    "word": "people",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "人們"
+   "gloss_zh": "人們",
+   "example_en": "People from all walks of life attended the event.",
+   "example_zh": "來自各行各業的人參加了這次活動。",
+   "n": 9
   },
   {
    "para": 4,
@@ -810,7 +948,10 @@
    "word": "strong",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "強壯的"
+   "gloss_zh": "強壯的",
+   "example_en": "He's been lifting weights to get strong for the competition.",
+   "example_zh": "他一直在舉重，為比賽做好準備。",
+   "n": 33
   },
   {
    "para": 4,
@@ -820,7 +961,10 @@
    "word": "winner",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "贏家"
+   "gloss_zh": "贏家",
+   "example_en": "The winner of the competition received a trophy.",
+   "example_zh": "比賽的贏家獲得了一個獎杯。",
+   "n": 28
   },
   {
    "para": 4,
@@ -830,7 +974,10 @@
    "word": "mother",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "媽媽"
+   "gloss_zh": "媽媽",
+   "example_en": "His mother taught him how to cook.",
+   "example_zh": "他的母親教他如何烹飪。",
+   "n": 32
   },
   {
    "para": 4,
@@ -840,7 +987,10 @@
    "word": "son",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "兒子"
+   "gloss_zh": "兒子",
+   "example_en": "His son is studying abroad.",
+   "example_zh": "他的兒子正在國外讀書。",
+   "n": 21
   },
   {
    "para": 4,
@@ -850,7 +1000,10 @@
    "word": "cough",
    "pos": "v./n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "咳嗽"
+   "gloss_zh": "咳嗽",
+   "example_en": "She had a persistent cough that wouldn't go away.",
+   "example_zh": "她一直在咳嗽，但不會消失。",
+   "n": 12
   },
   {
    "para": 4,
@@ -860,7 +1013,10 @@
    "word": "fever",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "發燒"
+   "gloss_zh": "發燒",
+   "example_en": "She had a high fever and needed to see a doctor.",
+   "example_zh": "她發高燒，需要看醫生。",
+   "n": 21
   },
   {
    "para": 4,
@@ -870,7 +1026,10 @@
    "word": "flu",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "流行性感冒"
+   "gloss_zh": "流行性感冒",
+   "example_en": "He caught the flu and had to stay in bed for a week.",
+   "example_zh": "他感染了流感，不得不臥床一個星期。",
+   "n": 23
   },
   {
    "para": 4,
@@ -880,7 +1039,10 @@
    "word": "ill",
    "pos": "n./adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "不幸;禍害;生病的"
+   "gloss_zh": "不幸;禍害;生病的",
+   "example_en": "He's feeling ill and needs to rest.",
+   "example_zh": "他感覺不舒服，需要休息。",
+   "n": 1
   },
   {
    "para": 4,
@@ -890,7 +1052,10 @@
    "word": "patient",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "病人"
+   "gloss_zh": "病人",
+   "example_en": "The doctor saw several patients in the morning.",
+   "example_zh": "醫生在早上看了幾位病人。",
+   "n": 16
   },
   {
    "para": 4,
@@ -900,7 +1065,10 @@
    "word": "operation",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "手術;操作"
+   "gloss_zh": "手術;操作",
+   "example_en": "He had to undergo a delicate operation on his heart.",
+   "example_zh": "他必須接受對心臟進行的一次精密手術。",
+   "n": 12
   },
   {
    "para": 4,
@@ -910,7 +1078,10 @@
    "word": "cure",
    "pos": "v./n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "治癒;痊癒"
+   "gloss_zh": "治癒;痊癒",
+   "example_en": "There's no cure for the common cold.",
+   "example_zh": "普通感冒沒有治癒方法。",
+   "n": 13
   },
   {
    "para": 4,
@@ -920,7 +1091,10 @@
    "word": "loser",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "輸家"
+   "gloss_zh": "輸家",
+   "example_en": "Don't be a sore loser if you lose the game.",
+   "example_zh": "如果你輸了比賽，不要當個輸不起的人。",
+   "n": 25
   },
   {
    "para": 5,
@@ -930,7 +1104,10 @@
    "word": "neighbor",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "鄰居"
+   "gloss_zh": "鄰居",
+   "example_en": "Our neighbors are having a barbecue.",
+   "example_zh": "我們的鄰居正在舉行燒烤。",
+   "n": 2
   },
   {
    "para": 5,
@@ -940,7 +1117,10 @@
    "word": "local",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "當地居民"
+   "gloss_zh": "當地居民",
+   "example_en": "The locals are friendly to tourists.",
+   "example_zh": "當地人對遊客很友好。",
+   "n": 24
   },
   {
    "para": 5,
@@ -950,7 +1130,10 @@
    "word": "guest",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "客人"
+   "gloss_zh": "客人",
+   "example_en": "The host welcomed the guests warmly.",
+   "example_zh": "主人熱情地歡迎客人。",
+   "n": 12
   },
   {
    "para": 5,
@@ -960,7 +1143,10 @@
    "word": "host",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "主人;主持人"
+   "gloss_zh": "主人;主持人",
+   "example_en": "The host served delicious food to the guests.",
+   "example_zh": "主人為客人提供了美味的食物。",
+   "n": 15
   },
   {
    "para": 5,
@@ -970,7 +1156,10 @@
    "word": "partner",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "夥伴"
+   "gloss_zh": "夥伴",
+   "example_en": "He is my business partner.",
+   "example_zh": "他是我的商業夥伴。",
+   "n": 7
   },
   {
    "para": 5,
@@ -980,7 +1169,10 @@
    "word": "owner",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "擁有者"
+   "gloss_zh": "擁有者",
+   "example_en": "The owner of the restaurant greeted us warmly.",
+   "example_zh": "餐廳的老闆熱情地招呼我們。",
+   "n": 5
   },
   {
    "para": 5,
@@ -990,7 +1182,10 @@
    "word": "stranger",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "陌生人"
+   "gloss_zh": "陌生人",
+   "example_en": "Don't talk to strangers on the street.",
+   "example_zh": "別在街上和陌生人說話。",
+   "n": 22
   },
   {
    "para": 5,
@@ -1000,7 +1195,10 @@
    "word": "name",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "名字"
+   "gloss_zh": "名字",
+   "example_en": "What's your name?",
+   "example_zh": "你叫什麼名字？",
+   "n": 1
   },
   {
    "para": 6,
@@ -1010,7 +1208,10 @@
    "word": "heart",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "心臟"
+   "gloss_zh": "心臟",
+   "example_en": "He had a tattoo of a heart on his chest.",
+   "example_zh": "他胸前有一個心臟的刺青。",
+   "n": 33
   },
   {
    "para": 6,
@@ -1020,7 +1221,10 @@
    "word": "visitor",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "訪客;遊客"
+   "gloss_zh": "訪客;遊客",
+   "example_en": "The museum welcomes thousands of visitors each year.",
+   "example_zh": "博物館每年歡迎成千上萬的訪客。",
+   "n": 26
   },
   {
    "para": 6,
@@ -1030,7 +1234,10 @@
    "word": "sense",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "感官;意識"
+   "gloss_zh": "感官;意識",
+   "example_en": "He had a strong sense that something was wrong.",
+   "example_zh": "他強烈地感覺到有些事情不對勁。",
+   "n": 19
   },
   {
    "para": 6,
@@ -1040,7 +1247,10 @@
    "word": "see",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "看見"
+   "gloss_zh": "看見",
+   "example_en": "He couldn't see in the dark room.",
+   "example_zh": "他在昏暗的房間裡看不見。",
+   "n": 18
   },
   {
    "para": 6,
@@ -1050,7 +1260,10 @@
    "word": "eye",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "眼睛"
+   "gloss_zh": "眼睛",
+   "example_en": "She closed her eyes and took a deep breath.",
+   "example_zh": "她閉上眼睛，深深地呼吸。",
+   "n": 18
   },
   {
    "para": 6,
@@ -1060,7 +1273,10 @@
    "word": "sight",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "視覺;視力"
+   "gloss_zh": "視覺;視力",
+   "example_en": "His sight started to deteriorate with age.",
+   "example_zh": "隨著年齡的增長，他的視力開始下降。",
+   "n": 23
   },
   {
    "para": 6,
@@ -1070,7 +1286,10 @@
    "word": "hear",
    "pos": "v.",
    "unit_id": "IV-U23",
-   "gloss_zh": "聽見"
+   "gloss_zh": "聽見",
+   "example_en": "He couldn't hear her over the noise of the traffic.",
+   "example_zh": "他在交通噪音中聽不到她的聲音。",
+   "n": 32
   },
   {
    "para": 6,
@@ -1080,7 +1299,10 @@
    "word": "ear",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "耳朵"
+   "gloss_zh": "耳朵",
+   "example_en": "His ear was swollen from the infection.",
+   "example_zh": "他的耳朵因感染而腫脹。",
+   "n": 17
   },
   {
    "para": 6,
@@ -1090,7 +1312,10 @@
    "word": "smell",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "聞"
+   "gloss_zh": "聞",
+   "example_en": "He could smell dinner cooking from the kitchen.",
+   "example_zh": "他能從廚房裡嗅到煮飯的味道。",
+   "n": 27
   },
   {
    "para": 6,
@@ -1100,7 +1325,10 @@
    "word": "nose",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "鼻子"
+   "gloss_zh": "鼻子",
+   "example_en": "She had a runny nose and couldn't stop sneezing.",
+   "example_zh": "她流鼻涕，一直打噴嚏。",
+   "n": 11
   },
   {
    "para": 6,
@@ -1110,7 +1338,10 @@
    "word": "taste",
    "pos": "v./n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "品嚐;味覺"
+   "gloss_zh": "品嚐;味覺",
+   "example_en": "She tasted the soup and added a pinch of salt.",
+   "example_zh": "她品嚐了湯，加了一撮鹽。",
+   "n": 3
   },
   {
    "para": 6,
@@ -1120,7 +1351,10 @@
    "word": "tongue",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "舌頭"
+   "gloss_zh": "舌頭",
+   "example_en": "She burned her tongue on the hot soup.",
+   "example_zh": "她把舌頭燙在熱湯上。",
+   "n": 10
   },
   {
    "para": 6,
@@ -1130,7 +1364,10 @@
    "word": "look",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "看"
+   "gloss_zh": "看",
+   "example_en": "She looked out the window at the falling snow.",
+   "example_zh": "她望著窗外飄落的雪。",
+   "n": 7
   },
   {
    "para": 6,
@@ -1140,7 +1377,10 @@
    "word": "speak",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "說話"
+   "gloss_zh": "說話",
+   "example_en": "He spoke in a hushed tone so as not to wake the baby.",
+   "example_zh": "他低聲說話，以免吵醒寶寶。",
+   "n": 30
   },
   {
    "para": 6,
@@ -1150,7 +1390,10 @@
    "word": "talk",
    "pos": "v.",
    "unit_id": "IV-U25",
-   "gloss_zh": "說話"
+   "gloss_zh": "說話",
+   "example_en": "He liked to talk about his travels around the world.",
+   "example_zh": "他喜歡談論自己在世界各地的旅行。",
+   "n": 1
   },
   {
    "para": 6,
@@ -1160,7 +1403,10 @@
    "word": "voice",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "聲音;嗓子"
+   "gloss_zh": "聲音;嗓子",
+   "example_en": "She recognized his voice on the phone.",
+   "example_zh": "她在電話中認出了他的聲音。",
+   "n": 15
   },
   {
    "para": 7,
@@ -1170,7 +1416,10 @@
    "word": "head",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "頭"
+   "gloss_zh": "頭",
+   "example_en": "He bumped his head on the low ceiling.",
+   "example_zh": "他的頭撞到了低矮的天花板上。",
+   "n": 28
   },
   {
    "para": 7,
@@ -1180,7 +1429,10 @@
    "word": "toe",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "腳趾"
+   "gloss_zh": "腳趾",
+   "example_en": "He stubbed his toe on the coffee table.",
+   "example_zh": "他在茶几上絆了一下腳趾。",
+   "n": 9
   },
   {
    "para": 7,
@@ -1190,7 +1442,10 @@
    "word": "hair",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "頭髮"
+   "gloss_zh": "頭髮",
+   "example_en": "She dyed her hair blonde for the summer.",
+   "example_zh": "她為了夏天把頭髮染成了金色。",
+   "n": 25
   },
   {
    "para": 7,
@@ -1200,7 +1455,10 @@
    "word": "face",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "臉"
+   "gloss_zh": "臉",
+   "example_en": "He had a serious expression on his face.",
+   "example_zh": "他的臉上露出嚴肅的表情。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1210,7 +1468,10 @@
    "word": "chin",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "下巴"
+   "gloss_zh": "下巴",
+   "example_en": "He had a dimple on his chin when he smiled.",
+   "example_zh": "他微笑時下巴上有一個酒窩。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1220,7 +1481,10 @@
    "word": "lip",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "嘴唇"
+   "gloss_zh": "嘴唇",
+   "example_en": "She had a cut on her lip from falling down.",
+   "example_zh": "她因摔倒而嘴唇上有一道傷口。",
+   "n": 5
   },
   {
    "para": 7,
@@ -1230,7 +1494,10 @@
    "word": "mouth",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "嘴巴"
+   "gloss_zh": "嘴巴",
+   "example_en": "He had a sore in his mouth that made it painful to eat.",
+   "example_zh": "他嘴裡有一個傷口，吃東西很痛苦。",
+   "n": 8
   },
   {
    "para": 7,
@@ -1240,7 +1507,10 @@
    "word": "tooth",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "牙齒(單數)"
+   "gloss_zh": "牙齒(單數)",
+   "example_en": "He had a tooth pulled at the dentist's office.",
+   "example_zh": "他在牙醫診所拔了一顆牙。",
+   "n": 11
   },
   {
    "para": 7,
@@ -1250,7 +1520,10 @@
    "word": "beard",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "落腮鬍"
+   "gloss_zh": "落腮鬍",
+   "example_en": "He has a long beard that he's been growing for years.",
+   "example_zh": "他留了一個多年的長鬍子。",
+   "n": 4
   },
   {
    "para": 7,
@@ -1260,7 +1533,10 @@
    "word": "haircut",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "理髮"
+   "gloss_zh": "理髮",
+   "example_en": "He needed a haircut because his hair was getting too long.",
+   "example_zh": "他需要理髮，因為頭發變得太長了。",
+   "n": 26
   },
   {
    "para": 7,
@@ -1270,7 +1546,10 @@
    "word": "throat",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "喉嚨"
+   "gloss_zh": "喉嚨",
+   "example_en": "His throat was scratchy from all the shouting.",
+   "example_zh": "他的喉嚨因大聲喊叫而癢。",
+   "n": 6
   },
   {
    "para": 7,
@@ -1280,7 +1559,10 @@
    "word": "neck",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "脖子"
+   "gloss_zh": "脖子",
+   "example_en": "She had a sore neck from sleeping in an awkward position.",
+   "example_zh": "她因睡姿不良而脖子疼痛。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1290,7 +1572,10 @@
    "word": "shoulder",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "肩膀"
+   "gloss_zh": "肩膀",
+   "example_en": "He shrugged his shoulders in response.",
+   "example_zh": "他聳了聳肩回答。",
+   "n": 21
   },
   {
    "para": 7,
@@ -1300,7 +1585,10 @@
    "word": "arm",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "手臂"
+   "gloss_zh": "手臂",
+   "example_en": "He broke his arm in a skiing accident.",
+   "example_zh": "他在滑雪事故中摔斷了手臂。",
+   "n": 2
   },
   {
    "para": 7,
@@ -1310,7 +1598,10 @@
    "word": "hand",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "手"
+   "gloss_zh": "手",
+   "example_en": "He held her hand as they walked along the beach.",
+   "example_zh": "他們手拉手沿著海灘散步。",
+   "n": 27
   },
   {
    "para": 7,
@@ -1320,7 +1611,10 @@
    "word": "finger",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "手指"
+   "gloss_zh": "手指",
+   "example_en": "She pricked her finger on a thorn.",
+   "example_zh": "她在刺上戳了一下手指。",
+   "n": 22
   },
   {
    "para": 7,
@@ -1330,7 +1624,10 @@
    "word": "nail",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "指甲;釘子"
+   "gloss_zh": "指甲;釘子",
+   "example_en": "She hammered the nail into the wall.",
+   "example_zh": "她把釘子敲進牆裡。",
+   "n": 9
   },
   {
    "para": 7,
@@ -1340,7 +1637,10 @@
    "word": "thumb",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "拇指"
+   "gloss_zh": "拇指",
+   "example_en": "She sucked her thumb when she was nervous.",
+   "example_zh": "她緊張時吮吸她的拇指。",
+   "n": 7
   },
   {
    "para": 7,
@@ -1350,7 +1650,10 @@
    "word": "wrist",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "手腕"
+   "gloss_zh": "手腕",
+   "example_en": "She wore a bracelet on her wrist.",
+   "example_zh": "她戴著手腕上的手鐲。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1360,7 +1663,10 @@
    "word": "waist",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "腰"
+   "gloss_zh": "腰",
+   "example_en": "She measured her waist for a new dress.",
+   "example_zh": "她為新衣服量了腰圍。",
+   "n": 16
   },
   {
    "para": 7,
@@ -1370,7 +1676,10 @@
    "word": "hip",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "臀部"
+   "gloss_zh": "臀部",
+   "example_en": "He injured his hip in a fall.",
+   "example_zh": "他在跌倒中受傷了臀部。",
+   "n": 34
   },
   {
    "para": 7,
@@ -1380,7 +1689,10 @@
    "word": "leg",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "腿"
+   "gloss_zh": "腿",
+   "example_en": "He broke his leg in a skiing accident.",
+   "example_zh": "他在滑雪事故中摔斷了腿。",
+   "n": 4
   },
   {
    "para": 7,
@@ -1390,7 +1702,10 @@
    "word": "knee",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "膝蓋"
+   "gloss_zh": "膝蓋",
+   "example_en": "He got down on one knee and proposed to her.",
+   "example_zh": "他跪在一隻膝蓋上向她求婚。",
+   "n": 3
   },
   {
    "para": 7,
@@ -1400,7 +1715,10 @@
    "word": "ankle",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "腳踝"
+   "gloss_zh": "腳踝",
+   "example_en": "She twisted her ankle while hiking.",
+   "example_zh": "她在遠足時扭傷了腳踝。",
+   "n": 1
   },
   {
    "para": 7,
@@ -1410,7 +1728,10 @@
    "word": "foot",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "腳"
+   "gloss_zh": "腳",
+   "example_en": "He twisted his foot while playing basketball.",
+   "example_zh": "他在打籃球時扭傷了腳。",
+   "n": 24
   },
   {
    "para": 7,
@@ -1420,7 +1741,10 @@
    "word": "bone",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "骨頭"
+   "gloss_zh": "骨頭",
+   "example_en": "He fractured a bone in his leg during the accident.",
+   "example_zh": "他在事故中摔斷了腿上的一根骨頭。",
+   "n": 8
   },
   {
    "para": 7,
@@ -1430,7 +1754,10 @@
    "word": "back",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "背部"
+   "gloss_zh": "背部",
+   "example_en": "He has a tattoo on his back.",
+   "example_zh": "他背上有一個刺青。",
+   "n": 3
   },
   {
    "para": 8,
@@ -1440,7 +1767,10 @@
    "word": "over-weight",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "超(過)重的"
+   "gloss_zh": "超(過)重的",
+   "example_en": "He's been struggling with being over-weight for years.",
+   "example_zh": "多年來，他一直在與超重做鬥爭。",
+   "n": 13
   },
   {
    "para": 8,
@@ -1450,7 +1780,10 @@
    "word": "tall",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "高的"
+   "gloss_zh": "高的",
+   "example_en": "He's so tall he has to duck to get through doorways.",
+   "example_zh": "他太高了，必須彎下腰才能穿過門口。",
+   "n": 2
   },
   {
    "para": 8,
@@ -1460,7 +1793,10 @@
    "word": "short",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "矮的"
+   "gloss_zh": "矮的",
+   "example_en": "She's too short to reach the top shelf.",
+   "example_zh": "她太矮了，夠不到頂部的架子。",
+   "n": 20
   },
   {
    "para": 8,
@@ -1470,7 +1806,10 @@
    "word": "thin",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "瘦的"
+   "gloss_zh": "瘦的",
+   "example_en": "She's thin as a rail and struggles to gain weight.",
+   "example_zh": "她瘦得跟條兒一樣，努力增重。",
+   "n": 5
   },
   {
    "para": 8,
@@ -1480,7 +1819,10 @@
    "word": "slim",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "纖細的;苗條的"
+   "gloss_zh": "纖細的;苗條的",
+   "example_en": "He's been working out to stay slim and fit.",
+   "example_zh": "他一直在鍛煉保持苗條和健康。",
+   "n": 26
   },
   {
    "para": 8,
@@ -1490,7 +1832,10 @@
    "word": "slender",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "修長的;纖細的"
+   "gloss_zh": "修長的;纖細的",
+   "example_en": "She had a slender figure that turned heads.",
+   "example_zh": "她苗條的身材引人注目。",
+   "n": 25
   },
   {
    "para": 8,
@@ -1500,7 +1845,10 @@
    "word": "chubby",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "圓胖的"
+   "gloss_zh": "圓胖的",
+   "example_en": "The chubby baby giggled as he played with his toys.",
+   "example_zh": "肉呼呼的嬰兒在玩玩具時咯咯地笑。",
+   "n": 11
   },
   {
    "para": 8,
@@ -1510,7 +1858,10 @@
    "word": "fat",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "胖的"
+   "gloss_zh": "胖的",
+   "example_en": "He's been trying to lose weight because he feels too fat.",
+   "example_zh": "他一直在試圖減肥，因為他覺得自己太胖了。",
+   "n": 20
   },
   {
    "para": 8,
@@ -1520,7 +1871,10 @@
    "word": "blind",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "瞎的"
+   "gloss_zh": "瞎的",
+   "example_en": "The blind man used a cane to navigate the streets.",
+   "example_zh": "這位盲人用拐杖在街上導航。",
+   "n": 5
   },
   {
    "para": 8,
@@ -1530,7 +1884,10 @@
    "word": "deaf",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "耳聾的"
+   "gloss_zh": "耳聾的",
+   "example_en": "He's been deaf since birth.",
+   "example_zh": "他從出生就是聾子。",
+   "n": 14
   },
   {
    "para": 8,
@@ -1540,7 +1897,10 @@
    "word": "dumb",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "愚笨的;啞的"
+   "gloss_zh": "愚笨的;啞的",
+   "example_en": "The mute boy communicated through sign language.",
+   "example_zh": "這個啞巴男孩通過手語溝通。",
+   "n": 16
   },
   {
    "para": 8,
@@ -1550,7 +1910,10 @@
    "word": "ugly",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "醜的;難看的"
+   "gloss_zh": "醜的;難看的",
+   "example_en": "He called her ugly names when he was angry.",
+   "example_zh": "他在生氣時用難聽的詞稱呼她。",
+   "n": 14
   },
   {
    "para": 8,
@@ -1560,7 +1923,10 @@
    "word": "hungry",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "飢餓的"
+   "gloss_zh": "飢餓的",
+   "example_en": "She was so hungry she could eat a horse.",
+   "example_zh": "她太餓了，可以吃一匹馬。",
+   "n": 35
   },
   {
    "para": 8,
@@ -1570,7 +1936,10 @@
    "word": "tired",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "疲倦的"
+   "gloss_zh": "疲倦的",
+   "example_en": "She was too tired to finish the race.",
+   "example_zh": "她太疲憊了，無法完成比賽。",
+   "n": 8
   },
   {
    "para": 8,
@@ -1580,7 +1949,10 @@
    "word": "weak",
    "pos": "adj.",
    "unit_id": "IV-U25",
-   "gloss_zh": "虛弱的"
+   "gloss_zh": "虛弱的",
+   "example_en": "He felt weak after being sick for a week.",
+   "example_zh": "他生病一個星期後感覺虛弱。",
+   "n": 17
   },
   {
    "para": 8,
@@ -1590,7 +1962,10 @@
    "word": "dizzy",
    "pos": "adj.",
    "unit_id": "IV-U23",
-   "gloss_zh": "暈眩的"
+   "gloss_zh": "暈眩的",
+   "example_en": "She felt dizzy and had to sit down.",
+   "example_zh": "她感到頭暈，不得不坐下來。",
+   "n": 15
   },
   {
    "para": 8,
@@ -1600,7 +1975,10 @@
    "word": "jam",
    "pos": "v.",
    "unit_id": "IV-U24",
-   "gloss_zh": "擠;夾傷"
+   "gloss_zh": "擠;夾傷",
+   "example_en": "The train was jam-packed with commuters.",
+   "example_zh": "火車擁擠地滿載著通勤者。",
+   "n": 2
   },
   {
    "para": 8,
@@ -1610,7 +1988,10 @@
    "word": "sore",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "疼痛的"
+   "gloss_zh": "疼痛的",
+   "example_en": "She had a sore throat and couldn't speak.",
+   "example_zh": "她嗓子疼，說不出話來。",
+   "n": 28
   },
   {
    "para": 8,
@@ -1620,7 +2001,10 @@
    "word": "headache",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "頭痛"
+   "gloss_zh": "頭痛",
+   "example_en": "She had a splitting headache all day.",
+   "example_zh": "她整天都頭痛得要命。",
+   "n": 29
   },
   {
    "para": 8,
@@ -1630,7 +2014,10 @@
    "word": "stomachache",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "胃痛"
+   "gloss_zh": "胃痛",
+   "example_en": "He had a stomachache after eating too much cake.",
+   "example_zh": "他吃了太多蛋糕後胃痛。",
+   "n": 32
   },
   {
    "para": 8,
@@ -1640,7 +2027,10 @@
    "word": "stomach",
    "pos": "n.",
    "unit_id": "IV-U24",
-   "gloss_zh": "胃"
+   "gloss_zh": "胃",
+   "example_en": "She had butterflies in her stomach before the big speech.",
+   "example_zh": "在這次重要演講之前，她很緊張。",
+   "n": 31
   },
   {
    "para": 8,
@@ -1650,7 +2040,10 @@
    "word": "toothache",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "牙痛"
+   "gloss_zh": "牙痛",
+   "example_en": "She had a terrible toothache and needed painkillers.",
+   "example_zh": "她牙疼得厲害，需要止痛藥。",
+   "n": 12
   },
   {
    "para": 8,
@@ -1660,7 +2053,10 @@
    "word": "sweet",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "甜的"
+   "gloss_zh": "甜的",
+   "example_en": "She had a sweet tooth and loved candy.",
+   "example_zh": "她喜歡吃甜食，愛吃糖果。",
+   "n": 34
   },
   {
    "para": 8,
@@ -1670,7 +2066,10 @@
    "word": "sour",
    "pos": "adj.",
    "unit_id": "IV-U24",
-   "gloss_zh": "酸的"
+   "gloss_zh": "酸的",
+   "example_en": "The lemon was so sour it made her lips pucker.",
+   "example_zh": "檸檬酸得讓她的嘴唇撅了起來。",
+   "n": 29
   },
   {
    "para": 9,
@@ -1680,7 +2079,10 @@
    "word": "woman",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "女人"
+   "gloss_zh": "女人",
+   "example_en": "She is a remarkable woman with many achievements.",
+   "example_zh": "她是一位成就非凡的女士。",
+   "n": 29
   },
   {
    "para": 9,
@@ -1690,7 +2092,10 @@
    "word": "Mr.",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "先生"
+   "gloss_zh": "先生",
+   "example_en": "Mr. Smith is the CEO of the company.",
+   "example_zh": "史密斯先生是這家公司的CEO。",
+   "n": 33
   },
   {
    "para": 9,
@@ -1700,7 +2105,10 @@
    "word": "Mrs.",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "夫人;太太"
+   "gloss_zh": "夫人;太太",
+   "example_en": "Mrs. Johnson is a teacher at the school.",
+   "example_zh": "約翰遜女士是這所學校的老師。",
+   "n": 34
   },
   {
    "para": 9,
@@ -1710,7 +2118,10 @@
    "word": "Ms.",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "女士"
+   "gloss_zh": "女士",
+   "example_en": "Ms. Brown will be the speaker at the conference.",
+   "example_zh": "布朗女士將是會議的主講人。",
+   "n": 35
   },
   {
    "para": 9,
@@ -1720,7 +2131,10 @@
    "word": "Miss",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "小姐"
+   "gloss_zh": "小姐",
+   "example_en": "Miss, your table is ready.",
+   "example_zh": "小姐，你的桌子已經準備好了。",
+   "n": 30
   },
   {
    "para": 9,
@@ -1730,7 +2144,10 @@
    "word": "ma'am",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "女士"
+   "gloss_zh": "女士",
+   "example_en": "Yes, ma'am, I will get it done right away.",
+   "example_zh": "是的，女士，我會立刻處理的。",
+   "n": 26
   },
   {
    "para": 9,
@@ -1740,7 +2157,10 @@
    "word": "sir",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "先生;長官"
+   "gloss_zh": "先生;長官",
+   "example_en": "Yes, sir, I understand.",
+   "example_zh": "是的，先生，我明白了。",
+   "n": 19
   },
   {
    "para": 9,
@@ -1750,7 +2170,10 @@
    "word": "prince",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "王子"
+   "gloss_zh": "王子",
+   "example_en": "The prince rescued the princess from the tower.",
+   "example_zh": "王子從塔中救出了公主。",
+   "n": 13
   },
   {
    "para": 9,
@@ -1760,7 +2183,10 @@
    "word": "princess",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "公主"
+   "gloss_zh": "公主",
+   "example_en": "The princess lived in a beautiful castle.",
+   "example_zh": "公主住在一座美麗的城堡裡。",
+   "n": 14
   },
   {
    "para": 9,
@@ -1770,7 +2196,10 @@
    "word": "husband",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "丈夫"
+   "gloss_zh": "丈夫",
+   "example_en": "Her husband works as an engineer.",
+   "example_zh": "她的丈夫是一名工程師。",
+   "n": 19
   },
   {
    "para": 9,
@@ -1780,7 +2209,10 @@
    "word": "wife",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "妻子"
+   "gloss_zh": "妻子",
+   "example_en": "His wife is a talented artist.",
+   "example_zh": "他的妻子是一位有才華的藝術家。",
+   "n": 27
   },
   {
    "para": 9,
@@ -1790,7 +2222,10 @@
    "word": "servant",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "僕人"
+   "gloss_zh": "僕人",
+   "example_en": "The servant served the guests with courtesy.",
+   "example_zh": "僕人彬彬有禮地招待了客人。",
+   "n": 18
   },
   {
    "para": 9,
@@ -1800,7 +2235,10 @@
    "word": "thief",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "小偷"
+   "gloss_zh": "小偷",
+   "example_en": "The thief stole the jewelry from the store.",
+   "example_zh": "小偷從商店裡偷了珠寶。",
+   "n": 24
   },
   {
    "para": 9,
@@ -1810,7 +2248,10 @@
    "word": "god",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "神;上帝"
+   "gloss_zh": "神;上帝",
+   "example_en": "Many people turn to God in times of need.",
+   "example_zh": "許多人在需要的時候轉向上帝。",
+   "n": 6
   },
   {
    "para": 9,
@@ -1820,7 +2261,10 @@
    "word": "guy",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "傢夥;人(口語)"
+   "gloss_zh": "傢夥;人(口語)",
+   "example_en": "He's a nice guy once you get to know him.",
+   "example_zh": "一旦你了解他，他是一個很好的人。",
+   "n": 13
   },
   {
    "para": 9,
@@ -1830,7 +2274,10 @@
    "word": "guard",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "警衛"
+   "gloss_zh": "警衛",
+   "example_en": "The guard stood watch all night.",
+   "example_zh": "守衛整夜都在站崗。",
+   "n": 11
   },
   {
    "para": 10,
@@ -1840,7 +2287,10 @@
    "word": "sister",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "姊妹"
+   "gloss_zh": "姊妹",
+   "example_en": "His sister is a talented musician.",
+   "example_zh": "他的妹妹是一位有才華的音樂家。",
+   "n": 20
   },
   {
    "para": 10,
@@ -1850,7 +2300,10 @@
    "word": "parent",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "雙親"
+   "gloss_zh": "雙親",
+   "example_en": "Parents play an important role in a child's life.",
+   "example_zh": "父母在孩子的生活中扮演著重要的角色。",
+   "n": 6
   },
   {
    "para": 10,
@@ -1860,7 +2313,10 @@
    "word": "player",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "選手"
+   "gloss_zh": "選手",
+   "example_en": "He is a skilled player in the game.",
+   "example_zh": "他是遊戲中的一個技藝高超的玩家。",
+   "n": 11
   },
   {
    "para": 10,
@@ -1870,7 +2326,10 @@
    "word": "passenger",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "乘客"
+   "gloss_zh": "乘客",
+   "example_en": "There were many passengers on the train.",
+   "example_zh": "火車上有許多乘客。",
+   "n": 8
   },
   {
    "para": 11,
@@ -1880,7 +2339,1552 @@
    "word": "population",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "人口"
+   "gloss_zh": "人口",
+   "example_en": "The population of the city is growing rapidly.",
+   "example_zh": "這個城市的人口正在迅速增長。",
+   "n": 12
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "IV-U21",
+   "n": 1,
+   "word": "genius",
+   "pos": "n.",
+   "gloss_zh": "天才",
+   "example_en": "He is a genius in mathematics.",
+   "example_zh": "他在數學方面是個天才。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 2,
+   "word": "gentleman",
+   "pos": "n.",
+   "gloss_zh": "紳士",
+   "example_en": "He is a true gentleman.",
+   "example_zh": "他是一個真正的先生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 3,
+   "word": "ghost",
+   "pos": "n.",
+   "gloss_zh": "鬼",
+   "example_en": "Some people believe in ghosts.",
+   "example_zh": "有些人相信鬼魂存在。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 4,
+   "word": "giant",
+   "pos": "n.",
+   "gloss_zh": "巨人",
+   "example_en": "The giant towered over the tiny village.",
+   "example_zh": "這位巨人高高地站在小村莊上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 5,
+   "word": "girl",
+   "pos": "n.",
+   "gloss_zh": "女孩",
+   "example_en": "The little girl is playing in the park.",
+   "example_zh": "小女孩正在公園裡玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 6,
+   "word": "god",
+   "pos": "n.",
+   "gloss_zh": "神;上帝",
+   "example_en": "Many people turn to God in times of need.",
+   "example_zh": "許多人在需要的時候轉向上帝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 7,
+   "word": "granddaughter",
+   "pos": "n.",
+   "gloss_zh": "(外)孫女",
+   "example_en": "His granddaughter is his pride and joy.",
+   "example_zh": "他的孫女是他的驕傲和快樂。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 8,
+   "word": "grandfather",
+   "pos": "n.",
+   "gloss_zh": "祖父（外公）",
+   "example_en": "My grandfather fought in the war.",
+   "example_zh": "我的祖父參加過戰爭。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 9,
+   "word": "grandmother",
+   "pos": "n.",
+   "gloss_zh": "祖母（外婆）",
+   "example_en": "She learned how to bake from her grandmother.",
+   "example_zh": "她從她的祖母那裡學會了烘焙。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 10,
+   "word": "grandson",
+   "pos": "n.",
+   "gloss_zh": "(外)孫子",
+   "example_en": "Her grandson gave her a handmade card.",
+   "example_zh": "她的孫子送給她一張手工製作的卡片。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 11,
+   "word": "guard",
+   "pos": "n.",
+   "gloss_zh": "警衛",
+   "example_en": "The guard stood watch all night.",
+   "example_zh": "守衛整夜都在站崗。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 12,
+   "word": "guest",
+   "pos": "n.",
+   "gloss_zh": "客人",
+   "example_en": "The host welcomed the guests warmly.",
+   "example_zh": "主人熱情地歡迎客人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 13,
+   "word": "guy",
+   "pos": "n.",
+   "gloss_zh": "傢夥;人(口語)",
+   "example_en": "He's a nice guy once you get to know him.",
+   "example_zh": "一旦你了解他，他是一個很好的人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 14,
+   "word": "hero",
+   "pos": "n.",
+   "gloss_zh": "英雄",
+   "example_en": "The firefighter was hailed as a hero.",
+   "example_zh": "消防員被譽為英雄。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 15,
+   "word": "host",
+   "pos": "n.",
+   "gloss_zh": "主人;主持人",
+   "example_en": "The host served delicious food to the guests.",
+   "example_zh": "主人為客人提供了美味的食物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 16,
+   "word": "human",
+   "pos": "n.",
+   "gloss_zh": "人",
+   "example_en": "Humans are the only species that can build cities.",
+   "example_zh": "人類是唯一能建造城市的物種。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 17,
+   "word": "human",
+   "pos": "adj.",
+   "gloss_zh": "人類的",
+   "example_en": "It's a human error, not a machine error.",
+   "example_zh": "這是人為失誤，不是機器錯誤。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 18,
+   "word": "hunter",
+   "pos": "n.",
+   "gloss_zh": "獵人",
+   "example_en": "The hunter tracked the deer through the forest.",
+   "example_zh": "獵人在森林中追蹤鹿。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 19,
+   "word": "husband",
+   "pos": "n.",
+   "gloss_zh": "丈夫",
+   "example_en": "Her husband works as an engineer.",
+   "example_zh": "她的丈夫是一名工程師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 20,
+   "word": "kid",
+   "pos": "n.",
+   "gloss_zh": "孩子",
+   "example_en": "The kids are playing in the yard.",
+   "example_zh": "孩子們正在院子裡玩。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 21,
+   "word": "king",
+   "pos": "n.",
+   "gloss_zh": "國王",
+   "example_en": "The king ruled his kingdom with wisdom.",
+   "example_zh": "國王以智慧統治他的王國。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 22,
+   "word": "lady",
+   "pos": "n.",
+   "gloss_zh": "淑女",
+   "example_en": "The lady is waiting for her friend.",
+   "example_zh": "這位女士正在等她的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 23,
+   "word": "leader",
+   "pos": "n.",
+   "gloss_zh": "領導者",
+   "example_en": "He was chosen as the leader of the group.",
+   "example_zh": "他被選為該組織的領導者。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 24,
+   "word": "local",
+   "pos": "n.",
+   "gloss_zh": "當地居民",
+   "example_en": "The locals are friendly to tourists.",
+   "example_zh": "當地人對遊客很友好。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 25,
+   "word": "loser",
+   "pos": "n.",
+   "gloss_zh": "輸家",
+   "example_en": "Don't be a sore loser if you lose the game.",
+   "example_zh": "如果你輸了比賽，不要當個輸不起的人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 26,
+   "word": "ma'am",
+   "pos": "n.",
+   "gloss_zh": "女士",
+   "example_en": "Yes, ma'am, I will get it done right away.",
+   "example_zh": "是的，女士，我會立刻處理的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 27,
+   "word": "male",
+   "pos": "adj.",
+   "gloss_zh": "男性的",
+   "example_en": "The male population is outnumbered by females.",
+   "example_zh": "男性人口被女性人口所壓倒。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 28,
+   "word": "man",
+   "pos": "n.",
+   "gloss_zh": "男人",
+   "example_en": "He is a hardworking man who provides for his family.",
+   "example_zh": "他是一個辛勤工作的男人，為他的家人提供生活。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 29,
+   "word": "master",
+   "pos": "n.",
+   "gloss_zh": "主人",
+   "example_en": "The dog obeyed its master's command.",
+   "example_zh": "這隻狗服從了它主人的命令。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 30,
+   "word": "Miss",
+   "pos": "n.",
+   "gloss_zh": "小姐",
+   "example_en": "Miss, your table is ready.",
+   "example_zh": "小姐，你的桌子已經準備好了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 31,
+   "word": "monster",
+   "pos": "n.",
+   "gloss_zh": "怪物",
+   "example_en": "The monster roared loudly.",
+   "example_zh": "怪獸大聲地吼叫著。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 32,
+   "word": "mother",
+   "pos": "n.",
+   "gloss_zh": "媽媽",
+   "example_en": "His mother taught him how to cook.",
+   "example_zh": "他的母親教他如何烹飪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 33,
+   "word": "Mr.",
+   "pos": "n.",
+   "gloss_zh": "先生",
+   "example_en": "Mr. Smith is the CEO of the company.",
+   "example_zh": "史密斯先生是這家公司的CEO。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 34,
+   "word": "Mrs.",
+   "pos": "n.",
+   "gloss_zh": "夫人;太太",
+   "example_en": "Mrs. Johnson is a teacher at the school.",
+   "example_zh": "約翰遜女士是這所學校的老師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U21",
+   "n": 35,
+   "word": "Ms.",
+   "pos": "n.",
+   "gloss_zh": "女士",
+   "example_en": "Ms. Brown will be the speaker at the conference.",
+   "example_zh": "布朗女士將是會議的主講人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 1,
+   "word": "name",
+   "pos": "n.",
+   "gloss_zh": "名字",
+   "example_en": "What's your name?",
+   "example_zh": "你叫什麼名字？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 2,
+   "word": "neighbor",
+   "pos": "n.",
+   "gloss_zh": "鄰居",
+   "example_en": "Our neighbors are having a barbecue.",
+   "example_zh": "我們的鄰居正在舉行燒烤。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 3,
+   "word": "nephew",
+   "pos": "n.",
+   "gloss_zh": "侄子;外甥",
+   "example_en": "His nephew looks just like him.",
+   "example_zh": "他的侄子長得和他一樣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 4,
+   "word": "niece",
+   "pos": "n.",
+   "gloss_zh": "侄女;外甥女",
+   "example_en": "His niece wants to become a doctor.",
+   "example_zh": "他的侄女想成為一名醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 5,
+   "word": "owner",
+   "pos": "n.",
+   "gloss_zh": "擁有者",
+   "example_en": "The owner of the restaurant greeted us warmly.",
+   "example_zh": "餐廳的老闆熱情地招呼我們。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 6,
+   "word": "parent",
+   "pos": "n.",
+   "gloss_zh": "雙親",
+   "example_en": "Parents play an important role in a child's life.",
+   "example_zh": "父母在孩子的生活中扮演著重要的角色。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 7,
+   "word": "partner",
+   "pos": "n.",
+   "gloss_zh": "夥伴",
+   "example_en": "He is my business partner.",
+   "example_zh": "他是我的商業夥伴。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 8,
+   "word": "passenger",
+   "pos": "n.",
+   "gloss_zh": "乘客",
+   "example_en": "There were many passengers on the train.",
+   "example_zh": "火車上有許多乘客。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 9,
+   "word": "people",
+   "pos": "n.",
+   "gloss_zh": "人們",
+   "example_en": "People from all walks of life attended the event.",
+   "example_zh": "來自各行各業的人參加了這次活動。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 10,
+   "word": "person",
+   "pos": "n.",
+   "gloss_zh": "個人",
+   "example_en": "She's a very kind and caring person.",
+   "example_zh": "她是一個非常善良和關心他人的人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 11,
+   "word": "player",
+   "pos": "n.",
+   "gloss_zh": "選手",
+   "example_en": "He is a skilled player in the game.",
+   "example_zh": "他是遊戲中的一個技藝高超的玩家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 12,
+   "word": "population",
+   "pos": "n.",
+   "gloss_zh": "人口",
+   "example_en": "The population of the city is growing rapidly.",
+   "example_zh": "這個城市的人口正在迅速增長。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 13,
+   "word": "prince",
+   "pos": "n.",
+   "gloss_zh": "王子",
+   "example_en": "The prince rescued the princess from the tower.",
+   "example_zh": "王子從塔中救出了公主。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 14,
+   "word": "princess",
+   "pos": "n.",
+   "gloss_zh": "公主",
+   "example_en": "The princess lived in a beautiful castle.",
+   "example_zh": "公主住在一座美麗的城堡裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 15,
+   "word": "queen",
+   "pos": "n.",
+   "gloss_zh": "皇后",
+   "example_en": "The queen ruled with grace and wisdom.",
+   "example_zh": "女王以優雅和智慧統治。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 16,
+   "word": "relative",
+   "pos": "n.",
+   "gloss_zh": "親戚;親屬",
+   "example_en": "He has many relatives living abroad.",
+   "example_zh": "他有很多親戚住在國外。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 17,
+   "word": "role",
+   "pos": "n.",
+   "gloss_zh": "角色",
+   "example_en": "What is your role in this project?",
+   "example_zh": "你在這個項目中扮演的角色是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 18,
+   "word": "servant",
+   "pos": "n.",
+   "gloss_zh": "僕人",
+   "example_en": "The servant served the guests with courtesy.",
+   "example_zh": "僕人彬彬有禮地招待了客人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 19,
+   "word": "sir",
+   "pos": "n.",
+   "gloss_zh": "先生;長官",
+   "example_en": "Yes, sir, I understand.",
+   "example_zh": "是的，先生，我明白了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 20,
+   "word": "sister",
+   "pos": "n.",
+   "gloss_zh": "姊妹",
+   "example_en": "His sister is a talented musician.",
+   "example_zh": "他的妹妹是一位有才華的音樂家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 21,
+   "word": "son",
+   "pos": "n.",
+   "gloss_zh": "兒子",
+   "example_en": "His son is studying abroad.",
+   "example_zh": "他的兒子正在國外讀書。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 22,
+   "word": "stranger",
+   "pos": "n.",
+   "gloss_zh": "陌生人",
+   "example_en": "Don't talk to strangers on the street.",
+   "example_zh": "別在街上和陌生人說話。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 23,
+   "word": "teenager",
+   "pos": "n.",
+   "gloss_zh": "青少年",
+   "example_en": "Many teenagers spend hours on social media.",
+   "example_zh": "許多青少年花費了許多時間在社交媒體上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 24,
+   "word": "thief",
+   "pos": "n.",
+   "gloss_zh": "小偷",
+   "example_en": "The thief stole the jewelry from the store.",
+   "example_zh": "小偷從商店裡偷了珠寶。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 25,
+   "word": "uncle",
+   "pos": "n.",
+   "gloss_zh": "伯父;叔叔",
+   "example_en": "His uncle lives in the countryside.",
+   "example_zh": "他的叔叔住在鄉下。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 26,
+   "word": "visitor",
+   "pos": "n.",
+   "gloss_zh": "訪客;遊客",
+   "example_en": "The museum welcomes thousands of visitors each year.",
+   "example_zh": "博物館每年歡迎成千上萬的訪客。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 27,
+   "word": "wife",
+   "pos": "n.",
+   "gloss_zh": "妻子",
+   "example_en": "His wife is a talented artist.",
+   "example_zh": "他的妻子是一位有才華的藝術家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 28,
+   "word": "winner",
+   "pos": "n.",
+   "gloss_zh": "贏家",
+   "example_en": "The winner of the competition received a trophy.",
+   "example_zh": "比賽的贏家獲得了一個獎杯。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U22",
+   "n": 29,
+   "word": "woman",
+   "pos": "n.",
+   "gloss_zh": "女人",
+   "example_en": "She is a remarkable woman with many achievements.",
+   "example_zh": "她是一位成就非凡的女士。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 1,
+   "word": "ankle",
+   "pos": "n.",
+   "gloss_zh": "腳踝",
+   "example_en": "She twisted her ankle while hiking.",
+   "example_zh": "她在遠足時扭傷了腳踝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 2,
+   "word": "arm",
+   "pos": "n.",
+   "gloss_zh": "手臂",
+   "example_en": "He broke his arm in a skiing accident.",
+   "example_zh": "他在滑雪事故中摔斷了手臂。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 3,
+   "word": "back",
+   "pos": "n.",
+   "gloss_zh": "背部",
+   "example_en": "He has a tattoo on his back.",
+   "example_zh": "他背上有一個刺青。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 4,
+   "word": "beard",
+   "pos": "n.",
+   "gloss_zh": "落腮鬍",
+   "example_en": "He has a long beard that he's been growing for years.",
+   "example_zh": "他留了一個多年的長鬍子。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 5,
+   "word": "blind",
+   "pos": "adj.",
+   "gloss_zh": "瞎的",
+   "example_en": "The blind man used a cane to navigate the streets.",
+   "example_zh": "這位盲人用拐杖在街上導航。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 6,
+   "word": "blood",
+   "pos": "n.",
+   "gloss_zh": "血液",
+   "example_en": "The nurse drew some blood for testing.",
+   "example_zh": "護士抽了一些血進行檢測。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 7,
+   "word": "body",
+   "pos": "n.",
+   "gloss_zh": "身體",
+   "example_en": "Yoga helps to relax the body and mind.",
+   "example_zh": "瑜伽有助於放鬆身心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 8,
+   "word": "bone",
+   "pos": "n.",
+   "gloss_zh": "骨頭",
+   "example_en": "He fractured a bone in his leg during the accident.",
+   "example_zh": "他在事故中摔斷了腿上的一根骨頭。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 9,
+   "word": "cancer",
+   "pos": "n.",
+   "gloss_zh": "癌症",
+   "example_en": "She's undergoing treatment for breast cancer.",
+   "example_zh": "她正在接受乳腺癌治療。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 10,
+   "word": "chin",
+   "pos": "n.",
+   "gloss_zh": "下巴",
+   "example_en": "He had a dimple on his chin when he smiled.",
+   "example_zh": "他微笑時下巴上有一個酒窩。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 11,
+   "word": "chubby",
+   "pos": "adj.",
+   "gloss_zh": "圓胖的",
+   "example_en": "The chubby baby giggled as he played with his toys.",
+   "example_zh": "肉呼呼的嬰兒在玩玩具時咯咯地笑。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 12,
+   "word": "cough",
+   "pos": "v./n.",
+   "gloss_zh": "咳嗽",
+   "example_en": "She had a persistent cough that wouldn't go away.",
+   "example_zh": "她一直在咳嗽，但不會消失。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 13,
+   "word": "cure",
+   "pos": "v./n.",
+   "gloss_zh": "治癒;痊癒",
+   "example_en": "There's no cure for the common cold.",
+   "example_zh": "普通感冒沒有治癒方法。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 14,
+   "word": "deaf",
+   "pos": "adj.",
+   "gloss_zh": "耳聾的",
+   "example_en": "He's been deaf since birth.",
+   "example_zh": "他從出生就是聾子。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 15,
+   "word": "dizzy",
+   "pos": "adj.",
+   "gloss_zh": "暈眩的",
+   "example_en": "She felt dizzy and had to sit down.",
+   "example_zh": "她感到頭暈，不得不坐下來。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 16,
+   "word": "dumb",
+   "pos": "adj.",
+   "gloss_zh": "愚笨的;啞的",
+   "example_en": "The mute boy communicated through sign language.",
+   "example_zh": "這個啞巴男孩通過手語溝通。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 17,
+   "word": "ear",
+   "pos": "n.",
+   "gloss_zh": "耳朵",
+   "example_en": "His ear was swollen from the infection.",
+   "example_zh": "他的耳朵因感染而腫脹。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 18,
+   "word": "eye",
+   "pos": "n.",
+   "gloss_zh": "眼睛",
+   "example_en": "She closed her eyes and took a deep breath.",
+   "example_zh": "她閉上眼睛，深深地呼吸。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 19,
+   "word": "face",
+   "pos": "n.",
+   "gloss_zh": "臉",
+   "example_en": "He had a serious expression on his face.",
+   "example_zh": "他的臉上露出嚴肅的表情。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 20,
+   "word": "fat",
+   "pos": "adj.",
+   "gloss_zh": "胖的",
+   "example_en": "He's been trying to lose weight because he feels too fat.",
+   "example_zh": "他一直在試圖減肥，因為他覺得自己太胖了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 21,
+   "word": "fever",
+   "pos": "n.",
+   "gloss_zh": "發燒",
+   "example_en": "She had a high fever and needed to see a doctor.",
+   "example_zh": "她發高燒，需要看醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 22,
+   "word": "finger",
+   "pos": "n.",
+   "gloss_zh": "手指",
+   "example_en": "She pricked her finger on a thorn.",
+   "example_zh": "她在刺上戳了一下手指。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 23,
+   "word": "flu",
+   "pos": "n.",
+   "gloss_zh": "流行性感冒",
+   "example_en": "He caught the flu and had to stay in bed for a week.",
+   "example_zh": "他感染了流感，不得不臥床一個星期。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 24,
+   "word": "foot",
+   "pos": "n.",
+   "gloss_zh": "腳",
+   "example_en": "He twisted his foot while playing basketball.",
+   "example_zh": "他在打籃球時扭傷了腳。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 25,
+   "word": "hair",
+   "pos": "n.",
+   "gloss_zh": "頭髮",
+   "example_en": "She dyed her hair blonde for the summer.",
+   "example_zh": "她為了夏天把頭髮染成了金色。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 26,
+   "word": "haircut",
+   "pos": "n.",
+   "gloss_zh": "理髮",
+   "example_en": "He needed a haircut because his hair was getting too long.",
+   "example_zh": "他需要理髮，因為頭發變得太長了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 27,
+   "word": "hand",
+   "pos": "n.",
+   "gloss_zh": "手",
+   "example_en": "He held her hand as they walked along the beach.",
+   "example_zh": "他們手拉手沿著海灘散步。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 28,
+   "word": "head",
+   "pos": "n.",
+   "gloss_zh": "頭",
+   "example_en": "He bumped his head on the low ceiling.",
+   "example_zh": "他的頭撞到了低矮的天花板上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 29,
+   "word": "headache",
+   "pos": "n.",
+   "gloss_zh": "頭痛",
+   "example_en": "She had a splitting headache all day.",
+   "example_zh": "她整天都頭痛得要命。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 30,
+   "word": "health",
+   "pos": "n.",
+   "gloss_zh": "健康",
+   "example_en": "Good nutrition is essential for maintaining good health.",
+   "example_zh": "良好的營養對保持健康至關重要。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 31,
+   "word": "healthy",
+   "pos": "adj.",
+   "gloss_zh": "健康的",
+   "example_en": "She leads a healthy lifestyle with regular exercise.",
+   "example_zh": "她過著健康的生活方式，定期鍛煉。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 32,
+   "word": "hear",
+   "pos": "v.",
+   "gloss_zh": "聽見",
+   "example_en": "He couldn't hear her over the noise of the traffic.",
+   "example_zh": "他在交通噪音中聽不到她的聲音。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 33,
+   "word": "heart",
+   "pos": "n.",
+   "gloss_zh": "心臟",
+   "example_en": "He had a tattoo of a heart on his chest.",
+   "example_zh": "他胸前有一個心臟的刺青。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 34,
+   "word": "hip",
+   "pos": "n.",
+   "gloss_zh": "臀部",
+   "example_en": "He injured his hip in a fall.",
+   "example_zh": "他在跌倒中受傷了臀部。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 35,
+   "word": "hungry",
+   "pos": "adj.",
+   "gloss_zh": "飢餓的",
+   "example_en": "She was so hungry she could eat a horse.",
+   "example_zh": "她太餓了，可以吃一匹馬。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U23",
+   "n": 36,
+   "word": "hurt",
+   "pos": "v.",
+   "gloss_zh": "受傷",
+   "example_en": "She hurt her knee while playing soccer.",
+   "example_zh": "她在踢足球時傷了膝蓋。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 1,
+   "word": "ill",
+   "pos": "n./adj.",
+   "gloss_zh": "不幸;禍害;生病的",
+   "example_en": "He's feeling ill and needs to rest.",
+   "example_zh": "他感覺不舒服，需要休息。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 2,
+   "word": "jam",
+   "pos": "v.",
+   "gloss_zh": "擠;夾傷",
+   "example_en": "The train was jam-packed with commuters.",
+   "example_zh": "火車擁擠地滿載著通勤者。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 3,
+   "word": "knee",
+   "pos": "n.",
+   "gloss_zh": "膝蓋",
+   "example_en": "He got down on one knee and proposed to her.",
+   "example_zh": "他跪在一隻膝蓋上向她求婚。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 4,
+   "word": "leg",
+   "pos": "n.",
+   "gloss_zh": "腿",
+   "example_en": "He broke his leg in a skiing accident.",
+   "example_zh": "他在滑雪事故中摔斷了腿。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 5,
+   "word": "lip",
+   "pos": "n.",
+   "gloss_zh": "嘴唇",
+   "example_en": "She had a cut on her lip from falling down.",
+   "example_zh": "她因摔倒而嘴唇上有一道傷口。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 6,
+   "word": "listen",
+   "pos": "v.",
+   "gloss_zh": "聽",
+   "example_en": "He listened attentively to her explanation.",
+   "example_zh": "他專心聽她的解釋。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 7,
+   "word": "look",
+   "pos": "v.",
+   "gloss_zh": "看",
+   "example_en": "She looked out the window at the falling snow.",
+   "example_zh": "她望著窗外飄落的雪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 8,
+   "word": "mouth",
+   "pos": "n.",
+   "gloss_zh": "嘴巴",
+   "example_en": "He had a sore in his mouth that made it painful to eat.",
+   "example_zh": "他嘴裡有一個傷口，吃東西很痛苦。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 9,
+   "word": "nail",
+   "pos": "n.",
+   "gloss_zh": "指甲;釘子",
+   "example_en": "She hammered the nail into the wall.",
+   "example_zh": "她把釘子敲進牆裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 10,
+   "word": "neck",
+   "pos": "n.",
+   "gloss_zh": "脖子",
+   "example_en": "She had a sore neck from sleeping in an awkward position.",
+   "example_zh": "她因睡姿不良而脖子疼痛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 11,
+   "word": "nose",
+   "pos": "n.",
+   "gloss_zh": "鼻子",
+   "example_en": "She had a runny nose and couldn't stop sneezing.",
+   "example_zh": "她流鼻涕，一直打噴嚏。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 12,
+   "word": "operation",
+   "pos": "n.",
+   "gloss_zh": "手術;操作",
+   "example_en": "He had to undergo a delicate operation on his heart.",
+   "example_zh": "他必須接受對心臟進行的一次精密手術。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 13,
+   "word": "over-weight",
+   "pos": "adj.",
+   "gloss_zh": "超(過)重的",
+   "example_en": "He's been struggling with being over-weight for years.",
+   "example_zh": "多年來，他一直在與超重做鬥爭。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 14,
+   "word": "pain",
+   "pos": "n.",
+   "gloss_zh": "疼痛;痛苦",
+   "example_en": "She felt a sharp pain in her side.",
+   "example_zh": "她感到腹部一陣劇痛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 15,
+   "word": "painful",
+   "pos": "adj.",
+   "gloss_zh": "痛苦的",
+   "example_en": "The injury was so painful he couldn't walk.",
+   "example_zh": "傷痛如此之重，他無法行走。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 16,
+   "word": "patient",
+   "pos": "n.",
+   "gloss_zh": "病人",
+   "example_en": "The doctor saw several patients in the morning.",
+   "example_zh": "醫生在早上看了幾位病人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 17,
+   "word": "say",
+   "pos": "v.",
+   "gloss_zh": "說;講",
+   "example_en": "She didn't know what to say in response.",
+   "example_zh": "她不知道如何回答。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 18,
+   "word": "see",
+   "pos": "v.",
+   "gloss_zh": "看見",
+   "example_en": "He couldn't see in the dark room.",
+   "example_zh": "他在昏暗的房間裡看不見。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 19,
+   "word": "sense",
+   "pos": "n.",
+   "gloss_zh": "感官;意識",
+   "example_en": "He had a strong sense that something was wrong.",
+   "example_zh": "他強烈地感覺到有些事情不對勁。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 20,
+   "word": "short",
+   "pos": "adj.",
+   "gloss_zh": "矮的",
+   "example_en": "She's too short to reach the top shelf.",
+   "example_zh": "她太矮了，夠不到頂部的架子。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 21,
+   "word": "shoulder",
+   "pos": "n.",
+   "gloss_zh": "肩膀",
+   "example_en": "He shrugged his shoulders in response.",
+   "example_zh": "他聳了聳肩回答。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 22,
+   "word": "sick",
+   "pos": "adj.",
+   "gloss_zh": "生病的",
+   "example_en": "She's feeling sick and needs to go home.",
+   "example_zh": "她感覺不舒服，需要回家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 23,
+   "word": "sight",
+   "pos": "n.",
+   "gloss_zh": "視覺;視力",
+   "example_en": "His sight started to deteriorate with age.",
+   "example_zh": "隨著年齡的增長，他的視力開始下降。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 24,
+   "word": "skin",
+   "pos": "n.",
+   "gloss_zh": "皮膚",
+   "example_en": "She had soft, smooth skin.",
+   "example_zh": "她的皮膚柔軟光滑。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 25,
+   "word": "slender",
+   "pos": "adj.",
+   "gloss_zh": "修長的;纖細的",
+   "example_en": "She had a slender figure that turned heads.",
+   "example_zh": "她苗條的身材引人注目。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 26,
+   "word": "slim",
+   "pos": "adj.",
+   "gloss_zh": "纖細的;苗條的",
+   "example_en": "He's been working out to stay slim and fit.",
+   "example_zh": "他一直在鍛煉保持苗條和健康。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 27,
+   "word": "smell",
+   "pos": "v.",
+   "gloss_zh": "聞",
+   "example_en": "He could smell dinner cooking from the kitchen.",
+   "example_zh": "他能從廚房裡嗅到煮飯的味道。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 28,
+   "word": "sore",
+   "pos": "adj.",
+   "gloss_zh": "疼痛的",
+   "example_en": "She had a sore throat and couldn't speak.",
+   "example_zh": "她嗓子疼，說不出話來。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 29,
+   "word": "sour",
+   "pos": "adj.",
+   "gloss_zh": "酸的",
+   "example_en": "The lemon was so sour it made her lips pucker.",
+   "example_zh": "檸檬酸得讓她的嘴唇撅了起來。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 30,
+   "word": "speak",
+   "pos": "v.",
+   "gloss_zh": "說話",
+   "example_en": "He spoke in a hushed tone so as not to wake the baby.",
+   "example_zh": "他低聲說話，以免吵醒寶寶。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 31,
+   "word": "stomach",
+   "pos": "n.",
+   "gloss_zh": "胃",
+   "example_en": "She had butterflies in her stomach before the big speech.",
+   "example_zh": "在這次重要演講之前，她很緊張。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 32,
+   "word": "stomachache",
+   "pos": "n.",
+   "gloss_zh": "胃痛",
+   "example_en": "He had a stomachache after eating too much cake.",
+   "example_zh": "他吃了太多蛋糕後胃痛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 33,
+   "word": "strong",
+   "pos": "adj.",
+   "gloss_zh": "強壯的",
+   "example_en": "He's been lifting weights to get strong for the competition.",
+   "example_zh": "他一直在舉重，為比賽做好準備。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U24",
+   "n": 34,
+   "word": "sweet",
+   "pos": "adj.",
+   "gloss_zh": "甜的",
+   "example_en": "She had a sweet tooth and loved candy.",
+   "example_zh": "她喜歡吃甜食，愛吃糖果。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 1,
+   "word": "talk",
+   "pos": "v.",
+   "gloss_zh": "說話",
+   "example_en": "He liked to talk about his travels around the world.",
+   "example_zh": "他喜歡談論自己在世界各地的旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 2,
+   "word": "tall",
+   "pos": "adj.",
+   "gloss_zh": "高的",
+   "example_en": "He's so tall he has to duck to get through doorways.",
+   "example_zh": "他太高了，必須彎下腰才能穿過門口。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 3,
+   "word": "taste",
+   "pos": "v./n.",
+   "gloss_zh": "品嚐;味覺",
+   "example_en": "She tasted the soup and added a pinch of salt.",
+   "example_zh": "她品嚐了湯，加了一撮鹽。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 4,
+   "word": "tell",
+   "pos": "v.",
+   "gloss_zh": "告訴",
+   "example_en": "She couldn't tell if he was joking or serious.",
+   "example_zh": "她無法判斷他是在開玩笑還是認真的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 5,
+   "word": "thin",
+   "pos": "adj.",
+   "gloss_zh": "瘦的",
+   "example_en": "She's thin as a rail and struggles to gain weight.",
+   "example_zh": "她瘦得跟條兒一樣，努力增重。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 6,
+   "word": "throat",
+   "pos": "n.",
+   "gloss_zh": "喉嚨",
+   "example_en": "His throat was scratchy from all the shouting.",
+   "example_zh": "他的喉嚨因大聲喊叫而癢。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 7,
+   "word": "thumb",
+   "pos": "n.",
+   "gloss_zh": "拇指",
+   "example_en": "She sucked her thumb when she was nervous.",
+   "example_zh": "她緊張時吮吸她的拇指。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 8,
+   "word": "tired",
+   "pos": "adj.",
+   "gloss_zh": "疲倦的",
+   "example_en": "She was too tired to finish the race.",
+   "example_zh": "她太疲憊了，無法完成比賽。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 9,
+   "word": "toe",
+   "pos": "n.",
+   "gloss_zh": "腳趾",
+   "example_en": "He stubbed his toe on the coffee table.",
+   "example_zh": "他在茶几上絆了一下腳趾。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 10,
+   "word": "tongue",
+   "pos": "n.",
+   "gloss_zh": "舌頭",
+   "example_en": "She burned her tongue on the hot soup.",
+   "example_zh": "她把舌頭燙在熱湯上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 11,
+   "word": "tooth",
+   "pos": "n.",
+   "gloss_zh": "牙齒(單數)",
+   "example_en": "He had a tooth pulled at the dentist's office.",
+   "example_zh": "他在牙醫診所拔了一顆牙。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 12,
+   "word": "toothache",
+   "pos": "n.",
+   "gloss_zh": "牙痛",
+   "example_en": "She had a terrible toothache and needed painkillers.",
+   "example_zh": "她牙疼得厲害，需要止痛藥。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 13,
+   "word": "treat",
+   "pos": "v.",
+   "gloss_zh": "治療;對待;看待",
+   "example_en": "He liked to treat himself to ice cream after a hard day.",
+   "example_zh": "辛苦一天後，他喜歡給自己吃冰淇淋。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 14,
+   "word": "ugly",
+   "pos": "adj.",
+   "gloss_zh": "醜的;難看的",
+   "example_en": "He called her ugly names when he was angry.",
+   "example_zh": "他在生氣時用難聽的詞稱呼她。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 15,
+   "word": "voice",
+   "pos": "n.",
+   "gloss_zh": "聲音;嗓子",
+   "example_en": "She recognized his voice on the phone.",
+   "example_zh": "她在電話中認出了他的聲音。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 16,
+   "word": "waist",
+   "pos": "n.",
+   "gloss_zh": "腰",
+   "example_en": "She measured her waist for a new dress.",
+   "example_zh": "她為新衣服量了腰圍。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 17,
+   "word": "weak",
+   "pos": "adj.",
+   "gloss_zh": "虛弱的",
+   "example_en": "He felt weak after being sick for a week.",
+   "example_zh": "他生病一個星期後感覺虛弱。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 18,
+   "word": "well",
+   "pos": "adj.",
+   "gloss_zh": "健康的;安好的",
+   "example_en": "She wasn't feeling well, so she stayed home.",
+   "example_zh": "她感覺不舒服，所以待在家裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 19,
+   "word": "wound",
+   "pos": "v./n.",
+   "gloss_zh": "使受傷/傷口",
+   "example_en": "He cleaned the wound and put a bandage on it.",
+   "example_zh": "他清理了傷口並貼上了創可貼。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U25",
+   "n": 20,
+   "word": "wrist",
+   "pos": "n.",
+   "gloss_zh": "手腕",
+   "example_en": "She wore a bracelet on her wrist.",
+   "example_zh": "她戴著手腕上的手鐲。",
+   "used": true
   }
  ]
 }

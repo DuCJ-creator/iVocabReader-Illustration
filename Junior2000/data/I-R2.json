@@ -302,7 +302,10 @@
    "word": "liquid",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "液體"
+   "gloss_zh": "液體",
+   "example_en": "The bottle contained a blue liquid.",
+   "example_zh": "瓶子裡裝有一種藍色的液體。",
+   "n": 18
   },
   {
    "para": 0,
@@ -312,7 +315,10 @@
    "word": "value",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "價值"
+   "gloss_zh": "價值",
+   "example_en": "Honesty is a value that should be cherished.",
+   "example_zh": "誠實是一種應該珍惜的價值觀。",
+   "n": 15
   },
   {
    "para": 0,
@@ -322,7 +328,10 @@
    "word": "system",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "系統"
+   "gloss_zh": "系統",
+   "example_en": "The company implemented a new system.",
+   "example_zh": "公司實施了一個新系統。",
+   "n": 21
   },
   {
    "para": 0,
@@ -332,7 +341,10 @@
    "word": "meaning",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "意思;意涵"
+   "gloss_zh": "意思;意涵",
+   "example_en": "What's the meaning of this symbol?",
+   "example_zh": "這個符號的含義是什麼？",
+   "n": 5
   },
   {
    "para": 0,
@@ -342,7 +354,10 @@
    "word": "society",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "社會"
+   "gloss_zh": "社會",
+   "example_en": "The changes reflect the values of society.",
+   "example_zh": "這些變化反映了社會的價值觀。",
+   "n": 10
   },
   {
    "para": 0,
@@ -352,7 +367,10 @@
    "word": "topic",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "主題"
+   "gloss_zh": "主題",
+   "example_en": "The teacher introduced a new topic in class.",
+   "example_zh": "老師在課堂上介紹了一個新話題。",
+   "n": 7
   },
   {
    "para": 1,
@@ -362,7 +380,10 @@
    "word": "top",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "頂部;頭頂;陀螺"
+   "gloss_zh": "頂部;頭頂;陀螺",
+   "example_en": "She reached the top of the mountain.",
+   "example_zh": "她登上了山頂。",
+   "n": 6
   },
   {
    "para": 1,
@@ -372,7 +393,10 @@
    "word": "mass",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "團;塊"
+   "gloss_zh": "團;塊",
+   "example_en": "There was a mass of people at the concert.",
+   "example_zh": "音樂會上有大批人群。",
+   "n": 4
   },
   {
    "para": 1,
@@ -382,7 +406,10 @@
    "word": "hole",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "洞"
+   "gloss_zh": "洞",
+   "example_en": "Watch out for that hole in the ground.",
+   "example_zh": "小心地面上的那個洞。",
+   "n": 6
   },
   {
    "para": 1,
@@ -392,7 +419,10 @@
    "word": "motion",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "動作"
+   "gloss_zh": "動作",
+   "example_en": "He detected a slight motion in the bushes.",
+   "example_zh": "他察覺到灌木叢中有輕微的動靜。",
+   "n": 10
   },
   {
    "para": 1,
@@ -402,7 +432,10 @@
    "word": "side",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "旁邊"
+   "gloss_zh": "旁邊",
+   "example_en": "She stood by his side during tough times.",
+   "example_zh": "她在困難時刻一直支持他。",
+   "n": 7
   },
   {
    "para": 1,
@@ -412,7 +445,10 @@
    "word": "level",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "程度"
+   "gloss_zh": "程度",
+   "example_en": "The water level rose after the heavy rain.",
+   "example_zh": "大雨過後水位上升了。",
+   "n": 17
   },
   {
    "para": 1,
@@ -422,7 +458,10 @@
    "word": "pattern",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "格式;花樣"
+   "gloss_zh": "格式;花樣",
+   "example_en": "The dress had a floral pattern.",
+   "example_zh": "這件連衣裙上有花紋。",
+   "n": 2
   },
   {
    "para": 1,
@@ -432,7 +471,10 @@
    "word": "race",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "賽跑"
+   "gloss_zh": "賽跑",
+   "example_en": "The race to space was a significant milestone.",
+   "example_zh": "太空競賽是一個重要的裡程碑。",
+   "n": 16
   },
   {
    "para": 2,
@@ -442,7 +484,10 @@
    "word": "production",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "產品"
+   "gloss_zh": "產品",
+   "example_en": "The factory increased its production output.",
+   "example_zh": "這家工廠增加了產品產量。",
+   "n": 11
   },
   {
    "para": 2,
@@ -452,7 +497,10 @@
    "word": "hunger",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "饑餓"
+   "gloss_zh": "饑餓",
+   "example_en": "She felt a pang of hunger.",
+   "example_zh": "她感到一陣飢餓。",
+   "n": 7
   },
   {
    "para": 2,
@@ -462,7 +510,10 @@
    "word": "poison",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "毒藥"
+   "gloss_zh": "毒藥",
+   "example_en": "The snake's bite injected poison into his body.",
+   "example_zh": "蛇咬的傷口注入了毒素到他的身體。",
+   "n": 5
   },
   {
    "para": 2,
@@ -472,7 +523,10 @@
    "word": "reason",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "原因"
+   "gloss_zh": "原因",
+   "example_en": "What's the reason for your absence?",
+   "example_zh": "你缺席的原因是什麼？",
+   "n": 17
   },
   {
    "para": 2,
@@ -482,7 +536,10 @@
    "word": "importance",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "重要性"
+   "gloss_zh": "重要性",
+   "example_en": "The importance of education cannot be overstated.",
+   "example_zh": "教育的重要性不容忽視。",
+   "n": 9
   },
   {
    "para": 2,
@@ -492,7 +549,10 @@
    "word": "pressure",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "壓力"
+   "gloss_zh": "壓力",
+   "example_en": "He felt pressure to perform well in the exam.",
+   "example_zh": "他感到在考試中表現好的壓力。",
+   "n": 8
   },
   {
    "para": 2,
@@ -502,7 +562,10 @@
    "word": "powder",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "粉"
+   "gloss_zh": "粉",
+   "example_en": "She applied a layer of powder to her face.",
+   "example_zh": "她在臉上擦了一層粉末。",
+   "n": 6
   },
   {
    "para": 2,
@@ -512,7 +575,10 @@
    "word": "part",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "一部份"
+   "gloss_zh": "一部份",
+   "example_en": "He played a crucial part in the project.",
+   "example_zh": "他在項目中發揮了關鍵作用。",
+   "n": 1
   },
   {
    "para": 2,
@@ -522,7 +588,10 @@
    "word": "type",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "類型"
+   "gloss_zh": "類型",
+   "example_en": "What type of car do you drive?",
+   "example_zh": "你開的是什麼型號的車？",
+   "n": 14
   },
   {
    "para": 3,
@@ -532,7 +601,10 @@
    "word": "purpose",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "目的"
+   "gloss_zh": "目的",
+   "example_en": "What's the purpose of this meeting?",
+   "example_zh": "這次會議的目的是什麼？",
+   "n": 13
   },
   {
    "para": 3,
@@ -542,7 +614,10 @@
    "word": "tool",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "工具"
+   "gloss_zh": "工具",
+   "example_en": "He's skilled with various tools.",
+   "example_zh": "他擅長使用各種工具。",
+   "n": 5
   },
   {
    "para": 3,
@@ -552,7 +627,10 @@
    "word": "principle",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "原則;(行為)準則"
+   "gloss_zh": "原則;(行為)準則",
+   "example_en": "He believed in sticking to his principles.",
+   "example_zh": "他堅信要堅持自己的原則。",
+   "n": 9
   },
   {
    "para": 3,
@@ -562,7 +640,10 @@
    "word": "question",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "問題"
+   "gloss_zh": "問題",
+   "example_en": "Do you have any questions about the assignment?",
+   "example_zh": "你對作業有什麼問題嗎？",
+   "n": 15
   },
   {
    "para": 3,
@@ -572,7 +653,10 @@
    "word": "puzzle",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "猜謎"
+   "gloss_zh": "猜謎",
+   "example_en": "Let's solve this puzzle together.",
+   "example_zh": "讓我們一起解決這個拼圖。",
+   "n": 14
   },
   {
    "para": 4,
@@ -582,7 +666,10 @@
    "word": "sound",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "聲音"
+   "gloss_zh": "聲音",
+   "example_en": "The sound of waves crashing was soothing.",
+   "example_zh": "浪花拍打聲讓人心情平靜。",
+   "n": 12
   },
   {
    "para": 4,
@@ -592,7 +679,10 @@
    "word": "peace",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "和平"
+   "gloss_zh": "和平",
+   "example_en": "We all long for world peace.",
+   "example_zh": "我們都渴望世界和平。",
+   "n": 3
   },
   {
    "para": 4,
@@ -602,7 +692,10 @@
    "word": "moment",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "瞬間;片刻"
+   "gloss_zh": "瞬間;片刻",
+   "example_en": "Let's live in the moment.",
+   "example_zh": "讓我們活在當下。",
+   "n": 9
   },
   {
    "para": 4,
@@ -612,7 +705,10 @@
    "word": "silence",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "寂靜"
+   "gloss_zh": "寂靜",
+   "example_en": "The silence in the room was eerie.",
+   "example_zh": "房間裡的寂靜讓人感到怪異。",
+   "n": 8
   },
   {
    "para": 4,
@@ -622,7 +718,10 @@
    "word": "noise",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "噪音"
+   "gloss_zh": "噪音",
+   "example_en": "Please keep the noise down.",
+   "example_zh": "請保持安靜。",
+   "n": 11
   },
   {
    "para": 4,
@@ -632,7 +731,10 @@
    "word": "sound",
    "pos": "v.",
    "unit_id": "I-U9",
-   "gloss_zh": "聽起來"
+   "gloss_zh": "聽起來",
+   "example_en": "His explanation sounded convincing.",
+   "example_zh": "他的解釋聽起來很有說服力。",
+   "n": 13
   },
   {
    "para": 4,
@@ -642,7 +744,10 @@
    "word": "gesture",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "姿勢;手勢"
+   "gloss_zh": "姿勢;手勢",
+   "example_en": "His gesture of goodwill was appreciated.",
+   "example_zh": "他的善意姿態受到了贊賞。",
+   "n": 2
   },
   {
    "para": 5,
@@ -652,7 +757,10 @@
    "word": "trouble",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "麻煩"
+   "gloss_zh": "麻煩",
+   "example_en": "He's always getting into trouble.",
+   "example_zh": "他總是惹麻煩。",
+   "n": 12
   },
   {
    "para": 5,
@@ -662,7 +770,10 @@
    "word": "power",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "力量"
+   "gloss_zh": "力量",
+   "example_en": "With great power comes great responsibility.",
+   "example_zh": "有大權必有大責任。",
+   "n": 7
   },
   {
    "para": 5,
@@ -672,7 +783,10 @@
    "word": "will",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "意志"
+   "gloss_zh": "意志",
+   "example_en": "She has a strong will to succeed.",
+   "example_zh": "她有強烈的成功意願。",
+   "n": 18
   },
   {
    "para": 5,
@@ -682,7 +796,10 @@
    "word": "tear",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "眼淚"
+   "gloss_zh": "眼淚",
+   "example_en": "She wiped away a tear from her cheek.",
+   "example_zh": "她擦掉了臉上的一滴眼淚。",
+   "n": 2
   },
   {
    "para": 6,
@@ -692,7 +809,10 @@
    "word": "invitation",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "邀請"
+   "gloss_zh": "邀請",
+   "example_en": "She received an invitation to the party.",
+   "example_zh": "她收到了參加派對的邀請。",
+   "n": 11
   },
   {
    "para": 6,
@@ -702,7 +822,10 @@
    "word": "jam",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "果醬;擁塞"
+   "gloss_zh": "果醬;擁塞",
+   "example_en": "There's a traffic jam on the highway.",
+   "example_zh": "高速公路上塞車了。",
+   "n": 13
   },
   {
    "para": 6,
@@ -712,7 +835,10 @@
    "word": "machine",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "機器"
+   "gloss_zh": "機器",
+   "example_en": "The factory uses advanced machines.",
+   "example_zh": "工廠使用先進的機器。",
+   "n": 1
   },
   {
    "para": 6,
@@ -722,7 +848,10 @@
    "word": "service",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "服務"
+   "gloss_zh": "服務",
+   "example_en": "The hotel offers excellent service to its guests.",
+   "example_zh": "這家酒店為客人提供優質的服務。",
+   "n": 6
   },
   {
    "para": 6,
@@ -732,7 +861,10 @@
    "word": "metal",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "金屬"
+   "gloss_zh": "金屬",
+   "example_en": "The gate was made of iron metal.",
+   "example_zh": "大門是用鐵金屬製成的。",
+   "n": 7
   },
   {
    "para": 6,
@@ -742,7 +874,10 @@
    "word": "handle",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "把手"
+   "gloss_zh": "把手",
+   "example_en": "He grabbed the handle and pulled the door open.",
+   "example_zh": "他抓住把手，把門拉開了。",
+   "n": 5
   },
   {
    "para": 6,
@@ -752,7 +887,10 @@
    "word": "robot",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "機器人"
+   "gloss_zh": "機器人",
+   "example_en": "The robot performed tasks autonomously.",
+   "example_zh": "這個機器人自主執行任務。",
+   "n": 20
   },
   {
    "para": 6,
@@ -762,7 +900,10 @@
    "word": "rubber",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "橡膠"
+   "gloss_zh": "橡膠",
+   "example_en": "The eraser is made of rubber.",
+   "example_zh": "橡皮擦是用橡膠製成的。",
+   "n": 21
   },
   {
    "para": 6,
@@ -772,7 +913,10 @@
    "word": "sample",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "樣本"
+   "gloss_zh": "樣本",
+   "example_en": "She took a sample of the soil for testing.",
+   "example_zh": "她取了一些土壤作測試樣品。",
+   "n": 3
   },
   {
    "para": 6,
@@ -782,7 +926,10 @@
    "word": "section",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "節;段"
+   "gloss_zh": "節;段",
+   "example_en": "The library has a section dedicated to history.",
+   "example_zh": "圖書館有一個專門為歷史而設的部分。",
+   "n": 5
   },
   {
    "para": 6,
@@ -792,7 +939,10 @@
    "word": "trace",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "蹤跡"
+   "gloss_zh": "蹤跡",
+   "example_en": "There's no trace of him ever being here.",
+   "example_zh": "沒有他曾經來過的痕跡。",
+   "n": 9
   },
   {
    "para": 6,
@@ -802,7 +952,10 @@
    "word": "tank",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "槽;坦克"
+   "gloss_zh": "槽;坦克",
+   "example_en": "The tank was filled with water.",
+   "example_zh": "坦克裝滿了水。",
+   "n": 1
   },
   {
    "para": 6,
@@ -812,7 +965,10 @@
    "word": "tower",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "塔"
+   "gloss_zh": "塔",
+   "example_en": "The tower stood tall against the skyline.",
+   "example_zh": "塔樓高聳入雲。",
+   "n": 8
   },
   {
    "para": 6,
@@ -822,7 +978,10 @@
    "word": "mark",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "記號"
+   "gloss_zh": "記號",
+   "example_en": "She left a mark on the table with her pen.",
+   "example_zh": "她用筆在桌子上留下了痕跡。",
+   "n": 3
   },
   {
    "para": 6,
@@ -832,7 +991,10 @@
    "word": "safety",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "安全性"
+   "gloss_zh": "安全性",
+   "example_en": "Safety should always come first.",
+   "example_zh": "安全應該放在第一位。",
+   "n": 1
   },
   {
    "para": 7,
@@ -842,7 +1004,10 @@
    "word": "law",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "法律"
+   "gloss_zh": "法律",
+   "example_en": "He studied law at university.",
+   "example_zh": "他在大學學習法律。",
+   "n": 16
   },
   {
    "para": 7,
@@ -852,7 +1017,10 @@
    "word": "rule",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "規則;規定"
+   "gloss_zh": "規則;規定",
+   "example_en": "The school has strict rules about uniforms.",
+   "example_zh": "學校對制服有嚴格的規定。",
+   "n": 22
   },
   {
    "para": 7,
@@ -862,7 +1030,10 @@
    "word": "right",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "權利"
+   "gloss_zh": "權利",
+   "example_en": "Everyone has the right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "n": 19
   },
   {
    "para": 7,
@@ -872,7 +1043,10 @@
    "word": "influence",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "影響"
+   "gloss_zh": "影響",
+   "example_en": "His parents had a strong influence on him.",
+   "example_zh": "他的父母對他有很大的影響。",
+   "n": 10
   },
   {
    "para": 7,
@@ -882,7 +1056,10 @@
    "word": "habit",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "習慣"
+   "gloss_zh": "習慣",
+   "example_en": "Breaking a bad habit can be challenging.",
+   "example_zh": "改掉壞習慣可能會很有挑戰性。",
+   "n": 4
   },
   {
    "para": 7,
@@ -892,7 +1069,10 @@
    "word": "item",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "項目"
+   "gloss_zh": "項目",
+   "example_en": "She bought several items at the store.",
+   "example_zh": "她在商店裡買了幾樣東西。",
+   "n": 12
   },
   {
    "para": 7,
@@ -902,7 +1082,10 @@
    "word": "order",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "命令;秩序"
+   "gloss_zh": "命令;秩序",
+   "example_en": "Please follow the order of the exercises.",
+   "example_zh": "請按照練習的順序進行。",
+   "n": 14
   },
   {
    "para": 7,
@@ -912,7 +1095,10 @@
    "word": "manner",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "方法;態度"
+   "gloss_zh": "方法;態度",
+   "example_en": "He always behaves in a polite manner.",
+   "example_zh": "他總是以禮貌的方式表現。",
+   "n": 2
   },
   {
    "para": 7,
@@ -922,7 +1108,10 @@
    "word": "mistake",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "錯誤;過失"
+   "gloss_zh": "錯誤;過失",
+   "example_en": "It's easy to make mistakes when you're tired.",
+   "example_zh": "當你疲憊時容易犯錯。",
+   "n": 8
   },
   {
    "para": 7,
@@ -932,7 +1121,10 @@
    "word": "step",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "步;臺階"
+   "gloss_zh": "步;臺階",
+   "example_en": "Take one step at a time.",
+   "example_zh": "一步一步地走。",
+   "n": 17
   },
   {
    "para": 7,
@@ -942,7 +1134,10 @@
    "word": "progress",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "進步"
+   "gloss_zh": "進步",
+   "example_en": "The project is making good progress.",
+   "example_zh": "項目進展順利。",
+   "n": 12
   },
   {
    "para": 7,
@@ -952,7 +1147,10 @@
    "word": "result",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "結果"
+   "gloss_zh": "結果",
+   "example_en": "The experiment yielded unexpected results.",
+   "example_zh": "實驗產生了意想不到的結果。",
+   "n": 18
   },
   {
    "para": 8,
@@ -962,7 +1160,10 @@
    "word": "symbol",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "符號;象徵"
+   "gloss_zh": "符號;象徵",
+   "example_en": "The dove is a symbol of peace.",
+   "example_zh": "鴿子是和平的象徵。",
+   "n": 20
   },
   {
    "para": 8,
@@ -972,7 +1173,10 @@
    "word": "war",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "戰爭"
+   "gloss_zh": "戰爭",
+   "example_en": "The country was torn apart by civil war.",
+   "example_zh": "這個國家被內戰撕裂了。",
+   "n": 17
   },
   {
    "para": 8,
@@ -982,7 +1186,10 @@
    "word": "smoke",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "煙霧"
+   "gloss_zh": "煙霧",
+   "example_en": "Smoke billowed from the chimney.",
+   "example_zh": "煙從煙囪中冒出來。",
+   "n": 9
   },
   {
    "para": 8,
@@ -992,7 +1199,10 @@
    "word": "tradition",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "傳統"
+   "gloss_zh": "傳統",
+   "example_en": "It's a tradition to have turkey on Thanksgiving.",
+   "example_zh": "感恩節吃火雞是一個傳統。",
+   "n": 10
   },
   {
    "para": 9,
@@ -1002,7 +1212,10 @@
    "word": "truth",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "事實;真相"
+   "gloss_zh": "事實;真相",
+   "example_en": "The truth will eventually come out.",
+   "example_zh": "真相終將大白。",
+   "n": 13
   },
   {
    "para": 9,
@@ -1012,7 +1225,10 @@
    "word": "secret",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "秘密"
+   "gloss_zh": "秘密",
+   "example_en": "She revealed her deepest secret to her best friend.",
+   "example_zh": "她向她最好的朋友透露了她最深的秘密。",
+   "n": 4
   },
   {
    "para": 9,
@@ -1022,7 +1238,10 @@
    "word": "speaker",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "演講者;擴音器"
+   "gloss_zh": "演講者;擴音器",
+   "example_en": "The speaker addressed the audience.",
+   "example_zh": "演講者向觀眾發表了演講。",
+   "n": 14
   },
   {
    "para": 9,
@@ -1032,7 +1251,10 @@
    "word": "speech",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "演講"
+   "gloss_zh": "演講",
+   "example_en": "She delivered an inspiring speech.",
+   "example_zh": "她發表了一個激勵人心的演講。",
+   "n": 15
   },
   {
    "para": 9,
@@ -1042,7 +1264,10 @@
    "word": "opinion",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "意見"
+   "gloss_zh": "意見",
+   "example_en": "Everyone has a right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "n": 13
   },
   {
    "para": 9,
@@ -1052,7 +1277,10 @@
    "word": "joke",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "笑話"
+   "gloss_zh": "笑話",
+   "example_en": "He told a funny joke at the party.",
+   "example_zh": "他在派對上講了一個有趣的笑話。",
+   "n": 14
   },
   {
    "para": 9,
@@ -1062,7 +1290,10 @@
    "word": "prize",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "獎賞;獎品"
+   "gloss_zh": "獎賞;獎品",
+   "example_en": "She won first prize in the competition.",
+   "example_zh": "她在比賽中獲得了一等獎。",
+   "n": 10
   },
   {
    "para": 9,
@@ -1072,7 +1303,10 @@
    "word": "title",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "標題;頭銜"
+   "gloss_zh": "標題;頭銜",
+   "example_en": "She holds the title of CEO.",
+   "example_zh": "她擁有首席執行官的頭銜。",
+   "n": 4
   },
   {
    "para": 9,
@@ -1082,7 +1316,10 @@
    "word": "success",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "成功"
+   "gloss_zh": "成功",
+   "example_en": "Success doesn't come overnight.",
+   "example_zh": "成功不是一夜之間就能實現的。",
+   "n": 19
   },
   {
    "para": 9,
@@ -1092,7 +1329,10 @@
    "word": "victory",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "勝利"
+   "gloss_zh": "勝利",
+   "example_en": "They celebrated their victory with champagne.",
+   "example_zh": "他們用香檳慶祝他們的勝利。",
+   "n": 16
   },
   {
    "para": 9,
@@ -1102,7 +1342,10 @@
    "word": "spirit",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "精神;心靈"
+   "gloss_zh": "精神;心靈",
+   "example_en": "The team showed great spirit in the final match.",
+   "example_zh": "球隊在決賽中展現了極大的士氣。",
+   "n": 16
   },
   {
    "para": 9,
@@ -1112,7 +1355,10 @@
    "word": "memory",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "記憶"
+   "gloss_zh": "記憶",
+   "example_en": "The old photo brought back memories.",
+   "example_zh": "舊照片讓回憶湧上心頭。",
+   "n": 6
   },
   {
    "para": 10,
@@ -1122,7 +1368,10 @@
    "word": "goal",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "目標;球門"
+   "gloss_zh": "目標;球門",
+   "example_en": "Setting clear goals helps with motivation.",
+   "example_zh": "設定明確的目標有助於提高動機。",
+   "n": 3
   },
   {
    "para": 10,
@@ -1132,7 +1381,10 @@
    "word": "idea",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "主意"
+   "gloss_zh": "主意",
+   "example_en": "That's a brilliant idea!",
+   "example_zh": "那是一個很棒的主意！",
+   "n": 8
   },
   {
    "para": 10,
@@ -1142,7 +1394,10 @@
    "word": "point",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "看法;點"
+   "gloss_zh": "看法;點",
+   "example_en": "What's the point of arguing about it now?",
+   "example_zh": "現在爭論這個有什麼意義？",
+   "n": 4
   },
   {
    "para": 10,
@@ -1152,7 +1407,10 @@
    "word": "object",
    "pos": "n.",
    "unit_id": "I-U7",
-   "gloss_zh": "物體"
+   "gloss_zh": "物體",
+   "example_en": "The object on the table caught her eye.",
+   "example_zh": "桌子上的物品引起了她的注意。",
+   "n": 12
   },
   {
    "para": 10,
@@ -1162,7 +1420,942 @@
    "word": "thought",
    "pos": "n.",
    "unit_id": "I-U10",
-   "gloss_zh": "想法"
+   "gloss_zh": "想法",
+   "example_en": "Deep in thought, he pondered his next move.",
+   "example_zh": "他陷入沉思，考慮著下一步該怎麼做。",
+   "n": 3
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "I-U6",
+   "n": 1,
+   "word": "general",
+   "pos": "n.",
+   "gloss_zh": "將軍",
+   "example_en": "The general led the troops into battle.",
+   "example_zh": "將軍率領部隊進入戰鬥。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 2,
+   "word": "gesture",
+   "pos": "n.",
+   "gloss_zh": "姿勢;手勢",
+   "example_en": "His gesture of goodwill was appreciated.",
+   "example_zh": "他的善意姿態受到了贊賞。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 3,
+   "word": "goal",
+   "pos": "n.",
+   "gloss_zh": "目標;球門",
+   "example_en": "Setting clear goals helps with motivation.",
+   "example_zh": "設定明確的目標有助於提高動機。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 4,
+   "word": "habit",
+   "pos": "n.",
+   "gloss_zh": "習慣",
+   "example_en": "Breaking a bad habit can be challenging.",
+   "example_zh": "改掉壞習慣可能會很有挑戰性。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 5,
+   "word": "handle",
+   "pos": "n.",
+   "gloss_zh": "把手",
+   "example_en": "He grabbed the handle and pulled the door open.",
+   "example_zh": "他抓住把手，把門拉開了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 6,
+   "word": "hole",
+   "pos": "n.",
+   "gloss_zh": "洞",
+   "example_en": "Watch out for that hole in the ground.",
+   "example_zh": "小心地面上的那個洞。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 7,
+   "word": "hunger",
+   "pos": "n.",
+   "gloss_zh": "饑餓",
+   "example_en": "She felt a pang of hunger.",
+   "example_zh": "她感到一陣飢餓。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 8,
+   "word": "idea",
+   "pos": "n.",
+   "gloss_zh": "主意",
+   "example_en": "That's a brilliant idea!",
+   "example_zh": "那是一個很棒的主意！",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 9,
+   "word": "importance",
+   "pos": "n.",
+   "gloss_zh": "重要性",
+   "example_en": "The importance of education cannot be overstated.",
+   "example_zh": "教育的重要性不容忽視。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 10,
+   "word": "influence",
+   "pos": "n.",
+   "gloss_zh": "影響",
+   "example_en": "His parents had a strong influence on him.",
+   "example_zh": "他的父母對他有很大的影響。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 11,
+   "word": "invitation",
+   "pos": "n.",
+   "gloss_zh": "邀請",
+   "example_en": "She received an invitation to the party.",
+   "example_zh": "她收到了參加派對的邀請。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 12,
+   "word": "item",
+   "pos": "n.",
+   "gloss_zh": "項目",
+   "example_en": "She bought several items at the store.",
+   "example_zh": "她在商店裡買了幾樣東西。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 13,
+   "word": "jam",
+   "pos": "n.",
+   "gloss_zh": "果醬;擁塞",
+   "example_en": "There's a traffic jam on the highway.",
+   "example_zh": "高速公路上塞車了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 14,
+   "word": "joke",
+   "pos": "n.",
+   "gloss_zh": "笑話",
+   "example_en": "He told a funny joke at the party.",
+   "example_zh": "他在派對上講了一個有趣的笑話。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 15,
+   "word": "kiss",
+   "pos": "n.",
+   "gloss_zh": "親吻",
+   "example_en": "They shared a kiss under the stars.",
+   "example_zh": "他們在星空下共吻。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 16,
+   "word": "law",
+   "pos": "n.",
+   "gloss_zh": "法律",
+   "example_en": "He studied law at university.",
+   "example_zh": "他在大學學習法律。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 17,
+   "word": "level",
+   "pos": "n.",
+   "gloss_zh": "程度",
+   "example_en": "The water level rose after the heavy rain.",
+   "example_zh": "大雨過後水位上升了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U6",
+   "n": 18,
+   "word": "liquid",
+   "pos": "n.",
+   "gloss_zh": "液體",
+   "example_en": "The bottle contained a blue liquid.",
+   "example_zh": "瓶子裡裝有一種藍色的液體。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 1,
+   "word": "machine",
+   "pos": "n.",
+   "gloss_zh": "機器",
+   "example_en": "The factory uses advanced machines.",
+   "example_zh": "工廠使用先進的機器。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 2,
+   "word": "manner",
+   "pos": "n.",
+   "gloss_zh": "方法;態度",
+   "example_en": "He always behaves in a polite manner.",
+   "example_zh": "他總是以禮貌的方式表現。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 3,
+   "word": "mark",
+   "pos": "n.",
+   "gloss_zh": "記號",
+   "example_en": "She left a mark on the table with her pen.",
+   "example_zh": "她用筆在桌子上留下了痕跡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 4,
+   "word": "mass",
+   "pos": "n.",
+   "gloss_zh": "團;塊",
+   "example_en": "There was a mass of people at the concert.",
+   "example_zh": "音樂會上有大批人群。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 5,
+   "word": "meaning",
+   "pos": "n.",
+   "gloss_zh": "意思;意涵",
+   "example_en": "What's the meaning of this symbol?",
+   "example_zh": "這個符號的含義是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 6,
+   "word": "memory",
+   "pos": "n.",
+   "gloss_zh": "記憶",
+   "example_en": "The old photo brought back memories.",
+   "example_zh": "舊照片讓回憶湧上心頭。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 7,
+   "word": "metal",
+   "pos": "n.",
+   "gloss_zh": "金屬",
+   "example_en": "The gate was made of iron metal.",
+   "example_zh": "大門是用鐵金屬製成的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 8,
+   "word": "mistake",
+   "pos": "n.",
+   "gloss_zh": "錯誤;過失",
+   "example_en": "It's easy to make mistakes when you're tired.",
+   "example_zh": "當你疲憊時容易犯錯。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 9,
+   "word": "moment",
+   "pos": "n.",
+   "gloss_zh": "瞬間;片刻",
+   "example_en": "Let's live in the moment.",
+   "example_zh": "讓我們活在當下。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 10,
+   "word": "motion",
+   "pos": "n.",
+   "gloss_zh": "動作",
+   "example_en": "He detected a slight motion in the bushes.",
+   "example_zh": "他察覺到灌木叢中有輕微的動靜。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 11,
+   "word": "noise",
+   "pos": "n.",
+   "gloss_zh": "噪音",
+   "example_en": "Please keep the noise down.",
+   "example_zh": "請保持安靜。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 12,
+   "word": "object",
+   "pos": "n.",
+   "gloss_zh": "物體",
+   "example_en": "The object on the table caught her eye.",
+   "example_zh": "桌子上的物品引起了她的注意。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 13,
+   "word": "opinion",
+   "pos": "n.",
+   "gloss_zh": "意見",
+   "example_en": "Everyone has a right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U7",
+   "n": 14,
+   "word": "order",
+   "pos": "n.",
+   "gloss_zh": "命令;秩序",
+   "example_en": "Please follow the order of the exercises.",
+   "example_zh": "請按照練習的順序進行。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 1,
+   "word": "part",
+   "pos": "n.",
+   "gloss_zh": "一部份",
+   "example_en": "He played a crucial part in the project.",
+   "example_zh": "他在項目中發揮了關鍵作用。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 2,
+   "word": "pattern",
+   "pos": "n.",
+   "gloss_zh": "格式;花樣",
+   "example_en": "The dress had a floral pattern.",
+   "example_zh": "這件連衣裙上有花紋。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 3,
+   "word": "peace",
+   "pos": "n.",
+   "gloss_zh": "和平",
+   "example_en": "We all long for world peace.",
+   "example_zh": "我們都渴望世界和平。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 4,
+   "word": "point",
+   "pos": "n.",
+   "gloss_zh": "看法;點",
+   "example_en": "What's the point of arguing about it now?",
+   "example_zh": "現在爭論這個有什麼意義？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 5,
+   "word": "poison",
+   "pos": "n.",
+   "gloss_zh": "毒藥",
+   "example_en": "The snake's bite injected poison into his body.",
+   "example_zh": "蛇咬的傷口注入了毒素到他的身體。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 6,
+   "word": "powder",
+   "pos": "n.",
+   "gloss_zh": "粉",
+   "example_en": "She applied a layer of powder to her face.",
+   "example_zh": "她在臉上擦了一層粉末。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 7,
+   "word": "power",
+   "pos": "n.",
+   "gloss_zh": "力量",
+   "example_en": "With great power comes great responsibility.",
+   "example_zh": "有大權必有大責任。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 8,
+   "word": "pressure",
+   "pos": "n.",
+   "gloss_zh": "壓力",
+   "example_en": "He felt pressure to perform well in the exam.",
+   "example_zh": "他感到在考試中表現好的壓力。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 9,
+   "word": "principle",
+   "pos": "n.",
+   "gloss_zh": "原則;(行為)準則",
+   "example_en": "He believed in sticking to his principles.",
+   "example_zh": "他堅信要堅持自己的原則。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 10,
+   "word": "prize",
+   "pos": "n.",
+   "gloss_zh": "獎賞;獎品",
+   "example_en": "She won first prize in the competition.",
+   "example_zh": "她在比賽中獲得了一等獎。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 11,
+   "word": "production",
+   "pos": "n.",
+   "gloss_zh": "產品",
+   "example_en": "The factory increased its production output.",
+   "example_zh": "這家工廠增加了產品產量。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 12,
+   "word": "progress",
+   "pos": "n.",
+   "gloss_zh": "進步",
+   "example_en": "The project is making good progress.",
+   "example_zh": "項目進展順利。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 13,
+   "word": "purpose",
+   "pos": "n.",
+   "gloss_zh": "目的",
+   "example_en": "What's the purpose of this meeting?",
+   "example_zh": "這次會議的目的是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 14,
+   "word": "puzzle",
+   "pos": "n.",
+   "gloss_zh": "猜謎",
+   "example_en": "Let's solve this puzzle together.",
+   "example_zh": "讓我們一起解決這個拼圖。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 15,
+   "word": "question",
+   "pos": "n.",
+   "gloss_zh": "問題",
+   "example_en": "Do you have any questions about the assignment?",
+   "example_zh": "你對作業有什麼問題嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 16,
+   "word": "race",
+   "pos": "n.",
+   "gloss_zh": "賽跑",
+   "example_en": "The race to space was a significant milestone.",
+   "example_zh": "太空競賽是一個重要的裡程碑。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 17,
+   "word": "reason",
+   "pos": "n.",
+   "gloss_zh": "原因",
+   "example_en": "What's the reason for your absence?",
+   "example_zh": "你缺席的原因是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 18,
+   "word": "result",
+   "pos": "n.",
+   "gloss_zh": "結果",
+   "example_en": "The experiment yielded unexpected results.",
+   "example_zh": "實驗產生了意想不到的結果。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 19,
+   "word": "right",
+   "pos": "n.",
+   "gloss_zh": "權利",
+   "example_en": "Everyone has the right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 20,
+   "word": "robot",
+   "pos": "n.",
+   "gloss_zh": "機器人",
+   "example_en": "The robot performed tasks autonomously.",
+   "example_zh": "這個機器人自主執行任務。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 21,
+   "word": "rubber",
+   "pos": "n.",
+   "gloss_zh": "橡膠",
+   "example_en": "The eraser is made of rubber.",
+   "example_zh": "橡皮擦是用橡膠製成的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U8",
+   "n": 22,
+   "word": "rule",
+   "pos": "n.",
+   "gloss_zh": "規則;規定",
+   "example_en": "The school has strict rules about uniforms.",
+   "example_zh": "學校對制服有嚴格的規定。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 1,
+   "word": "safety",
+   "pos": "n.",
+   "gloss_zh": "安全性",
+   "example_en": "Safety should always come first.",
+   "example_zh": "安全應該放在第一位。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 2,
+   "word": "sale",
+   "pos": "n.",
+   "gloss_zh": "出售",
+   "example_en": "There's a big sale at the department store.",
+   "example_zh": "百貨公司有一次大型的特賣會。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 3,
+   "word": "sample",
+   "pos": "n.",
+   "gloss_zh": "樣本",
+   "example_en": "She took a sample of the soil for testing.",
+   "example_zh": "她取了一些土壤作測試樣品。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 4,
+   "word": "secret",
+   "pos": "n.",
+   "gloss_zh": "秘密",
+   "example_en": "She revealed her deepest secret to her best friend.",
+   "example_zh": "她向她最好的朋友透露了她最深的秘密。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 5,
+   "word": "section",
+   "pos": "n.",
+   "gloss_zh": "節;段",
+   "example_en": "The library has a section dedicated to history.",
+   "example_zh": "圖書館有一個專門為歷史而設的部分。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 6,
+   "word": "service",
+   "pos": "n.",
+   "gloss_zh": "服務",
+   "example_en": "The hotel offers excellent service to its guests.",
+   "example_zh": "這家酒店為客人提供優質的服務。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 7,
+   "word": "side",
+   "pos": "n.",
+   "gloss_zh": "旁邊",
+   "example_en": "She stood by his side during tough times.",
+   "example_zh": "她在困難時刻一直支持他。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 8,
+   "word": "silence",
+   "pos": "n.",
+   "gloss_zh": "寂靜",
+   "example_en": "The silence in the room was eerie.",
+   "example_zh": "房間裡的寂靜讓人感到怪異。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 9,
+   "word": "smoke",
+   "pos": "n.",
+   "gloss_zh": "煙霧",
+   "example_en": "Smoke billowed from the chimney.",
+   "example_zh": "煙從煙囪中冒出來。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 10,
+   "word": "society",
+   "pos": "n.",
+   "gloss_zh": "社會",
+   "example_en": "The changes reflect the values of society.",
+   "example_zh": "這些變化反映了社會的價值觀。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 11,
+   "word": "soul",
+   "pos": "n.",
+   "gloss_zh": "靈魂",
+   "example_en": "Music speaks to the soul.",
+   "example_zh": "音樂觸動人的心靈。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 12,
+   "word": "sound",
+   "pos": "n.",
+   "gloss_zh": "聲音",
+   "example_en": "The sound of waves crashing was soothing.",
+   "example_zh": "浪花拍打聲讓人心情平靜。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 13,
+   "word": "sound",
+   "pos": "v.",
+   "gloss_zh": "聽起來",
+   "example_en": "His explanation sounded convincing.",
+   "example_zh": "他的解釋聽起來很有說服力。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 14,
+   "word": "speaker",
+   "pos": "n.",
+   "gloss_zh": "演講者;擴音器",
+   "example_en": "The speaker addressed the audience.",
+   "example_zh": "演講者向觀眾發表了演講。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 15,
+   "word": "speech",
+   "pos": "n.",
+   "gloss_zh": "演講",
+   "example_en": "She delivered an inspiring speech.",
+   "example_zh": "她發表了一個激勵人心的演講。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 16,
+   "word": "spirit",
+   "pos": "n.",
+   "gloss_zh": "精神;心靈",
+   "example_en": "The team showed great spirit in the final match.",
+   "example_zh": "球隊在決賽中展現了極大的士氣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 17,
+   "word": "step",
+   "pos": "n.",
+   "gloss_zh": "步;臺階",
+   "example_en": "Take one step at a time.",
+   "example_zh": "一步一步地走。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 18,
+   "word": "strike",
+   "pos": "n.",
+   "gloss_zh": "攻擊;罷工",
+   "example_en": "The workers went on strike for better pay.",
+   "example_zh": "工人為了更好的工資而罷工。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 19,
+   "word": "success",
+   "pos": "n.",
+   "gloss_zh": "成功",
+   "example_en": "Success doesn't come overnight.",
+   "example_zh": "成功不是一夜之間就能實現的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 20,
+   "word": "symbol",
+   "pos": "n.",
+   "gloss_zh": "符號;象徵",
+   "example_en": "The dove is a symbol of peace.",
+   "example_zh": "鴿子是和平的象徵。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U9",
+   "n": 21,
+   "word": "system",
+   "pos": "n.",
+   "gloss_zh": "系統",
+   "example_en": "The company implemented a new system.",
+   "example_zh": "公司實施了一個新系統。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 1,
+   "word": "tank",
+   "pos": "n.",
+   "gloss_zh": "槽;坦克",
+   "example_en": "The tank was filled with water.",
+   "example_zh": "坦克裝滿了水。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 2,
+   "word": "tear",
+   "pos": "n.",
+   "gloss_zh": "眼淚",
+   "example_en": "She wiped away a tear from her cheek.",
+   "example_zh": "她擦掉了臉上的一滴眼淚。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 3,
+   "word": "thought",
+   "pos": "n.",
+   "gloss_zh": "想法",
+   "example_en": "Deep in thought, he pondered his next move.",
+   "example_zh": "他陷入沉思，考慮著下一步該怎麼做。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 4,
+   "word": "title",
+   "pos": "n.",
+   "gloss_zh": "標題;頭銜",
+   "example_en": "She holds the title of CEO.",
+   "example_zh": "她擁有首席執行官的頭銜。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 5,
+   "word": "tool",
+   "pos": "n.",
+   "gloss_zh": "工具",
+   "example_en": "He's skilled with various tools.",
+   "example_zh": "他擅長使用各種工具。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 6,
+   "word": "top",
+   "pos": "n.",
+   "gloss_zh": "頂部;頭頂;陀螺",
+   "example_en": "She reached the top of the mountain.",
+   "example_zh": "她登上了山頂。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 7,
+   "word": "topic",
+   "pos": "n.",
+   "gloss_zh": "主題",
+   "example_en": "The teacher introduced a new topic in class.",
+   "example_zh": "老師在課堂上介紹了一個新話題。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 8,
+   "word": "tower",
+   "pos": "n.",
+   "gloss_zh": "塔",
+   "example_en": "The tower stood tall against the skyline.",
+   "example_zh": "塔樓高聳入雲。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 9,
+   "word": "trace",
+   "pos": "n.",
+   "gloss_zh": "蹤跡",
+   "example_en": "There's no trace of him ever being here.",
+   "example_zh": "沒有他曾經來過的痕跡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 10,
+   "word": "tradition",
+   "pos": "n.",
+   "gloss_zh": "傳統",
+   "example_en": "It's a tradition to have turkey on Thanksgiving.",
+   "example_zh": "感恩節吃火雞是一個傳統。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 11,
+   "word": "trick",
+   "pos": "n.",
+   "gloss_zh": "詭計;騙局",
+   "example_en": "She fell for his trick.",
+   "example_zh": "她上了他的詭計。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 12,
+   "word": "trouble",
+   "pos": "n.",
+   "gloss_zh": "麻煩",
+   "example_en": "He's always getting into trouble.",
+   "example_zh": "他總是惹麻煩。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 13,
+   "word": "truth",
+   "pos": "n.",
+   "gloss_zh": "事實;真相",
+   "example_en": "The truth will eventually come out.",
+   "example_zh": "真相終將大白。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 14,
+   "word": "type",
+   "pos": "n.",
+   "gloss_zh": "類型",
+   "example_en": "What type of car do you drive?",
+   "example_zh": "你開的是什麼型號的車？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 15,
+   "word": "value",
+   "pos": "n.",
+   "gloss_zh": "價值",
+   "example_en": "Honesty is a value that should be cherished.",
+   "example_zh": "誠實是一種應該珍惜的價值觀。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 16,
+   "word": "victory",
+   "pos": "n.",
+   "gloss_zh": "勝利",
+   "example_en": "They celebrated their victory with champagne.",
+   "example_zh": "他們用香檳慶祝他們的勝利。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 17,
+   "word": "war",
+   "pos": "n.",
+   "gloss_zh": "戰爭",
+   "example_en": "The country was torn apart by civil war.",
+   "example_zh": "這個國家被內戰撕裂了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U10",
+   "n": 18,
+   "word": "will",
+   "pos": "n.",
+   "gloss_zh": "意志",
+   "example_en": "She has a strong will to succeed.",
+   "example_zh": "她有強烈的成功意願。",
+   "used": true
   }
  ]
 }

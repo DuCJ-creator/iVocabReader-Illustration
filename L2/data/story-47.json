@@ -205,7 +205,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "narrow",
-    "zh": "窄的"
+    "zh": "窄的",
+    "example_en": "The path through the forest became narrow as we ventured deeper.",
+    "example_zh": "我們越往深處走，穿過森林的路越窄。"
    },
    {
     "marks": [
@@ -220,7 +222,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "natural",
-    "zh": "天然的；自然的"
+    "zh": "天然的；自然的",
+    "example_en": "The sunset painted the sky with beautiful natural colors.",
+    "example_zh": "夕陽為天空塗上了美麗的自然色彩。"
    },
    {
     "marks": [
@@ -235,7 +239,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "personal",
-    "zh": "個人的"
+    "zh": "個人的",
+    "example_en": "My personal opinion is that everyone should have equal rights.",
+    "example_zh": "我個人的意見是每個人都應該有平等的權利。"
    },
    {
     "marks": [
@@ -250,7 +256,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "slim",
-    "zh": "細長的；微小的"
+    "zh": "細長的；微小的",
+    "example_en": "She lost weight and now has a slim figure.",
+    "example_zh": "她減肥了，現在身材苗條。"
    },
    {
     "marks": [
@@ -265,7 +273,9 @@
     "n": 5,
     "pos": "v.",
     "word": "arm",
-    "zh": "用武器裝備；提供；裝備"
+    "zh": "用武器裝備；提供；裝備",
+    "example_en": "The soldier armed himself with a rifle before heading into battle.",
+    "example_zh": "這名士兵在進入戰鬥前用步槍武裝自己。"
    },
    {
     "marks": [
@@ -280,7 +290,9 @@
     "n": 6,
     "pos": "v.",
     "word": "burst",
-    "zh": "爆開；闖入"
+    "zh": "爆開；闖入",
+    "example_en": "The balloon burst suddenly with a loud pop.",
+    "example_zh": "氣球突然爆裂，發出一聲巨響。"
    },
    {
     "marks": [
@@ -295,7 +307,9 @@
     "n": 7,
     "pos": "v.",
     "word": "hurry",
-    "zh": "趕快"
+    "zh": "趕快",
+    "example_en": "We need to hurry if we want to catch the train.",
+    "example_zh": "如果我們想趕上火車，我們得快點。"
    },
    {
     "marks": [
@@ -310,7 +324,9 @@
     "n": 8,
     "pos": "v.",
     "word": "vote",
-    "zh": "投票"
+    "zh": "投票",
+    "example_en": "The citizens will vote for their preferred candidate in the upcoming election.",
+    "example_zh": "公民將在即將舉行的選舉中投票選出他們喜歡的候選人。"
    },
    {
     "marks": [
@@ -325,7 +341,9 @@
     "n": 9,
     "pos": "n.",
     "word": "attack",
-    "zh": "攻擊"
+    "zh": "攻擊",
+    "example_en": "The army launched an attack on the enemy's position.",
+    "example_zh": "大軍向敵人陣地發起進攻。"
    },
    {
     "marks": [
@@ -340,7 +358,9 @@
     "n": 10,
     "pos": "n.",
     "word": "bomb",
-    "zh": "炸彈"
+    "zh": "炸彈",
+    "example_en": "The bomb exploded, causing widespread destruction.",
+    "example_zh": "炸彈爆炸了，造成了廣泛的破壞。"
    },
    {
     "marks": [
@@ -355,7 +375,9 @@
     "n": 11,
     "pos": "n.",
     "word": "coach",
-    "zh": "教練"
+    "zh": "教練",
+    "example_en": "The coach trained the team for hours every day.",
+    "example_zh": "教練每天訓練球隊幾個小時。"
    },
    {
     "marks": [
@@ -370,7 +392,9 @@
     "n": 12,
     "pos": "n.",
     "word": "drug",
-    "zh": "藥品；毒品"
+    "zh": "藥品；毒品",
+    "example_en": "The doctor prescribed a drug to alleviate the patient's symptoms.",
+    "example_zh": "醫生開了一種藥來減輕病人的症狀。"
    },
    {
     "marks": [
@@ -385,7 +409,9 @@
     "n": 13,
     "pos": "n.",
     "word": "garbage",
-    "zh": "垃圾"
+    "zh": "垃圾",
+    "example_en": "He disposed of the garbage in the bin.",
+    "example_zh": "他把垃圾桶裡的垃圾扔掉了。"
    },
    {
     "marks": [
@@ -400,7 +426,9 @@
     "n": 14,
     "pos": "n.",
     "word": "grape",
-    "zh": "葡萄"
+    "zh": "葡萄",
+    "example_en": "She enjoyed a delicious grape as a snack.",
+    "example_zh": "她喜歡把美味的葡萄當點心。"
    },
    {
     "marks": [
@@ -415,7 +443,9 @@
     "n": 15,
     "pos": "n.",
     "word": "honey",
-    "zh": "蜂蜜；心愛的人"
+    "zh": "蜂蜜；心愛的人",
+    "example_en": "The bees collected nectar to make honey in the hive.",
+    "example_zh": "蜜蜂在蜂巢中採集花蜜製成蜂蜜。"
    },
    {
     "marks": [
@@ -430,7 +460,9 @@
     "n": 16,
     "pos": "n.",
     "word": "koala",
-    "zh": "澳洲產無尾熊"
+    "zh": "澳洲產無尾熊",
+    "example_en": "The koala climbed up the tree and settled on a branch.",
+    "example_zh": "考拉爬上樹，停在樹枝上。"
    },
    {
     "marks": [
@@ -445,7 +477,9 @@
     "n": 17,
     "pos": "n.",
     "word": "mat",
-    "zh": "蓆子；墊子"
+    "zh": "蓆子；墊子",
+    "example_en": "He sat on the mat while practicing yoga.",
+    "example_zh": "他坐在墊子上練習瑜伽。"
    },
    {
     "marks": [
@@ -460,7 +494,9 @@
     "n": 18,
     "pos": "n.",
     "word": "textbook",
-    "zh": "教科書"
+    "zh": "教科書",
+    "example_en": "She opened her textbook and began studying for the exam.",
+    "example_zh": "她開啟課本，開始備考。"
    }
   ]
  }

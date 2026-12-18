@@ -243,7 +243,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "formal",
-    "zh": "正式的"
+    "zh": "正式的",
+    "example_en": "The company has a formal dress code requiring employees to wear a uniform.",
+    "example_zh": "公司有正式的著裝要求，要求員工穿制服。"
    },
    {
     "marks": [
@@ -258,7 +260,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "uniform",
-    "zh": "相同的；一致的"
+    "zh": "相同的；一致的",
+    "example_en": "Development has not been uniform across the country.",
+    "example_zh": "全國各地的發展程度不一。"
    },
    {
     "marks": [
@@ -273,7 +277,9 @@
     "n": 3,
     "pos": "v.",
     "word": "calm",
-    "zh": "變安靜；使鎮定"
+    "zh": "變安靜；使鎮定",
+    "example_en": "She took a deep breath to calm her nerves before giving her presentation.",
+    "example_zh": "在發表演講之前，她深吸了一口氣，讓自己的神經平靜下來。"
    },
    {
     "marks": [
@@ -288,7 +294,9 @@
     "n": 4,
     "pos": "v.",
     "word": "crow",
-    "zh": "得意洋洋"
+    "zh": "得意洋洋",
+    "example_en": "The victorious team gathered in celebration and began to crow about their win.",
+    "example_zh": "勝利的隊伍聚在一起慶祝，並開始誇耀他們的勝利。"
    },
    {
     "marks": [
@@ -303,7 +311,9 @@
     "n": 5,
     "pos": "v.",
     "word": "display",
-    "zh": "陳列；展出"
+    "zh": "陳列；展出",
+    "example_en": "The art gallery will display the paintings of renowned artists from around the world.",
+    "example_zh": "美術館將展示來自世界各地的著名藝術家的畫作。"
    },
    {
     "marks": [
@@ -318,7 +328,9 @@
     "n": 6,
     "pos": "v.",
     "word": "experience",
-    "zh": "經歷；感受"
+    "zh": "經歷；感受",
+    "example_en": "She decided to travel to different countries to experience new cultures and broaden her horizons.",
+    "example_zh": "她決定去不同的國家旅行，體驗新的文化，開闊視野。"
    },
    {
     "marks": [
@@ -333,7 +345,9 @@
     "n": 7,
     "pos": "v.",
     "word": "humble",
-    "zh": "使謙卑；使威信掃地"
+    "zh": "使謙卑；使威信掃地",
+    "example_en": "The recognition and praise from his peers humbled him.",
+    "example_zh": "同行的認可和讚揚讓他更謙卑。"
    },
    {
     "marks": [
@@ -348,7 +362,9 @@
     "n": 8,
     "pos": "v.",
     "word": "mate",
-    "zh": "使交配"
+    "zh": "使交配",
+    "example_en": "The male and female birds mate during the breeding season to produce offspring.",
+    "example_zh": "雄鳥和雌鳥在繁殖季節交配產生後代。"
    },
    {
     "marks": [
@@ -363,7 +379,9 @@
     "n": 9,
     "pos": "v.",
     "word": "multiply",
-    "zh": "乘"
+    "zh": "乘",
+    "example_en": "When you multiply two numbers, you get the product.",
+    "example_zh": "當您將兩個數字相乘時，您會得到乘積。"
    },
    {
     "marks": [
@@ -378,7 +396,9 @@
     "n": 10,
     "pos": "v.",
     "word": "nest",
-    "zh": "築巢；巢居；伏窩"
+    "zh": "築巢；巢居；伏窩",
+    "example_en": "The birds diligently nest in the trees, constructing a comfortable home for their eggs.",
+    "example_zh": "鳥兒勤奮地在樹上築巢，為它們的卵建造一個舒適的家。"
    },
    {
     "marks": [
@@ -393,7 +413,9 @@
     "n": 11,
     "pos": "v.",
     "word": "pardon",
-    "zh": "寬恕"
+    "zh": "寬恕",
+    "example_en": "Please pardon me for the mistake I made in my previous statement.",
+    "example_zh": "請原諒我在之前的陳述中犯的錯誤。"
    },
    {
     "marks": [
@@ -408,7 +430,9 @@
     "n": 12,
     "pos": "v.",
     "word": "photo",
-    "zh": "給……拍照；拍照"
+    "zh": "給……拍照；拍照",
+    "example_en": "I will photo the beautiful scenery during our vacation.",
+    "example_zh": "我會在假期裡拍下美麗的風景。"
    },
    {
     "marks": [
@@ -423,7 +447,9 @@
     "n": 13,
     "pos": "v.",
     "word": "range",
-    "zh": "排列；包括（從……到……）之間；在……範圍內變動"
+    "zh": "排列；包括（從……到……）之間；在……範圍內變動",
+    "example_en": "Estimates of the damage range between $1 million and $5 million.",
+    "example_zh": "損失估計在100萬到500萬之間。"
    },
    {
     "marks": [
@@ -438,7 +464,9 @@
     "n": 14,
     "pos": "v.",
     "word": "search",
-    "zh": "搜尋；搜查"
+    "zh": "搜尋；搜查",
+    "example_en": "The customs officers searched through our bags.",
+    "example_zh": "海關人員搜查了我們的行李。"
    },
    {
     "marks": [
@@ -453,7 +481,9 @@
     "n": 15,
     "pos": "v.",
     "word": "test",
-    "zh": "試驗；測驗"
+    "zh": "試驗；測驗",
+    "example_en": "The teacher will test the students' knowledge with a comprehensive exam at the end of the semester.",
+    "example_zh": "學期末，老師將透過綜合考試來檢驗學生的知識水平。"
    },
    {
     "marks": [
@@ -468,7 +498,9 @@
     "n": 16,
     "pos": "v.",
     "word": "uniform",
-    "zh": "使成一樣；使一律化"
+    "zh": "使成一樣；使一律化",
+    "example_en": "The team decided to uniform their players with matching jerseys for a more cohesive look.",
+    "example_zh": "球隊決定為他們的球員穿上相配的球衣，讓他們看起來更有凝聚力。"
    },
    {
     "marks": [
@@ -483,7 +515,9 @@
     "n": 17,
     "pos": "v.",
     "word": "wheel",
-    "zh": "旋轉"
+    "zh": "旋轉",
+    "example_en": "She expertly wheeled the bicycle around the corner, demonstrating her excellent control.",
+    "example_zh": "她熟練地將腳踏車轉過拐角，展示了她出色的控制能力。"
    },
    {
     "marks": [
@@ -498,7 +532,9 @@
     "n": 18,
     "pos": "adv.",
     "word": "straight",
-    "zh": "直；徑直"
+    "zh": "直；徑直",
+    "example_en": "I was so tired that I went straight to bed.",
+    "example_zh": "我累死了，直接上床睡覺。"
    },
    {
     "marks": [
@@ -513,7 +549,9 @@
     "n": 19,
     "pos": "n.",
     "word": "arrest",
-    "zh": "逮捕；遏止"
+    "zh": "逮捕；遏止",
+    "example_en": "The police made an arrest in connection with the crime.",
+    "example_zh": "警方逮捕了與犯罪有關的人。"
    },
    {
     "marks": [
@@ -528,7 +566,9 @@
     "n": 20,
     "pos": "n.",
     "word": "beetle",
-    "zh": "甲蟲"
+    "zh": "甲蟲",
+    "example_en": "A beetle crawled across the ground, its shiny shell reflecting the sunlight.",
+    "example_zh": "一隻甲蟲在地上爬行，它閃亮的外殼反射著陽光。"
    },
    {
     "marks": [
@@ -543,7 +583,9 @@
     "n": 21,
     "pos": "n.",
     "word": "cabbage",
-    "zh": "高麗菜"
+    "zh": "高麗菜",
+    "example_en": "She cooked a delicious dish using fresh cabbage from the garden.",
+    "example_zh": "她用花園裡新鮮的高麗菜做了一道美味的菜。"
    },
    {
     "marks": [
@@ -558,7 +600,9 @@
     "n": 22,
     "pos": "n.",
     "word": "cleaner",
-    "zh": "清潔工；乾洗店；吸塵器；清潔劑"
+    "zh": "清潔工；乾洗店；吸塵器；清潔劑",
+    "example_en": "The cleaner came and tidied up the room, making it spotless.",
+    "example_zh": "清潔工來了，把房間收拾得一塵不染。"
    },
    {
     "marks": [
@@ -573,7 +617,9 @@
     "n": 23,
     "pos": "n.",
     "word": "dinosaur",
-    "zh": "恐龍"
+    "zh": "恐龍",
+    "example_en": "Dinosaurs roamed the Earth millions of years ago.",
+    "example_zh": "數百萬年前，恐龍在地球上漫遊。"
    },
    {
     "marks": [
@@ -588,7 +634,9 @@
     "n": 24,
     "pos": "n.",
     "word": "education",
-    "zh": "教育"
+    "zh": "教育",
+    "example_en": "Education plays a crucial role in shaping a person's future.",
+    "example_zh": "教育在塑造一個人的未來方面起著至關重要的作用。"
    },
    {
     "marks": [
@@ -603,7 +651,9 @@
     "n": 25,
     "pos": "n.",
     "word": "hurry",
-    "zh": "匆忙"
+    "zh": "匆忙",
+    "example_en": "Take your time; there is no hurry.",
+    "example_zh": "慢慢來，不著急。"
    },
    {
     "marks": [
@@ -618,7 +668,9 @@
     "n": 26,
     "pos": "n.",
     "word": "negative",
-    "zh": "否定語；負數；陰電；底片"
+    "zh": "否定語；負數；陰電；底片",
+    "example_en": "Keep the negatives in case you want more prints later.",
+    "example_zh": "保留底片以備日後需要列印更多照片時使用。"
    },
    {
     "marks": [
@@ -633,7 +685,9 @@
     "n": 27,
     "pos": "n.",
     "word": "offer",
-    "zh": "提供；特價優惠"
+    "zh": "提供；特價優惠",
+    "example_en": "The store had a special offer on their products for a limited time.",
+    "example_zh": "這家商店在有限的時間內對其產品進行特別優惠。"
    },
    {
     "marks": [
@@ -648,7 +702,9 @@
     "n": 28,
     "pos": "n.",
     "word": "parrot",
-    "zh": "鸚鵡"
+    "zh": "鸚鵡",
+    "example_en": "The parrot mimicked their words and entertained everyone.",
+    "example_zh": "鸚鵡模仿他們的話逗大家開心。"
    },
    {
     "marks": [
@@ -663,7 +719,9 @@
     "n": 29,
     "pos": "n.",
     "word": "restroom",
-    "zh": "廁所；化妝室"
+    "zh": "廁所；化妝室",
+    "example_en": "She asked for directions to the restroom.",
+    "example_zh": "她問去洗手間要怎麼走。"
    },
    {
     "marks": [
@@ -678,7 +736,9 @@
     "n": 30,
     "pos": "n.",
     "word": "single",
-    "zh": "單曲；一壘安打"
+    "zh": "單曲；一壘安打",
+    "example_en": "The singer just released her new single.",
+    "example_zh": "這個歌手剛發行了她新的單曲。"
    },
    {
     "marks": [
@@ -693,7 +753,9 @@
     "n": 31,
     "pos": "n.",
     "word": "society",
-    "zh": "社會"
+    "zh": "社會",
+    "example_en": "They worked together to address important issues in society.",
+    "example_zh": "他們共同努力解決社會上的重要問題。"
    },
    {
     "marks": [
@@ -708,7 +770,9 @@
     "n": 32,
     "pos": "n.",
     "word": "task",
-    "zh": "任務；工作"
+    "zh": "任務；工作",
+    "example_en": "The teacher assigned a challenging task to the students.",
+    "example_zh": "老師給學生佈置了一項具有挑戰性的任務。"
    },
    {
     "marks": [
@@ -723,7 +787,9 @@
     "n": 33,
     "pos": "n.",
     "word": "tennis",
-    "zh": "網球"
+    "zh": "網球",
+    "example_en": "They played a game of tennis at the local court.",
+    "example_zh": "他們在當地的球場打了一場網球比賽。"
    },
    {
     "marks": [
@@ -738,7 +804,9 @@
     "n": 34,
     "pos": "n.",
     "word": "tomato",
-    "zh": "番茄"
+    "zh": "番茄",
+    "example_en": "She picked a ripe tomato from the garden.",
+    "example_zh": "她從花園裡摘了一個成熟的西紅柿。"
    },
    {
     "marks": [
@@ -753,7 +821,9 @@
     "n": 35,
     "pos": "n.",
     "word": "valley",
-    "zh": "山谷"
+    "zh": "山谷",
+    "example_en": "The valley was surrounded by majestic mountains.",
+    "example_zh": "山谷被雄偉的山脈所環繞。"
    },
    {
     "marks": [
@@ -768,7 +838,9 @@
     "n": 36,
     "pos": "n.",
     "word": "waiter",
-    "zh": "男服務生"
+    "zh": "男服務生",
+    "example_en": "The waiter brought the menu and took their orders.",
+    "example_zh": "服務員拿來選單，替他們點菜。"
    }
   ]
  }

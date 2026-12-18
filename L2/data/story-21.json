@@ -213,7 +213,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "brief",
-    "zh": "短暫的"
+    "zh": "短暫的",
+    "example_en": "He gave a brief overview of the project.",
+    "example_zh": "他簡要介紹了該專案。"
    },
    {
     "marks": [
@@ -228,7 +230,9 @@
     "n": 2,
     "pos": "v.",
     "word": "avoid",
-    "zh": "避免"
+    "zh": "避免",
+    "example_en": "She tried to avoid conflict by staying calm.",
+    "example_zh": "她試圖透過保持冷靜來避免衝突。"
    },
    {
     "marks": [
@@ -243,7 +247,9 @@
     "n": 3,
     "pos": "v.",
     "word": "desire",
-    "zh": "渴望；要求"
+    "zh": "渴望；要求",
+    "example_en": "Everyone desires health and wealth.",
+    "example_zh": "大家都渴望健康和財富。"
    },
    {
     "marks": [
@@ -258,7 +264,9 @@
     "n": 4,
     "pos": "v.",
     "word": "distance",
-    "zh": "使疏遠； 拉開距離"
+    "zh": "使疏遠； 拉開距離",
+    "example_en": "The teacher tried to distance himself from his students.",
+    "example_zh": "這個老師儘量和學生保持距離。"
    },
    {
     "marks": [
@@ -273,7 +281,9 @@
     "n": 5,
     "pos": "v.",
     "word": "match",
-    "zh": "相配"
+    "zh": "相配",
+    "example_en": "The curtain matches the carpet well.",
+    "example_zh": "窗簾和地毯很搭。"
    },
    {
     "marks": [
@@ -288,7 +298,9 @@
     "n": 6,
     "pos": "v.",
     "word": "progress",
-    "zh": "前進；進行；上進；進步"
+    "zh": "前進；進行；上進；進步",
+    "example_en": "They progressed significantly in their research.",
+    "example_zh": "他們的研究取得了重大進展。"
    },
    {
     "marks": [
@@ -303,7 +315,9 @@
     "n": 7,
     "pos": "v.",
     "word": "traffick",
-    "zh": "在…上通行；交易"
+    "zh": "在…上通行；交易",
+    "example_en": "It's illegal to traffick in drugs.",
+    "example_zh": "販運毒品是違法的。"
    },
    {
     "marks": [
@@ -318,7 +332,9 @@
     "n": 8,
     "pos": "adv.",
     "word": "anywhere",
-    "zh": "任何地方"
+    "zh": "任何地方",
+    "example_en": "You can find good food anywhere in this city.",
+    "example_zh": "你可以在這個城市的任何地方找到美食。"
    },
    {
     "marks": [
@@ -333,7 +349,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "further",
-    "zh": "而且；再者"
+    "zh": "而且；再者",
+    "example_en": "Can you stand a bit further away?",
+    "example_zh": "你能再站遠一點嗎？"
    },
    {
     "marks": [
@@ -348,7 +366,9 @@
     "n": 10,
     "pos": "adv.",
     "word": "hardly",
-    "zh": "幾乎不"
+    "zh": "幾乎不",
+    "example_en": "He hardly had any time to relax due to his busy schedule.",
+    "example_zh": "由於工作繁忙，他幾乎沒有時間放鬆。"
    },
    {
     "marks": [
@@ -363,7 +383,9 @@
     "n": 11,
     "pos": "adj.",
     "word": "worth",
-    "zh": "值得（做...）； 有...價值"
+    "zh": "值得（做...）； 有...價值",
+    "example_en": "The antique vase was worth a fortune.",
+    "example_zh": "這個古董花瓶價值不菲。"
    },
    {
     "marks": [
@@ -378,7 +400,9 @@
     "n": 12,
     "pos": "n.",
     "word": "attention",
-    "zh": "注意；專心"
+    "zh": "注意；專心",
+    "example_en": "The speaker captured everyone's attention with an engaging speech.",
+    "example_zh": "演講者以引人入勝的演講吸引了所有人的注意力。"
    },
    {
     "marks": [
@@ -393,7 +417,9 @@
     "n": 13,
     "pos": "n.",
     "word": "bead",
-    "zh": "有孔小珠"
+    "zh": "有孔小珠",
+    "example_en": "She threaded a bead onto the necklace she was making.",
+    "example_zh": "她在自己製作的項鍊上串了一顆珠子。"
    },
    {
     "marks": [
@@ -408,7 +434,9 @@
     "n": 14,
     "pos": "n.",
     "word": "cure",
-    "zh": "藥物；療法；治療；措施"
+    "zh": "藥物；療法；治療；措施",
+    "example_en": "Luckily, there is a cure for her illness.",
+    "example_zh": "幸運的是，她的病有藥可治。"
    },
    {
     "marks": [
@@ -423,7 +451,9 @@
     "n": 15,
     "pos": "n.",
     "word": "earthquake",
-    "zh": "地震"
+    "zh": "地震",
+    "example_en": "The earthquake caused significant damage to the buildings.",
+    "example_zh": "地震對建築物造成了重大破壞。"
    },
    {
     "marks": [
@@ -438,7 +468,9 @@
     "n": 16,
     "pos": "n.",
     "word": "enjoyment",
-    "zh": "樂趣"
+    "zh": "樂趣",
+    "example_en": "They went to the amusement park for a day of enjoyment.",
+    "example_zh": "他們去遊樂園玩了一天。"
    },
    {
     "marks": [
@@ -453,7 +485,9 @@
     "n": 17,
     "pos": "n.",
     "word": "hall",
-    "zh": "大廳；講堂"
+    "zh": "大廳；講堂",
+    "example_en": "The event took place in a large hall.",
+    "example_zh": "活動在一個大禮堂舉行。"
    },
    {
     "marks": [
@@ -468,7 +502,9 @@
     "n": 18,
     "pos": "n.",
     "word": "height",
-    "zh": "高度"
+    "zh": "高度",
+    "example_en": "The mountain peak reached a great height.",
+    "example_zh": "山峰達到了很高的高度。"
    },
    {
     "marks": [
@@ -483,7 +519,9 @@
     "n": 19,
     "pos": "n.",
     "word": "hero",
-    "zh": "英雄"
+    "zh": "英雄",
+    "example_en": "He was considered a hero for his brave actions.",
+    "example_zh": "他因勇敢的行為而被視為英雄。"
    },
    {
     "marks": [
@@ -498,7 +536,9 @@
     "n": 20,
     "pos": "n.",
     "word": "magic",
-    "zh": "魔術； 法術； 魔力"
+    "zh": "魔術； 法術； 魔力",
+    "example_en": "He suddenly appeared as if by magic.",
+    "example_zh": "他突然神奇地出現了。"
    },
    {
     "marks": [
@@ -513,7 +553,9 @@
     "n": 21,
     "pos": "n.",
     "word": "organ",
-    "zh": "管風琴；器官"
+    "zh": "管風琴；器官",
+    "example_en": "The organ played a beautiful melody.",
+    "example_zh": "風琴奏出美妙的旋律。"
    },
    {
     "marks": [
@@ -528,7 +570,9 @@
     "n": 22,
     "pos": "n.",
     "word": "press",
-    "zh": "新聞輿論"
+    "zh": "新聞輿論",
+    "example_en": "The event was reported in the press and on TV.",
+    "example_zh": "這件事已經在報刊和電視上報導了。"
    },
    {
     "marks": [
@@ -543,7 +587,9 @@
     "n": 23,
     "pos": "n.",
     "word": "rectangle",
-    "zh": "長方形"
+    "zh": "長方形",
+    "example_en": "The room is in the shape of a rectangle.",
+    "example_zh": "房間呈長方形。"
    },
    {
     "marks": [
@@ -558,7 +604,9 @@
     "n": 24,
     "pos": "n.",
     "word": "shrimp",
-    "zh": "蝦子"
+    "zh": "蝦子",
+    "example_en": "They ordered grilled shrimp for dinner.",
+    "example_zh": "他們晚餐點了烤蝦。"
    },
    {
     "marks": [
@@ -573,7 +621,9 @@
     "n": 25,
     "pos": "n.",
     "word": "tangerine",
-    "zh": "橘子"
+    "zh": "橘子",
+    "example_en": "She peeled a juicy tangerine and enjoyed its sweet taste.",
+    "example_zh": "她剝了一個多汁的橘子，享受著它的甜味。"
    },
    {
     "marks": [
@@ -588,7 +638,9 @@
     "n": 26,
     "pos": "n.",
     "word": "track",
-    "zh": "行蹤；軌道"
+    "zh": "行蹤；軌道",
+    "example_en": "They ran around the track during their morning jog.",
+    "example_zh": "他們在早上慢跑時繞著跑道跑。"
    },
    {
     "marks": [
@@ -603,7 +655,9 @@
     "n": 27,
     "pos": "n.",
     "word": "voter",
-    "zh": "選舉人；投票人"
+    "zh": "選舉人；投票人",
+    "example_en": "The voters cast their ballot in the election.",
+    "example_zh": "選民在選舉中投票。"
    }
   ]
  }

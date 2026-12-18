@@ -205,7 +205,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "lonely",
-    "zh": "寂寞的"
+    "zh": "寂寞的",
+    "example_en": "He wandered through the deserted streets, feeling lonely and isolated.",
+    "example_zh": "他在空蕩的街道上徘徊，感到孤獨和孤立。"
    },
    {
     "marks": [
@@ -220,7 +222,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "minus",
-    "zh": "負的"
+    "zh": "負的",
+    "example_en": "Her bank account showed a balance of minus $50.",
+    "example_zh": "她的銀行帳戶顯示負50美元的餘額。"
    },
    {
     "marks": [
@@ -235,7 +239,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "negative",
-    "zh": "否定的；負面的"
+    "zh": "否定的；負面的",
+    "example_en": "He received negative feedback on his performance evaluation.",
+    "example_zh": "她對這種情況持有消極的態度。"
    },
    {
     "marks": [
@@ -250,7 +256,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "popular",
-    "zh": "流行的；受歡迎的"
+    "zh": "流行的；受歡迎的",
+    "example_en": "The popular singer attracted a large crowd at the concert.",
+    "example_zh": "這位流行歌手在音樂會上吸引了一大群人。"
    },
    {
     "marks": [
@@ -265,7 +273,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "thick",
-    "zh": "粗的；厚的"
+    "zh": "粗的；厚的",
+    "example_en": "The thick fog made it difficult to see the road ahead.",
+    "example_zh": "濃霧使得前方的道路難以看清。"
    },
    {
     "marks": [
@@ -280,7 +290,9 @@
     "n": 6,
     "pos": "v.",
     "word": "protect",
-    "zh": "保護"
+    "zh": "保護",
+    "example_en": "She held up her umbrella to protect herself from the rain.",
+    "example_zh": "她舉起傘來保護自己免受雨水的淋濕。"
    },
    {
     "marks": [
@@ -295,7 +307,9 @@
     "n": 7,
     "pos": "adv.",
     "word": "fair",
-    "zh": "公平地"
+    "zh": "公平地",
+    "example_en": "We won the competition fair and square.",
+    "example_zh": "我們公平公正地贏得了比賽。"
    },
    {
     "marks": [
@@ -310,7 +324,9 @@
     "n": 8,
     "pos": "n.",
     "word": "arrow",
-    "zh": "箭；箭號"
+    "zh": "箭；箭號",
+    "example_en": "He aimed the arrow at the bullseye and released it.",
+    "example_zh": "他將箭瞄準了靶心並放了出去。"
    },
    {
     "marks": [
@@ -325,7 +341,9 @@
     "n": 9,
     "pos": "n.",
     "word": "dragonfly",
-    "zh": "蜻蜓"
+    "zh": "蜻蜓",
+    "example_en": "A dragonfly gracefully glided through the air, its wings shimmering.",
+    "example_zh": "一隻蜻蜓在空中優雅地飛舞，翅膀閃爍著光芒。"
    },
    {
     "marks": [
@@ -340,7 +358,9 @@
     "n": 10,
     "pos": "n.",
     "word": "duty",
-    "zh": "義務；關稅"
+    "zh": "義務；關稅",
+    "example_en": "It's our duty to take care of the environment and reduce waste.",
+    "example_zh": "照顧環境、減少浪費是我們的責任。"
    },
    {
     "marks": [
@@ -355,7 +375,9 @@
     "n": 11,
     "pos": "n.",
     "word": "energy",
-    "zh": "精力；能量"
+    "zh": "精力；能量",
+    "example_en": "Solar panels harness the energy of the sun to generate electricity.",
+    "example_zh": "太陽能電池板利用太陽能發電。"
    },
    {
     "marks": [
@@ -370,7 +392,9 @@
     "n": 12,
     "pos": "n.",
     "word": "instrument",
-    "zh": "儀器；樂器"
+    "zh": "儀器；樂器",
+    "example_en": "He played a beautiful melody on the musical instrument.",
+    "example_zh": "他在樂器上演奏了一段優美的旋律。"
    },
    {
     "marks": [
@@ -385,7 +409,9 @@
     "n": 13,
     "pos": "n.",
     "word": "jog",
-    "zh": "輕推；輕撞；慢跑；緩行；暗示"
+    "zh": "輕推；輕撞；慢跑；緩行；暗示",
+    "example_en": "She went for a jog in the park to stay fit and active.",
+    "example_zh": "她去公園慢跑，保持身體健康和活躍。"
    },
    {
     "marks": [
@@ -400,7 +426,9 @@
     "n": 14,
     "pos": "n.",
     "word": "pigeon",
-    "zh": "鴿子"
+    "zh": "鴿子",
+    "example_en": "A pigeon perched on the ledge, observing the bustling city below.",
+    "example_zh": "一隻鴿子棲息在窗臺上，觀察著熙熙攘攘的城市。"
    },
    {
     "marks": [
@@ -415,7 +443,9 @@
     "n": 15,
     "pos": "n.",
     "word": "respect",
-    "zh": "尊敬"
+    "zh": "尊敬",
+    "example_en": "She treated others with kindness and earned their respect.",
+    "example_zh": "她善待他人，贏得了他們的尊重。"
    },
    {
     "marks": [
@@ -430,7 +460,9 @@
     "n": 16,
     "pos": "n.",
     "word": "roach",
-    "zh": "蟑螂（亦作 cockroach）"
+    "zh": "蟑螂（亦作 cockroach）",
+    "example_en": "He quickly squashed the roach crawling on the floor.",
+    "example_zh": "他迅速將爬在地板上的蟑螂壓死。"
    },
    {
     "marks": [
@@ -445,7 +477,9 @@
     "n": 17,
     "pos": "n.",
     "word": "shelf",
-    "zh": "架子"
+    "zh": "架子",
+    "example_en": "Books lined the shelf, neatly arranged by genre.",
+    "example_zh": "書籍整齊地排列在書架上，按類別分類。"
    },
    {
     "marks": [
@@ -460,7 +494,9 @@
     "n": 18,
     "pos": "n.",
     "word": "somebody",
-    "zh": "某人；有名氣的人"
+    "zh": "某人；有名氣的人",
+    "example_en": "Somebody knocked on the door, interrupting their conversation.",
+    "example_zh": "有人敲門，打斷了他們的談話。"
    },
    {
     "marks": [
@@ -475,7 +511,9 @@
     "n": 19,
     "pos": "n.",
     "word": "soy",
-    "zh": "醬油；大豆"
+    "zh": "醬油；大豆",
+    "example_en": "She used soy sauce to season the stir-fry.",
+    "example_zh": "她用醬油為炒菜調味。"
    },
    {
     "marks": [
@@ -490,7 +528,9 @@
     "n": 20,
     "pos": "n.",
     "word": "thunder",
-    "zh": "雷"
+    "zh": "雷",
+    "example_en": "The loud clap of thunder startled everyone in the room.",
+    "example_zh": "一聲巨雷把房間裡的每個人都嚇了一跳。"
    }
   ]
  }

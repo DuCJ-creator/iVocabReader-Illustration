@@ -201,7 +201,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "comfortable",
-    "zh": "舒適的"
+    "zh": "舒適的",
+    "example_en": "The cozy armchair was incredibly comfortable to sit in.",
+    "example_zh": "那把舒適的扶手椅坐起來非常舒服。"
    },
    {
     "marks": [
@@ -216,7 +218,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "firm",
-    "zh": "牢固的"
+    "zh": "牢固的",
+    "example_en": "She had a firm grip on the handle, refusing to let go.",
+    "example_zh": "她牢牢握住把手，不肯放手。"
    },
    {
     "marks": [
@@ -231,7 +235,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "humble",
-    "zh": "謙恭的；微賤的"
+    "zh": "謙恭的；微賤的",
+    "example_en": "Despite his success, he remained humble and down-to-earth.",
+    "example_zh": "儘管取得了成功，他保持謙遜和踏實。"
    },
    {
     "marks": [
@@ -246,7 +252,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "nearby",
-    "zh": "附近的"
+    "zh": "附近的",
+    "example_en": "We can grab a cup of coffee in the nearby cafe.",
+    "example_zh": "我們可以去附近的那家咖啡館喝杯咖啡。"
    },
    {
     "marks": [
@@ -261,7 +269,9 @@
     "n": 5,
     "pos": "v.",
     "word": "barbecue",
-    "zh": "在烤架上烤；燒烤（=BBQ）"
+    "zh": "在烤架上烤；燒烤（=BBQ）",
+    "example_en": "We decided to barbecue some burgers and sausages for dinner.",
+    "example_zh": "我們決定燒烤一些漢堡和香腸作為晚餐。"
    },
    {
     "marks": [
@@ -276,7 +286,9 @@
     "n": 6,
     "pos": "v.",
     "word": "bill",
-    "zh": "記入帳"
+    "zh": "記入帳",
+    "example_en": "Please bill me for the computer.",
+    "example_zh": "請就所購的電腦給我開帳單。"
    },
    {
     "marks": [
@@ -291,7 +303,9 @@
     "n": 7,
     "pos": "v.",
     "word": "repeat",
-    "zh": "重複"
+    "zh": "重複",
+    "example_en": "Practice makes perfect, so don't be afraid to repeat the task.",
+    "example_zh": "熟能生巧，所以不要害怕重複這項任務。"
    },
    {
     "marks": [
@@ -306,7 +320,9 @@
     "n": 8,
     "pos": "v.",
     "word": "survive",
-    "zh": "在……之後仍然活著"
+    "zh": "在……之後仍然活著",
+    "example_en": "Despite the challenges, he managed to survive and overcome adversity.",
+    "example_zh": "儘管面臨困難，他成功地存活下來並克服了逆境。"
    },
    {
     "marks": [
@@ -321,7 +337,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "overseas",
-    "zh": "在海外"
+    "zh": "在海外",
+    "example_en": "She decided to pursue her dreams and move overseas for new opportunities.",
+    "example_zh": "她決定追求夢想，到海外尋找新的機會。"
    },
    {
     "marks": [
@@ -336,7 +354,9 @@
     "n": 10,
     "pos": "n.",
     "word": "assistant",
-    "zh": "助手"
+    "zh": "助手",
+    "example_en": "As an assistant, he helps with various tasks and supports the team.",
+    "example_zh": "作為一名助手，他協助完成各種任務並支援團隊。"
    },
    {
     "marks": [
@@ -351,7 +371,9 @@
     "n": 11,
     "pos": "n.",
     "word": "exercise",
-    "zh": "運動；習題"
+    "zh": "運動；習題",
+    "example_en": "Regular exercise is important for maintaining a healthy lifestyle.",
+    "example_zh": "規律運動對於維持健康的生活方式很重要。"
    },
    {
     "marks": [
@@ -366,7 +388,9 @@
     "n": 12,
     "pos": "n.",
     "word": "freezer",
-    "zh": "冰箱的冷凍部；冷凍箱"
+    "zh": "冰箱的冷凍部；冷凍箱",
+    "example_en": "She stored the leftovers in the freezer to keep them fresh.",
+    "example_zh": "她把剩菜放進冷凍櫃，保持它們的新鮮度。"
    },
    {
     "marks": [
@@ -381,7 +405,9 @@
     "n": 13,
     "pos": "n.",
     "word": "gain",
-    "zh": "獲得；增加；獲利；收益"
+    "zh": "獲得；增加；獲利；收益",
+    "example_en": "No pains, no gains.",
+    "example_zh": "一分耕耘，一分收穫。"
    },
    {
     "marks": [
@@ -396,7 +422,9 @@
     "n": 14,
     "pos": "n.",
     "word": "guava",
-    "zh": "番石榴"
+    "zh": "番石榴",
+    "example_en": "The ripe guava was sweet and juicy, a delightful tropical fruit.",
+    "example_zh": "成熟的芭樂又甜又多汁，是一種美味的熱帶水果。"
    },
    {
     "marks": [
@@ -411,7 +439,9 @@
     "n": 15,
     "pos": "n.",
     "word": "means",
-    "zh": "手段"
+    "zh": "手段",
+    "example_en": "She used creative means to solve the problem and find a solution.",
+    "example_zh": "她用創造性的手段解決問題並找到解決方案。"
    },
    {
     "marks": [
@@ -426,7 +456,9 @@
     "n": 16,
     "pos": "n.",
     "word": "mosquito",
-    "zh": "蚊子"
+    "zh": "蚊子",
+    "example_en": "The annoying mosquito buzzed around her, causing irritation.",
+    "example_zh": "討厭的蚊子在她周圍嗡嗡叫，引起不適。"
    },
    {
     "marks": [
@@ -441,7 +473,9 @@
     "n": 17,
     "pos": "n.",
     "word": "peanut",
-    "zh": "花生；花生果；花生米"
+    "zh": "花生；花生果；花生米",
+    "example_en": "He enjoyed snacking on salted peanuts during movie nights.",
+    "example_zh": "他喜歡在看電影時吃鹹味花生。"
    },
    {
     "marks": [
@@ -456,7 +490,9 @@
     "n": 18,
     "pos": "n.",
     "word": "silence",
-    "zh": "寂靜"
+    "zh": "寂靜",
+    "example_en": "The tranquility of the night was filled with silence and peace.",
+    "example_zh": "夜晚的寧靜充滿了寂靜與平和。"
    },
    {
     "marks": [
@@ -471,7 +507,9 @@
     "n": 19,
     "pos": "n.",
     "word": "string",
-    "zh": "線；細繩；帶子"
+    "zh": "線；細繩；帶子",
+    "example_en": "She tied the package with a sturdy string to keep it secure.",
+    "example_zh": "她用堅固的線綁好包裹，以保持安全。"
    },
    {
     "marks": [
@@ -486,7 +524,9 @@
     "n": 20,
     "pos": "n.",
     "word": "trap",
-    "zh": "陷阱；圈套"
+    "zh": "陷阱；圈套",
+    "example_en": "The mouse was caught in the trap set by the pest control specialist.",
+    "example_zh": "老鼠被害蟲防治專家設定的陷阱捉住了。"
    }
   ]
  }

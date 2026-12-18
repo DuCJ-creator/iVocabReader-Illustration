@@ -214,7 +214,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "ancient",
-    "zh": "古代的"
+    "zh": "古代的",
+    "example_en": "The ancient ruins are a popular tourist attraction.",
+    "example_zh": "古代遺址是一個受歡迎的旅遊景點。"
    },
    {
     "marks": [
@@ -229,7 +231,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "famous",
-    "zh": "著名的"
+    "zh": "著名的",
+    "example_en": "She is a famous actress known for her brilliant performances.",
+    "example_zh": "她是一位著名的女演員，以其出色的表演而聞名。"
    },
    {
     "marks": [
@@ -244,7 +248,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "friendly",
-    "zh": "友善的"
+    "zh": "友善的",
+    "example_en": "They have a friendly relationship with their neighbors.",
+    "example_zh": "他們與鄰居有著友好的關係。"
    },
    {
     "marks": [
@@ -259,7 +265,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "similar",
-    "zh": "相似的"
+    "zh": "相似的",
+    "example_en": "The two paintings have a similar style and color palette.",
+    "example_zh": "這兩幅畫具有相似的風格和調色盤。"
    },
    {
     "marks": [
@@ -274,7 +282,9 @@
     "n": 5,
     "pos": "v.",
     "word": "hum",
-    "zh": "哼曲子"
+    "zh": "哼曲子",
+    "example_en": "He hummed a catchy tune as he worked.",
+    "example_zh": "他邊工作邊哼著朗朗上口的曲子。"
    },
    {
     "marks": [
@@ -289,7 +299,9 @@
     "n": 6,
     "pos": "v.",
     "word": "press",
-    "zh": "壓"
+    "zh": "壓",
+    "example_en": "She pressed the button to start the machine.",
+    "example_zh": "她按下按鈕啟動機器。"
    },
    {
     "marks": [
@@ -304,7 +316,9 @@
     "n": 7,
     "pos": "v.",
     "word": "skirt",
-    "zh": "繞開；環繞…的四周"
+    "zh": "繞開；環繞…的四周",
+    "example_en": "He skirted the real issue.",
+    "example_zh": "他繞開了真正的問題所在。"
    },
    {
     "marks": [
@@ -319,7 +333,9 @@
     "n": 8,
     "pos": "v.",
     "word": "tape",
-    "zh": "用帶子捆紮；用錄音帶錄製"
+    "zh": "用帶子捆紮；用錄音帶錄製",
+    "example_en": "He taped the broken book spine up.",
+    "example_zh": "他用膠帶把斷了的書脊固定好了。"
    },
    {
     "marks": [
@@ -334,7 +350,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "flat",
-    "zh": "平直地；正好；斷然地"
+    "zh": "平直地；正好；斷然地",
+    "example_en": "You need to relax; lie flat and breathe deeply.",
+    "example_zh": "你需要放鬆。躺平，深呼吸。"
    },
    {
     "marks": [
@@ -349,7 +367,9 @@
     "n": 10,
     "pos": "n.",
     "word": "coin",
-    "zh": "硬幣"
+    "zh": "硬幣",
+    "example_en": "He found a rare coin while metal detecting.",
+    "example_zh": "他在金屬探測時發現了一枚稀有硬幣。"
    },
    {
     "marks": [
@@ -364,7 +384,9 @@
     "n": 11,
     "pos": "n.",
     "word": "degree",
-    "zh": "程度； 學位"
+    "zh": "程度； 學位",
+    "example_en": "She earned a degree in computer science.",
+    "example_zh": "她獲得了電腦科學學位。"
    },
    {
     "marks": [
@@ -379,7 +401,9 @@
     "n": 12,
     "pos": "n.",
     "word": "film",
-    "zh": "膠捲；影片"
+    "zh": "膠捲；影片",
+    "example_en": "They watched a film at the movie theater.",
+    "example_zh": "他們在電影院看了一部電影。"
    },
    {
     "marks": [
@@ -394,7 +418,9 @@
     "n": 13,
     "pos": "n.",
     "word": "fridge",
-    "zh": "電冰箱"
+    "zh": "電冰箱",
+    "example_en": "They kept their groceries in the fridge to keep them fresh.",
+    "example_zh": "他們把雜貨放在冰箱裡以保持新鮮。"
    },
    {
     "marks": [
@@ -409,7 +435,9 @@
     "n": 14,
     "pos": "n.",
     "word": "manner",
-    "zh": "舉止；態度"
+    "zh": "舉止；態度",
+    "example_en": "He behaved in a polite and respectful manner.",
+    "example_zh": "他舉止彬彬有禮，彬彬有禮。"
    },
    {
     "marks": [
@@ -424,7 +452,9 @@
     "n": 15,
     "pos": "n.",
     "word": "melody",
-    "zh": "旋律；主調"
+    "zh": "旋律；主調",
+    "example_en": "The musician played a beautiful melody on the piano.",
+    "example_zh": "音樂家用鋼琴彈奏出優美的旋律。"
    },
    {
     "marks": [
@@ -439,7 +469,9 @@
     "n": 16,
     "pos": "n.",
     "word": "mule",
-    "zh": "騾；固執的人"
+    "zh": "騾；固執的人",
+    "example_en": "They used a mule to transport their goods.",
+    "example_zh": "他們用騾子來運送貨物。"
    },
    {
     "marks": [
@@ -454,7 +486,9 @@
     "n": 17,
     "pos": "n.",
     "word": "paste",
-    "zh": "漿糊"
+    "zh": "漿糊",
+    "example_en": "She used paste to stick the paper to the wall.",
+    "example_zh": "她用漿糊把紙粘在牆上。"
    },
    {
     "marks": [
@@ -469,7 +503,9 @@
     "n": 18,
     "pos": "n.",
     "word": "pick",
-    "zh": "精華； 選中的人或物"
+    "zh": "精華； 選中的人或物",
+    "example_en": "Who is your pick for the best dancer?",
+    "example_zh": "你選誰為最佳舞者？"
    },
    {
     "marks": [
@@ -484,7 +520,9 @@
     "n": 19,
     "pos": "n.",
     "word": "prince",
-    "zh": "王子"
+    "zh": "王子",
+    "example_en": "The prince ruled over the kingdom with wisdom and grace.",
+    "example_zh": "王子以智慧和優雅統治著王國。"
    },
    {
     "marks": [
@@ -499,7 +537,9 @@
     "n": 20,
     "pos": "n.",
     "word": "princess",
-    "zh": "公主"
+    "zh": "公主",
+    "example_en": "The princess wore a stunning gown to the royal ball.",
+    "example_zh": "公主穿著一件漂亮的禮服參加皇家舞會。"
    },
    {
     "marks": [
@@ -514,7 +554,9 @@
     "n": 21,
     "pos": "n.",
     "word": "produce",
-    "zh": "農產品"
+    "zh": "農產品",
+    "example_en": "The shop sells organic produce.",
+    "example_zh": "這家店賣有機農產品。"
    },
    {
     "marks": [
@@ -529,7 +571,9 @@
     "n": 22,
     "pos": "n.",
     "word": "pudding",
-    "zh": "布丁"
+    "zh": "布丁",
+    "example_en": "They enjoyed a creamy pudding for dessert.",
+    "example_zh": "他們享用了奶油布丁作為甜點。"
    },
    {
     "marks": [
@@ -544,7 +588,9 @@
     "n": 23,
     "pos": "n.",
     "word": "soldier",
-    "zh": "軍人"
+    "zh": "軍人",
+    "example_en": "The soldier stood tall and proud in his uniform.",
+    "example_zh": "士兵身著制服，挺拔而自豪。"
    },
    {
     "marks": [
@@ -559,7 +605,9 @@
     "n": 24,
     "pos": "n.",
     "word": "sort",
-    "zh": "類型；種類"
+    "zh": "類型；種類",
+    "example_en": "I like all sorts of music.",
+    "example_zh": "我喜歡各種型別的音樂。"
    },
    {
     "marks": [
@@ -574,7 +622,9 @@
     "n": 25,
     "pos": "n.",
     "word": "supermarket",
-    "zh": "超級市場"
+    "zh": "超級市場",
+    "example_en": "They bought groceries from the local supermarket.",
+    "example_zh": "他們從當地的超市買了雜貨。"
    },
    {
     "marks": [
@@ -589,7 +639,9 @@
     "n": 26,
     "pos": "n.",
     "word": "television",
-    "zh": "電視"
+    "zh": "電視",
+    "example_en": "They watched their favorite show on television.",
+    "example_zh": "他們在電視上觀看了他們最喜歡的節目。"
    },
    {
     "marks": [
@@ -604,7 +656,9 @@
     "n": 27,
     "pos": "n.",
     "word": "toast",
-    "zh": "烤麵包片"
+    "zh": "烤麵包片",
+    "example_en": "I usually have French toast for breakfast.",
+    "example_zh": "我早餐通常吃法式吐司。"
    },
    {
     "marks": [
@@ -619,7 +673,9 @@
     "n": 28,
     "pos": "n.",
     "word": "underwear",
-    "zh": "內衣"
+    "zh": "內衣",
+    "example_en": "She folded her clean underwear and put it in the drawer.",
+    "example_zh": "她把乾淨的內褲疊好，放進抽屜裡。"
    },
    {
     "marks": [
@@ -634,7 +690,9 @@
     "n": 29,
     "pos": "n.",
     "word": "value",
-    "zh": "價值"
+    "zh": "價值",
+    "example_en": "They appraised the value of the antique furniture.",
+    "example_zh": "他們估價了古董傢俱的價值。"
    }
   ]
  }

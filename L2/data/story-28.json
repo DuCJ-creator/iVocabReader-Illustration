@@ -242,7 +242,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "cream",
-    "zh": "奶油色的；乳黃色的"
+    "zh": "奶油色的；乳黃色的",
+    "example_en": "She is wearing a cream linen dress.",
+    "example_zh": "她穿著一條米色亞麻長裙。"
    },
    {
     "marks": [
@@ -257,7 +259,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "entire",
-    "zh": "全部的"
+    "zh": "全部的",
+    "example_en": "The entire team worked together to achieve their goal.",
+    "example_zh": "整個團隊齊心協力實現了他們的目標。"
    },
    {
     "marks": [
@@ -272,7 +276,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "skilled",
-    "zh": "熟練的；有技能的"
+    "zh": "熟練的；有技能的",
+    "example_en": "He is a skilled craftsman who creates beautiful woodwork.",
+    "example_zh": "他是一位技藝精湛的工匠，擅長製作精美的木製品。"
    },
    {
     "marks": [
@@ -287,7 +293,9 @@
     "n": 4,
     "pos": "v.",
     "word": "boil",
-    "zh": "（水等）沸騰；開；滾"
+    "zh": "（水等）沸騰；開；滾",
+    "example_en": "The water began to boil in the pot on the stove.",
+    "example_zh": "爐子上的鍋裡的水開始沸騰了。"
    },
    {
     "marks": [
@@ -302,7 +310,9 @@
     "n": 5,
     "pos": "v.",
     "word": "fit",
-    "zh": "合身；適合"
+    "zh": "合身；適合",
+    "example_en": "The shoes fit perfectly and were comfortable to wear.",
+    "example_zh": "這雙鞋非常合腳，穿著舒適。"
    },
    {
     "marks": [
@@ -317,7 +327,9 @@
     "n": 6,
     "pos": "n.",
     "word": "flute",
-    "zh": "長笛；用長笛奏（樂曲）"
+    "zh": "長笛；用長笛奏（樂曲）",
+    "example_en": "She played a beautiful melody on the flute.",
+    "example_zh": "她用笛子吹奏出優美的旋律。"
    },
    {
     "marks": [
@@ -332,7 +344,9 @@
     "n": 7,
     "pos": "v.",
     "word": "forgive",
-    "zh": "原諒"
+    "zh": "原諒",
+    "example_en": "He found it in his heart to forgive his friend for the mistake.",
+    "example_zh": "他發自內心地原諒了他朋友的錯誤。"
    },
    {
     "marks": [
@@ -347,7 +361,9 @@
     "n": 8,
     "pos": "v.",
     "word": "spot",
-    "zh": "沾污；察出"
+    "zh": "沾污；察出",
+    "example_en": "I spotted my friend in the crowd easily.",
+    "example_zh": "我在人群中很容易就認出了我的朋友。"
    },
    {
     "marks": [
@@ -362,7 +378,9 @@
     "n": 9,
     "pos": "v.",
     "word": "title",
-    "zh": "加標題於；授頭銜於"
+    "zh": "加標題於；授頭銜於",
+    "example_en": "He was titled “Employee of the Month“ for his outstanding performance.",
+    "example_zh": "由於出色的表現，他獲得了「月度最佳員工」的稱號。"
    },
    {
     "marks": [
@@ -377,7 +395,9 @@
     "n": 10,
     "pos": "adv.",
     "word": "rather",
-    "zh": "寧可；頗為"
+    "zh": "寧可；頗為",
+    "example_en": "She would rather stay home and read a book than go out.",
+    "example_zh": "她寧願呆在家裡看書，也不願出去。"
    },
    {
     "marks": [
@@ -392,7 +412,9 @@
     "n": 11,
     "pos": "prep.",
     "word": "within",
-    "zh": "在……裡；不超過"
+    "zh": "在……裡；不超過",
+    "example_en": "The answer lies within yourself; you have the power to find it.",
+    "example_zh": "答案就在你自己身上;你有能力找到它。"
    },
    {
     "marks": [
@@ -407,7 +429,9 @@
     "n": 12,
     "pos": "n.",
     "word": "bedroom",
-    "zh": "臥房"
+    "zh": "臥房",
+    "example_en": "She decorated her bedroom with colorful curtains and cozy furniture.",
+    "example_zh": "她用五顏六色的窗簾和舒適的傢俱裝飾她的臥室。"
    },
    {
     "marks": [
@@ -422,7 +446,9 @@
     "n": 13,
     "pos": "n.",
     "word": "cart",
-    "zh": "手推車"
+    "zh": "手推車",
+    "example_en": "They loaded their shopping items into the cart at the grocery store.",
+    "example_zh": "他們在雜貨店將購物物品裝入購物車。"
    },
    {
     "marks": [
@@ -437,7 +463,9 @@
     "n": 14,
     "pos": "n.",
     "word": "clerk",
-    "zh": "店員；辦事員；職員"
+    "zh": "店員；辦事員；職員",
+    "example_en": "The clerk greeted customers with a smile at the checkout counter.",
+    "example_zh": "收銀員微笑著迎接顧客。"
    },
    {
     "marks": [
@@ -452,7 +480,9 @@
     "n": 15,
     "pos": "n.",
     "word": "dentist",
-    "zh": "牙醫"
+    "zh": "牙醫",
+    "example_en": "She had an appointment with the dentist for a routine check-up.",
+    "example_zh": "她預約了牙醫進行例行檢查。"
    },
    {
     "marks": [
@@ -467,7 +497,9 @@
     "n": 16,
     "pos": "n.",
     "word": "doughnut",
-    "zh": "油炸圈餅"
+    "zh": "油炸圈餅",
+    "example_en": "He treated himself to a delicious doughnut for breakfast.",
+    "example_zh": "他早餐吃了一個美味的甜甜圈。"
    },
    {
     "marks": [
@@ -482,7 +514,9 @@
     "n": 17,
     "pos": "n.",
     "word": "field",
-    "zh": "原野；田賽場地；野外"
+    "zh": "原野；田賽場地；野外",
+    "example_en": "They played soccer in the field behind their house.",
+    "example_zh": "他們在房子後面的場地踢足球。"
    },
    {
     "marks": [
@@ -497,7 +531,9 @@
     "n": 18,
     "pos": "n.",
     "word": "fisherman",
-    "zh": "漁夫"
+    "zh": "漁夫",
+    "example_en": "The fisherman cast his line into the water, hoping for a big catch.",
+    "example_zh": "漁夫將魚線拋入水中，希望能收穫大魚。"
    },
    {
     "marks": [
@@ -512,7 +548,9 @@
     "n": 19,
     "pos": "n.",
     "word": "interview",
-    "zh": "面談；採訪"
+    "zh": "面談；採訪",
+    "example_en": "He prepared for the job interview by researching the company.",
+    "example_zh": "他透過研究公司來準備面試。"
    },
    {
     "marks": [
@@ -527,7 +565,9 @@
     "n": 20,
     "pos": "n.",
     "word": "metro",
-    "zh": "地下鐵道"
+    "zh": "地下鐵道",
+    "example_en": "They took the metro to commute to work in the city.",
+    "example_zh": "他們乘坐地鐵上下班。"
    },
    {
     "marks": [
@@ -542,7 +582,9 @@
     "n": 21,
     "pos": "n.",
     "word": "sign",
-    "zh": "記號；徵兆；符號；標誌"
+    "zh": "記號；徵兆；符號；標誌",
+    "example_en": "He found it difficult to understand the road signs when he first arrived.",
+    "example_zh": "他剛來的時候，覺得道路標誌很難理解。"
    }
   ]
  }

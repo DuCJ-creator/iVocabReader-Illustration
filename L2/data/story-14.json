@@ -266,7 +266,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "complete",
-    "zh": "完整的；徹底的"
+    "zh": "完整的；徹底的",
+    "example_en": "This list is not complete.",
+    "example_zh": "這個名單不完全。"
    },
    {
     "marks": [
@@ -281,7 +283,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "dull",
-    "zh": "晦暗的；無光澤的； 沉悶的"
+    "zh": "晦暗的；無光澤的； 沉悶的",
+    "example_en": "The lecture was so dull that many students struggled to stay awake.",
+    "example_zh": "講座太沉悶了，許多學生都難以保持清醒。"
    },
    {
     "marks": [
@@ -296,7 +300,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "favorite",
-    "zh": "最喜愛的 （美式拼寫）"
+    "zh": "最喜愛的 （美式拼寫）",
+    "example_en": "Chocolate chip cookies are my all-time favorite treat.",
+    "example_zh": "巧克力曲奇是我一直以來最喜歡的款待。"
    },
    {
     "marks": [
@@ -311,7 +317,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "greedy",
-    "zh": "貪心的"
+    "zh": "貪心的",
+    "example_en": "His greedy behavior and desire for more caused problems.",
+    "example_zh": "他貪婪的行為和對更多的渴望造成了問題。"
    },
    {
     "marks": [
@@ -326,7 +334,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "responsible",
-    "zh": "負責任的"
+    "zh": "負責任的",
+    "example_en": "Being responsible means fulfilling your duties and obligations.",
+    "example_zh": "負責任意味著履行您的職責和義務。"
    },
    {
     "marks": [
@@ -341,7 +351,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "sudden",
-    "zh": "突然的"
+    "zh": "突然的",
+    "example_en": "The sudden rain caught them off guard, and they got wet.",
+    "example_zh": "一場突如其來的大雨讓他們措手不及，他們都被淋濕了。"
    },
    {
     "marks": [
@@ -356,7 +368,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "wet",
-    "zh": "潮濕的"
+    "zh": "潮濕的",
+    "example_en": "It's very wet in winter in New Zealand.",
+    "example_zh": "紐西蘭冬季很潮濕。"
    },
    {
     "marks": [
@@ -371,7 +385,9 @@
     "n": 8,
     "pos": "v.",
     "word": "bake",
-    "zh": "烘；烤"
+    "zh": "烘；烤",
+    "example_en": "She decided to bake a delicious cake for her friend's birthday.",
+    "example_zh": "她決定為她朋友的生日烤一個美味的蛋糕。"
    },
    {
     "marks": [
@@ -386,7 +402,9 @@
     "n": 9,
     "pos": "v.",
     "word": "drum",
-    "zh": "打鼓；咚咚地敲"
+    "zh": "打鼓；咚咚地敲",
+    "example_en": "He began to drum on the table, creating a lively beat.",
+    "example_zh": "他開始在桌子上敲擊，打出歡快的節奏。"
    },
    {
     "marks": [
@@ -401,7 +419,9 @@
     "n": 10,
     "pos": "v.",
     "word": "figure",
-    "zh": "估計；描繪； 認定； 計算； ...是重要 部分"
+    "zh": "估計；描繪； 認定； 計算； ...是重要 部分",
+    "example_en": "Have you figured out how much the trip will cost?",
+    "example_zh": "你算出這次旅行要花多少錢嗎？"
    },
    {
     "marks": [
@@ -416,7 +436,9 @@
     "n": 11,
     "pos": "v.",
     "word": "fix",
-    "zh": "修理"
+    "zh": "修理",
+    "example_en": "He knew how to fix the broken computer with his technical skills.",
+    "example_zh": "他知道如何用自己的技術修好壞掉的電腦。"
    },
    {
     "marks": [
@@ -431,7 +453,9 @@
     "n": 12,
     "pos": "v.",
     "word": "hammer",
-    "zh": "敲打"
+    "zh": "敲打",
+    "example_en": "I could hear somebody hammering next door.",
+    "example_zh": "我能聽到隔壁有人敲擊的聲音。"
    },
    {
     "marks": [
@@ -446,7 +470,9 @@
     "n": 13,
     "pos": "v.",
     "word": "ignore",
-    "zh": "不理睬"
+    "zh": "不理睬",
+    "example_en": "Despite his pleas, she chose to ignore his apologies.",
+    "example_zh": "儘管他懇求，她還是選擇無視他的道歉。"
    },
    {
     "marks": [
@@ -461,7 +487,9 @@
     "n": 14,
     "pos": "v.",
     "word": "net",
-    "zh": "用網捕；使淨賺"
+    "zh": "用網捕；使淨賺",
+    "example_en": "The fisherman was able to net a large salmon from the river.",
+    "example_zh": "漁夫從河裡捕到了一條大鮭魚。"
    },
    {
     "marks": [
@@ -476,7 +504,9 @@
     "n": 15,
     "pos": "v.",
     "word": "offer",
-    "zh": "提供"
+    "zh": "提供",
+    "example_en": "The company offered a job with an attractive salary.",
+    "example_zh": "公司提供了一份薪水誘人的工作機會。"
    },
    {
     "marks": [
@@ -491,7 +521,9 @@
     "n": 16,
     "pos": "v.",
     "word": "pain",
-    "zh": "使煩惱/疼痛"
+    "zh": "使煩惱/疼痛",
+    "example_en": "It pains me to see all the garbage on the floor.",
+    "example_zh": "看到滿地的垃圾，真令我難過。"
    },
    {
     "marks": [
@@ -506,7 +538,9 @@
     "n": 17,
     "pos": "v.",
     "word": "project",
-    "zh": "計劃；企劃；突出； 投射； 預測"
+    "zh": "計劃；企劃；突出； 投射； 預測",
+    "example_en": "He projects himself as a man with self-confidence.",
+    "example_zh": "他展現出自信的神態。"
    },
    {
     "marks": [
@@ -521,7 +555,9 @@
     "n": 18,
     "pos": "v.",
     "word": "shock",
-    "zh": "使震動"
+    "zh": "使震動",
+    "example_en": "The unexpected news shocked everyone.",
+    "example_zh": "這個突發的訊息讓所有人都震驚了。"
    },
    {
     "marks": [
@@ -536,7 +572,9 @@
     "n": 19,
     "pos": "v.",
     "word": "thumb",
-    "zh": "用拇指翻動；迅速翻閱；豎 起拇指要求搭車"
+    "zh": "用拇指翻動；迅速翻閱；豎 起拇指要求搭車",
+    "example_en": "He thumbed through the book while waiting for his girlfriend.",
+    "example_zh": "他在等女朋友的時候快速翻閱了那本書。"
    },
    {
     "marks": [
@@ -551,7 +589,9 @@
     "n": 20,
     "pos": "v.",
     "word": "treat",
-    "zh": "對待；治療； 款待"
+    "zh": "對待；治療； 款待",
+    "example_en": "Many parents treat their adult children as kids.",
+    "example_zh": "許多父母把他們的成年兒女依然當孩子看待。"
    },
    {
     "marks": [
@@ -566,7 +606,9 @@
     "n": 21,
     "pos": "adv.",
     "word": "however",
-    "zh": "無論如何；然而"
+    "zh": "無論如何；然而",
+    "example_en": "However, she still managed to complete the task on time.",
+    "example_zh": "不過，她還是按時完成了任務。"
    },
    {
     "marks": [
@@ -581,7 +623,9 @@
     "n": 22,
     "pos": "prep.",
     "word": "without",
-    "zh": "沒有"
+    "zh": "沒有",
+    "example_en": "He tackled the challenge without hesitation or fear.",
+    "example_zh": "他毫不猶豫或恐懼地迎接挑戰。"
    },
    {
     "marks": [
@@ -596,7 +640,9 @@
     "n": 23,
     "pos": "n.",
     "word": "captain",
-    "zh": "隊長；機長；艦長"
+    "zh": "隊長；機長；艦長",
+    "example_en": "The captain led the team to victory in the championship.",
+    "example_zh": "隊長帶領球隊取得了冠軍。"
    },
    {
     "marks": [
@@ -611,7 +657,9 @@
     "n": 24,
     "pos": "n.",
     "word": "cash",
-    "zh": "現款"
+    "zh": "現款",
+    "example_en": "He needed cash to pay for his expenses.",
+    "example_zh": "他需要現金來支付他的開支。"
    },
    {
     "marks": [
@@ -626,7 +674,9 @@
     "n": 25,
     "pos": "n.",
     "word": "conflict",
-    "zh": "抵觸； 衝突"
+    "zh": "抵觸； 衝突",
+    "example_en": "The conflict between the two parties escalated quickly.",
+    "example_zh": "雙方的矛盾迅速升級。"
    },
    {
     "marks": [
@@ -641,7 +691,9 @@
     "n": 26,
     "pos": "n.",
     "word": "director",
-    "zh": "董事；局長；主任；導演"
+    "zh": "董事；局長；主任；導演",
+    "example_en": "The director was in charge of overseeing the film production.",
+    "example_zh": "導演負責監督電影的製作。"
    },
    {
     "marks": [
@@ -656,7 +708,9 @@
     "n": 27,
     "pos": "n.",
     "word": "entrance",
-    "zh": "入口"
+    "zh": "入口",
+    "example_en": "They entered the concert venue through the main entrance.",
+    "example_zh": "他們從正門進入音樂會場地。"
    },
    {
     "marks": [
@@ -671,7 +725,9 @@
     "n": 28,
     "pos": "n.",
     "word": "gentleman",
-    "zh": "紳士"
+    "zh": "紳士",
+    "example_en": "He was a true gentleman, always polite and respectful.",
+    "example_zh": "他是一位真正的紳士，總是彬彬有禮、恭敬有禮。"
    },
    {
     "marks": [
@@ -686,7 +742,9 @@
     "n": 29,
     "pos": "n.",
     "word": "lemon",
-    "zh": "檸檬"
+    "zh": "檸檬",
+    "example_en": "She added a squeeze of lemon to enhance the flavor of her drink.",
+    "example_zh": "她加了一點檸檬汁來增加飲料的味道。"
    },
    {
     "marks": [
@@ -701,7 +759,9 @@
     "n": 30,
     "pos": "n.",
     "word": "meter",
-    "zh": "公尺；計量器 （美式拼寫）"
+    "zh": "公尺；計量器 （美式拼寫）",
+    "example_en": "The meter showed the amount of electricity consumed.",
+    "example_zh": "電表顯示消耗的電量。"
    },
    {
     "marks": [
@@ -716,7 +776,9 @@
     "n": 31,
     "pos": "n.",
     "word": "palm",
-    "zh": "手掌"
+    "zh": "手掌",
+    "example_en": "He read the lines of the poem from the palm of his hand.",
+    "example_zh": "他從手掌上讀著這首詩。"
    },
    {
     "marks": [
@@ -731,7 +793,9 @@
     "n": 32,
     "pos": "n.",
     "word": "plus",
-    "zh": "正號； 優勢"
+    "zh": "正號； 優勢",
+    "example_en": "There were a lot of pluses in the students' performance this semester.",
+    "example_zh": "學生這個學期的表現可圈可點。"
    },
    {
     "marks": [
@@ -746,7 +810,9 @@
     "n": 33,
     "pos": "n.",
     "word": "pump",
-    "zh": "唧筒；打氣機；抽水機"
+    "zh": "唧筒；打氣機；抽水機",
+    "example_en": "They used a pump to inflate the balloons for the party.",
+    "example_zh": "他們用打氣筒給聚會的氣球充氣。"
    },
    {
     "marks": [
@@ -761,7 +827,9 @@
     "n": 34,
     "pos": "n.",
     "word": "solution",
-    "zh": "解答；溶劑"
+    "zh": "解答；溶劑",
+    "example_en": "They found a solution to the problem after much brainstorming.",
+    "example_zh": "經過多次集思廣益，他們找到了解決問題的辦法。"
    },
    {
     "marks": [
@@ -776,7 +844,9 @@
     "n": 35,
     "pos": "n.",
     "word": "spirit",
-    "zh": "精神；情緒；心境"
+    "zh": "精神；情緒；心境",
+    "example_en": "It's important to keep one's spirits up in work.",
+    "example_zh": "在工作中保持高昂的情緒很重要。"
    },
    {
     "marks": [
@@ -791,7 +861,9 @@
     "n": 36,
     "pos": "n.",
     "word": "sweep",
-    "zh": "掃除"
+    "zh": "掃除",
+    "example_en": "She grabbed a broom and gave the room a good sweep.",
+    "example_zh": "她抓起掃帚好好打掃了房間。"
    },
    {
     "marks": [
@@ -806,7 +878,9 @@
     "n": 37,
     "pos": "n.",
     "word": "travel",
-    "zh": "旅行"
+    "zh": "旅行",
+    "example_en": "He's been in the travel industry for about 30 years.",
+    "example_zh": "他在旅行業從業30年了。"
    },
    {
     "marks": [
@@ -821,7 +895,9 @@
     "n": 38,
     "pos": "n.",
     "word": "turtle",
-    "zh": "烏龜"
+    "zh": "烏龜",
+    "example_en": "The turtle slowly crawled across the sandy beach.",
+    "example_zh": "烏龜慢慢地爬過沙灘。"
    },
    {
     "marks": [
@@ -836,7 +912,9 @@
     "n": 39,
     "pos": "n.",
     "word": "underground",
-    "zh": "地面下層；地下組織"
+    "zh": "地面下層；地下組織",
+    "example_en": "The subway is an underground transportation system in the city.",
+    "example_zh": "捷運是城市的地下交通系統。"
    }
   ]
  }

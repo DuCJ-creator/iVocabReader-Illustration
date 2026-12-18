@@ -338,7 +338,10 @@
    "word": "early",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "早的"
+   "gloss_zh": "早的",
+   "example_en": "He arrived early for the meeting.",
+   "example_zh": "他提早到達了會議室。",
+   "n": 1
   },
   {
    "para": 0,
@@ -348,7 +351,10 @@
    "word": "alone",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "單獨的"
+   "gloss_zh": "單獨的",
+   "example_en": "She prefers to be alone sometimes.",
+   "example_zh": "她有時候喜歡獨處。",
+   "n": 6
   },
   {
    "para": 0,
@@ -358,7 +364,10 @@
    "word": "shape",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "形狀"
+   "gloss_zh": "形狀",
+   "example_en": "What shape is this object?",
+   "example_zh": "這個物體是什麼形狀的？",
+   "n": 6
   },
   {
    "para": 0,
@@ -368,7 +377,10 @@
    "word": "interested",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "感興趣的"
+   "gloss_zh": "感興趣的",
+   "example_en": "He is interested in learning new things.",
+   "example_zh": "他對學習新事物很感興趣。",
+   "n": 13
   },
   {
    "para": 0,
@@ -378,7 +390,10 @@
    "word": "big",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "大的"
+   "gloss_zh": "大的",
+   "example_en": "She bought a big house in the suburbs.",
+   "example_zh": "她在郊區買了一所大房子。",
+   "n": 12
   },
   {
    "para": 0,
@@ -388,7 +403,10 @@
    "word": "bright",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "明亮的"
+   "gloss_zh": "明亮的",
+   "example_en": "She wore a bright smile on her face.",
+   "example_zh": "她臉上掛著一個明亮的微笑。",
+   "n": 16
   },
   {
    "para": 0,
@@ -398,7 +416,10 @@
    "word": "different",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "不同的"
+   "gloss_zh": "不同的",
+   "example_en": "They have different tastes in music.",
+   "example_zh": "他們對音樂有不同的品味。",
+   "n": 15
   },
   {
    "para": 0,
@@ -408,7 +429,10 @@
    "word": "size",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "尺寸;大小"
+   "gloss_zh": "尺寸;大小",
+   "example_en": "Can you tell me the size of this shirt?",
+   "example_zh": "你能告訴我這件襯衫的尺寸嗎？",
+   "n": 10
   },
   {
    "para": 0,
@@ -418,7 +442,10 @@
    "word": "three",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "三（3）"
+   "gloss_zh": "三（3）",
+   "example_en": "There are three apples on the table.",
+   "example_zh": "桌上有三個蘋果。",
+   "n": 16
   },
   {
    "para": 0,
@@ -428,7 +455,10 @@
    "word": "seventy",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "七十(70)"
+   "gloss_zh": "七十(70)",
+   "example_en": "The temperature today is seventy degrees Fahrenheit.",
+   "example_zh": "今天的溫度是華氏七十度。",
+   "n": 5
   },
   {
    "para": 0,
@@ -438,7 +468,10 @@
    "word": "alive",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "活著的"
+   "gloss_zh": "活著的",
+   "example_en": "The plant is still alive.",
+   "example_zh": "這棵植物還活著。",
+   "n": 5
   },
   {
    "para": 0,
@@ -448,7 +481,10 @@
    "word": "full",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "充滿的"
+   "gloss_zh": "充滿的",
+   "example_en": "The glass is full of water.",
+   "example_zh": "杯子裝滿了水。",
+   "n": 21
   },
   {
    "para": 0,
@@ -458,7 +494,10 @@
    "word": "general",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "一般的;"
+   "gloss_zh": "一般的;",
+   "example_en": "She has a general understanding of the topic.",
+   "example_zh": "她對這個話題有一個大概的理解。",
+   "n": 1
   },
   {
    "para": 0,
@@ -468,7 +507,10 @@
    "word": "important",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "重要的"
+   "gloss_zh": "重要的",
+   "example_en": "It's important to study hard for exams.",
+   "example_zh": "學習考試很重要。",
+   "n": 10
   },
   {
    "para": 0,
@@ -478,7 +520,10 @@
    "word": "blank",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "空白的"
+   "gloss_zh": "空白的",
+   "example_en": "She stared at the blank page.",
+   "example_zh": "她盯著空白的頁面看。",
+   "n": 14
   },
   {
    "para": 1,
@@ -488,7 +533,10 @@
    "word": "triangle",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "三角形"
+   "gloss_zh": "三角形",
+   "example_en": "The shape of the sign is a triangle.",
+   "example_zh": "這個標誌的形狀是三角形。",
+   "n": 17
   },
   {
    "para": 1,
@@ -498,7 +546,10 @@
    "word": "second",
    "pos": "adj.",
    "unit_id": "III-U16",
-   "gloss_zh": "第二的"
+   "gloss_zh": "第二的",
+   "example_en": "Give me a second chance, please.",
+   "example_zh": "請給我一次機會。",
+   "n": 2
   },
   {
    "para": 1,
@@ -508,7 +559,10 @@
    "word": "active",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "主動的"
+   "gloss_zh": "主動的",
+   "example_en": "She leads an active lifestyle.",
+   "example_zh": "她過著充滿活力的生活。",
+   "n": 3
   },
   {
    "para": 1,
@@ -518,7 +572,10 @@
    "word": "busy",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "忙碌的"
+   "gloss_zh": "忙碌的",
+   "example_en": "She's always busy with work.",
+   "example_zh": "她總是忙於工作。",
+   "n": 18
   },
   {
    "para": 1,
@@ -528,7 +585,10 @@
    "word": "fresh",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "新鮮的"
+   "gloss_zh": "新鮮的",
+   "example_en": "She bought fresh vegetables from the market.",
+   "example_zh": "她從市場買了新鮮的蔬菜。",
+   "n": 20
   },
   {
    "para": 1,
@@ -538,7 +598,10 @@
    "word": "broad",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "寬闊的"
+   "gloss_zh": "寬闊的",
+   "example_en": "He has a broad knowledge of history.",
+   "example_zh": "他對歷史有廣泛的了解。",
+   "n": 17
   },
   {
    "para": 1,
@@ -548,7 +611,10 @@
    "word": "fast",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "快的"
+   "gloss_zh": "快的",
+   "example_en": "He drives too fast on the highway.",
+   "example_zh": "他在高速公路上開得太快。",
+   "n": 12
   },
   {
    "para": 1,
@@ -558,7 +624,10 @@
    "word": "weight",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "重量"
+   "gloss_zh": "重量",
+   "example_en": "The weight of this package is five kilograms.",
+   "example_zh": "這個包裹的重量是五公斤。",
+   "n": 21
   },
   {
    "para": 1,
@@ -568,7 +637,10 @@
    "word": "able",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "有能力的"
+   "gloss_zh": "有能力的",
+   "example_en": "She is able to speak three languages.",
+   "example_zh": "她能說三種語言。",
+   "n": 1
   },
   {
    "para": 1,
@@ -578,7 +650,10 @@
    "word": "heavy",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "重的"
+   "gloss_zh": "重的",
+   "example_en": "The box was too heavy to lift.",
+   "example_zh": "這個箱子太重了，舉不起來。",
+   "n": 5
   },
   {
    "para": 1,
@@ -588,7 +663,10 @@
    "word": "basic",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "基本的"
+   "gloss_zh": "基本的",
+   "example_en": "She learned the basic principles of math.",
+   "example_zh": "她學習了基本的數學原理。",
+   "n": 11
   },
   {
    "para": 2,
@@ -598,7 +676,10 @@
    "word": "seven",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "七（7）"
+   "gloss_zh": "七（7）",
+   "example_en": "There are seven days in a week.",
+   "example_zh": "一周有七天。",
+   "n": 3
   },
   {
    "para": 2,
@@ -608,7 +689,10 @@
    "word": "complete",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "完整的"
+   "gloss_zh": "完整的",
+   "example_en": "The project is now complete.",
+   "example_zh": "項目現在已經完成。",
+   "n": 7
   },
   {
    "para": 2,
@@ -618,7 +702,10 @@
    "word": "clear",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "清楚的"
+   "gloss_zh": "清楚的",
+   "example_en": "Her instructions were clear and concise.",
+   "example_zh": "她的指示清晰而簡明。",
+   "n": 4
   },
   {
    "para": 2,
@@ -628,7 +715,10 @@
    "word": "common",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "普通的;常見的"
+   "gloss_zh": "普通的;常見的",
+   "example_en": "It's a common misconception.",
+   "example_zh": "這是一個常見的誤解。",
+   "n": 6
   },
   {
    "para": 2,
@@ -638,7 +728,10 @@
    "word": "calm",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "平靜的"
+   "gloss_zh": "平靜的",
+   "example_en": "She remained calm in stressful situations.",
+   "example_zh": "她在壓力情況下保持鎮靜。",
+   "n": 1
   },
   {
    "para": 2,
@@ -648,7 +741,10 @@
    "word": "distant",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "有距離的;疏離的"
+   "gloss_zh": "有距離的;疏離的",
+   "example_en": "The town seemed distant in the fog.",
+   "example_zh": "霧中小鎮顯得遙遠。",
+   "n": 18
   },
   {
    "para": 2,
@@ -658,7 +754,10 @@
    "word": "dark",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "黑暗的"
+   "gloss_zh": "黑暗的",
+   "example_en": "It's dark outside already.",
+   "example_zh": "外面已經黑了。",
+   "n": 12
   },
   {
    "para": 2,
@@ -668,7 +767,10 @@
    "word": "favorite",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "最愛的"
+   "gloss_zh": "最愛的",
+   "example_en": "Pizza is his favorite food.",
+   "example_zh": "披薩是他最喜歡的食物。",
+   "n": 13
   },
   {
    "para": 2,
@@ -678,7 +780,10 @@
    "word": "two",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "二（2）"
+   "gloss_zh": "二（2）",
+   "example_en": "There are two dogs in the yard.",
+   "example_zh": "園子裡有兩隻狗。",
+   "n": 20
   },
   {
    "para": 2,
@@ -688,7 +793,10 @@
    "word": "alike",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "相似的"
+   "gloss_zh": "相似的",
+   "example_en": "The twins look alike.",
+   "example_zh": "這對雙胞胎看起來很像。",
+   "n": 4
   },
   {
    "para": 3,
@@ -698,7 +806,10 @@
    "word": "central",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "中間的"
+   "gloss_zh": "中間的",
+   "example_en": "The hotel is located in the central area.",
+   "example_zh": "這家酒店位於市中心地區。",
+   "n": 2
   },
   {
    "para": 3,
@@ -708,7 +819,10 @@
    "word": "thirteen",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "十三（13）"
+   "gloss_zh": "十三（13）",
+   "example_en": "She's turning thirteen next month.",
+   "example_zh": "她下個月就滿十三歲了。",
+   "n": 13
   },
   {
    "para": 3,
@@ -718,7 +832,10 @@
    "word": "another",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "另一個"
+   "gloss_zh": "另一個",
+   "example_en": "He needs another chance.",
+   "example_zh": "他需要另一次機會。",
+   "n": 7
   },
   {
    "para": 3,
@@ -728,7 +845,10 @@
    "word": "twelve",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "十二（12）"
+   "gloss_zh": "十二（12）",
+   "example_en": "There are twelve months in a year.",
+   "example_zh": "一年有十二個月。",
+   "n": 18
   },
   {
    "para": 3,
@@ -738,7 +858,10 @@
    "word": "third",
    "pos": "adj.",
    "unit_id": "III-U16",
-   "gloss_zh": "第三的"
+   "gloss_zh": "第三的",
+   "example_en": "He finished third in the swimming competition.",
+   "example_zh": "他在遊泳比賽中得了第三名。",
+   "n": 12
   },
   {
    "para": 3,
@@ -748,7 +871,10 @@
    "word": "sixteen",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "十六(16)"
+   "gloss_zh": "十六(16)",
+   "example_en": "There are sixteen candles on the cake.",
+   "example_zh": "蛋糕上有十六根蠟燭。",
+   "n": 8
   },
   {
    "para": 3,
@@ -758,7 +884,10 @@
    "word": "six",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "六（6）"
+   "gloss_zh": "六（6）",
+   "example_en": "There are six people in my family.",
+   "example_zh": "我的家裡有六個人。",
+   "n": 7
   },
   {
    "para": 3,
@@ -768,7 +897,10 @@
    "word": "ten",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "十（10）"
+   "gloss_zh": "十（10）",
+   "example_en": "My brother is ten years old.",
+   "example_zh": "我弟弟十歲了。",
+   "n": 11
   },
   {
    "para": 3,
@@ -778,7 +910,10 @@
    "word": "twenty",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "二十(20)"
+   "gloss_zh": "二十(20)",
+   "example_en": "She bought twenty books at the bookstore.",
+   "example_zh": "她在書店買了二十本書。",
+   "n": 19
   },
   {
    "para": 3,
@@ -788,7 +923,10 @@
    "word": "seventeen",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "十七(17)"
+   "gloss_zh": "十七(17)",
+   "example_en": "He celebrated his seventeenth birthday last week.",
+   "example_zh": "他上週慶祝了他的十七歲生日。",
+   "n": 4
   },
   {
    "para": 3,
@@ -798,7 +936,10 @@
    "word": "certain",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "確定的"
+   "gloss_zh": "確定的",
+   "example_en": "He was certain of his decision.",
+   "example_zh": "他對自己的決定很有把握。",
+   "n": 3
   },
   {
    "para": 3,
@@ -808,7 +949,10 @@
    "word": "fantastic",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "極好的"
+   "gloss_zh": "極好的",
+   "example_en": "The weather on vacation was fantastic.",
+   "example_zh": "假期的天氣太棒了。",
+   "n": 11
   },
   {
    "para": 3,
@@ -818,7 +962,10 @@
    "word": "boring",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "令人乏味的"
+   "gloss_zh": "令人乏味的",
+   "example_en": "The lecture was boring.",
+   "example_zh": "這場講座很無聊。",
+   "n": 15
   },
   {
    "para": 4,
@@ -828,7 +975,10 @@
    "word": "deep",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "深的"
+   "gloss_zh": "深的",
+   "example_en": "The lake is deep in the middle.",
+   "example_zh": "湖中央很深。",
+   "n": 14
   },
   {
    "para": 4,
@@ -838,7 +988,10 @@
    "word": "bitter",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "苦的;嚴酷的"
+   "gloss_zh": "苦的;嚴酷的",
+   "example_en": "The medicine tasted bitter.",
+   "example_zh": "這藥味道很苦。",
+   "n": 13
   },
   {
    "para": 4,
@@ -848,7 +1001,10 @@
    "word": "dead",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "死的"
+   "gloss_zh": "死的",
+   "example_en": "The battery is dead.",
+   "example_zh": "電池沒電了。",
+   "n": 13
   },
   {
    "para": 4,
@@ -858,7 +1014,10 @@
    "word": "enough",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "充足的"
+   "gloss_zh": "充足的",
+   "example_en": "She has had enough of his excuses.",
+   "example_zh": "她受夠了他的藉口。",
+   "n": 5
   },
   {
    "para": 4,
@@ -868,7 +1027,10 @@
    "word": "absent",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "缺席的;不在場"
+   "gloss_zh": "缺席的;不在場",
+   "example_en": "He was absent from school yesterday.",
+   "example_zh": "他昨天缺席了學校。",
+   "n": 2
   },
   {
    "para": 4,
@@ -878,7 +1040,10 @@
    "word": "direct",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "直接的"
+   "gloss_zh": "直接的",
+   "example_en": "She gave me direct instructions.",
+   "example_zh": "她給了我明確的指示。",
+   "n": 17
   },
   {
    "para": 5,
@@ -888,7 +1053,10 @@
    "word": "sixty",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "六十(60)"
+   "gloss_zh": "六十(60)",
+   "example_en": "She just turned sixty years old.",
+   "example_zh": "她剛滿六十歲。",
+   "n": 9
   },
   {
    "para": 5,
@@ -898,7 +1066,10 @@
    "word": "forward",
    "pos": "adj./adv.",
    "unit_id": "III-U19",
-   "gloss_zh": "前面的;向前地"
+   "gloss_zh": "前面的;向前地",
+   "example_en": "She took a step forward.",
+   "example_zh": "她向前邁了一步。",
+   "n": 18
   },
   {
    "para": 5,
@@ -908,7 +1079,10 @@
    "word": "backward",
    "pos": "adj./adv.",
    "unit_id": "III-U17",
-   "gloss_zh": "向後的/地"
+   "gloss_zh": "向後的/地",
+   "example_en": "He took a backward step.",
+   "example_zh": "他向後退了一步。",
+   "n": 10
   },
   {
    "para": 5,
@@ -918,7 +1092,10 @@
    "word": "comfortable",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "舒適的"
+   "gloss_zh": "舒適的",
+   "example_en": "The sofa was comfortable to sit on.",
+   "example_zh": "這沙發坐起來很舒適。",
+   "n": 5
   },
   {
    "para": 5,
@@ -928,7 +1105,10 @@
    "word": "instant",
    "pos": "n./adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "瞬間;即時的"
+   "gloss_zh": "瞬間;即時的",
+   "example_en": "She made coffee in an instant.",
+   "example_zh": "她立刻泡了咖啡。",
+   "n": 12
   },
   {
    "para": 5,
@@ -938,7 +1118,10 @@
    "word": "dangerous",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "危險的"
+   "gloss_zh": "危險的",
+   "example_en": "It's dangerous to play with fire.",
+   "example_zh": "玩火是危險的。",
+   "n": 11
   },
   {
    "para": 5,
@@ -948,7 +1131,10 @@
    "word": "asleep",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "睡著的"
+   "gloss_zh": "睡著的",
+   "example_en": "The baby is fast asleep.",
+   "example_zh": "寶寶已經熟睡了。",
+   "n": 8
   },
   {
    "para": 6,
@@ -958,7 +1144,10 @@
    "word": "thirty",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "三十(30)"
+   "gloss_zh": "三十(30)",
+   "example_en": "The price of the shoes is thirty dollars.",
+   "example_zh": "這雙鞋的價格是三十美元。",
+   "n": 14
   },
   {
    "para": 6,
@@ -968,7 +1157,10 @@
    "word": "convenient",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "方便的"
+   "gloss_zh": "方便的",
+   "example_en": "The location is convenient for commuters.",
+   "example_zh": "這個地點對通勤者來說很方便。",
+   "n": 8
   },
   {
    "para": 7,
@@ -978,7 +1170,10 @@
    "word": "gold",
    "pos": "n./adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "黃金;金製的"
+   "gloss_zh": "黃金;金製的",
+   "example_en": "She wore a gold necklace.",
+   "example_zh": "她戴著一條金項鍊。",
+   "n": 2
   },
   {
    "para": 7,
@@ -988,7 +1183,10 @@
    "word": "hard",
    "pos": "adj./adv.",
    "unit_id": "III-U20",
-   "gloss_zh": "困難的;堅硬的;努力地;艱苦地"
+   "gloss_zh": "困難的;堅硬的;努力地;艱苦地",
+   "example_en": "She works hard every day.",
+   "example_zh": "她每天都很努力工作。",
+   "n": 4
   },
   {
    "para": 7,
@@ -998,7 +1196,10 @@
    "word": "helpful",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "有幫助的"
+   "gloss_zh": "有幫助的",
+   "example_en": "Her advice was very helpful.",
+   "example_zh": "她的建議非常有幫助。",
+   "n": 6
   },
   {
    "para": 7,
@@ -1008,7 +1209,10 @@
    "word": "impossible",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "不可能的"
+   "gloss_zh": "不可能的",
+   "example_en": "It seems impossible to solve this puzzle.",
+   "example_zh": "解決這個謎題似乎是不可能的。",
+   "n": 11
   },
   {
    "para": 7,
@@ -1018,7 +1222,10 @@
    "word": "correct",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "正確的"
+   "gloss_zh": "正確的",
+   "example_en": "His answer was correct.",
+   "example_zh": "他的答案是正確的。",
+   "n": 9
   },
   {
    "para": 7,
@@ -1028,7 +1235,10 @@
    "word": "false",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "假的;錯誤的"
+   "gloss_zh": "假的;錯誤的",
+   "example_en": "His accusations were false.",
+   "example_zh": "他的指控是虛假的。",
+   "n": 9
   },
   {
    "para": 7,
@@ -1038,7 +1248,10 @@
    "word": "frank",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "坦白的"
+   "gloss_zh": "坦白的",
+   "example_en": "He gave her a frank assessment.",
+   "example_zh": "他給了她一個坦誠的評估。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1048,7 +1261,10 @@
    "word": "crazy",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "瘋狂的"
+   "gloss_zh": "瘋狂的",
+   "example_en": "She had a crazy idea.",
+   "example_zh": "她有一個瘋狂的想法。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1058,7 +1274,10 @@
    "word": "famous",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "著名的"
+   "gloss_zh": "著名的",
+   "example_en": "She is a famous actress.",
+   "example_zh": "她是一位著名的女演員。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1068,7 +1287,10 @@
    "word": "former",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "早前的"
+   "gloss_zh": "早前的",
+   "example_en": "He was the former CEO of the company.",
+   "example_zh": "他是這家公司的前任CEO。",
+   "n": 17
   },
   {
    "para": 7,
@@ -1078,7 +1300,10 @@
    "word": "easy",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "容易的"
+   "gloss_zh": "容易的",
+   "example_en": "The question was easy to answer.",
+   "example_zh": "這個問題很容易回答。",
+   "n": 2
   },
   {
    "para": 7,
@@ -1088,7 +1313,10 @@
    "word": "extra",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "額外的"
+   "gloss_zh": "額外的",
+   "example_en": "She bought an extra ticket for her friend.",
+   "example_zh": "她買了一張額外的票給她的朋友。",
+   "n": 7
   },
   {
    "para": 7,
@@ -1098,7 +1326,10 @@
    "word": "double",
    "pos": "adj./n.",
    "unit_id": "III-U18",
-   "gloss_zh": "雙重的;兩倍"
+   "gloss_zh": "雙重的;兩倍",
+   "example_en": "He ordered a double espresso.",
+   "example_zh": "他點了一份雙份濃縮咖啡。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1108,7 +1339,10 @@
    "word": "high",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "高的"
+   "gloss_zh": "高的",
+   "example_en": "The mountain peak is very high.",
+   "example_zh": "山頂很高。",
+   "n": 7
   },
   {
    "para": 8,
@@ -1118,7 +1352,10 @@
    "word": "fine",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "美好的"
+   "gloss_zh": "美好的",
+   "example_en": "The weather is fine today.",
+   "example_zh": "今天的天氣很好。",
+   "n": 15
   },
   {
    "para": 8,
@@ -1128,7 +1365,10 @@
    "word": "homesick",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "想家的"
+   "gloss_zh": "想家的",
+   "example_en": "She felt homesick after moving abroad.",
+   "example_zh": "她在移居國外後感到想家了。",
+   "n": 8
   },
   {
    "para": 8,
@@ -1138,7 +1378,10 @@
    "word": "great",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "重大的;不錯的"
+   "gloss_zh": "重大的;不錯的",
+   "example_en": "The party was a great success.",
+   "example_zh": "派對取得了巨大的成功。",
+   "n": 3
   },
   {
    "para": 8,
@@ -1148,7 +1391,10 @@
    "word": "empty",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "空白的;空洞的"
+   "gloss_zh": "空白的;空洞的",
+   "example_en": "The room was empty when they arrived.",
+   "example_zh": "當他們到達時房間是空的。",
+   "n": 4
   },
   {
    "para": 8,
@@ -1158,7 +1404,10 @@
    "word": "else",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "另外的"
+   "gloss_zh": "另外的",
+   "example_en": "Do you have anything else to add?",
+   "example_zh": "你還有其他要補充的嗎？",
+   "n": 3
   },
   {
    "para": 8,
@@ -1168,7 +1417,10 @@
    "word": "formal",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "正式的"
+   "gloss_zh": "正式的",
+   "example_en": "The event requires formal attire.",
+   "example_zh": "這個活動需要正式的服裝。",
+   "n": 16
   },
   {
    "para": 8,
@@ -1178,7 +1430,10 @@
    "word": "horrible",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "可怕的"
+   "gloss_zh": "可怕的",
+   "example_en": "The food at that restaurant was horrible.",
+   "example_zh": "那家餐廳的食物很可怕。",
+   "n": 9
   },
   {
    "para": 8,
@@ -1188,7 +1443,10 @@
    "word": "fair",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "公平的"
+   "gloss_zh": "公平的",
+   "example_en": "He received a fair price for the car.",
+   "example_zh": "他以合理的價格賣掉了車子。",
+   "n": 8
   },
   {
    "para": 9,
@@ -1198,7 +1456,10 @@
    "word": "exciting",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "令人興奮的"
+   "gloss_zh": "令人興奮的",
+   "example_en": "The movie was exciting from start to finish.",
+   "example_zh": "這部電影從頭到尾都很刺激。",
+   "n": 6
   },
   {
    "para": 9,
@@ -1208,7 +1469,10 @@
    "word": "interesting",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "有趣的"
+   "gloss_zh": "有趣的",
+   "example_en": "The book was interesting from start to finish.",
+   "example_zh": "這本書從頭到尾都很有趣。",
+   "n": 14
   },
   {
    "para": 9,
@@ -1218,7 +1482,10 @@
    "word": "available",
    "pos": "adj.",
    "unit_id": "III-U17",
-   "gloss_zh": "可用的;有空的"
+   "gloss_zh": "可用的;有空的",
+   "example_en": "Is this item available in other colors?",
+   "example_zh": "這件商品有其他顏色可選擇嗎？",
+   "n": 9
   },
   {
    "para": 9,
@@ -1228,7 +1495,10 @@
    "word": "difficult",
    "pos": "adj.",
    "unit_id": "III-U18",
-   "gloss_zh": "困難的"
+   "gloss_zh": "困難的",
+   "example_en": "The exam was difficult.",
+   "example_zh": "這次考試很難。",
+   "n": 16
   },
   {
    "para": 9,
@@ -1238,7 +1508,10 @@
    "word": "thousand",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "千"
+   "gloss_zh": "千",
+   "example_en": "The population of this city is over a thousand.",
+   "example_zh": "這個城市的人口超過了一千人。",
+   "n": 15
   },
   {
    "para": 9,
@@ -1248,7 +1521,10 @@
    "word": "zero",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "零（0）"
+   "gloss_zh": "零（0）",
+   "example_en": "The temperature outside is zero degrees Celsius.",
+   "example_zh": "外面的溫度是零度。",
+   "n": 22
   },
   {
    "para": 9,
@@ -1258,7 +1534,10 @@
    "word": "second",
    "pos": "n.",
    "unit_id": "III-U16",
-   "gloss_zh": "秒"
+   "gloss_zh": "秒",
+   "example_en": "He finished the race in second place.",
+   "example_zh": "他以第二名完成了比賽。",
+   "n": 1
   },
   {
    "para": 10,
@@ -1268,7 +1547,952 @@
    "word": "final",
    "pos": "adj.",
    "unit_id": "III-U19",
-   "gloss_zh": "最終的"
+   "gloss_zh": "最終的",
+   "example_en": "This is the final warning.",
+   "example_zh": "這是最後一次警告。",
+   "n": 14
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "III-U16",
+   "n": 1,
+   "word": "second",
+   "pos": "n.",
+   "gloss_zh": "秒",
+   "example_en": "He finished the race in second place.",
+   "example_zh": "他以第二名完成了比賽。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 2,
+   "word": "second",
+   "pos": "adj.",
+   "gloss_zh": "第二的",
+   "example_en": "Give me a second chance, please.",
+   "example_zh": "請給我一次機會。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 3,
+   "word": "seven",
+   "pos": "n.",
+   "gloss_zh": "七（7）",
+   "example_en": "There are seven days in a week.",
+   "example_zh": "一周有七天。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 4,
+   "word": "seventeen",
+   "pos": "n.",
+   "gloss_zh": "十七(17)",
+   "example_en": "He celebrated his seventeenth birthday last week.",
+   "example_zh": "他上週慶祝了他的十七歲生日。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 5,
+   "word": "seventy",
+   "pos": "n.",
+   "gloss_zh": "七十(70)",
+   "example_en": "The temperature today is seventy degrees Fahrenheit.",
+   "example_zh": "今天的溫度是華氏七十度。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 6,
+   "word": "shape",
+   "pos": "n.",
+   "gloss_zh": "形狀",
+   "example_en": "What shape is this object?",
+   "example_zh": "這個物體是什麼形狀的？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 7,
+   "word": "six",
+   "pos": "n.",
+   "gloss_zh": "六（6）",
+   "example_en": "There are six people in my family.",
+   "example_zh": "我的家裡有六個人。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 8,
+   "word": "sixteen",
+   "pos": "n.",
+   "gloss_zh": "十六(16)",
+   "example_en": "There are sixteen candles on the cake.",
+   "example_zh": "蛋糕上有十六根蠟燭。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 9,
+   "word": "sixty",
+   "pos": "n.",
+   "gloss_zh": "六十(60)",
+   "example_en": "She just turned sixty years old.",
+   "example_zh": "她剛滿六十歲。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 10,
+   "word": "size",
+   "pos": "n.",
+   "gloss_zh": "尺寸;大小",
+   "example_en": "Can you tell me the size of this shirt?",
+   "example_zh": "你能告訴我這件襯衫的尺寸嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 11,
+   "word": "ten",
+   "pos": "n.",
+   "gloss_zh": "十（10）",
+   "example_en": "My brother is ten years old.",
+   "example_zh": "我弟弟十歲了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 12,
+   "word": "third",
+   "pos": "adj.",
+   "gloss_zh": "第三的",
+   "example_en": "He finished third in the swimming competition.",
+   "example_zh": "他在遊泳比賽中得了第三名。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 13,
+   "word": "thirteen",
+   "pos": "n.",
+   "gloss_zh": "十三（13）",
+   "example_en": "She's turning thirteen next month.",
+   "example_zh": "她下個月就滿十三歲了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 14,
+   "word": "thirty",
+   "pos": "n.",
+   "gloss_zh": "三十(30)",
+   "example_en": "The price of the shoes is thirty dollars.",
+   "example_zh": "這雙鞋的價格是三十美元。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 15,
+   "word": "thousand",
+   "pos": "n.",
+   "gloss_zh": "千",
+   "example_en": "The population of this city is over a thousand.",
+   "example_zh": "這個城市的人口超過了一千人。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 16,
+   "word": "three",
+   "pos": "n.",
+   "gloss_zh": "三（3）",
+   "example_en": "There are three apples on the table.",
+   "example_zh": "桌上有三個蘋果。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 17,
+   "word": "triangle",
+   "pos": "n.",
+   "gloss_zh": "三角形",
+   "example_en": "The shape of the sign is a triangle.",
+   "example_zh": "這個標誌的形狀是三角形。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 18,
+   "word": "twelve",
+   "pos": "n.",
+   "gloss_zh": "十二（12）",
+   "example_en": "There are twelve months in a year.",
+   "example_zh": "一年有十二個月。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 19,
+   "word": "twenty",
+   "pos": "n.",
+   "gloss_zh": "二十(20)",
+   "example_en": "She bought twenty books at the bookstore.",
+   "example_zh": "她在書店買了二十本書。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 20,
+   "word": "two",
+   "pos": "n.",
+   "gloss_zh": "二（2）",
+   "example_en": "There are two dogs in the yard.",
+   "example_zh": "園子裡有兩隻狗。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 21,
+   "word": "weight",
+   "pos": "n.",
+   "gloss_zh": "重量",
+   "example_en": "The weight of this package is five kilograms.",
+   "example_zh": "這個包裹的重量是五公斤。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U16",
+   "n": 22,
+   "word": "zero",
+   "pos": "n.",
+   "gloss_zh": "零（0）",
+   "example_en": "The temperature outside is zero degrees Celsius.",
+   "example_zh": "外面的溫度是零度。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 1,
+   "word": "able",
+   "pos": "adj.",
+   "gloss_zh": "有能力的",
+   "example_en": "She is able to speak three languages.",
+   "example_zh": "她能說三種語言。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 2,
+   "word": "absent",
+   "pos": "adj.",
+   "gloss_zh": "缺席的;不在場",
+   "example_en": "He was absent from school yesterday.",
+   "example_zh": "他昨天缺席了學校。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 3,
+   "word": "active",
+   "pos": "adj.",
+   "gloss_zh": "主動的",
+   "example_en": "She leads an active lifestyle.",
+   "example_zh": "她過著充滿活力的生活。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 4,
+   "word": "alike",
+   "pos": "adj.",
+   "gloss_zh": "相似的",
+   "example_en": "The twins look alike.",
+   "example_zh": "這對雙胞胎看起來很像。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 5,
+   "word": "alive",
+   "pos": "adj.",
+   "gloss_zh": "活著的",
+   "example_en": "The plant is still alive.",
+   "example_zh": "這棵植物還活著。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 6,
+   "word": "alone",
+   "pos": "adj.",
+   "gloss_zh": "單獨的",
+   "example_en": "She prefers to be alone sometimes.",
+   "example_zh": "她有時候喜歡獨處。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 7,
+   "word": "another",
+   "pos": "adj.",
+   "gloss_zh": "另一個",
+   "example_en": "He needs another chance.",
+   "example_zh": "他需要另一次機會。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 8,
+   "word": "asleep",
+   "pos": "adj.",
+   "gloss_zh": "睡著的",
+   "example_en": "The baby is fast asleep.",
+   "example_zh": "寶寶已經熟睡了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 9,
+   "word": "available",
+   "pos": "adj.",
+   "gloss_zh": "可用的;有空的",
+   "example_en": "Is this item available in other colors?",
+   "example_zh": "這件商品有其他顏色可選擇嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 10,
+   "word": "backward",
+   "pos": "adj./adv.",
+   "gloss_zh": "向後的/地",
+   "example_en": "He took a backward step.",
+   "example_zh": "他向後退了一步。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 11,
+   "word": "basic",
+   "pos": "adj.",
+   "gloss_zh": "基本的",
+   "example_en": "She learned the basic principles of math.",
+   "example_zh": "她學習了基本的數學原理。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 12,
+   "word": "big",
+   "pos": "adj.",
+   "gloss_zh": "大的",
+   "example_en": "She bought a big house in the suburbs.",
+   "example_zh": "她在郊區買了一所大房子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 13,
+   "word": "bitter",
+   "pos": "adj.",
+   "gloss_zh": "苦的;嚴酷的",
+   "example_en": "The medicine tasted bitter.",
+   "example_zh": "這藥味道很苦。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 14,
+   "word": "blank",
+   "pos": "adj.",
+   "gloss_zh": "空白的",
+   "example_en": "She stared at the blank page.",
+   "example_zh": "她盯著空白的頁面看。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 15,
+   "word": "boring",
+   "pos": "adj.",
+   "gloss_zh": "令人乏味的",
+   "example_en": "The lecture was boring.",
+   "example_zh": "這場講座很無聊。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 16,
+   "word": "bright",
+   "pos": "adj.",
+   "gloss_zh": "明亮的",
+   "example_en": "She wore a bright smile on her face.",
+   "example_zh": "她臉上掛著一個明亮的微笑。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 17,
+   "word": "broad",
+   "pos": "adj.",
+   "gloss_zh": "寬闊的",
+   "example_en": "He has a broad knowledge of history.",
+   "example_zh": "他對歷史有廣泛的了解。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U17",
+   "n": 18,
+   "word": "busy",
+   "pos": "adj.",
+   "gloss_zh": "忙碌的",
+   "example_en": "She's always busy with work.",
+   "example_zh": "她總是忙於工作。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 1,
+   "word": "calm",
+   "pos": "adj.",
+   "gloss_zh": "平靜的",
+   "example_en": "She remained calm in stressful situations.",
+   "example_zh": "她在壓力情況下保持鎮靜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 2,
+   "word": "central",
+   "pos": "adj.",
+   "gloss_zh": "中間的",
+   "example_en": "The hotel is located in the central area.",
+   "example_zh": "這家酒店位於市中心地區。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 3,
+   "word": "certain",
+   "pos": "adj.",
+   "gloss_zh": "確定的",
+   "example_en": "He was certain of his decision.",
+   "example_zh": "他對自己的決定很有把握。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 4,
+   "word": "clear",
+   "pos": "adj.",
+   "gloss_zh": "清楚的",
+   "example_en": "Her instructions were clear and concise.",
+   "example_zh": "她的指示清晰而簡明。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 5,
+   "word": "comfortable",
+   "pos": "adj.",
+   "gloss_zh": "舒適的",
+   "example_en": "The sofa was comfortable to sit on.",
+   "example_zh": "這沙發坐起來很舒適。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 6,
+   "word": "common",
+   "pos": "adj.",
+   "gloss_zh": "普通的;常見的",
+   "example_en": "It's a common misconception.",
+   "example_zh": "這是一個常見的誤解。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 7,
+   "word": "complete",
+   "pos": "adj.",
+   "gloss_zh": "完整的",
+   "example_en": "The project is now complete.",
+   "example_zh": "項目現在已經完成。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 8,
+   "word": "convenient",
+   "pos": "adj.",
+   "gloss_zh": "方便的",
+   "example_en": "The location is convenient for commuters.",
+   "example_zh": "這個地點對通勤者來說很方便。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 9,
+   "word": "correct",
+   "pos": "adj.",
+   "gloss_zh": "正確的",
+   "example_en": "His answer was correct.",
+   "example_zh": "他的答案是正確的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 10,
+   "word": "crazy",
+   "pos": "adj.",
+   "gloss_zh": "瘋狂的",
+   "example_en": "She had a crazy idea.",
+   "example_zh": "她有一個瘋狂的想法。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 11,
+   "word": "dangerous",
+   "pos": "adj.",
+   "gloss_zh": "危險的",
+   "example_en": "It's dangerous to play with fire.",
+   "example_zh": "玩火是危險的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 12,
+   "word": "dark",
+   "pos": "adj.",
+   "gloss_zh": "黑暗的",
+   "example_en": "It's dark outside already.",
+   "example_zh": "外面已經黑了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 13,
+   "word": "dead",
+   "pos": "adj.",
+   "gloss_zh": "死的",
+   "example_en": "The battery is dead.",
+   "example_zh": "電池沒電了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 14,
+   "word": "deep",
+   "pos": "adj.",
+   "gloss_zh": "深的",
+   "example_en": "The lake is deep in the middle.",
+   "example_zh": "湖中央很深。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 15,
+   "word": "different",
+   "pos": "adj.",
+   "gloss_zh": "不同的",
+   "example_en": "They have different tastes in music.",
+   "example_zh": "他們對音樂有不同的品味。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 16,
+   "word": "difficult",
+   "pos": "adj.",
+   "gloss_zh": "困難的",
+   "example_en": "The exam was difficult.",
+   "example_zh": "這次考試很難。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 17,
+   "word": "direct",
+   "pos": "adj.",
+   "gloss_zh": "直接的",
+   "example_en": "She gave me direct instructions.",
+   "example_zh": "她給了我明確的指示。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 18,
+   "word": "distant",
+   "pos": "adj.",
+   "gloss_zh": "有距離的;疏離的",
+   "example_en": "The town seemed distant in the fog.",
+   "example_zh": "霧中小鎮顯得遙遠。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U18",
+   "n": 19,
+   "word": "double",
+   "pos": "adj./n.",
+   "gloss_zh": "雙重的;兩倍",
+   "example_en": "He ordered a double espresso.",
+   "example_zh": "他點了一份雙份濃縮咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 1,
+   "word": "early",
+   "pos": "adj.",
+   "gloss_zh": "早的",
+   "example_en": "He arrived early for the meeting.",
+   "example_zh": "他提早到達了會議室。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 2,
+   "word": "easy",
+   "pos": "adj.",
+   "gloss_zh": "容易的",
+   "example_en": "The question was easy to answer.",
+   "example_zh": "這個問題很容易回答。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 3,
+   "word": "else",
+   "pos": "adj.",
+   "gloss_zh": "另外的",
+   "example_en": "Do you have anything else to add?",
+   "example_zh": "你還有其他要補充的嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 4,
+   "word": "empty",
+   "pos": "adj.",
+   "gloss_zh": "空白的;空洞的",
+   "example_en": "The room was empty when they arrived.",
+   "example_zh": "當他們到達時房間是空的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 5,
+   "word": "enough",
+   "pos": "adj.",
+   "gloss_zh": "充足的",
+   "example_en": "She has had enough of his excuses.",
+   "example_zh": "她受夠了他的藉口。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 6,
+   "word": "exciting",
+   "pos": "adj.",
+   "gloss_zh": "令人興奮的",
+   "example_en": "The movie was exciting from start to finish.",
+   "example_zh": "這部電影從頭到尾都很刺激。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 7,
+   "word": "extra",
+   "pos": "adj.",
+   "gloss_zh": "額外的",
+   "example_en": "She bought an extra ticket for her friend.",
+   "example_zh": "她買了一張額外的票給她的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 8,
+   "word": "fair",
+   "pos": "adj.",
+   "gloss_zh": "公平的",
+   "example_en": "He received a fair price for the car.",
+   "example_zh": "他以合理的價格賣掉了車子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 9,
+   "word": "false",
+   "pos": "adj.",
+   "gloss_zh": "假的;錯誤的",
+   "example_en": "His accusations were false.",
+   "example_zh": "他的指控是虛假的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 10,
+   "word": "famous",
+   "pos": "adj.",
+   "gloss_zh": "著名的",
+   "example_en": "She is a famous actress.",
+   "example_zh": "她是一位著名的女演員。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 11,
+   "word": "fantastic",
+   "pos": "adj.",
+   "gloss_zh": "極好的",
+   "example_en": "The weather on vacation was fantastic.",
+   "example_zh": "假期的天氣太棒了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 12,
+   "word": "fast",
+   "pos": "adj.",
+   "gloss_zh": "快的",
+   "example_en": "He drives too fast on the highway.",
+   "example_zh": "他在高速公路上開得太快。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 13,
+   "word": "favorite",
+   "pos": "adj.",
+   "gloss_zh": "最愛的",
+   "example_en": "Pizza is his favorite food.",
+   "example_zh": "披薩是他最喜歡的食物。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 14,
+   "word": "final",
+   "pos": "adj.",
+   "gloss_zh": "最終的",
+   "example_en": "This is the final warning.",
+   "example_zh": "這是最後一次警告。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 15,
+   "word": "fine",
+   "pos": "adj.",
+   "gloss_zh": "美好的",
+   "example_en": "The weather is fine today.",
+   "example_zh": "今天的天氣很好。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 16,
+   "word": "formal",
+   "pos": "adj.",
+   "gloss_zh": "正式的",
+   "example_en": "The event requires formal attire.",
+   "example_zh": "這個活動需要正式的服裝。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 17,
+   "word": "former",
+   "pos": "adj.",
+   "gloss_zh": "早前的",
+   "example_en": "He was the former CEO of the company.",
+   "example_zh": "他是這家公司的前任CEO。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 18,
+   "word": "forward",
+   "pos": "adj./adv.",
+   "gloss_zh": "前面的;向前地",
+   "example_en": "She took a step forward.",
+   "example_zh": "她向前邁了一步。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 19,
+   "word": "frank",
+   "pos": "adj.",
+   "gloss_zh": "坦白的",
+   "example_en": "He gave her a frank assessment.",
+   "example_zh": "他給了她一個坦誠的評估。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 20,
+   "word": "fresh",
+   "pos": "adj.",
+   "gloss_zh": "新鮮的",
+   "example_en": "She bought fresh vegetables from the market.",
+   "example_zh": "她從市場買了新鮮的蔬菜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U19",
+   "n": 21,
+   "word": "full",
+   "pos": "adj.",
+   "gloss_zh": "充滿的",
+   "example_en": "The glass is full of water.",
+   "example_zh": "杯子裝滿了水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 1,
+   "word": "general",
+   "pos": "adj.",
+   "gloss_zh": "一般的;",
+   "example_en": "She has a general understanding of the topic.",
+   "example_zh": "她對這個話題有一個大概的理解。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 2,
+   "word": "gold",
+   "pos": "n./adj.",
+   "gloss_zh": "黃金;金製的",
+   "example_en": "She wore a gold necklace.",
+   "example_zh": "她戴著一條金項鍊。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 3,
+   "word": "great",
+   "pos": "adj.",
+   "gloss_zh": "重大的;不錯的",
+   "example_en": "The party was a great success.",
+   "example_zh": "派對取得了巨大的成功。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 4,
+   "word": "hard",
+   "pos": "adj./adv.",
+   "gloss_zh": "困難的;堅硬的;努力地;艱苦地",
+   "example_en": "She works hard every day.",
+   "example_zh": "她每天都很努力工作。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 5,
+   "word": "heavy",
+   "pos": "adj.",
+   "gloss_zh": "重的",
+   "example_en": "The box was too heavy to lift.",
+   "example_zh": "這個箱子太重了，舉不起來。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 6,
+   "word": "helpful",
+   "pos": "adj.",
+   "gloss_zh": "有幫助的",
+   "example_en": "Her advice was very helpful.",
+   "example_zh": "她的建議非常有幫助。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 7,
+   "word": "high",
+   "pos": "adj.",
+   "gloss_zh": "高的",
+   "example_en": "The mountain peak is very high.",
+   "example_zh": "山頂很高。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 8,
+   "word": "homesick",
+   "pos": "adj.",
+   "gloss_zh": "想家的",
+   "example_en": "She felt homesick after moving abroad.",
+   "example_zh": "她在移居國外後感到想家了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 9,
+   "word": "horrible",
+   "pos": "adj.",
+   "gloss_zh": "可怕的",
+   "example_en": "The food at that restaurant was horrible.",
+   "example_zh": "那家餐廳的食物很可怕。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 10,
+   "word": "important",
+   "pos": "adj.",
+   "gloss_zh": "重要的",
+   "example_en": "It's important to study hard for exams.",
+   "example_zh": "學習考試很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 11,
+   "word": "impossible",
+   "pos": "adj.",
+   "gloss_zh": "不可能的",
+   "example_en": "It seems impossible to solve this puzzle.",
+   "example_zh": "解決這個謎題似乎是不可能的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 12,
+   "word": "instant",
+   "pos": "n./adj.",
+   "gloss_zh": "瞬間;即時的",
+   "example_en": "She made coffee in an instant.",
+   "example_zh": "她立刻泡了咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 13,
+   "word": "interested",
+   "pos": "adj.",
+   "gloss_zh": "感興趣的",
+   "example_en": "He is interested in learning new things.",
+   "example_zh": "他對學習新事物很感興趣。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U20",
+   "n": 14,
+   "word": "interesting",
+   "pos": "adj.",
+   "gloss_zh": "有趣的",
+   "example_en": "The book was interesting from start to finish.",
+   "example_zh": "這本書從頭到尾都很有趣。",
+   "used": true
   }
  ]
 }

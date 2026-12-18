@@ -226,7 +226,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "main",
-    "zh": "最主要的"
+    "zh": "最主要的",
+    "example_en": "The main character faced numerous challenges throughout the story.",
+    "example_zh": "故事中主角面臨著無數挑戰。"
    },
    {
     "marks": [
@@ -241,7 +243,9 @@
     "n": 2,
     "pos": "v.",
     "word": "expect",
-    "zh": "期待"
+    "zh": "期待",
+    "example_en": "She didn't expect the surprise party that her friends had planned for her.",
+    "example_zh": "她沒想到朋友們為她準備的驚喜派對。"
    },
    {
     "marks": [
@@ -256,7 +260,9 @@
     "n": 3,
     "pos": "v.",
     "word": "focus",
-    "zh": "集中"
+    "zh": "集中",
+    "example_en": "In order to succeed, it's important to focus on your goals.",
+    "example_zh": "為了成功，專注於您的目標很重要。"
    },
    {
     "marks": [
@@ -271,7 +277,9 @@
     "n": 4,
     "pos": "v.",
     "word": "handle",
-    "zh": "處理；搬弄"
+    "zh": "處理；搬弄",
+    "example_en": "He had to learn how to handle stressful situations with composure.",
+    "example_zh": "他必須學會如何冷靜地處理壓力大的情況。"
    },
    {
     "marks": [
@@ -286,7 +294,9 @@
     "n": 5,
     "pos": "v.",
     "word": "perfect",
-    "zh": "使完美；做完"
+    "zh": "使完美；做完",
+    "example_en": "The actor spends years perfecting his acting performance.",
+    "example_zh": "這個演員用幾年的時間在磨礪他的演技。"
    },
    {
     "marks": [
@@ -301,7 +311,9 @@
     "n": 6,
     "pos": "v.",
     "word": "pin",
-    "zh": "釘住；壓住；按住；把...歸罪於"
+    "zh": "釘住；壓住；按住；把...歸罪於",
+    "example_en": "He won a badge and pinned it onto his schoolbag.",
+    "example_zh": "他得了一個徽章，並把它別到書包上。"
    },
    {
     "marks": [
@@ -316,7 +328,9 @@
     "n": 7,
     "pos": "v.",
     "word": "propose",
-    "zh": "提議；求婚"
+    "zh": "提議；求婚",
+    "example_en": "He gathered the courage to propose to his girlfriend.",
+    "example_zh": "他鼓起勇氣向女友求婚。"
    },
    {
     "marks": [
@@ -331,7 +345,9 @@
     "n": 8,
     "pos": "v.",
     "word": "screen",
-    "zh": "篩選；放映電影；庇護"
+    "zh": "篩選；放映電影；庇護",
+    "example_en": "He wore sunglasses to screen his eyes from the sun.",
+    "example_zh": "他戴墨鏡保護眼睛不受陽光照射。"
    },
    {
     "marks": [
@@ -346,7 +362,9 @@
     "n": 9,
     "pos": "v.",
     "word": "shoot",
-    "zh": "注射；射擊；拍攝"
+    "zh": "注射；射擊；拍攝",
+    "example_en": "The photographer aimed and shot a stunning photograph.",
+    "example_zh": "攝影師瞄準並拍攝了一張令人驚嘆的照片。"
    },
    {
     "marks": [
@@ -361,7 +379,9 @@
     "n": 10,
     "pos": "adv.",
     "word": "somewhere",
-    "zh": "在某處"
+    "zh": "在某處",
+    "example_en": "Let's go somewhere nice for our vacation.",
+    "example_zh": "我們去個不錯的地方度假吧。"
    },
    {
     "marks": [
@@ -376,7 +396,9 @@
     "n": 11,
     "pos": "n.",
     "word": "cave",
-    "zh": "洞穴"
+    "zh": "洞穴",
+    "example_en": "They explored the dark cave, eager to discover its secrets.",
+    "example_zh": "他們探索了黑暗的洞穴，渴望發現它的秘密。"
    },
    {
     "marks": [
@@ -391,7 +413,9 @@
     "n": 12,
     "pos": "n.",
     "word": "change",
-    "zh": "零錢；變化"
+    "zh": "零錢；變化",
+    "example_en": "Keep the change!",
+    "example_zh": "零錢不用找了！"
    },
    {
     "marks": [
@@ -406,7 +430,9 @@
     "n": 13,
     "pos": "n.",
     "word": "cloth",
-    "zh": "布；（棉合成纖維等）織物；衣料"
+    "zh": "布；（棉合成纖維等）織物；衣料",
+    "example_en": "She sewed a new cloth for her dress.",
+    "example_zh": "她為她的裙子縫了一塊新布。"
    },
    {
     "marks": [
@@ -421,7 +447,9 @@
     "n": 14,
     "pos": "n.",
     "word": "completion",
-    "zh": "完成"
+    "zh": "完成",
+    "example_en": "The project was nearing completion after months of hard work.",
+    "example_zh": "經過幾個月的努力，該專案即將完成。"
    },
    {
     "marks": [
@@ -436,7 +464,9 @@
     "n": 15,
     "pos": "n.",
     "word": "dial",
-    "zh": "刻度盤；調節器；撥號盤"
+    "zh": "刻度盤；調節器；撥號盤",
+    "example_en": "She set her boyfriend's number as speed dial.",
+    "example_zh": "她把男朋友的號碼設為快速撥號。"
    },
    {
     "marks": [
@@ -451,7 +481,9 @@
     "n": 16,
     "pos": "n.",
     "word": "difference",
-    "zh": "差別"
+    "zh": "差別",
+    "example_en": "There's a big difference between right and wrong.",
+    "example_zh": "對與錯有很大的區別。"
    },
    {
     "marks": [
@@ -466,7 +498,9 @@
     "n": 17,
     "pos": "n.",
     "word": "express",
-    "zh": "快車；快遞；快運"
+    "zh": "快車；快遞；快運",
+    "example_en": "He sent the package by express.",
+    "example_zh": "他以快件的方式郵寄包裹。"
    },
    {
     "marks": [
@@ -481,7 +515,9 @@
     "n": 18,
     "pos": "n.",
     "word": "flat",
-    "zh": "平坦部分；公寓"
+    "zh": "平坦部分；公寓",
+    "example_en": "They lived in a small flat in the city.",
+    "example_zh": "他們住在城裡的一個小公寓裡。"
    },
    {
     "marks": [
@@ -496,7 +532,9 @@
     "n": 19,
     "pos": "n.",
     "word": "heroine",
-    "zh": "女英雄"
+    "zh": "女英雄",
+    "example_en": "She played the role of the brave heroine in the movie.",
+    "example_zh": "她在電影中飾演勇敢的女主角。"
    },
    {
     "marks": [
@@ -511,7 +549,9 @@
     "n": 20,
     "pos": "n.",
     "word": "hippopotamus",
-    "zh": "河馬（hippo）"
+    "zh": "河馬（hippo）",
+    "example_en": "The zoo had a playful hippopotamus in its exhibit.",
+    "example_zh": "動物園的展覽中有一隻頑皮的河馬。"
    },
    {
     "marks": [
@@ -526,7 +566,9 @@
     "n": 21,
     "pos": "n.",
     "word": "host",
-    "zh": "主人"
+    "zh": "主人",
+    "example_en": "The host welcomed the guests to the party.",
+    "example_zh": "主人歡迎客人來參加聚會。"
    },
    {
     "marks": [
@@ -541,7 +583,9 @@
     "n": 22,
     "pos": "n.",
     "word": "pin",
-    "zh": "大頭針；胸針"
+    "zh": "大頭針；胸針",
+    "example_en": "She secured her hair with a pin.",
+    "example_zh": "她用別針固定頭髮。"
    },
    {
     "marks": [
@@ -556,7 +600,9 @@
     "n": 23,
     "pos": "n.",
     "word": "progress",
-    "zh": "進步"
+    "zh": "進步",
+    "example_en": "They made progress in their collaborative project.",
+    "example_zh": "他們的合作專案取得了進展。"
    },
    {
     "marks": [
@@ -571,7 +617,9 @@
     "n": 24,
     "pos": "n.",
     "word": "restaurant",
-    "zh": "餐廳"
+    "zh": "餐廳",
+    "example_en": "They had dinner at a fancy restaurant.",
+    "example_zh": "他們在一家高階餐廳吃晚飯。"
    },
    {
     "marks": [
@@ -586,7 +634,9 @@
     "n": 25,
     "pos": "n.",
     "word": "source",
-    "zh": "源頭"
+    "zh": "源頭",
+    "example_en": "The book provided a valuable source of information.",
+    "example_zh": "該書提供了寶貴的資訊來源。"
    },
    {
     "marks": [
@@ -601,7 +651,9 @@
     "n": 26,
     "pos": "n.",
     "word": "treasure",
-    "zh": "財寶"
+    "zh": "財寶",
+    "example_en": "The old map led them to a hidden treasure.",
+    "example_zh": "舊地圖把他們帶到了一個隱藏的寶藏。"
    },
    {
     "marks": [
@@ -616,7 +668,9 @@
     "n": 27,
     "pos": "n.",
     "word": "type",
-    "zh": "類型"
+    "zh": "類型",
+    "example_en": "He's not my type.",
+    "example_zh": "他不是我喜歡的型別。"
    }
   ]
  }

@@ -238,7 +238,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "central",
-    "zh": "中央的"
+    "zh": "中央的",
+    "example_en": "The central square was bustling with activity.",
+    "example_zh": "中央廣場上熙熙攘攘，充滿了活力。"
    },
    {
     "marks": [
@@ -253,7 +255,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "foggy",
-    "zh": "有霧的"
+    "zh": "有霧的",
+    "example_en": "The morning was foggy, making it difficult to see.",
+    "example_zh": "早上有霧，導致視線不清晰。"
    },
    {
     "marks": [
@@ -268,7 +272,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "humid",
-    "zh": "潮濕的"
+    "zh": "潮濕的",
+    "example_en": "The tropical climate was hot and humid.",
+    "example_zh": "熱帶氣候潮濕又炎熱。"
    },
    {
     "marks": [
@@ -283,7 +289,9 @@
     "n": 4,
     "pos": "v.",
     "word": "bow",
-    "zh": "鞠躬；（使）彎曲"
+    "zh": "鞠躬；（使）彎曲",
+    "example_en": "She bowed gracefully at the end of her performance.",
+    "example_zh": "她優雅地鞠躬表演結束。"
    },
    {
     "marks": [
@@ -298,7 +306,9 @@
     "n": 5,
     "pos": "v.",
     "word": "pattern",
-    "zh": "仿造；構成圖案"
+    "zh": "仿造；構成圖案",
+    "example_en": "Adult behavior is usually patterned by one's experiences in childhood.",
+    "example_zh": "成人的行為往往都是由童年經歷促成的。"
    },
    {
     "marks": [
@@ -313,7 +323,9 @@
     "n": 6,
     "pos": "v.",
     "word": "pitch",
-    "zh": "搭（帳篷）；紮（營）；為……定調；用力扔"
+    "zh": "搭（帳篷）；紮（營）；為……定調；用力扔",
+    "example_en": "We can pitch our tent on the grass.",
+    "example_zh": "我們可以把帳篷紮在草地上。"
    },
    {
     "marks": [
@@ -328,7 +340,9 @@
     "n": 7,
     "pos": "v.",
     "word": "steel",
-    "zh": "鋼化；給……包上鋼；使堅強"
+    "zh": "鋼化；給……包上鋼；使堅強",
+    "example_en": "She steeled herself to remain calm.",
+    "example_zh": "她堅強地讓自己保持冷靜。"
    },
    {
     "marks": [
@@ -343,7 +357,9 @@
     "n": 8,
     "pos": "adv.",
     "word": "extra",
-    "zh": "額外地；另外；特別地"
+    "zh": "額外地；另外；特別地",
+    "example_en": "She ordered an extra-large pizza for the party.",
+    "example_zh": "她為派對點了一個特大號的比薩。"
    },
    {
     "marks": [
@@ -358,7 +374,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "simply",
-    "zh": "簡單地"
+    "zh": "簡單地",
+    "example_en": "He explained the concept simply and clearly.",
+    "example_zh": "他以簡單明瞭的方式解釋了這個概念。"
    },
    {
     "marks": [
@@ -373,7 +391,9 @@
     "n": 10,
     "pos": "n.",
     "word": "aid",
-    "zh": "幫助；助手；助聽器"
+    "zh": "幫助；助手；助聽器",
+    "example_en": "The first aid kit is essential for emergencies.",
+    "example_zh": "急救箱對於緊急情況至關重要。"
    },
    {
     "marks": [
@@ -388,7 +408,9 @@
     "n": 11,
     "pos": "n.",
     "word": "downtown",
-    "zh": "城市商業區；市中心"
+    "zh": "城市商業區；市中心",
+    "example_en": "They enjoyed shopping in downtown, exploring the vibrant shops.",
+    "example_zh": "他們喜歡在市中心購物，探索充滿活力的商店。"
    },
    {
     "marks": [
@@ -403,7 +425,9 @@
     "n": 12,
     "pos": "n.",
     "word": "flight",
-    "zh": "飛行"
+    "zh": "飛行",
+    "example_en": "They boarded the flight and settled into their seats.",
+    "example_zh": "他們登上航班，找到自己的座位。"
    },
    {
     "marks": [
@@ -418,7 +442,9 @@
     "n": 13,
     "pos": "n.",
     "word": "future",
-    "zh": "未來"
+    "zh": "未來",
+    "example_en": "The children were excited about what the future held.",
+    "example_zh": "孩子們對未來充滿期待。"
    },
    {
     "marks": [
@@ -433,7 +459,9 @@
     "n": 14,
     "pos": "n.",
     "word": "giant",
-    "zh": "巨人；巨大的"
+    "zh": "巨人；巨大的",
+    "example_en": "The elephant was a giant creature, towering over the others.",
+    "example_zh": "那頭大象是一個巨大的生物，高聳在其他生物上方。"
    },
    {
     "marks": [
@@ -448,7 +476,9 @@
     "n": 15,
     "pos": "n.",
     "word": "hip",
-    "zh": "臀部"
+    "zh": "臀部",
+    "example_en": "She is standing there, with her hands on her hips.",
+    "example_zh": "她站在那裡，雙手叉腰。"
    },
    {
     "marks": [
@@ -463,7 +493,9 @@
     "n": 16,
     "pos": "n.",
     "word": "influence",
-    "zh": "影響"
+    "zh": "影響",
+    "example_en": "Her words had a powerful influence on the audience.",
+    "example_zh": "她的話語對觀眾產生了強大的影響力。"
    },
    {
     "marks": [
@@ -478,7 +510,9 @@
     "n": 17,
     "pos": "n.",
     "word": "lettuce",
-    "zh": "類似萵苣的生菜"
+    "zh": "類似萵苣的生菜",
+    "example_en": "He added fresh lettuce to his salad for a crisp texture.",
+    "example_zh": "他在沙拉中新增了新鮮的萵苣，增添了酥脆的口感。"
    },
    {
     "marks": [
@@ -493,7 +527,9 @@
     "n": 18,
     "pos": "n.",
     "word": "log",
-    "zh": "原木；木料；工作記錄簿"
+    "zh": "原木；木料；工作記錄簿",
+    "example_en": "They sat around the campfire and roasted marshmallows on the log.",
+    "example_zh": "他們圍坐在篝火旁，用原木烤棉花糖。"
    },
    {
     "marks": [
@@ -508,7 +544,9 @@
     "n": 19,
     "pos": "n.",
     "word": "magazine",
-    "zh": "雜誌"
+    "zh": "雜誌",
+    "example_en": "She enjoyed reading fashion magazines to stay updated on the latest trends.",
+    "example_zh": "她喜歡閱讀時尚雜誌，以瞭解最新的潮流趨勢。"
    },
    {
     "marks": [
@@ -523,7 +561,9 @@
     "n": 20,
     "pos": "n.",
     "word": "nod",
-    "zh": "點頭"
+    "zh": "點頭",
+    "example_en": "He gave a nod of approval to show his agreement.",
+    "example_zh": "他點了點頭表示贊同。"
    },
    {
     "marks": [
@@ -538,7 +578,9 @@
     "n": 21,
     "pos": "n.",
     "word": "pattern",
-    "zh": "圖案；模式"
+    "zh": "圖案；模式",
+    "example_en": "The fabric had a beautiful floral pattern.",
+    "example_zh": "這塊布料有著美麗的花紋。"
    },
    {
     "marks": [
@@ -553,7 +595,9 @@
     "n": 22,
     "pos": "n.",
     "word": "tank",
-    "zh": "槽；水箱；坦克"
+    "zh": "槽；水箱；坦克",
+    "example_en": "The military tank rumbled down the street.",
+    "example_zh": "軍用坦克在街道上轟鳴而過。"
    }
   ]
  }

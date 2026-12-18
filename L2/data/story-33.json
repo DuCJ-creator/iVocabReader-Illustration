@@ -210,7 +210,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "ill",
-    "zh": "生病的"
+    "zh": "生病的",
+    "example_en": "She stayed home from work because she was feeling ill.",
+    "example_zh": "她因身體不適而下班回家。"
    },
    {
     "marks": [
@@ -225,7 +227,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "skillful",
-    "zh": "有技術的"
+    "zh": "有技術的",
+    "example_en": "He was a skillful artist, able to create stunning paintings.",
+    "example_zh": "他是一位技藝高超的藝術家，能夠創作出令人驚嘆的畫作。"
    },
    {
     "marks": [
@@ -240,7 +244,9 @@
     "n": 3,
     "pos": "v.",
     "word": "disappear",
-    "zh": "消失"
+    "zh": "消失",
+    "example_en": "The magician made the rabbit disappear with a wave of his hand.",
+    "example_zh": "魔術師一揮手，兔子就消失了。"
    },
    {
     "marks": [
@@ -255,7 +261,9 @@
     "n": 4,
     "pos": "v.",
     "word": "flat",
-    "zh": "使變平；降半音"
+    "zh": "使變平；降半音",
+    "example_en": "He used a roller to flat the paint evenly on the wall.",
+    "example_zh": "他用滾筒把油漆均勻地抹在牆上。"
    },
    {
     "marks": [
@@ -270,7 +278,9 @@
     "n": 5,
     "pos": "v.",
     "word": "flour",
-    "zh": "撒粉於；把……磨成粉"
+    "zh": "撒粉於；把……磨成粉",
+    "example_en": "Be sure to flour the baking pan before pouring in the cake batter.",
+    "example_zh": "在倒入蛋糕麵糊之前，一定要在烤盤上撒麵粉。"
    },
    {
     "marks": [
@@ -285,7 +295,9 @@
     "n": 6,
     "pos": "v.",
     "word": "limit",
-    "zh": "限定；限制"
+    "zh": "限定；限制",
+    "example_en": "I try to limit my screen time to maintain a healthy balance in my daily routine.",
+    "example_zh": "我盡量限制看螢幕的時間，以在日常生活中保持健康的平衡。"
    },
    {
     "marks": [
@@ -300,7 +312,9 @@
     "n": 7,
     "pos": "v.",
     "word": "poison",
-    "zh": "放毒；使……中毒"
+    "zh": "放毒；使……中毒",
+    "example_en": "Carelessly ingesting certain mushrooms can poison a person.",
+    "example_zh": "不小心攝入某些蘑菇會使人中毒。"
    },
    {
     "marks": [
@@ -315,7 +329,9 @@
     "n": 8,
     "pos": "n.",
     "word": "brunch",
-    "zh": "早午餐"
+    "zh": "早午餐",
+    "example_en": "They met for brunch at their favorite cafe.",
+    "example_zh": "他們在他們最喜歡的咖啡館見面吃早午餐。"
    },
    {
     "marks": [
@@ -330,7 +346,9 @@
     "n": 9,
     "pos": "n.",
     "word": "burn",
-    "zh": "灼傷"
+    "zh": "灼傷",
+    "example_en": "The fire left him third-degree burns.",
+    "example_zh": "這場火讓他三度燒傷。"
    },
    {
     "marks": [
@@ -345,7 +363,9 @@
     "n": 10,
     "pos": "n.",
     "word": "cafeteria",
-    "zh": "自助餐館"
+    "zh": "自助餐館",
+    "example_en": "The students gathered in the school cafeteria for lunch.",
+    "example_zh": "學生們聚集在學校食堂吃午飯。"
    },
    {
     "marks": [
@@ -360,7 +380,9 @@
     "n": 11,
     "pos": "n.",
     "word": "custom",
-    "zh": "習俗"
+    "zh": "習俗",
+    "example_en": "It was a custom to exchange gifts during the holiday season.",
+    "example_zh": "在節日期間交換禮物是一種習俗。"
    },
    {
     "marks": [
@@ -375,7 +397,9 @@
     "n": 12,
     "pos": "n.",
     "word": "hire",
-    "zh": "租用；聘用"
+    "zh": "租用；聘用",
+    "example_en": "The price includes the hire of the hall.",
+    "example_zh": "價錢裡包含了租用禮堂的費用。"
    },
    {
     "marks": [
@@ -390,7 +414,9 @@
     "n": 13,
     "pos": "n.",
     "word": "hunter",
-    "zh": "獵人"
+    "zh": "獵人",
+    "example_en": "The hunter patiently waited for his prey.",
+    "example_zh": "獵人耐心等待他的獵物。"
    },
    {
     "marks": [
@@ -405,7 +431,9 @@
     "n": 14,
     "pos": "n.",
     "word": "increase",
-    "zh": "增加；增強"
+    "zh": "增加；增強",
+    "example_en": "The company had a significant increase in sales.",
+    "example_zh": "這家公司的銷售有了顯著增長。"
    },
    {
     "marks": [
@@ -420,7 +448,9 @@
     "n": 15,
     "pos": "n.",
     "word": "invitation",
-    "zh": "邀請"
+    "zh": "邀請",
+    "example_en": "She received an invitation to a fancy gala.",
+    "example_zh": "她收到了一個盛大晚會的邀請。"
    },
    {
     "marks": [
@@ -435,7 +465,9 @@
     "n": 16,
     "pos": "n.",
     "word": "leopard",
-    "zh": "豹；美洲豹"
+    "zh": "豹；美洲豹",
+    "example_en": "The leopard prowled through the jungle, camouflaged in the foliage.",
+    "example_zh": "豹子在叢林中徘徊，隱藏在樹葉中。"
    },
    {
     "marks": [
@@ -450,7 +482,9 @@
     "n": 17,
     "pos": "n.",
     "word": "Mandarin",
-    "zh": "華語；普通話"
+    "zh": "華語；普通話",
+    "example_en": "She studied Mandarin to improve her language skills.",
+    "example_zh": "她學習普通話以提高她的語言技能。"
    },
    {
     "marks": [
@@ -465,7 +499,9 @@
     "n": 18,
     "pos": "n.",
     "word": "oven",
-    "zh": "烤箱"
+    "zh": "烤箱",
+    "example_en": "The bread was baked in the oven until it turned golden brown.",
+    "example_zh": "麵包在烤箱中烘烤，直到變成金黃色。"
    },
    {
     "marks": [
@@ -480,7 +516,9 @@
     "n": 19,
     "pos": "n.",
     "word": "photograph",
-    "zh": "照片"
+    "zh": "照片",
+    "example_en": "He took a photograph of the stunning sunset.",
+    "example_zh": "他拍下了壯麗的日落。"
    },
    {
     "marks": [
@@ -495,7 +533,9 @@
     "n": 20,
     "pos": "n.",
     "word": "photographer",
-    "zh": "攝影師"
+    "zh": "攝影師",
+    "example_en": "The photographer captured beautiful moments at the wedding.",
+    "example_zh": "攝影師拍下了婚禮上的美好瞬間。"
    },
    {
     "marks": [
@@ -510,7 +550,9 @@
     "n": 21,
     "pos": "n.",
     "word": "puppet",
-    "zh": "木偶；傀儡"
+    "zh": "木偶；傀儡",
+    "example_en": "The puppet moved and danced as if it had a life of its own.",
+    "example_zh": "木偶舞動著，跳著舞，彷彿有了自己的生命。"
    },
    {
     "marks": [
@@ -525,7 +567,9 @@
     "n": 22,
     "pos": "n.",
     "word": "reply",
-    "zh": "答覆"
+    "zh": "答覆",
+    "example_en": "He sent a quick reply to her message.",
+    "example_zh": "他快速回復了她的資訊。"
    },
    {
     "marks": [
@@ -540,7 +584,9 @@
     "n": 23,
     "pos": "n.",
     "word": "shock",
-    "zh": "震驚"
+    "zh": "震驚",
+    "example_en": "The unexpected news caused a shock among the crowd.",
+    "example_zh": "突如其來的訊息，讓眾人震驚。"
    },
    {
     "marks": [
@@ -555,7 +601,9 @@
     "n": 24,
     "pos": "n.",
     "word": "throat",
-    "zh": "喉嚨"
+    "zh": "喉嚨",
+    "example_en": "Her throat felt sore and scratchy.",
+    "example_zh": "她的喉嚨又痛又癢。"
    },
    {
     "marks": [
@@ -570,7 +618,9 @@
     "n": 25,
     "pos": "n.",
     "word": "wallet",
-    "zh": "皮夾"
+    "zh": "皮夾",
+    "example_en": "She reached into her wallet to pay for the purchase.",
+    "example_zh": "她把手伸進錢包付錢。"
    },
    {
     "marks": [
@@ -585,7 +635,9 @@
     "n": 26,
     "pos": "n.",
     "word": "wonder",
-    "zh": "驚奇；奇觀"
+    "zh": "驚奇；奇觀",
+    "example_en": "The breathtaking view filled them with wonder.",
+    "example_zh": "壯麗的景色讓他們驚嘆不已。"
    }
   ]
  }

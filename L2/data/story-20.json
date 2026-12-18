@@ -238,7 +238,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "curious",
-    "zh": "好奇的"
+    "zh": "好奇的",
+    "example_en": "She was curious about the mysterious object on the table.",
+    "example_zh": "她對桌上的神秘物品很好奇。"
    },
    {
     "marks": [
@@ -253,7 +255,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "exact",
-    "zh": "確切的"
+    "zh": "確切的",
+    "example_en": "He gave the exact measurements for the project.",
+    "example_zh": "他給出了該專案的確切測量值。"
    },
    {
     "marks": [
@@ -268,7 +272,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "rude",
-    "zh": "無禮的"
+    "zh": "無禮的",
+    "example_en": "It's important to be polite and not rude to others.",
+    "example_zh": "重要的是要有禮貌而不是對別人粗魯。"
    },
    {
     "marks": [
@@ -283,7 +289,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "terrible",
-    "zh": "可怕的"
+    "zh": "可怕的",
+    "example_en": "The weather was terrible, with heavy rain and strong winds.",
+    "example_zh": "天氣很糟糕，大雨和大風。"
    },
    {
     "marks": [
@@ -298,7 +306,9 @@
     "n": 5,
     "pos": "v.",
     "word": "cash",
-    "zh": "兌現"
+    "zh": "兌現",
+    "example_en": "He went to the bank to cash the check.",
+    "example_zh": "他到銀行兌了支票。"
    },
    {
     "marks": [
@@ -313,7 +323,9 @@
     "n": 6,
     "pos": "v.",
     "word": "explain",
-    "zh": "解釋"
+    "zh": "解釋",
+    "example_en": "She explained the concept in simple terms for everyone to understand.",
+    "example_zh": "她用簡單的語言解釋了這個概念，讓每個人都能理解。"
    },
    {
     "marks": [
@@ -328,7 +340,9 @@
     "n": 7,
     "pos": "v.",
     "word": "increase",
-    "zh": "增加"
+    "zh": "增加",
+    "example_en": "The number of participants increased this year.",
+    "example_zh": "今年參加人數有所增加。"
    },
    {
     "marks": [
@@ -343,7 +357,9 @@
     "n": 8,
     "pos": "v.",
     "word": "mask",
-    "zh": "在（臉上）戴面具；掩飾"
+    "zh": "在（臉上）戴面具；掩飾",
+    "example_en": "She masked her disappointment with a smile.",
+    "example_zh": "她用微笑掩飾失望。"
    },
    {
     "marks": [
@@ -358,7 +374,9 @@
     "n": 9,
     "pos": "v.",
     "word": "pot",
-    "zh": "把...放在罐（或鍋）裡；亂射"
+    "zh": "把...放在罐（或鍋）裡；亂射",
+    "example_en": "She potted the plant into the flowerpot.",
+    "example_zh": "她把植物放入花盆中。"
    },
    {
     "marks": [
@@ -373,7 +391,9 @@
     "n": 10,
     "pos": "v.",
     "word": "snack",
-    "zh": "吃快餐；吃點心"
+    "zh": "吃快餐；吃點心",
+    "example_en": "It's healthier to snack on fruit rather than chocolate.",
+    "example_zh": "吃零食來講，吃水果比巧克力更健康。"
    },
    {
     "marks": [
@@ -388,7 +408,9 @@
     "n": 11,
     "pos": "v.",
     "word": "wing",
-    "zh": "在...裝翼；飛行；迅速送往"
+    "zh": "在...裝翼；飛行；迅速送往",
+    "example_en": "The bird winged its way gracefully.",
+    "example_zh": "小鳥張開翅膀，優雅地飛過。"
    },
    {
     "marks": [
@@ -403,7 +425,9 @@
     "n": 12,
     "pos": "v.",
     "word": "wound",
-    "zh": "傷害；使受傷"
+    "zh": "傷害；使受傷",
+    "example_en": "She felt deeply wounded by all the cruel comments.",
+    "example_zh": "她因為那些不友善的評論感到很受傷。"
    },
    {
     "marks": [
@@ -418,7 +442,9 @@
     "n": 13,
     "pos": "n.",
     "word": "affair",
-    "zh": "事件；風流韻事；喜慶活動"
+    "zh": "事件；風流韻事；喜慶活動",
+    "example_en": "The scandalous affair caused a lot of controversy.",
+    "example_zh": "這件醜聞引起了很多爭議。"
    },
    {
     "marks": [
@@ -433,7 +459,9 @@
     "n": 14,
     "pos": "n.",
     "word": "babysitter",
-    "zh": "保姆"
+    "zh": "保姆",
+    "example_en": "They hired a babysitter to take care of their children.",
+    "example_zh": "他們僱了一個保姆來照顧他們的孩子。"
    },
    {
     "marks": [
@@ -448,7 +476,9 @@
     "n": 15,
     "pos": "n.",
     "word": "boil",
-    "zh": "沸騰；煮沸；翻滾"
+    "zh": "沸騰；煮沸；翻滾",
+    "example_en": "Bring the water to the boil in a kettle to make tea.",
+    "example_zh": "用熱水壺把水燒開然後泡茶。"
    },
    {
     "marks": [
@@ -463,7 +493,9 @@
     "n": 16,
     "pos": "n.",
     "word": "calendar",
-    "zh": "日曆；月曆；行事曆"
+    "zh": "日曆；月曆；行事曆",
+    "example_en": "She marked important dates on her calendar.",
+    "example_zh": "她在日曆上標出了重要的日期。"
    },
    {
     "marks": [
@@ -478,7 +510,9 @@
     "n": 17,
     "pos": "n.",
     "word": "character",
-    "zh": "特性；角色；（中文）字"
+    "zh": "特性；角色；（中文）字",
+    "example_en": "The novel had a diverse cast of characters.",
+    "example_zh": "這部小說有各種各樣的人物。"
    },
    {
     "marks": [
@@ -493,7 +527,9 @@
     "n": 18,
     "pos": "n.",
     "word": "customer",
-    "zh": "顧客"
+    "zh": "顧客",
+    "example_en": "The customer asked for assistance from the store employee.",
+    "example_zh": "顧客向商店員工尋求幫助。"
    },
    {
     "marks": [
@@ -508,7 +544,9 @@
     "n": 19,
     "pos": "n.",
     "word": "drawer",
-    "zh": "抽屜"
+    "zh": "抽屜",
+    "example_en": "She stored her belongings in the drawer.",
+    "example_zh": "她把自己的東西放在抽屜裡。"
    },
    {
     "marks": [
@@ -523,7 +561,9 @@
     "n": 20,
     "pos": "n.",
     "word": "enemy",
-    "zh": "敵人"
+    "zh": "敵人",
+    "example_en": "He considered his opponent as his enemy in the game.",
+    "example_zh": "他在遊戲中將對手視為自己的敵人。"
    },
    {
     "marks": [
@@ -538,7 +578,9 @@
     "n": 21,
     "pos": "n.",
     "word": "flash",
-    "zh": "閃光"
+    "zh": "閃光",
+    "example_en": "With a flash, the camera captured the moment.",
+    "example_zh": "相機閃光，捕捉了這一刻。"
    },
    {
     "marks": [
@@ -553,7 +595,9 @@
     "n": 22,
     "pos": "n.",
     "word": "geography",
-    "zh": "地理"
+    "zh": "地理",
+    "example_en": "They studied geography to learn about different countries.",
+    "example_zh": "他們學習地理以瞭解不同的國家。"
    },
    {
     "marks": [
@@ -568,7 +612,9 @@
     "n": 23,
     "pos": "n.",
     "word": "pillow",
-    "zh": "枕頭"
+    "zh": "枕頭",
+    "example_en": "She rested her head on the soft pillow.",
+    "example_zh": "她把頭靠在柔軟的枕頭上。"
    },
    {
     "marks": [
@@ -583,7 +629,9 @@
     "n": 24,
     "pos": "n.",
     "word": "postcard",
-    "zh": "明信片"
+    "zh": "明信片",
+    "example_en": "He sent a postcard to his friend while on vacation.",
+    "example_zh": "他在度假時給他的朋友寄了一張明信片。"
    },
    {
     "marks": [
@@ -598,7 +646,9 @@
     "n": 25,
     "pos": "n.",
     "word": "support",
-    "zh": "支持"
+    "zh": "支持",
+    "example_en": "She received support from her family during challenging times.",
+    "example_zh": "在困難時期，她得到了家人的支援。"
    },
    {
     "marks": [
@@ -613,7 +663,9 @@
     "n": 26,
     "pos": "n.",
     "word": "treatment",
-    "zh": "對待；待遇；治療法"
+    "zh": "對待；待遇；治療法",
+    "example_en": "He underwent treatment for his medical condition.",
+    "example_zh": "他因身體狀況接受了治療。"
    },
    {
     "marks": [
@@ -628,7 +680,9 @@
     "n": 27,
     "pos": "n.",
     "word": "truck",
-    "zh": "卡車"
+    "zh": "卡車",
+    "example_en": "The truck delivered the goods to the warehouse.",
+    "example_zh": "卡車把貨物送到倉庫。"
    },
    {
     "marks": [
@@ -643,7 +697,9 @@
     "n": 28,
     "pos": "n.",
     "word": "waterfall",
-    "zh": "瀑布"
+    "zh": "瀑布",
+    "example_en": "The majestic waterfall cascaded down the rocks.",
+    "example_zh": "雄偉的瀑布從岩石上傾瀉而下。"
    },
    {
     "marks": [
@@ -658,7 +714,9 @@
     "n": 29,
     "pos": "n.",
     "word": "whale",
-    "zh": "鯨魚"
+    "zh": "鯨魚",
+    "example_en": "They went on a whale-watching tour and spotted a magnificent whale.",
+    "example_zh": "他們進行了一次賞鯨之旅，並發現了一條壯觀的鯨魚。"
    }
   ]
  }

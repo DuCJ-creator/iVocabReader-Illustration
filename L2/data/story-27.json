@@ -242,7 +242,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "clever",
-    "zh": "聰明伶俐的"
+    "zh": "聰明伶俐的",
+    "example_en": "He is a clever student who always comes up with creative solutions.",
+    "example_zh": "他是一個聰明的學生，總是想出創造性的解決方案。"
    },
    {
     "marks": [
@@ -257,7 +259,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "distant",
-    "zh": "遠離的"
+    "zh": "遠離的",
+    "example_en": "They live in a distant village, far away from the city.",
+    "example_zh": "他們住在一個遠離城市的偏遠村莊。"
    },
    {
     "marks": [
@@ -272,7 +276,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "fearful",
-    "zh": "可怕的；害怕的"
+    "zh": "可怕的；害怕的",
+    "example_en": "She felt fearful of the dark and always slept with a night light.",
+    "example_zh": "她害怕黑暗，總是開著夜燈睡覺。"
    },
    {
     "marks": [
@@ -287,7 +293,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "salty",
-    "zh": "有鹽分的；鹹味濃的"
+    "zh": "有鹽分的；鹹味濃的",
+    "example_en": "The soup was too salty, and they added some water to balance the flavor.",
+    "example_zh": "湯太鹹了，他們加了些水來平衡味道。"
    },
    {
     "marks": [
@@ -302,7 +310,9 @@
     "n": 5,
     "pos": "v.",
     "word": "arrest",
-    "zh": "逮捕；拘留"
+    "zh": "逮捕；拘留",
+    "example_en": "The police arrested all in connection with the robbery.",
+    "example_zh": "警方逮捕了與搶劫案有關的人。"
    },
    {
     "marks": [
@@ -317,7 +327,9 @@
     "n": 6,
     "pos": "v.",
     "word": "bet",
-    "zh": "以(錢；物等)打賭"
+    "zh": "以(錢；物等)打賭",
+    "example_en": "They bet on the outcome of the football match.",
+    "example_zh": "他們對足球比賽的結果打賭。"
    },
    {
     "marks": [
@@ -332,7 +344,9 @@
     "n": 7,
     "pos": "v.",
     "word": "coin",
-    "zh": "鑄造(貨幣)；創造"
+    "zh": "鑄造(貨幣)；創造",
+    "example_en": "Many new words are coined nowadays due to the influence of the internet.",
+    "example_zh": "如今，網際網路的影響創造出了很多新單字。"
    },
    {
     "marks": [
@@ -347,7 +361,9 @@
     "n": 8,
     "pos": "v.",
     "word": "doubt",
-    "zh": "懷疑"
+    "zh": "懷疑",
+    "example_en": "She never doubts her abilities to pursue her goals.",
+    "example_zh": "她從不懷疑自己追求目標的能力。"
    },
    {
     "marks": [
@@ -362,7 +378,9 @@
     "n": 9,
     "pos": "v.",
     "word": "exercise",
-    "zh": "鍛鍊；操練；練習；運用"
+    "zh": "鍛鍊；操練；練習；運用",
+    "example_en": "She exercises regularly by going for a run every morning.",
+    "example_zh": "她每天早上跑步，定期鍛煉身體。"
    },
    {
     "marks": [
@@ -377,7 +395,9 @@
     "n": 10,
     "pos": "v.",
     "word": "quarter",
-    "zh": "把…四等分；供…住宿；駐紮"
+    "zh": "把…四等分；供…住宿；駐紮",
+    "example_en": "The chef will quarter the apples before adding them to the pie.",
+    "example_zh": "廚師將蘋果切成四等分，然後再將其新增到餡餅中。"
    },
    {
     "marks": [
@@ -392,7 +412,9 @@
     "n": 11,
     "pos": "v.",
     "word": "spread",
-    "zh": "展開；散布"
+    "zh": "展開；散布",
+    "example_en": "They spread the picnic blanket on the grass and enjoyed their meal.",
+    "example_zh": "他們在草地上鋪上野餐毯，盡情享用美食。"
    },
    {
     "marks": [
@@ -407,7 +429,9 @@
     "n": 12,
     "pos": "v.",
     "word": "spring",
-    "zh": "彈開；湧現；源(於)"
+    "zh": "彈開；湧現；源(於)",
+    "example_en": "He sprang out of bed.",
+    "example_zh": "他從床上蹦了下來。"
    },
    {
     "marks": [
@@ -422,7 +446,9 @@
     "n": 13,
     "pos": "n.",
     "word": "clap",
-    "zh": "拍手喝采（聲）；霹靂聲；輕拍"
+    "zh": "拍手喝采（聲）；霹靂聲；輕拍",
+    "example_en": "The audience gave a loud clap to show their appreciation.",
+    "example_zh": "觀眾大聲鼓掌表示讚賞。"
    },
    {
     "marks": [
@@ -437,7 +463,9 @@
     "n": 14,
     "pos": "n.",
     "word": "controller",
-    "zh": "主計官；主管；控制器"
+    "zh": "主計官；主管；控制器",
+    "example_en": "He used the game controller to navigate through the virtual world.",
+    "example_zh": "他使用遊戲控制器在虛擬世界中導航。"
    },
    {
     "marks": [
@@ -452,7 +480,9 @@
     "n": 15,
     "pos": "n.",
     "word": "couple",
-    "zh": "一對"
+    "zh": "一對",
+    "example_en": "The couple walked hand in hand along the beach.",
+    "example_zh": "夫妻倆手牽著手沿著海灘散步。"
    },
    {
     "marks": [
@@ -467,7 +497,9 @@
     "n": 16,
     "pos": "n.",
     "word": "element",
-    "zh": "要素"
+    "zh": "要素",
+    "example_en": "Oxygen is an essential element for sustaining life.",
+    "example_zh": "氧氣是維持生命必不可少的元素。"
    },
    {
     "marks": [
@@ -482,7 +514,9 @@
     "n": 17,
     "pos": "n.",
     "word": "fair",
-    "zh": "商品展覽會； 博覽會"
+    "zh": "商品展覽會； 博覽會",
+    "example_en": "He is going to the job fair tomorrow.",
+    "example_zh": "他明天要去招聘會。"
    },
    {
     "marks": [
@@ -497,7 +531,9 @@
     "n": 18,
     "pos": "n.",
     "word": "independence",
-    "zh": "獨立；自主；自立"
+    "zh": "獨立；自主；自立",
+    "example_en": "The country celebrated its independence with parades and fireworks.",
+    "example_zh": "該國以遊行和煙花慶祝其獨立。"
    },
    {
     "marks": [
@@ -512,7 +548,9 @@
     "n": 19,
     "pos": "n.",
     "word": "mine",
-    "zh": "我的東西；礦；源泉；地雷；坑 道"
+    "zh": "我的東西；礦；源泉；地雷；坑 道",
+    "example_en": "They worked in a dangerous mine, extracting valuable minerals.",
+    "example_zh": "他們在一個危險的礦山工作，開採有價值的礦物。"
    },
    {
     "marks": [
@@ -527,7 +565,9 @@
     "n": 20,
     "pos": "n.",
     "word": "monster",
-    "zh": "怪物"
+    "zh": "怪物",
+    "example_en": "The monster in the horror movie gave them nightmares.",
+    "example_zh": "恐怖片中的怪物給了他們噩夢。"
    },
    {
     "marks": [
@@ -542,7 +582,9 @@
     "n": 21,
     "pos": "n.",
     "word": "neighbor",
-    "zh": "鄰居（美式拼寫）"
+    "zh": "鄰居（美式拼寫）",
+    "example_en": "They were friendly with their next-door neighbor.",
+    "example_zh": "他們對隔壁鄰居很友好。"
    },
    {
     "marks": [
@@ -557,7 +599,9 @@
     "n": 22,
     "pos": "n.",
     "word": "regard",
-    "zh": "事項；問候；關心；尊重；致意"
+    "zh": "事項；問候；關心；尊重；致意",
+    "example_en": "She held her father in high regard and respected his advice.",
+    "example_zh": "她非常尊重她的父親，並尊重他的建議。"
    },
    {
     "marks": [
@@ -572,7 +616,9 @@
     "n": 23,
     "pos": "n.",
     "word": "shorts",
-    "zh": "短褲"
+    "zh": "短褲",
+    "example_en": "He wore shorts to stay cool in the summer heat.",
+    "example_zh": "他穿著短褲以在炎熱的夏季保持涼爽。"
    },
    {
     "marks": [
@@ -587,7 +633,9 @@
     "n": 24,
     "pos": "n.",
     "word": "skirt",
-    "zh": "裙子"
+    "zh": "裙子",
+    "example_en": "She twirled in her flowy skirt, feeling like a princess.",
+    "example_zh": "她穿著飄逸的裙子旋轉著，感覺自己像個公主。"
    },
    {
     "marks": [
@@ -602,7 +650,9 @@
     "n": 25,
     "pos": "n.",
     "word": "slipper",
-    "zh": "拖鞋"
+    "zh": "拖鞋",
+    "example_en": "He slipped on his comfortable slippers after a long day.",
+    "example_zh": "漫長的一天後，他穿上舒適的拖鞋。"
    },
    {
     "marks": [
@@ -617,7 +667,9 @@
     "n": 26,
     "pos": "n.",
     "word": "supply",
-    "zh": "生活用品；補給品"
+    "zh": "生活用品；補給品",
+    "example_en": "They stocked up on food and supplies for the camping trip.",
+    "example_zh": "他們為野營旅行儲備了食物和用品。"
    }
   ]
  }

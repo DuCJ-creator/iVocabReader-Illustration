@@ -147,6 +147,10 @@ footer.site { padding-top: 1rem; text-align: center; font-size: .75rem; color: v
 .vocab-list .w .pos { font-size: .875rem; font-style: italic; color: var(--dim); }
 .vocab-list .w .zh { display: block; font-size: .875rem; color: var(--dim); }
 .vocab-list svg { flex-shrink: 0; color: var(--accent); }
+.vocab-list .w .example { display: block; margin-top: .25rem; font-size: .875rem; }
+.vocab-list .w .example-zh { display: block; font-size: .8125rem; color: var(--dim); }
+.popover .example { margin: .35rem 0 0; font-size: .9rem; }
+.popover .example-zh { margin: .15rem 0 0; font-size: .85rem; color: var(--dim); }
 .done-box { margin-top: 1.5rem; border-radius: var(--radius); background: var(--surface-alt); padding: 1rem; text-align: center; }
 .done-box p { margin: 0; display: flex; align-items: center; justify-content: center; gap: .5rem; font-weight: 600; color: var(--accent); }
 .done-actions { margin-top: .75rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }

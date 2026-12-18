@@ -233,7 +233,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "extra",
-    "zh": "額外的"
+    "zh": "額外的",
+    "example_en": "She added an extra touch of creativity to her artwork.",
+    "example_zh": "她為她的作品增添了額外的創造力。"
    },
    {
     "marks": [
@@ -248,7 +250,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "hateful",
-    "zh": "可恨的；充滿憎恨的"
+    "zh": "可恨的；充滿憎恨的",
+    "example_en": "Spreading hateful messages only creates division and harm.",
+    "example_zh": "傳播仇恨資訊只會造成分裂和傷害。"
    },
    {
     "marks": [
@@ -263,7 +267,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "necessary",
-    "zh": "需要的"
+    "zh": "需要的",
+    "example_en": "Eating a balanced diet is necessary for good health.",
+    "example_zh": "均衡飲食對身體健康是必要的。"
    },
    {
     "marks": [
@@ -278,7 +284,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "plain",
-    "zh": "簡樸的；清楚的"
+    "zh": "簡樸的；清楚的",
+    "example_en": "The room was decorated in plain colors, creating a minimalist look.",
+    "example_zh": "房間以素色裝飾，營造出極簡主義的氛圍。"
    },
    {
     "marks": [
@@ -293,7 +301,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "playful",
-    "zh": "愛玩耍的；開玩笑的"
+    "zh": "愛玩耍的；開玩笑的",
+    "example_en": "The children were in a playful mood, running and laughing.",
+    "example_zh": "孩子們興致勃勃，邊跑邊笑。"
    },
    {
     "marks": [
@@ -308,7 +318,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "successful",
-    "zh": "成功的"
+    "zh": "成功的",
+    "example_en": "After years of hard work, she finally achieved a successful career.",
+    "example_zh": "經過多年的努力，她終於事業有成。"
    },
    {
     "marks": [
@@ -323,7 +335,9 @@
     "n": 7,
     "pos": "v.",
     "word": "aim",
-    "zh": "瞄準"
+    "zh": "瞄準",
+    "example_en": "He aimed carefully and hit the target with precision.",
+    "example_zh": "他仔細瞄準，精準命中。"
    },
    {
     "marks": [
@@ -338,7 +352,9 @@
     "n": 8,
     "pos": "v.",
     "word": "consider",
-    "zh": "考慮；認為"
+    "zh": "考慮；認為",
+    "example_en": "It's important to consider different perspectives before making a decision.",
+    "example_zh": "在做出決定之前考慮不同的觀點很重要。"
    },
    {
     "marks": [
@@ -353,7 +369,9 @@
     "n": 9,
     "pos": "v.",
     "word": "produce",
-    "zh": "製造；出產；產生"
+    "zh": "製造；出產；產生",
+    "example_en": "The farmer produced fresh vegetables from his garden.",
+    "example_zh": "農夫從他的花園裡種出新鮮蔬菜。"
    },
    {
     "marks": [
@@ -368,7 +386,9 @@
     "n": 10,
     "pos": "v.",
     "word": "stretch",
-    "zh": "舒展肢體"
+    "zh": "舒展肢體",
+    "example_en": "She did a few stretching exercises to loosen her muscles.",
+    "example_zh": "她做了一些伸展運動來放鬆肌肉。"
    },
    {
     "marks": [
@@ -383,7 +403,9 @@
     "n": 11,
     "pos": "prep.",
     "word": "plus",
-    "zh": "加（上）"
+    "zh": "加（上）",
+    "example_en": "Five plus five equals ten.",
+    "example_zh": "五加五等於十。"
    },
    {
     "marks": [
@@ -398,7 +420,9 @@
     "n": 12,
     "pos": "n.",
     "word": "choice",
-    "zh": "選擇"
+    "zh": "選擇",
+    "example_en": "She had a choice between two different paths to take.",
+    "example_zh": "她可以在兩條不同的道路之間做出選擇。"
    },
    {
     "marks": [
@@ -413,7 +437,9 @@
     "n": 13,
     "pos": "n.",
     "word": "cough",
-    "zh": "咳嗽"
+    "zh": "咳嗽",
+    "example_en": "She had a persistent cough that lasted for weeks.",
+    "example_zh": "她有持續數週的持續咳嗽。"
    },
    {
     "marks": [
@@ -428,7 +454,9 @@
     "n": 14,
     "pos": "n.",
     "word": "dawn",
-    "zh": "黎明"
+    "zh": "黎明",
+    "example_en": "The first light of dawn illuminated the horizon.",
+    "example_zh": "黎明的第一道曙光照亮了地平線。"
    },
    {
     "marks": [
@@ -443,7 +471,9 @@
     "n": 15,
     "pos": "n.",
     "word": "drag",
-    "zh": "拖曳；令人厭煩的人／事；累贅；阻力"
+    "zh": "拖曳；令人厭煩的人／事；累贅；阻力",
+    "example_en": "Having to work late every day is a drag.",
+    "example_zh": "每天都得加班實在很討厭。"
    },
    {
     "marks": [
@@ -458,7 +488,9 @@
     "n": 16,
     "pos": "n.",
     "word": "fox",
-    "zh": "狐狸"
+    "zh": "狐狸",
+    "example_en": "The cunning fox sneaked through the forest unnoticed.",
+    "example_zh": "狡猾的狐狸悄悄地穿過了森林。"
    },
    {
     "marks": [
@@ -473,7 +505,9 @@
     "n": 17,
     "pos": "n.",
     "word": "military",
-    "zh": "軍隊"
+    "zh": "軍隊",
+    "example_en": "He joined the military to serve his country.",
+    "example_zh": "他參軍為他的國家服務。"
    },
    {
     "marks": [
@@ -488,7 +522,9 @@
     "n": 18,
     "pos": "n.",
     "word": "nail",
-    "zh": "釘子；指甲"
+    "zh": "釘子；指甲",
+    "example_en": "She hammered the nail into the wooden board.",
+    "example_zh": "她把釘子釘進了木板。"
    },
    {
     "marks": [
@@ -503,7 +539,9 @@
     "n": 19,
     "pos": "n.",
     "word": "nest",
-    "zh": "巢"
+    "zh": "巢",
+    "example_en": "The bird built a nest high up in the tree.",
+    "example_zh": "這隻鳥在高高的樹上築了一個窩。"
    },
    {
     "marks": [
@@ -518,7 +556,9 @@
     "n": 20,
     "pos": "n.",
     "word": "nobody",
-    "zh": "無名小卒；沒有人"
+    "zh": "無名小卒；沒有人",
+    "example_en": "She rose from being a nobody to become a superstar.",
+    "example_zh": "她從無名小卒成長為超級巨星。"
    },
    {
     "marks": [
@@ -533,7 +573,9 @@
     "n": 21,
     "pos": "n.",
     "word": "painting",
-    "zh": "油畫"
+    "zh": "油畫",
+    "example_en": "The artist worked on a beautiful painting for months.",
+    "example_zh": "這位藝術家花了幾個月的時間來創作一幅美麗的畫作。"
    },
    {
     "marks": [
@@ -548,7 +590,9 @@
     "n": 22,
     "pos": "n.",
     "word": "possibility",
-    "zh": "可能性"
+    "zh": "可能性",
+    "example_en": "There is a possibility of rain later in the day.",
+    "example_zh": "今天晚些時候可能會下雨。"
    },
    {
     "marks": [
@@ -563,7 +607,9 @@
     "n": 23,
     "pos": "n.",
     "word": "potato",
-    "zh": "馬鈴薯"
+    "zh": "馬鈴薯",
+    "example_en": "She peeled the potato before cooking it.",
+    "example_zh": "她在煮土豆之前剝了皮。"
    },
    {
     "marks": [
@@ -578,7 +624,9 @@
     "n": 24,
     "pos": "n.",
     "word": "present",
-    "zh": "禮物"
+    "zh": "禮物",
+    "example_en": "She wrapped the present in colorful wrapping paper.",
+    "example_zh": "她用五顏六色的包裝紙把禮物包起來。"
    },
    {
     "marks": [
@@ -593,7 +641,9 @@
     "n": 25,
     "pos": "n.",
     "word": "tip",
-    "zh": "尖端；小費；建議"
+    "zh": "尖端；小費；建議",
+    "example_en": "He gave her a generous tip for her excellent service.",
+    "example_zh": "由於她出色的服務，他給了她慷慨的小費。"
    },
    {
     "marks": [
@@ -608,7 +658,9 @@
     "n": 26,
     "pos": "n.",
     "word": "towel",
-    "zh": "毛巾"
+    "zh": "毛巾",
+    "example_en": "She dried her hands with a soft towel after washing them.",
+    "example_zh": "洗完手後，她用柔軟的毛巾擦乾雙手。"
    }
   ]
  }

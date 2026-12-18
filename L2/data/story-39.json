@@ -234,7 +234,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "independent",
-    "zh": "獨立的"
+    "zh": "獨立的",
+    "example_en": "She was proud to be an independent woman, relying on herself for everything.",
+    "example_zh": "她以自己是一個獨立的女人為榮，什麼都靠自己。"
    },
    {
     "marks": [
@@ -249,7 +251,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "naked",
-    "zh": "裸體的"
+    "zh": "裸體的",
+    "example_en": "The artist created a sculpture of a naked figure, showcasing the beauty of the human form.",
+    "example_zh": "藝術家創作了一個裸體雕塑，展示了人體形態的美感。"
    },
    {
     "marks": [
@@ -264,7 +268,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "novel",
-    "zh": "新的；新奇的"
+    "zh": "新的；新奇的",
+    "example_en": "This disease is caused by a novel virus closely related to the one that causes AIDS.",
+    "example_zh": "這種疾病是由一種與導致愛滋病的病毒密切相關的新型病毒引起的。"
    },
    {
     "marks": [
@@ -279,7 +285,9 @@
     "n": 4,
     "pos": "v.",
     "word": "advance",
-    "zh": "推進；提升；貸（款）"
+    "zh": "推進；提升；貸（款）",
+    "example_en": "With careful planning and preparation, they were able to advance their project.",
+    "example_zh": "透過周密的計劃和準備，他們能夠推進他們的專案。"
    },
    {
     "marks": [
@@ -294,7 +302,9 @@
     "n": 5,
     "pos": "v.",
     "word": "babysit",
-    "zh": "當臨時保姆"
+    "zh": "當臨時保姆",
+    "example_en": "She offered to babysit her neighbor's children for the evening.",
+    "example_zh": "她提出晚上要照看鄰居的孩子。"
    },
    {
     "marks": [
@@ -309,7 +319,9 @@
     "n": 6,
     "pos": "v.",
     "word": "court",
-    "zh": "向……獻殷勤；追求；引誘；求婚；試圖得到"
+    "zh": "向……獻殷勤；追求；引誘；求婚；試圖得到",
+    "example_en": "As a politician he has often courted controversy.",
+    "example_zh": "作為政治人物，他常常招致爭議。"
    },
    {
     "marks": [
@@ -324,7 +336,9 @@
     "n": 7,
     "pos": "v.",
     "word": "cross",
-    "zh": "越過；渡過"
+    "zh": "越過；渡過",
+    "example_en": "They had to cross the bridge to reach the other side of the river.",
+    "example_zh": "他們必須過橋才能到達河的對岸。"
    },
    {
     "marks": [
@@ -339,7 +353,9 @@
     "n": 8,
     "pos": "v.",
     "word": "encourage",
-    "zh": "鼓勵；助長"
+    "zh": "鼓勵；助長",
+    "example_en": "My parents have always encouraged me in my choice of career.",
+    "example_zh": "我的父母一直在我的擇業方面給我鼓勵。"
    },
    {
     "marks": [
@@ -354,7 +370,9 @@
     "n": 9,
     "pos": "v.",
     "word": "fool",
-    "zh": "愚弄"
+    "zh": "愚弄",
+    "example_en": "He tried to fool his friends with a clever prank, but they quickly caught on to his tricks.",
+    "example_zh": "他試圖用一個聰明的惡作劇來愚弄他的朋友，但他們很快就識破了他的把戲。"
    },
    {
     "marks": [
@@ -369,7 +387,9 @@
     "n": 10,
     "pos": "v.",
     "word": "invite",
-    "zh": "邀請"
+    "zh": "邀請",
+    "example_en": "They decided to invite their friends over for a dinner party.",
+    "example_zh": "他們決定邀請他們的朋友過來參加晚宴。"
    },
    {
     "marks": [
@@ -384,7 +404,9 @@
     "n": 11,
     "pos": "v.",
     "word": "rock",
-    "zh": "搖動"
+    "zh": "搖動",
+    "example_en": "The musician rocked the stage with an energetic and captivating performance.",
+    "example_zh": "這位音樂家以充滿活力和迷人的表演震撼了舞臺。"
    },
    {
     "marks": [
@@ -399,7 +421,9 @@
     "n": 12,
     "pos": "v.",
     "word": "silence",
-    "zh": "使沈默；使啞口無言；使安靜"
+    "zh": "使沈默；使啞口無言；使安靜",
+    "example_en": "The teacher silenced the class by raising her hand.",
+    "example_zh": "老師舉手讓全班安靜下來。"
    },
    {
     "marks": [
@@ -414,7 +438,9 @@
     "n": 13,
     "pos": "v.",
     "word": "steam",
-    "zh": "蒸"
+    "zh": "蒸",
+    "example_en": "She steamed the vegetables to perfection, making them tender and delicious.",
+    "example_zh": "她把蔬菜蒸得恰到好處，又嫩又好吃。"
    },
    {
     "marks": [
@@ -429,7 +455,9 @@
     "n": 14,
     "pos": "v.",
     "word": "storm",
-    "zh": "猛攻"
+    "zh": "猛攻",
+    "example_en": "The protesters stormed the streets, demanding justice and change.",
+    "example_zh": "抗議者衝上街頭，要求正義和變革。"
    },
    {
     "marks": [
@@ -444,7 +472,9 @@
     "n": 15,
     "pos": "v.",
     "word": "toe",
-    "zh": "用腳尖走（或站）"
+    "zh": "用腳尖走（或站）",
+    "example_en": "He carefully toed the line, making sure not to cross it.",
+    "example_zh": "他小心翼翼地遵守這條線，確保不要越過它。"
    },
    {
     "marks": [
@@ -459,7 +489,9 @@
     "n": 16,
     "pos": "adv.",
     "word": "therefore",
-    "zh": "因此"
+    "zh": "因此",
+    "example_en": "Therefore, they concluded that it was necessary to take immediate action.",
+    "example_zh": "因此，他們得出結論，有必要立即採取行動。"
    },
    {
     "marks": [
@@ -474,7 +506,9 @@
     "n": 17,
     "pos": "adv.",
     "word": "wherever",
-    "zh": "無論什麼地方"
+    "zh": "無論什麼地方",
+    "example_en": "I will meet you wherever you are.",
+    "example_zh": "無論你在哪裡我都會遇見你。"
    },
    {
     "marks": [
@@ -489,7 +523,9 @@
     "n": 18,
     "pos": "n.",
     "word": "company",
-    "zh": "公司"
+    "zh": "公司",
+    "example_en": "He worked for a reputable company known for its high-quality products.",
+    "example_zh": "他曾在一家以高質量產品著稱的知名公司工作。"
    },
    {
     "marks": [
@@ -504,7 +540,9 @@
     "n": 19,
     "pos": "n.",
     "word": "culture",
-    "zh": "文化"
+    "zh": "文化",
+    "example_en": "They embraced the local culture and immersed themselves in the traditions.",
+    "example_zh": "他們擁抱當地文化，沉浸在傳統中。"
    },
    {
     "marks": [
@@ -519,7 +557,9 @@
     "n": 20,
     "pos": "n.",
     "word": "dragon",
-    "zh": "龍"
+    "zh": "龍",
+    "example_en": "The dragon was a mythical creature often depicted in legends and folklore.",
+    "example_zh": "龍是一種神話生物，經常出現在傳說和民間傳說中。"
    },
    {
     "marks": [
@@ -534,7 +574,9 @@
     "n": 21,
     "pos": "n.",
     "word": "drama",
-    "zh": "戲劇"
+    "zh": "戲劇",
+    "example_en": "The theater showcased a captivating drama that had the audience on the edge of their seats.",
+    "example_zh": "劇院上演了一場引人入勝的戲劇，讓觀眾坐在座位的邊緣。"
    },
    {
     "marks": [
@@ -549,7 +591,9 @@
     "n": 22,
     "pos": "n.",
     "word": "ladybird",
-    "zh": "瓢蟲"
+    "zh": "瓢蟲",
+    "example_en": "The little ladybird landed gently on the flower petal.",
+    "example_zh": "小瓢蟲輕輕落在花瓣上。"
    },
    {
     "marks": [
@@ -564,7 +608,9 @@
     "n": 23,
     "pos": "n.",
     "word": "mark",
-    "zh": "記號"
+    "zh": "記號",
+    "example_en": "He made a mark on the paper to indicate his signature.",
+    "example_zh": "他在紙上做了一個標記以表明他的簽名。"
    },
    {
     "marks": [
@@ -579,7 +625,9 @@
     "n": 24,
     "pos": "n.",
     "word": "owner",
-    "zh": "物主"
+    "zh": "物主",
+    "example_en": "The house's owner decided to renovate and make improvements.",
+    "example_zh": "房子的主人決定進行翻新和改善。"
    },
    {
     "marks": [
@@ -594,7 +642,9 @@
     "n": 25,
     "pos": "n.",
     "word": "prison",
-    "zh": "監獄"
+    "zh": "監獄",
+    "example_en": "He was sentenced to several years in prison for his crimes.",
+    "example_zh": "他因犯罪被判處數年徒刑。"
    },
    {
     "marks": [
@@ -609,7 +659,9 @@
     "n": 26,
     "pos": "n.",
     "word": "shower",
-    "zh": "陣雨；淋浴"
+    "zh": "陣雨；淋浴",
+    "example_en": "She took a refreshing shower to start her day.",
+    "example_zh": "她洗了個清爽的澡，開始了新的一天。"
    },
    {
     "marks": [
@@ -624,7 +676,9 @@
     "n": 27,
     "pos": "n.",
     "word": "steak",
-    "zh": "牛排"
+    "zh": "牛排",
+    "example_en": "They enjoyed a juicy steak cooked to perfection.",
+    "example_zh": "他們享用了煮得恰到好處的多汁牛排。"
    },
    {
     "marks": [
@@ -639,7 +693,9 @@
     "n": 28,
     "pos": "n.",
     "word": "subway",
-    "zh": "地鐵"
+    "zh": "地鐵",
+    "example_en": "They traveled by subway to avoid traffic and reach their destination faster.",
+    "example_zh": "他們乘坐地鐵出行是為了避開交通擁堵並更快地到達目的地。"
    },
    {
     "marks": [
@@ -654,7 +710,9 @@
     "n": 29,
     "pos": "n.",
     "word": "success",
-    "zh": "成功"
+    "zh": "成功",
+    "example_en": "Their hard work and dedication led to their success.",
+    "example_zh": "他們的辛勤工作和奉獻精神使他們取得了成功。"
    },
    {
     "marks": [
@@ -669,7 +727,9 @@
     "n": 30,
     "pos": "n.",
     "word": "suit",
-    "zh": "一套衣服；訴訟"
+    "zh": "一套衣服；訴訟",
+    "example_en": "He wore a tailored suit for the important business meeting.",
+    "example_zh": "他為重要的商務會議穿了一套量身定做的西裝。"
    }
   ]
  }

@@ -218,7 +218,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "believable",
-    "zh": "可信的"
+    "zh": "可信的",
+    "example_en": "The story was so well-written that it seemed believable.",
+    "example_zh": "這個故事寫得很好，看起來很可信。"
    },
    {
     "marks": [
@@ -233,7 +235,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "effective",
-    "zh": "有效的"
+    "zh": "有效的",
+    "example_en": "The new treatment proved to be effective in reducing pain.",
+    "example_zh": "事實證明，新療法可有效減輕疼痛。"
    },
    {
     "marks": [
@@ -248,7 +252,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "further",
-    "zh": "較遠的；另外的"
+    "zh": "較遠的；另外的",
+    "example_en": "We need to discuss further details before making a decision.",
+    "example_zh": "在做出決定之前，我們需要進一步討論細節。"
    },
    {
     "marks": [
@@ -263,7 +269,9 @@
     "n": 4,
     "pos": "v.",
     "word": "brief",
-    "zh": "簡報；作……的提要"
+    "zh": "簡報；作……的提要",
+    "example_en": "The lawyer will brief the client on the key details of the case before the trial.",
+    "example_zh": "律師會在開庭前向委託人簡要介紹案件的關鍵細節。"
    },
    {
     "marks": [
@@ -278,7 +286,9 @@
     "n": 5,
     "pos": "v.",
     "word": "choose",
-    "zh": "選擇；挑選"
+    "zh": "選擇；挑選",
+    "example_en": "You have to choose between the two options.",
+    "example_zh": "您必須在兩個選項之間做出選擇。"
    },
    {
     "marks": [
@@ -293,7 +303,9 @@
     "n": 6,
     "pos": "v.",
     "word": "collect",
-    "zh": "收集"
+    "zh": "收集",
+    "example_en": "She started to collect stamps as a hobby.",
+    "example_zh": "她開始把收集郵票作為一種愛好。"
    },
    {
     "marks": [
@@ -308,7 +320,9 @@
     "n": 7,
     "pos": "v.",
     "word": "compare",
-    "zh": "比較"
+    "zh": "比較",
+    "example_en": "Let's compare the prices before making a purchase.",
+    "example_zh": "讓我們在購買之前比較一下價格。"
    },
    {
     "marks": [
@@ -323,7 +337,9 @@
     "n": 8,
     "pos": "v.",
     "word": "indicate",
-    "zh": "指出"
+    "zh": "指出",
+    "example_en": "The sign clearly indicated the direction to the nearest exit.",
+    "example_zh": "標誌清楚地指示了最近出口的方向。"
    },
    {
     "marks": [
@@ -338,7 +354,9 @@
     "n": 9,
     "pos": "v.",
     "word": "knock",
-    "zh": "敲"
+    "zh": "敲",
+    "example_en": "He knocked on the door gently.",
+    "example_zh": "他輕輕敲了敲門。"
    },
    {
     "marks": [
@@ -353,7 +371,9 @@
     "n": 10,
     "pos": "v.",
     "word": "lower",
-    "zh": "放下；降低"
+    "zh": "放下；降低",
+    "example_en": "The company decided to lower the prices to attract more customers.",
+    "example_zh": "公司決定降低價格以吸引更多顧客。"
    },
    {
     "marks": [
@@ -368,7 +388,9 @@
     "n": 11,
     "pos": "v.",
     "word": "obey",
-    "zh": "服從"
+    "zh": "服從",
+    "example_en": "It's important to obey the rules and regulations.",
+    "example_zh": "遵守規章制度很重要。"
    },
    {
     "marks": [
@@ -383,7 +405,9 @@
     "n": 12,
     "pos": "v.",
     "word": "trap",
-    "zh": "設陷阱；困住"
+    "zh": "設陷阱；困住",
+    "example_en": "The spider quickly trapped the fly in its intricate web.",
+    "example_zh": "蜘蛛迅速將蒼蠅困在它錯綜複雜的網中。"
    },
    {
     "marks": [
@@ -398,7 +422,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "forward",
-    "zh": "向前地"
+    "zh": "向前地",
+    "example_en": "We are all looking forward to the upcoming holiday.",
+    "example_zh": "我們都在期待著即將到來的假期。"
    },
    {
     "marks": [
@@ -413,7 +439,9 @@
     "n": 14,
     "pos": "n.",
     "word": "carrot",
-    "zh": "胡蘿蔔"
+    "zh": "胡蘿蔔",
+    "example_en": "She enjoyed eating fresh carrots from the garden.",
+    "example_zh": "她喜歡吃花園裡新鮮的胡蘿蔔。"
    },
    {
     "marks": [
@@ -428,7 +456,9 @@
     "n": 15,
     "pos": "n.",
     "word": "chess",
-    "zh": "西洋棋"
+    "zh": "西洋棋",
+    "example_en": "They spent their free time playing chess.",
+    "example_zh": "他們在空閒時間下棋。"
    },
    {
     "marks": [
@@ -443,7 +473,9 @@
     "n": 16,
     "pos": "n.",
     "word": "cream",
-    "zh": "奶油"
+    "zh": "奶油",
+    "example_en": "The cake was topped with cream.",
+    "example_zh": "蛋糕上面覆蓋著一層奶油。"
    },
    {
     "marks": [
@@ -458,7 +490,9 @@
     "n": 17,
     "pos": "n.",
     "word": "flashlight",
-    "zh": "手電筒"
+    "zh": "手電筒",
+    "example_en": "He used a flashlight to navigate through the dark room.",
+    "example_zh": "他用手電筒在黑暗的房間裡導航。"
    },
    {
     "marks": [
@@ -473,7 +507,9 @@
     "n": 18,
     "pos": "n.",
     "word": "luck",
-    "zh": "好運；幸運"
+    "zh": "好運；幸運",
+    "example_en": "Good luck with your upcoming exam!",
+    "example_zh": "祝你即將到來的考試好運！"
    },
    {
     "marks": [
@@ -488,7 +524,9 @@
     "n": 19,
     "pos": "n.",
     "word": "pink",
-    "zh": "粉紅色"
+    "zh": "粉紅色",
+    "example_en": "She wore a pretty pink dress to the party.",
+    "example_zh": "她穿著一件漂亮的粉紅色連衣裙參加聚會。"
    },
    {
     "marks": [
@@ -503,7 +541,9 @@
     "n": 20,
     "pos": "n.",
     "word": "principle",
-    "zh": "原則；主義"
+    "zh": "原則；主義",
+    "example_en": "The decision was based on the principle of fairness.",
+    "example_zh": "該決定是基於公平原則。"
    },
    {
     "marks": [
@@ -518,7 +558,9 @@
     "n": 21,
     "pos": "n.",
     "word": "printer",
-    "zh": "印表機；印刷業者"
+    "zh": "印表機；印刷業者",
+    "example_en": "The printer ran out of ink, so we had to replace the cartridge.",
+    "example_zh": "印表機墨水用完了，所以我們不得不更換墨匣。"
    },
    {
     "marks": [
@@ -533,7 +575,9 @@
     "n": 22,
     "pos": "n.",
     "word": "purse",
-    "zh": "錢包"
+    "zh": "錢包",
+    "example_en": "She kept her keys and money in her purse.",
+    "example_zh": "她把鑰匙和錢放在錢包裡。"
    },
    {
     "marks": [
@@ -548,7 +592,9 @@
     "n": 23,
     "pos": "n.",
     "word": "puzzle",
-    "zh": "謎；謎題"
+    "zh": "謎；謎題",
+    "example_en": "They spent hours solving the challenging puzzle.",
+    "example_zh": "他們花了幾個小時來解決這個具有挑戰性的難題。"
    },
    {
     "marks": [
@@ -563,7 +609,9 @@
     "n": 24,
     "pos": "n.",
     "word": "steel",
-    "zh": "鋼"
+    "zh": "鋼",
+    "example_en": "The building was made of strong steel.",
+    "example_zh": "這座建築是用堅固的鋼材建造的。"
    },
    {
     "marks": [
@@ -578,7 +626,9 @@
     "n": 25,
     "pos": "n.",
     "word": "title",
-    "zh": "標題；頭銜"
+    "zh": "標題；頭銜",
+    "example_en": "She won the title of the champion in the competition.",
+    "example_zh": "她在比賽中獲得了冠軍的稱號。"
    },
    {
     "marks": [
@@ -593,7 +643,9 @@
     "n": 26,
     "pos": "n.",
     "word": "trick",
-    "zh": "詭計；戲法；惡作劇"
+    "zh": "詭計；戲法；惡作劇",
+    "example_en": "He performed a magic trick that amazed the audience.",
+    "example_zh": "他表演了一個令觀眾驚嘆的魔術。"
    }
   ]
  }

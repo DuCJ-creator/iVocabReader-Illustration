@@ -322,7 +322,10 @@
    "word": "ocean",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "海洋"
+   "gloss_zh": "海洋",
+   "example_en": "The Pacific Ocean is the largest ocean on Earth.",
+   "example_zh": "太平洋是地球上最大的海洋。",
+   "n": 1
   },
   {
    "para": 0,
@@ -332,7 +335,10 @@
    "word": "a / an",
    "pos": "determ.",
    "unit_id": "II-U19",
-   "gloss_zh": "一個"
+   "gloss_zh": "一個",
+   "example_en": "He bought a book.",
+   "example_zh": "他買了一本書。",
+   "n": 2
   },
   {
    "para": 0,
@@ -342,7 +348,10 @@
    "word": "and",
    "pos": "conj.",
    "unit_id": "II-U19",
-   "gloss_zh": "和;及"
+   "gloss_zh": "和;及",
+   "example_en": "She likes tea and coffee.",
+   "example_zh": "她喜歡喝茶和咖啡。",
+   "n": 23
   },
   {
    "para": 0,
@@ -352,7 +361,10 @@
    "word": "planet",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "行星"
+   "gloss_zh": "行星",
+   "example_en": "Earth is just one of many planets in our solar system.",
+   "example_zh": "地球只是我們太陽系中眾多行星中的一顆。",
+   "n": 9
   },
   {
    "para": 0,
@@ -362,7 +374,10 @@
    "word": "although",
    "pos": "conj.",
    "unit_id": "II-U19",
-   "gloss_zh": "雖然"
+   "gloss_zh": "雖然",
+   "example_en": "Although it rained, we had a great time.",
+   "example_zh": "雖然下雨了，但我們玩得很開心。",
+   "n": 19
   },
   {
    "para": 0,
@@ -372,7 +387,10 @@
    "word": "wild",
    "pos": "adj.",
    "unit_id": "II-U18",
-   "gloss_zh": "野生的"
+   "gloss_zh": "野生的",
+   "example_en": "We saw a wild boar while hiking in the forest.",
+   "example_zh": "我們在森林中遠足時看到了一頭野豬。",
+   "n": 12
   },
   {
    "para": 0,
@@ -382,7 +400,10 @@
    "word": "shrimp",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "蝦子"
+   "gloss_zh": "蝦子",
+   "example_en": "We ordered shrimp cocktail as an appetizer.",
+   "example_zh": "我們點了蝦尾酒作為開胃菜。",
+   "n": 9
   },
   {
    "para": 0,
@@ -392,7 +413,10 @@
    "word": "whale",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "鯨魚"
+   "gloss_zh": "鯨魚",
+   "example_en": "We saw a pod of whales breaching in the distance.",
+   "example_zh": "我們看到一群鯨魚在遠處跳出水面。",
+   "n": 11
   },
   {
    "para": 0,
@@ -402,7 +426,10 @@
    "word": "also",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "也"
+   "gloss_zh": "也",
+   "example_en": "She is also attending the meeting.",
+   "example_zh": "她也參加了會議。",
+   "n": 18
   },
   {
    "para": 0,
@@ -412,7 +439,10 @@
    "word": "plant",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "植物"
+   "gloss_zh": "植物",
+   "example_en": "The plant needs sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "n": 11
   },
   {
    "para": 0,
@@ -422,7 +452,10 @@
    "word": "actually",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "事實上"
+   "gloss_zh": "事實上",
+   "example_en": "She didn't actually see him leave.",
+   "example_zh": "她實際上沒有看到他離開。",
+   "n": 9
   },
   {
    "para": 0,
@@ -432,7 +465,10 @@
    "word": "almost",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "幾乎;差不多"
+   "gloss_zh": "幾乎;差不多",
+   "example_en": "We're almost there.",
+   "example_zh": "我們快到了。",
+   "n": 14
   },
   {
    "para": 0,
@@ -442,7 +478,10 @@
    "word": "a lot",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "大量;許多"
+   "gloss_zh": "大量;許多",
+   "example_en": "She has a lot of work to do.",
+   "example_zh": "她有很多工作要做。",
+   "n": 5
   },
   {
    "para": 0,
@@ -452,7 +491,10 @@
    "word": "do",
    "pos": "aux.",
    "unit_id": "II-U20",
-   "gloss_zh": "做"
+   "gloss_zh": "做",
+   "example_en": "Do you like ice cream?",
+   "example_zh": "你喜歡冰淇淋嗎？",
+   "n": 14
   },
   {
    "para": 0,
@@ -462,7 +504,10 @@
    "word": "but",
    "pos": "conj.",
    "unit_id": "II-U20",
-   "gloss_zh": "但是"
+   "gloss_zh": "但是",
+   "example_en": "She wanted to go, but she couldn't.",
+   "example_zh": "她想去，但她不能。",
+   "n": 10
   },
   {
    "para": 0,
@@ -472,7 +517,10 @@
    "word": "a little",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "少量;一點"
+   "gloss_zh": "少量;一點",
+   "example_en": "Could you add a little sugar, please?",
+   "example_zh": "請你加一點糖好嗎？",
+   "n": 4
   },
   {
    "para": 0,
@@ -482,7 +530,10 @@
    "word": "every",
    "pos": "determ.",
    "unit_id": "II-U20",
-   "gloss_zh": "每一個"
+   "gloss_zh": "每一個",
+   "example_en": "He goes to the gym every day.",
+   "example_zh": "他每天都去健身房。",
+   "n": 24
   },
   {
    "para": 0,
@@ -492,7 +543,10 @@
    "word": "about",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "關於"
+   "gloss_zh": "關於",
+   "example_en": "Let's talk about the plan.",
+   "example_zh": "我們來談談計劃。",
+   "n": 6
   },
   {
    "para": 1,
@@ -502,7 +556,10 @@
    "word": "scenery",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "風景"
+   "gloss_zh": "風景",
+   "example_en": "The scenery from the mountaintop was breathtaking.",
+   "example_zh": "從山頂上看到的景色令人驚嘆。",
+   "n": 2
   },
   {
    "para": 1,
@@ -512,7 +569,10 @@
    "word": "along",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "沿著"
+   "gloss_zh": "沿著",
+   "example_en": "They walked along the river.",
+   "example_zh": "他們沿著河走。",
+   "n": 15
   },
   {
    "para": 1,
@@ -522,7 +582,10 @@
    "word": "shore",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "岸邊"
+   "gloss_zh": "岸邊",
+   "example_en": "We collected seashells along the shore.",
+   "example_zh": "我們沿著海岸收集貝殼。",
+   "n": 8
   },
   {
    "para": 1,
@@ -532,7 +595,10 @@
    "word": "wave",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "波浪"
+   "gloss_zh": "波浪",
+   "example_en": "The waves crashed against the rocks with tremendous force.",
+   "example_zh": "波浪猛烈地撞擊著巖石。",
+   "n": 10
   },
   {
    "para": 1,
@@ -542,7 +608,10 @@
    "word": "against",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "反對"
+   "gloss_zh": "反對",
+   "example_en": "He leaned against the wall.",
+   "example_zh": "他靠在牆上。",
+   "n": 12
   },
   {
    "para": 1,
@@ -552,7 +621,10 @@
    "word": "rock",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "巖石"
+   "gloss_zh": "巖石",
+   "example_en": "We climbed to the top of the rock to get a better view.",
+   "example_zh": "我們爬到巖石頂上，以便觀賞更好的景色。",
+   "n": 20
   },
   {
    "para": 1,
@@ -562,7 +634,10 @@
    "word": "thunder",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "雷"
+   "gloss_zh": "雷",
+   "example_en": "The thunder rumbled ominously in the distance.",
+   "example_zh": "雷聲在遠處隆隆作響。",
+   "n": 2
   },
   {
    "para": 1,
@@ -572,7 +647,10 @@
    "word": "shine",
    "pos": "v.",
    "unit_id": "II-U17",
-   "gloss_zh": "發光;照耀"
+   "gloss_zh": "發光;照耀",
+   "example_en": "The sun shone brightly in the clear blue sky.",
+   "example_zh": "太陽在晴朗的藍天中燦爛照耀。",
+   "n": 7
   },
   {
    "para": 1,
@@ -582,7 +660,10 @@
    "word": "sky",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "天空"
+   "gloss_zh": "天空",
+   "example_en": "The sky was clear and filled with stars.",
+   "example_zh": "天空晴朗，星星點點。",
+   "n": 11
   },
   {
    "para": 1,
@@ -592,7 +673,10 @@
    "word": "above",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在…的上面"
+   "gloss_zh": "在…的上面",
+   "example_en": "The sun is above the horizon.",
+   "example_zh": "太陽在地平線上方。",
+   "n": 7
   },
   {
    "para": 1,
@@ -602,7 +686,10 @@
    "word": "sun",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "太陽"
+   "gloss_zh": "太陽",
+   "example_en": "The sun rose over the horizon, signaling the start of a new day.",
+   "example_zh": "太陽從地平線上升起，標誌著新的一天的開始。",
+   "n": 19
   },
   {
    "para": 1,
@@ -612,7 +699,10 @@
    "word": "sea",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "海"
+   "gloss_zh": "海",
+   "example_en": "We spent the day swimming and snorkeling in the sea.",
+   "example_zh": "我們整天在海裡遊泳和浮潛。",
+   "n": 3
   },
   {
    "para": 1,
@@ -622,7 +712,10 @@
    "word": "across",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在…的對面"
+   "gloss_zh": "在…的對面",
+   "example_en": "We walked across the bridge.",
+   "example_zh": "我們走過了橋。",
+   "n": 8
   },
   {
    "para": 1,
@@ -632,7 +725,10 @@
    "word": "turtle",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "烏龜"
+   "gloss_zh": "烏龜",
+   "example_en": "The turtle sunned itself on a rock by the pond.",
+   "example_zh": "烏龜在池塘邊的一塊巖石上曬太陽。",
+   "n": 6
   },
   {
    "para": 1,
@@ -642,7 +738,10 @@
    "word": "shark",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "鯊魚"
+   "gloss_zh": "鯊魚",
+   "example_en": "The shark swam gracefully through the ocean waters.",
+   "example_zh": "鯊魚在海洋中優雅地遊動。",
+   "n": 5
   },
   {
    "para": 1,
@@ -652,7 +751,10 @@
    "word": "below",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…下面"
+   "gloss_zh": "在…下面",
+   "example_en": "The temperature dropped below freezing.",
+   "example_zh": "溫度降到了冰點以下。",
+   "n": 4
   },
   {
    "para": 1,
@@ -662,7 +764,10 @@
    "word": "couple",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "對;雙"
+   "gloss_zh": "對;雙",
+   "example_en": "They spent a couple of hours at the museum.",
+   "example_zh": "他們在博物館呆了幾個小時。",
+   "n": 13
   },
   {
    "para": 1,
@@ -672,7 +777,10 @@
    "word": "behind",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…的後面"
+   "gloss_zh": "在…的後面",
+   "example_en": "He hid behind the tree.",
+   "example_zh": "他躲在樹後面。",
+   "n": 3
   },
   {
    "para": 1,
@@ -682,7 +790,10 @@
    "word": "stone",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "石頭"
+   "gloss_zh": "石頭",
+   "example_en": "We skipped stones across the surface of the lake.",
+   "example_zh": "我們在湖面上蹦石。",
+   "n": 17
   },
   {
    "para": 1,
@@ -692,7 +803,10 @@
    "word": "dozen",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "一打;十二個"
+   "gloss_zh": "一打;十二個",
+   "example_en": "He bought a dozen eggs.",
+   "example_zh": "他買了一打蛋。",
+   "n": 17
   },
   {
    "para": 1,
@@ -702,7 +816,10 @@
    "word": "among",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在...之中"
+   "gloss_zh": "在...之中",
+   "example_en": "He found his keys among the papers.",
+   "example_zh": "他在文件中找到了他的鑰匙。",
+   "n": 22
   },
   {
    "para": 1,
@@ -712,7 +829,10 @@
    "word": "each",
    "pos": "determ.",
    "unit_id": "II-U20",
-   "gloss_zh": "每個"
+   "gloss_zh": "每個",
+   "example_en": "Each student received a certificate.",
+   "example_zh": "每個學生都收到了證書。",
+   "n": 20
   },
   {
    "para": 1,
@@ -722,7 +842,10 @@
    "word": "drop",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "一滴"
+   "gloss_zh": "一滴",
+   "example_en": "There's a drop of water on the leaf.",
+   "example_zh": "葉子上有一滴水。",
+   "n": 18
   },
   {
    "para": 2,
@@ -732,7 +855,10 @@
    "word": "especially",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "特別地"
+   "gloss_zh": "特別地",
+   "example_en": "She loves flowers, especially roses.",
+   "example_zh": "她喜歡花，尤其是玫瑰。",
+   "n": 22
   },
   {
    "para": 2,
@@ -742,7 +868,10 @@
    "word": "pigeon",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "鴿子"
+   "gloss_zh": "鴿子",
+   "example_en": "Pigeons often gather in the city squares to feed.",
+   "example_zh": "鴿子經常聚集在城市廣場上覓食。",
+   "n": 7
   },
   {
    "para": 2,
@@ -752,7 +881,10 @@
    "word": "parrot",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "鸚鵡"
+   "gloss_zh": "鸚鵡",
+   "example_en": "The parrot mimicked the sound of the phone ringing.",
+   "example_zh": "鸚鵡模仿著電話鈴聲。",
+   "n": 4
   },
   {
    "para": 2,
@@ -762,7 +894,10 @@
    "word": "woods",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "樹林"
+   "gloss_zh": "樹林",
+   "example_en": "We went for a walk in the woods and enjoyed the peace and quiet.",
+   "example_zh": "我們在樹林裡散步，享受著寧靜。",
+   "n": 16
   },
   {
    "para": 2,
@@ -772,7 +907,10 @@
    "word": "swallow",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "燕子"
+   "gloss_zh": "燕子",
+   "example_en": "A swallow swooped down to catch insects in mid-air.",
+   "example_zh": "一隻燕子飛下來捉食空中的昆蟲。",
+   "n": 20
   },
   {
    "para": 2,
@@ -782,7 +920,10 @@
    "word": "pond",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "池塘"
+   "gloss_zh": "池塘",
+   "example_en": "There were ducks swimming in the pond.",
+   "example_zh": "池塘裡有鴨子在遊泳。",
+   "n": 14
   },
   {
    "para": 2,
@@ -792,7 +933,10 @@
    "word": "swan",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "天鵝"
+   "gloss_zh": "天鵝",
+   "example_en": "The swan glided gracefully across the lake.",
+   "example_zh": "天鵝在湖面上優雅地滑行。",
+   "n": 21
   },
   {
    "para": 2,
@@ -802,7 +946,10 @@
    "word": "beside",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…旁邊"
+   "gloss_zh": "在…旁邊",
+   "example_en": "She sat beside her friend.",
+   "example_zh": "她坐在她朋友的旁邊。",
+   "n": 5
   },
   {
    "para": 2,
@@ -812,7 +959,10 @@
    "word": "wing",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "翅膀"
+   "gloss_zh": "翅膀",
+   "example_en": "The bird spread its wings and took flight.",
+   "example_zh": "鳥展開了翅膀，飛了起來。",
+   "n": 13
   },
   {
    "para": 2,
@@ -822,7 +972,10 @@
    "word": "pet",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "寵物"
+   "gloss_zh": "寵物",
+   "example_en": "We adopted a cat from the animal shelter as a pet.",
+   "example_zh": "我們從動物收容所領養了一隻貓當寵物。",
+   "n": 5
   },
   {
    "para": 2,
@@ -832,7 +985,10 @@
    "word": "puppy",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "小狗"
+   "gloss_zh": "小狗",
+   "example_en": "The puppy chased its tail in circles.",
+   "example_zh": "小狗圍著自己的尾巴追逐。",
+   "n": 16
   },
   {
    "para": 2,
@@ -842,7 +998,10 @@
    "word": "rabbit",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "兔子"
+   "gloss_zh": "兔子",
+   "example_en": "We saw a rabbit hopping through the field.",
+   "example_zh": "我們看到一隻兔子在田野裡蹦跳。",
+   "n": 17
   },
   {
    "para": 2,
@@ -852,7 +1011,10 @@
    "word": "sand",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "沙子"
+   "gloss_zh": "沙子",
+   "example_en": "The children built sandcastles on the beach.",
+   "example_zh": "孩子們在沙灘上建造沙堡。",
+   "n": 1
   },
   {
    "para": 2,
@@ -862,7 +1024,10 @@
    "word": "pool",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "水池"
+   "gloss_zh": "水池",
+   "example_en": "Let's go for a swim in the pool to cool off.",
+   "example_zh": "讓我們去遊泳池遊泳，降溫一下。",
+   "n": 15
   },
   {
    "para": 2,
@@ -872,7 +1037,10 @@
    "word": "always",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "總是"
+   "gloss_zh": "總是",
+   "example_en": "She always arrives on time.",
+   "example_zh": "她總是準時到達。",
+   "n": 21
   },
   {
    "para": 2,
@@ -882,7 +1050,10 @@
    "word": "beyond",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "越過"
+   "gloss_zh": "越過",
+   "example_en": "Their knowledge goes beyond what is expected.",
+   "example_zh": "他們的知識超出了預期。",
+   "n": 8
   },
   {
    "para": 2,
@@ -892,7 +1063,10 @@
    "word": "plain",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "平原"
+   "gloss_zh": "平原",
+   "example_en": "The grassy plain stretched out as far as the eye could see.",
+   "example_zh": "草原一望無際。",
+   "n": 8
   },
   {
    "para": 2,
@@ -902,7 +1076,10 @@
    "word": "sheep",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "綿羊"
+   "gloss_zh": "綿羊",
+   "example_en": "The sheep grazed peacefully in the meadow.",
+   "example_zh": "綿羊在草地上平靜地吃草。",
+   "n": 6
   },
   {
    "para": 2,
@@ -912,7 +1089,10 @@
    "word": "spider",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "蜘蛛"
+   "gloss_zh": "蜘蛛",
+   "example_en": "She screamed when she saw a spider crawling up the wall.",
+   "example_zh": "當她看到一隻蜘蛛沿著牆爬行時尖叫了。",
+   "n": 15
   },
   {
    "para": 2,
@@ -922,7 +1102,10 @@
    "word": "between",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…之間"
+   "gloss_zh": "在…之間",
+   "example_en": "He stood between his two friends.",
+   "example_zh": "他站在他的兩個朋友之間。",
+   "n": 7
   },
   {
    "para": 2,
@@ -932,7 +1115,10 @@
    "word": "tree",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "樹"
+   "gloss_zh": "樹",
+   "example_en": "The tree provided shade from the hot sun.",
+   "example_zh": "樹木為炎熱的太陽提供了陰涼。",
+   "n": 4
   },
   {
    "para": 3,
@@ -942,7 +1128,10 @@
    "word": "river",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "河"
+   "gloss_zh": "河",
+   "example_en": "The river flowed gently through the valley.",
+   "example_zh": "河水穿過山谷輕輕地流淌。",
+   "n": 19
   },
   {
    "para": 3,
@@ -952,7 +1141,10 @@
    "word": "valley",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "山谷"
+   "gloss_zh": "山谷",
+   "example_en": "The valley was lush and green with vegetation.",
+   "example_zh": "山谷裡綠樹成蔭，草木蓊鬱。",
+   "n": 8
   },
   {
    "para": 3,
@@ -962,7 +1154,10 @@
    "word": "seed",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "種子"
+   "gloss_zh": "種子",
+   "example_en": "Plant the seeds in the soil and water them regularly.",
+   "example_zh": "把種子種在土裡，定期澆水。",
+   "n": 4
   },
   {
    "para": 3,
@@ -972,7 +1167,10 @@
    "word": "stream",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "溪流"
+   "gloss_zh": "溪流",
+   "example_en": "We followed the stream as it wound through the forest.",
+   "example_zh": "我們沿著小溪穿過森林。",
+   "n": 18
   },
   {
    "para": 3,
@@ -982,7 +1180,10 @@
    "word": "root",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "根"
+   "gloss_zh": "根",
+   "example_en": "The tree's roots spread out far beneath the surface.",
+   "example_zh": "樹的根在地表下廣泛地展開。",
+   "n": 21
   },
   {
    "para": 3,
@@ -992,7 +1193,10 @@
    "word": "pollution",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "汙染"
+   "gloss_zh": "汙染",
+   "example_en": "Pollution is a major environmental concern.",
+   "example_zh": "汙染是一個重大的環境問題。",
+   "n": 13
   },
   {
    "para": 3,
@@ -1002,7 +1206,10 @@
    "word": "pollute",
    "pos": "v.",
    "unit_id": "II-U16",
-   "gloss_zh": "汙染"
+   "gloss_zh": "汙染",
+   "example_en": "Factories often pollute the air and water.",
+   "example_zh": "工廠經常汙染空氣和水源。",
+   "n": 12
   },
   {
    "para": 3,
@@ -1012,7 +1219,10 @@
    "word": "everything",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "每件事情"
+   "gloss_zh": "每件事情",
+   "example_en": "She forgot to pack everything.",
+   "example_zh": "她忘記打包所有東西。",
+   "n": 26
   },
   {
    "para": 3,
@@ -1022,7 +1232,10 @@
    "word": "sink",
    "pos": "v.",
    "unit_id": "II-U17",
-   "gloss_zh": "下沈"
+   "gloss_zh": "下沈",
+   "example_en": "The boat began to sink after hitting a rock.",
+   "example_zh": "船撞到巖石後開始下沉。",
+   "n": 10
   },
   {
    "para": 3,
@@ -1032,7 +1245,10 @@
    "word": "because",
    "pos": "conj.",
    "unit_id": "II-U20",
-   "gloss_zh": "因為"
+   "gloss_zh": "因為",
+   "example_en": "He left because he was tired.",
+   "example_zh": "他離開是因為他累了。",
+   "n": 1
   },
   {
    "para": 3,
@@ -1042,7 +1258,10 @@
    "word": "everyone",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "每個"
+   "gloss_zh": "每個",
+   "example_en": "Everyone attended the meeting.",
+   "example_zh": "每個人都參加了會議。",
+   "n": 25
   },
   {
    "para": 3,
@@ -1052,7 +1271,10 @@
    "word": "even",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "甚至;連"
+   "gloss_zh": "甚至;連",
+   "example_en": "She can't even swim.",
+   "example_zh": "她甚至不會遊泳。",
+   "n": 23
   },
   {
    "para": 3,
@@ -1062,7 +1284,10 @@
    "word": "everywhere",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "到處"
+   "gloss_zh": "到處",
+   "example_en": "He searched everywhere for his keys.",
+   "example_zh": "他到處找他的鑰匙。",
+   "n": 27
   },
   {
    "para": 3,
@@ -1072,7 +1297,10 @@
    "word": "before",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…之前"
+   "gloss_zh": "在…之前",
+   "example_en": "Please arrive before 9 AM.",
+   "example_zh": "請在早上九點之前到達。",
+   "n": 2
   },
   {
    "para": 3,
@@ -1082,7 +1310,10 @@
    "word": "after",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在…以後(之後)"
+   "gloss_zh": "在…以後(之後)",
+   "example_en": "We went for a walk after dinner.",
+   "example_zh": "我們在晚餐後去散步。",
+   "n": 10
   },
   {
    "para": 3,
@@ -1092,7 +1323,10 @@
    "word": "again",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "再(一次)"
+   "gloss_zh": "再(一次)",
+   "example_en": "Can you say that again, please?",
+   "example_zh": "請你再說一次好嗎？",
+   "n": 11
   },
   {
    "para": 4,
@@ -1102,7 +1336,10 @@
    "word": "snake",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "蛇"
+   "gloss_zh": "蛇",
+   "example_en": "Be careful not to step on the snake in the grass.",
+   "example_zh": "小心別踩到草地上的蛇。",
+   "n": 13
   },
   {
    "para": 4,
@@ -1112,7 +1349,10 @@
    "word": "snail",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "蝸牛"
+   "gloss_zh": "蝸牛",
+   "example_en": "The snail moved slowly across the garden path.",
+   "example_zh": "蝸牛在花園小徑上緩慢移動。",
+   "n": 12
   },
   {
    "para": 4,
@@ -1122,7 +1362,10 @@
    "word": "worm",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "蠕蟲"
+   "gloss_zh": "蠕蟲",
+   "example_en": "The worm wriggled its way through the soil.",
+   "example_zh": "蠕蟲在泥土中扭動著身體。",
+   "n": 18
   },
   {
    "para": 4,
@@ -1132,7 +1375,10 @@
    "word": "at",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在…地點（時間）"
+   "gloss_zh": "在…地點（時間）",
+   "example_en": "They met at the park.",
+   "example_zh": "他們在公園裡見面。",
+   "n": 30
   },
   {
    "para": 4,
@@ -1142,7 +1388,10 @@
    "word": "anything",
    "pos": "n.",
    "unit_id": "II-U19",
-   "gloss_zh": "任何事情"
+   "gloss_zh": "任何事情",
+   "example_en": "Did you find anything interesting in the book?",
+   "example_zh": "你在書裡找到了什麼有趣的東西嗎？",
+   "n": 26
   },
   {
    "para": 4,
@@ -1152,7 +1401,10 @@
    "word": "anyone",
    "pos": "n.",
    "unit_id": "II-U19",
-   "gloss_zh": "任何人"
+   "gloss_zh": "任何人",
+   "example_en": "Is anyone home?",
+   "example_zh": "有人在家嗎？",
+   "n": 25
   },
   {
    "para": 4,
@@ -1162,7 +1414,10 @@
    "word": "anywhere",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "任何地方"
+   "gloss_zh": "任何地方",
+   "example_en": "I can't find my keys anywhere.",
+   "example_zh": "我找不到我的鑰匙了。",
+   "n": 27
   },
   {
    "para": 4,
@@ -1172,7 +1427,10 @@
    "word": "star",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "星星"
+   "gloss_zh": "星星",
+   "example_en": "We gazed up at the stars on a clear night.",
+   "example_zh": "我們在晴朗的夜晚仰望星空。",
+   "n": 16
   },
   {
    "para": 5,
@@ -1182,7 +1440,10 @@
    "word": "tail",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "尾巴"
+   "gloss_zh": "尾巴",
+   "example_en": "The cat flicked its tail impatiently.",
+   "example_zh": "貓不耐煩地搖動著尾巴。",
+   "n": 1
   },
   {
    "para": 5,
@@ -1192,7 +1453,10 @@
    "word": "as",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "像…一樣"
+   "gloss_zh": "像…一樣",
+   "example_en": "He worked as a teacher before.",
+   "example_zh": "他以前是個老師。",
+   "n": 29
   },
   {
    "para": 5,
@@ -1202,7 +1466,10 @@
    "word": "space",
    "pos": "n.",
    "unit_id": "II-U17",
-   "gloss_zh": "空間"
+   "gloss_zh": "空間",
+   "example_en": "Space exploration has led to many technological advances.",
+   "example_zh": "太空探索帶來了許多技術進步。",
+   "n": 14
   },
   {
    "para": 5,
@@ -1212,7 +1479,10 @@
    "word": "universe",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "宇宙"
+   "gloss_zh": "宇宙",
+   "example_en": "The universe is vast and full of mysteries.",
+   "example_zh": "宇宙浩瀚無垠，充滿著神秘。",
+   "n": 7
   },
   {
    "para": 6,
@@ -1222,7 +1492,10 @@
    "word": "by",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在...旁邊"
+   "gloss_zh": "在...旁邊",
+   "example_en": "He goes to work by bus.",
+   "example_zh": "他乘公車去上班。",
+   "n": 11
   },
   {
    "para": 6,
@@ -1232,7 +1505,10 @@
    "word": "aloud",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "大聲地"
+   "gloss_zh": "大聲地",
+   "example_en": "He read the book aloud.",
+   "example_zh": "他大聲讀書。",
+   "n": 16
   },
   {
    "para": 6,
@@ -1242,7 +1518,10 @@
    "word": "bundle",
    "pos": "n.",
    "unit_id": "II-U20",
-   "gloss_zh": "捆;捲"
+   "gloss_zh": "捆;捲",
+   "example_en": "She carried a bundle of firewood.",
+   "example_zh": "她拿著一捆木柴。",
+   "n": 9
   },
   {
    "para": 6,
@@ -1252,7 +1531,10 @@
    "word": "wood",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "木材"
+   "gloss_zh": "木材",
+   "example_en": "The cabin was nestled in the woods, surrounded by trees.",
+   "example_zh": "小屋坐落在樹林裡，被樹木環繞著。",
+   "n": 15
   },
   {
    "para": 7,
@@ -1262,7 +1544,10 @@
    "word": "around",
    "pos": "prep.",
    "unit_id": "II-U19",
-   "gloss_zh": "在…附近"
+   "gloss_zh": "在…附近",
+   "example_en": "He looked around the room.",
+   "example_zh": "他四處看了看房間。",
+   "n": 28
   },
   {
    "para": 7,
@@ -1272,7 +1557,10 @@
    "word": "world",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "世界"
+   "gloss_zh": "世界",
+   "example_en": "The world is a vast and diverse place.",
+   "example_zh": "世界是一個廣闊而多樣化的地方。",
+   "n": 17
   },
   {
    "para": 7,
@@ -1282,7 +1570,10 @@
    "word": "during",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "在…期間"
+   "gloss_zh": "在…期間",
+   "example_en": "They visited Paris during their vacation.",
+   "example_zh": "他們在度假期間參觀了巴黎。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1292,7 +1583,10 @@
    "word": "either",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "也(不)"
+   "gloss_zh": "也(不)",
+   "example_en": "You can have either tea or coffee.",
+   "example_zh": "你可以喝茶或咖啡。",
+   "n": 21
   },
   {
    "para": 7,
@@ -1302,7 +1596,10 @@
    "word": "a few",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "一些;幾個"
+   "gloss_zh": "一些;幾個",
+   "example_en": "She has a few friends.",
+   "example_zh": "她有一些朋友。",
+   "n": 3
   },
   {
    "para": 7,
@@ -1312,7 +1609,10 @@
    "word": "down",
    "pos": "adv.",
    "unit_id": "II-U20",
-   "gloss_zh": "向下"
+   "gloss_zh": "向下",
+   "example_en": "The cat jumped down from the table.",
+   "example_zh": "貓從桌子上跳了下來。",
+   "n": 15
   },
   {
    "para": 7,
@@ -1322,7 +1622,10 @@
    "word": "any",
    "pos": "adj.",
    "unit_id": "II-U19",
-   "gloss_zh": "任何一個"
+   "gloss_zh": "任何一個",
+   "example_en": "Do you have any questions?",
+   "example_zh": "你有什麼問題嗎？",
+   "n": 24
   },
   {
    "para": 7,
@@ -1332,7 +1635,10 @@
    "word": "away",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "離開"
+   "gloss_zh": "離開",
+   "example_en": "She walked away from the argument.",
+   "example_zh": "她從爭論中走開了。",
+   "n": 1
   },
   {
    "para": 7,
@@ -1342,7 +1648,10 @@
    "word": "waterfalls",
    "pos": "n.",
    "unit_id": "II-U18",
-   "gloss_zh": "瀑布"
+   "gloss_zh": "瀑布",
+   "example_en": "We hiked to the waterfalls and took some amazing photos.",
+   "example_zh": "我們遠足到瀑布邊，拍了一些驚人的照片。",
+   "n": 9
   },
   {
    "para": 7,
@@ -1352,7 +1661,10 @@
    "word": "besides",
    "pos": "adv./prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "此外;除...之外"
+   "gloss_zh": "此外;除...之外",
+   "example_en": "Besides, it's too late to change our plans now.",
+   "example_zh": "再說了，現在改變我們的計劃太晚了。",
+   "n": 6
   },
   {
    "para": 7,
@@ -1362,7 +1674,10 @@
    "word": "plant",
    "pos": "v.",
    "unit_id": "II-U16",
-   "gloss_zh": "栽種"
+   "gloss_zh": "栽種",
+   "example_en": "We decided to plant some flowers in the garden.",
+   "example_zh": "我們決定在花園裡種些花。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1372,7 +1687,10 @@
    "word": "except",
    "pos": "prep.",
    "unit_id": "II-U20",
-   "gloss_zh": "除…之外"
+   "gloss_zh": "除…之外",
+   "example_en": "Everyone went except for John.",
+   "example_zh": "除了約翰以外，每個人都去了。",
+   "n": 28
   },
   {
    "para": 7,
@@ -1382,7 +1700,10 @@
    "word": "altogether",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "全部;合計"
+   "gloss_zh": "全部;合計",
+   "example_en": "Altogether, it was a successful event.",
+   "example_zh": "總的來說，這是一次成功的活動。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1392,7 +1713,10 @@
    "word": "already",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "已經"
+   "gloss_zh": "已經",
+   "example_en": "He has already finished his homework.",
+   "example_zh": "他已經完成了他的作業。",
+   "n": 17
   },
   {
    "para": 7,
@@ -1402,7 +1726,10 @@
    "word": "ahead",
    "pos": "adv.",
    "unit_id": "II-U19",
-   "gloss_zh": "向前"
+   "gloss_zh": "向前",
+   "example_en": "Let's plan ahead for the trip.",
+   "example_zh": "讓我們提前計劃這次旅行。",
+   "n": 13
   },
   {
    "para": 7,
@@ -1412,7 +1739,1212 @@
    "word": "could",
    "pos": "aux.",
    "unit_id": "II-U20",
-   "gloss_zh": "能;可以"
+   "gloss_zh": "能;可以",
+   "example_en": "Could you please pass the salt?",
+   "example_zh": "你可以請遞一下鹽嗎？",
+   "n": 12
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "II-U16",
+   "n": 1,
+   "word": "ocean",
+   "pos": "n.",
+   "gloss_zh": "海洋",
+   "example_en": "The Pacific Ocean is the largest ocean on Earth.",
+   "example_zh": "太平洋是地球上最大的海洋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 2,
+   "word": "ox",
+   "pos": "n.",
+   "gloss_zh": "公牛",
+   "example_en": "The ox pulled the plow through the field.",
+   "example_zh": "牛在田地裡拉著犁。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 3,
+   "word": "panda",
+   "pos": "n.",
+   "gloss_zh": "貓熊",
+   "example_en": "Pandas are native to China and are a symbol of conservation.",
+   "example_zh": "大熊貓是中國的特有物種，也是保育的象徵。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 4,
+   "word": "parrot",
+   "pos": "n.",
+   "gloss_zh": "鸚鵡",
+   "example_en": "The parrot mimicked the sound of the phone ringing.",
+   "example_zh": "鸚鵡模仿著電話鈴聲。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 5,
+   "word": "pet",
+   "pos": "n.",
+   "gloss_zh": "寵物",
+   "example_en": "We adopted a cat from the animal shelter as a pet.",
+   "example_zh": "我們從動物收容所領養了一隻貓當寵物。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 6,
+   "word": "pig",
+   "pos": "n.",
+   "gloss_zh": "豬",
+   "example_en": "The pig wallowed happily in the mud.",
+   "example_zh": "豬高興地在泥濘中打滾。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 7,
+   "word": "pigeon",
+   "pos": "n.",
+   "gloss_zh": "鴿子",
+   "example_en": "Pigeons often gather in the city squares to feed.",
+   "example_zh": "鴿子經常聚集在城市廣場上覓食。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 8,
+   "word": "plain",
+   "pos": "n.",
+   "gloss_zh": "平原",
+   "example_en": "The grassy plain stretched out as far as the eye could see.",
+   "example_zh": "草原一望無際。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 9,
+   "word": "planet",
+   "pos": "n.",
+   "gloss_zh": "行星",
+   "example_en": "Earth is just one of many planets in our solar system.",
+   "example_zh": "地球只是我們太陽系中眾多行星中的一顆。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 10,
+   "word": "plant",
+   "pos": "v.",
+   "gloss_zh": "栽種",
+   "example_en": "We decided to plant some flowers in the garden.",
+   "example_zh": "我們決定在花園裡種些花。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 11,
+   "word": "plant",
+   "pos": "n.",
+   "gloss_zh": "植物",
+   "example_en": "The plant needs sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 12,
+   "word": "pollute",
+   "pos": "v.",
+   "gloss_zh": "汙染",
+   "example_en": "Factories often pollute the air and water.",
+   "example_zh": "工廠經常汙染空氣和水源。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 13,
+   "word": "pollution",
+   "pos": "n.",
+   "gloss_zh": "汙染",
+   "example_en": "Pollution is a major environmental concern.",
+   "example_zh": "汙染是一個重大的環境問題。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 14,
+   "word": "pond",
+   "pos": "n.",
+   "gloss_zh": "池塘",
+   "example_en": "There were ducks swimming in the pond.",
+   "example_zh": "池塘裡有鴨子在遊泳。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 15,
+   "word": "pool",
+   "pos": "n.",
+   "gloss_zh": "水池",
+   "example_en": "Let's go for a swim in the pool to cool off.",
+   "example_zh": "讓我們去遊泳池遊泳，降溫一下。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 16,
+   "word": "puppy",
+   "pos": "n.",
+   "gloss_zh": "小狗",
+   "example_en": "The puppy chased its tail in circles.",
+   "example_zh": "小狗圍著自己的尾巴追逐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 17,
+   "word": "rabbit",
+   "pos": "n.",
+   "gloss_zh": "兔子",
+   "example_en": "We saw a rabbit hopping through the field.",
+   "example_zh": "我們看到一隻兔子在田野裡蹦跳。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 18,
+   "word": "rat",
+   "pos": "n.",
+   "gloss_zh": "老鼠",
+   "example_en": "I saw a rat scurrying along the subway tracks.",
+   "example_zh": "我看到一隻老鼠在地鐵軌道上躥動。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 19,
+   "word": "river",
+   "pos": "n.",
+   "gloss_zh": "河",
+   "example_en": "The river flowed gently through the valley.",
+   "example_zh": "河水穿過山谷輕輕地流淌。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 20,
+   "word": "rock",
+   "pos": "n.",
+   "gloss_zh": "巖石",
+   "example_en": "We climbed to the top of the rock to get a better view.",
+   "example_zh": "我們爬到巖石頂上，以便觀賞更好的景色。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 21,
+   "word": "root",
+   "pos": "n.",
+   "gloss_zh": "根",
+   "example_en": "The tree's roots spread out far beneath the surface.",
+   "example_zh": "樹的根在地表下廣泛地展開。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U16",
+   "n": 22,
+   "word": "rose",
+   "pos": "n.",
+   "gloss_zh": "玫瑰花",
+   "example_en": "She smelled the fragrance of the roses in the garden.",
+   "example_zh": "她聞到了花園裡玫瑰的香氣。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 1,
+   "word": "sand",
+   "pos": "n.",
+   "gloss_zh": "沙子",
+   "example_en": "The children built sandcastles on the beach.",
+   "example_zh": "孩子們在沙灘上建造沙堡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 2,
+   "word": "scenery",
+   "pos": "n.",
+   "gloss_zh": "風景",
+   "example_en": "The scenery from the mountaintop was breathtaking.",
+   "example_zh": "從山頂上看到的景色令人驚嘆。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 3,
+   "word": "sea",
+   "pos": "n.",
+   "gloss_zh": "海",
+   "example_en": "We spent the day swimming and snorkeling in the sea.",
+   "example_zh": "我們整天在海裡遊泳和浮潛。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 4,
+   "word": "seed",
+   "pos": "n.",
+   "gloss_zh": "種子",
+   "example_en": "Plant the seeds in the soil and water them regularly.",
+   "example_zh": "把種子種在土裡，定期澆水。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 5,
+   "word": "shark",
+   "pos": "n.",
+   "gloss_zh": "鯊魚",
+   "example_en": "The shark swam gracefully through the ocean waters.",
+   "example_zh": "鯊魚在海洋中優雅地遊動。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 6,
+   "word": "sheep",
+   "pos": "n.",
+   "gloss_zh": "綿羊",
+   "example_en": "The sheep grazed peacefully in the meadow.",
+   "example_zh": "綿羊在草地上平靜地吃草。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 7,
+   "word": "shine",
+   "pos": "v.",
+   "gloss_zh": "發光;照耀",
+   "example_en": "The sun shone brightly in the clear blue sky.",
+   "example_zh": "太陽在晴朗的藍天中燦爛照耀。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 8,
+   "word": "shore",
+   "pos": "n.",
+   "gloss_zh": "岸邊",
+   "example_en": "We collected seashells along the shore.",
+   "example_zh": "我們沿著海岸收集貝殼。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 9,
+   "word": "shrimp",
+   "pos": "n.",
+   "gloss_zh": "蝦子",
+   "example_en": "We ordered shrimp cocktail as an appetizer.",
+   "example_zh": "我們點了蝦尾酒作為開胃菜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 10,
+   "word": "sink",
+   "pos": "v.",
+   "gloss_zh": "下沈",
+   "example_en": "The boat began to sink after hitting a rock.",
+   "example_zh": "船撞到巖石後開始下沉。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 11,
+   "word": "sky",
+   "pos": "n.",
+   "gloss_zh": "天空",
+   "example_en": "The sky was clear and filled with stars.",
+   "example_zh": "天空晴朗，星星點點。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 12,
+   "word": "snail",
+   "pos": "n.",
+   "gloss_zh": "蝸牛",
+   "example_en": "The snail moved slowly across the garden path.",
+   "example_zh": "蝸牛在花園小徑上緩慢移動。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 13,
+   "word": "snake",
+   "pos": "n.",
+   "gloss_zh": "蛇",
+   "example_en": "Be careful not to step on the snake in the grass.",
+   "example_zh": "小心別踩到草地上的蛇。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 14,
+   "word": "space",
+   "pos": "n.",
+   "gloss_zh": "空間",
+   "example_en": "Space exploration has led to many technological advances.",
+   "example_zh": "太空探索帶來了許多技術進步。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 15,
+   "word": "spider",
+   "pos": "n.",
+   "gloss_zh": "蜘蛛",
+   "example_en": "She screamed when she saw a spider crawling up the wall.",
+   "example_zh": "當她看到一隻蜘蛛沿著牆爬行時尖叫了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 16,
+   "word": "star",
+   "pos": "n.",
+   "gloss_zh": "星星",
+   "example_en": "We gazed up at the stars on a clear night.",
+   "example_zh": "我們在晴朗的夜晚仰望星空。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 17,
+   "word": "stone",
+   "pos": "n.",
+   "gloss_zh": "石頭",
+   "example_en": "We skipped stones across the surface of the lake.",
+   "example_zh": "我們在湖面上蹦石。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 18,
+   "word": "stream",
+   "pos": "n.",
+   "gloss_zh": "溪流",
+   "example_en": "We followed the stream as it wound through the forest.",
+   "example_zh": "我們沿著小溪穿過森林。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 19,
+   "word": "sun",
+   "pos": "n.",
+   "gloss_zh": "太陽",
+   "example_en": "The sun rose over the horizon, signaling the start of a new day.",
+   "example_zh": "太陽從地平線上升起，標誌著新的一天的開始。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 20,
+   "word": "swallow",
+   "pos": "n.",
+   "gloss_zh": "燕子",
+   "example_en": "A swallow swooped down to catch insects in mid-air.",
+   "example_zh": "一隻燕子飛下來捉食空中的昆蟲。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U17",
+   "n": 21,
+   "word": "swan",
+   "pos": "n.",
+   "gloss_zh": "天鵝",
+   "example_en": "The swan glided gracefully across the lake.",
+   "example_zh": "天鵝在湖面上優雅地滑行。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 1,
+   "word": "tail",
+   "pos": "n.",
+   "gloss_zh": "尾巴",
+   "example_en": "The cat flicked its tail impatiently.",
+   "example_zh": "貓不耐煩地搖動著尾巴。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 2,
+   "word": "thunder",
+   "pos": "n.",
+   "gloss_zh": "雷",
+   "example_en": "The thunder rumbled ominously in the distance.",
+   "example_zh": "雷聲在遠處隆隆作響。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 3,
+   "word": "tiger",
+   "pos": "n.",
+   "gloss_zh": "老虎",
+   "example_en": "The tiger prowled through the jungle, searching for prey.",
+   "example_zh": "老虎在叢林中徘徊，尋找獵物。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 4,
+   "word": "tree",
+   "pos": "n.",
+   "gloss_zh": "樹",
+   "example_en": "The tree provided shade from the hot sun.",
+   "example_zh": "樹木為炎熱的太陽提供了陰涼。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 5,
+   "word": "turkey",
+   "pos": "n.",
+   "gloss_zh": "火雞",
+   "example_en": "We had roast turkey for Thanksgiving dinner.",
+   "example_zh": "感恩節晚餐我們吃了烤火雞。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 6,
+   "word": "turtle",
+   "pos": "n.",
+   "gloss_zh": "烏龜",
+   "example_en": "The turtle sunned itself on a rock by the pond.",
+   "example_zh": "烏龜在池塘邊的一塊巖石上曬太陽。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 7,
+   "word": "universe",
+   "pos": "n.",
+   "gloss_zh": "宇宙",
+   "example_en": "The universe is vast and full of mysteries.",
+   "example_zh": "宇宙浩瀚無垠，充滿著神秘。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 8,
+   "word": "valley",
+   "pos": "n.",
+   "gloss_zh": "山谷",
+   "example_en": "The valley was lush and green with vegetation.",
+   "example_zh": "山谷裡綠樹成蔭，草木蓊鬱。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 9,
+   "word": "waterfalls",
+   "pos": "n.",
+   "gloss_zh": "瀑布",
+   "example_en": "We hiked to the waterfalls and took some amazing photos.",
+   "example_zh": "我們遠足到瀑布邊，拍了一些驚人的照片。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 10,
+   "word": "wave",
+   "pos": "n.",
+   "gloss_zh": "波浪",
+   "example_en": "The waves crashed against the rocks with tremendous force.",
+   "example_zh": "波浪猛烈地撞擊著巖石。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 11,
+   "word": "whale",
+   "pos": "n.",
+   "gloss_zh": "鯨魚",
+   "example_en": "We saw a pod of whales breaching in the distance.",
+   "example_zh": "我們看到一群鯨魚在遠處跳出水面。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 12,
+   "word": "wild",
+   "pos": "adj.",
+   "gloss_zh": "野生的",
+   "example_en": "We saw a wild boar while hiking in the forest.",
+   "example_zh": "我們在森林中遠足時看到了一頭野豬。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 13,
+   "word": "wing",
+   "pos": "n.",
+   "gloss_zh": "翅膀",
+   "example_en": "The bird spread its wings and took flight.",
+   "example_zh": "鳥展開了翅膀，飛了起來。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 14,
+   "word": "wolf",
+   "pos": "n.",
+   "gloss_zh": "野狼",
+   "example_en": "The lone wolf howled at the full moon.",
+   "example_zh": "孤獨的狼對著滿月嚎叫。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 15,
+   "word": "wood",
+   "pos": "n.",
+   "gloss_zh": "木材",
+   "example_en": "The cabin was nestled in the woods, surrounded by trees.",
+   "example_zh": "小屋坐落在樹林裡，被樹木環繞著。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 16,
+   "word": "woods",
+   "pos": "n.",
+   "gloss_zh": "樹林",
+   "example_en": "We went for a walk in the woods and enjoyed the peace and quiet.",
+   "example_zh": "我們在樹林裡散步，享受著寧靜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 17,
+   "word": "world",
+   "pos": "n.",
+   "gloss_zh": "世界",
+   "example_en": "The world is a vast and diverse place.",
+   "example_zh": "世界是一個廣闊而多樣化的地方。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 18,
+   "word": "worm",
+   "pos": "n.",
+   "gloss_zh": "蠕蟲",
+   "example_en": "The worm wriggled its way through the soil.",
+   "example_zh": "蠕蟲在泥土中扭動著身體。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U18",
+   "n": 19,
+   "word": "zebra",
+   "pos": "n.",
+   "gloss_zh": "斑馬",
+   "example_en": "We saw a herd of zebras grazing on the savannah.",
+   "example_zh": "我們看到一群斑馬在大草原上吃草。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 1,
+   "word": "away",
+   "pos": "adv.",
+   "gloss_zh": "離開",
+   "example_en": "She walked away from the argument.",
+   "example_zh": "她從爭論中走開了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 2,
+   "word": "a / an",
+   "pos": "determ.",
+   "gloss_zh": "一個",
+   "example_en": "He bought a book.",
+   "example_zh": "他買了一本書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 3,
+   "word": "a few",
+   "pos": "adv.",
+   "gloss_zh": "一些;幾個",
+   "example_en": "She has a few friends.",
+   "example_zh": "她有一些朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 4,
+   "word": "a little",
+   "pos": "adv.",
+   "gloss_zh": "少量;一點",
+   "example_en": "Could you add a little sugar, please?",
+   "example_zh": "請你加一點糖好嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 5,
+   "word": "a lot",
+   "pos": "adv.",
+   "gloss_zh": "大量;許多",
+   "example_en": "She has a lot of work to do.",
+   "example_zh": "她有很多工作要做。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 6,
+   "word": "about",
+   "pos": "prep.",
+   "gloss_zh": "關於",
+   "example_en": "Let's talk about the plan.",
+   "example_zh": "我們來談談計劃。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 7,
+   "word": "above",
+   "pos": "prep.",
+   "gloss_zh": "在…的上面",
+   "example_en": "The sun is above the horizon.",
+   "example_zh": "太陽在地平線上方。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 8,
+   "word": "across",
+   "pos": "prep.",
+   "gloss_zh": "在…的對面",
+   "example_en": "We walked across the bridge.",
+   "example_zh": "我們走過了橋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 9,
+   "word": "actually",
+   "pos": "adv.",
+   "gloss_zh": "事實上",
+   "example_en": "She didn't actually see him leave.",
+   "example_zh": "她實際上沒有看到他離開。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 10,
+   "word": "after",
+   "pos": "prep.",
+   "gloss_zh": "在…以後(之後)",
+   "example_en": "We went for a walk after dinner.",
+   "example_zh": "我們在晚餐後去散步。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 11,
+   "word": "again",
+   "pos": "adv.",
+   "gloss_zh": "再(一次)",
+   "example_en": "Can you say that again, please?",
+   "example_zh": "請你再說一次好嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 12,
+   "word": "against",
+   "pos": "prep.",
+   "gloss_zh": "反對",
+   "example_en": "He leaned against the wall.",
+   "example_zh": "他靠在牆上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 13,
+   "word": "ahead",
+   "pos": "adv.",
+   "gloss_zh": "向前",
+   "example_en": "Let's plan ahead for the trip.",
+   "example_zh": "讓我們提前計劃這次旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 14,
+   "word": "almost",
+   "pos": "adv.",
+   "gloss_zh": "幾乎;差不多",
+   "example_en": "We're almost there.",
+   "example_zh": "我們快到了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 15,
+   "word": "along",
+   "pos": "prep.",
+   "gloss_zh": "沿著",
+   "example_en": "They walked along the river.",
+   "example_zh": "他們沿著河走。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 16,
+   "word": "aloud",
+   "pos": "adv.",
+   "gloss_zh": "大聲地",
+   "example_en": "He read the book aloud.",
+   "example_zh": "他大聲讀書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 17,
+   "word": "already",
+   "pos": "adv.",
+   "gloss_zh": "已經",
+   "example_en": "He has already finished his homework.",
+   "example_zh": "他已經完成了他的作業。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 18,
+   "word": "also",
+   "pos": "adv.",
+   "gloss_zh": "也",
+   "example_en": "She is also attending the meeting.",
+   "example_zh": "她也參加了會議。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 19,
+   "word": "although",
+   "pos": "conj.",
+   "gloss_zh": "雖然",
+   "example_en": "Although it rained, we had a great time.",
+   "example_zh": "雖然下雨了，但我們玩得很開心。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 20,
+   "word": "altogether",
+   "pos": "adv.",
+   "gloss_zh": "全部;合計",
+   "example_en": "Altogether, it was a successful event.",
+   "example_zh": "總的來說，這是一次成功的活動。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 21,
+   "word": "always",
+   "pos": "adv.",
+   "gloss_zh": "總是",
+   "example_en": "She always arrives on time.",
+   "example_zh": "她總是準時到達。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 22,
+   "word": "among",
+   "pos": "prep.",
+   "gloss_zh": "在...之中",
+   "example_en": "He found his keys among the papers.",
+   "example_zh": "他在文件中找到了他的鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 23,
+   "word": "and",
+   "pos": "conj.",
+   "gloss_zh": "和;及",
+   "example_en": "She likes tea and coffee.",
+   "example_zh": "她喜歡喝茶和咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 24,
+   "word": "any",
+   "pos": "adj.",
+   "gloss_zh": "任何一個",
+   "example_en": "Do you have any questions?",
+   "example_zh": "你有什麼問題嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 25,
+   "word": "anyone",
+   "pos": "n.",
+   "gloss_zh": "任何人",
+   "example_en": "Is anyone home?",
+   "example_zh": "有人在家嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 26,
+   "word": "anything",
+   "pos": "n.",
+   "gloss_zh": "任何事情",
+   "example_en": "Did you find anything interesting in the book?",
+   "example_zh": "你在書裡找到了什麼有趣的東西嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 27,
+   "word": "anywhere",
+   "pos": "adv.",
+   "gloss_zh": "任何地方",
+   "example_en": "I can't find my keys anywhere.",
+   "example_zh": "我找不到我的鑰匙了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 28,
+   "word": "around",
+   "pos": "prep.",
+   "gloss_zh": "在…附近",
+   "example_en": "He looked around the room.",
+   "example_zh": "他四處看了看房間。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 29,
+   "word": "as",
+   "pos": "adv.",
+   "gloss_zh": "像…一樣",
+   "example_en": "He worked as a teacher before.",
+   "example_zh": "他以前是個老師。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 30,
+   "word": "at",
+   "pos": "prep.",
+   "gloss_zh": "在…地點（時間）",
+   "example_en": "They met at the park.",
+   "example_zh": "他們在公園裡見面。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 1,
+   "word": "because",
+   "pos": "conj.",
+   "gloss_zh": "因為",
+   "example_en": "He left because he was tired.",
+   "example_zh": "他離開是因為他累了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 2,
+   "word": "before",
+   "pos": "adv.",
+   "gloss_zh": "在…之前",
+   "example_en": "Please arrive before 9 AM.",
+   "example_zh": "請在早上九點之前到達。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 3,
+   "word": "behind",
+   "pos": "prep.",
+   "gloss_zh": "在…的後面",
+   "example_en": "He hid behind the tree.",
+   "example_zh": "他躲在樹後面。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 4,
+   "word": "below",
+   "pos": "prep.",
+   "gloss_zh": "在…下面",
+   "example_en": "The temperature dropped below freezing.",
+   "example_zh": "溫度降到了冰點以下。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 5,
+   "word": "beside",
+   "pos": "prep.",
+   "gloss_zh": "在…旁邊",
+   "example_en": "She sat beside her friend.",
+   "example_zh": "她坐在她朋友的旁邊。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 6,
+   "word": "besides",
+   "pos": "adv./prep.",
+   "gloss_zh": "此外;除...之外",
+   "example_en": "Besides, it's too late to change our plans now.",
+   "example_zh": "再說了，現在改變我們的計劃太晚了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 7,
+   "word": "between",
+   "pos": "prep.",
+   "gloss_zh": "在…之間",
+   "example_en": "He stood between his two friends.",
+   "example_zh": "他站在他的兩個朋友之間。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 8,
+   "word": "beyond",
+   "pos": "prep.",
+   "gloss_zh": "越過",
+   "example_en": "Their knowledge goes beyond what is expected.",
+   "example_zh": "他們的知識超出了預期。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 9,
+   "word": "bundle",
+   "pos": "n.",
+   "gloss_zh": "捆;捲",
+   "example_en": "She carried a bundle of firewood.",
+   "example_zh": "她拿著一捆木柴。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 10,
+   "word": "but",
+   "pos": "conj.",
+   "gloss_zh": "但是",
+   "example_en": "She wanted to go, but she couldn't.",
+   "example_zh": "她想去，但她不能。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 11,
+   "word": "by",
+   "pos": "prep.",
+   "gloss_zh": "在...旁邊",
+   "example_en": "He goes to work by bus.",
+   "example_zh": "他乘公車去上班。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 12,
+   "word": "could",
+   "pos": "aux.",
+   "gloss_zh": "能;可以",
+   "example_en": "Could you please pass the salt?",
+   "example_zh": "你可以請遞一下鹽嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 13,
+   "word": "couple",
+   "pos": "n.",
+   "gloss_zh": "對;雙",
+   "example_en": "They spent a couple of hours at the museum.",
+   "example_zh": "他們在博物館呆了幾個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 14,
+   "word": "do",
+   "pos": "aux.",
+   "gloss_zh": "做",
+   "example_en": "Do you like ice cream?",
+   "example_zh": "你喜歡冰淇淋嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 15,
+   "word": "down",
+   "pos": "adv.",
+   "gloss_zh": "向下",
+   "example_en": "The cat jumped down from the table.",
+   "example_zh": "貓從桌子上跳了下來。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 16,
+   "word": "downstairs",
+   "pos": "adj./adv./n.",
+   "gloss_zh": "樓下(的/地)",
+   "example_en": "The laundry room is downstairs.",
+   "example_zh": "洗衣房在樓下。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 17,
+   "word": "dozen",
+   "pos": "n.",
+   "gloss_zh": "一打;十二個",
+   "example_en": "He bought a dozen eggs.",
+   "example_zh": "他買了一打蛋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 18,
+   "word": "drop",
+   "pos": "n.",
+   "gloss_zh": "一滴",
+   "example_en": "There's a drop of water on the leaf.",
+   "example_zh": "葉子上有一滴水。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 19,
+   "word": "during",
+   "pos": "prep.",
+   "gloss_zh": "在…期間",
+   "example_en": "They visited Paris during their vacation.",
+   "example_zh": "他們在度假期間參觀了巴黎。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 20,
+   "word": "each",
+   "pos": "determ.",
+   "gloss_zh": "每個",
+   "example_en": "Each student received a certificate.",
+   "example_zh": "每個學生都收到了證書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 21,
+   "word": "either",
+   "pos": "adv.",
+   "gloss_zh": "也(不)",
+   "example_en": "You can have either tea or coffee.",
+   "example_zh": "你可以喝茶或咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 22,
+   "word": "especially",
+   "pos": "adv.",
+   "gloss_zh": "特別地",
+   "example_en": "She loves flowers, especially roses.",
+   "example_zh": "她喜歡花，尤其是玫瑰。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 23,
+   "word": "even",
+   "pos": "adv.",
+   "gloss_zh": "甚至;連",
+   "example_en": "She can't even swim.",
+   "example_zh": "她甚至不會遊泳。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 24,
+   "word": "every",
+   "pos": "determ.",
+   "gloss_zh": "每一個",
+   "example_en": "He goes to the gym every day.",
+   "example_zh": "他每天都去健身房。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 25,
+   "word": "everyone",
+   "pos": "n.",
+   "gloss_zh": "每個",
+   "example_en": "Everyone attended the meeting.",
+   "example_zh": "每個人都參加了會議。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 26,
+   "word": "everything",
+   "pos": "n.",
+   "gloss_zh": "每件事情",
+   "example_en": "She forgot to pack everything.",
+   "example_zh": "她忘記打包所有東西。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 27,
+   "word": "everywhere",
+   "pos": "adv.",
+   "gloss_zh": "到處",
+   "example_en": "He searched everywhere for his keys.",
+   "example_zh": "他到處找他的鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U20",
+   "n": 28,
+   "word": "except",
+   "pos": "prep.",
+   "gloss_zh": "除…之外",
+   "example_en": "Everyone went except for John.",
+   "example_zh": "除了約翰以外，每個人都去了。",
+   "used": true
   }
  ]
 }

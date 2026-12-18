@@ -246,7 +246,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "expert",
-    "zh": "熟練的；專業的"
+    "zh": "熟練的；專業的",
+    "example_en": "You'd better seek expert advice.",
+    "example_zh": "你最好尋求專業建議。"
    },
    {
     "marks": [
@@ -261,7 +263,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "honest",
-    "zh": "誠實的"
+    "zh": "誠實的",
+    "example_en": "She is known for her honest and straightforward communication.",
+    "example_zh": "她以誠實坦率的溝通而聞名。"
    },
    {
     "marks": [
@@ -276,7 +280,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "local",
-    "zh": "本地的"
+    "zh": "本地的",
+    "example_en": "They support local businesses and prioritize community engagement.",
+    "example_zh": "他們支援當地企業並優先考慮社群參與。"
    },
    {
     "marks": [
@@ -291,7 +297,9 @@
     "n": 4,
     "pos": "v.",
     "word": "bomb",
-    "zh": "轟炸"
+    "zh": "轟炸",
+    "example_en": "The city was heavily bombed in the war.",
+    "example_zh": "城市在戰爭中遭到了猛烈轟炸。"
    },
    {
     "marks": [
@@ -306,7 +314,9 @@
     "n": 5,
     "pos": "v.",
     "word": "brand",
-    "zh": "印……商標於"
+    "zh": "印……商標於",
+    "example_en": "The company branded its new products with a new logo.",
+    "example_zh": "公司在新產品上印上了公司的標誌。"
    },
    {
     "marks": [
@@ -321,7 +331,9 @@
     "n": 6,
     "pos": "v.",
     "word": "clap",
-    "zh": "拍（手）；鼓（掌）"
+    "zh": "拍（手）；鼓（掌）",
+    "example_en": "The audience clapped their hands at the end of the performance.",
+    "example_zh": "表演結束時，觀眾報以熱烈的掌聲和掌聲。"
    },
    {
     "marks": [
@@ -336,7 +348,9 @@
     "n": 7,
     "pos": "v.",
     "word": "dot",
-    "zh": "點綴；打點"
+    "zh": "點綴；打點",
+    "example_en": "She dotted each item on the checklist.",
+    "example_zh": "她在清單上的每一項上做打點標記。"
    },
    {
     "marks": [
@@ -351,7 +365,9 @@
     "n": 8,
     "pos": "v.",
     "word": "firm",
-    "zh": "使穩固；使牢固；變堅實"
+    "zh": "使穩固；使牢固；變堅實",
+    "example_en": "The contractor had to firm the soil before laying the foundation for the building.",
+    "example_zh": "在為建築物打地基之前，承包商必須將土壤加固。"
    },
    {
     "marks": [
@@ -366,7 +382,9 @@
     "n": 9,
     "pos": "v.",
     "word": "further",
-    "zh": "進一步；促進；助長"
+    "zh": "進一步；促進；助長",
+    "example_en": "The company will further its research in renewable energy technologies.",
+    "example_zh": "該公司將進一步研究可再生能源技術。"
    },
    {
     "marks": [
@@ -381,7 +399,9 @@
     "n": 10,
     "pos": "v.",
     "word": "pose",
-    "zh": "擺姿勢"
+    "zh": "擺姿勢",
+    "example_en": "The model effortlessly posed for the camera.",
+    "example_zh": "模特輕鬆地對著鏡頭擺好姿勢。"
    },
    {
     "marks": [
@@ -396,7 +416,9 @@
     "n": 11,
     "pos": "v.",
     "word": "swallow",
-    "zh": "吞嚥"
+    "zh": "吞嚥",
+    "example_en": "The bird swooped down to swallow the small insect.",
+    "example_zh": "那隻鳥俯衝下來吞下了這隻小昆蟲。"
    },
    {
     "marks": [
@@ -411,7 +433,9 @@
     "n": 12,
     "pos": "n.",
     "word": "beginner",
-    "zh": "新手"
+    "zh": "新手",
+    "example_en": "He is a beginner in playing the guitar and is learning the basics.",
+    "example_zh": "他是彈吉他的初學者，正在學習基礎知識。"
    },
    {
     "marks": [
@@ -426,7 +450,9 @@
     "n": 13,
     "pos": "n.",
     "word": "board",
-    "zh": "木板；膳食；車上；船上；董事會"
+    "zh": "木板；膳食；車上；船上；董事會",
+    "example_en": "They wrote important notes on the whiteboard during the meeting.",
+    "example_zh": "他們在會議期間在白板上寫下了重要的筆記。"
    },
    {
     "marks": [
@@ -441,7 +467,9 @@
     "n": 14,
     "pos": "n.",
     "word": "brand",
-    "zh": "商標"
+    "zh": "商標",
+    "example_en": "The brand is known for its high-quality clothing and fashion accessories.",
+    "example_zh": "該品牌以其高品質的服裝和時尚配飾而聞名。"
    },
    {
     "marks": [
@@ -456,7 +484,9 @@
     "n": 15,
     "pos": "n.",
     "word": "clothing",
-    "zh": "（總稱）衣服"
+    "zh": "（總稱）衣服",
+    "example_en": "Protective clothing ran out.",
+    "example_zh": "防護服脫銷了。"
    },
    {
     "marks": [
@@ -471,7 +501,9 @@
     "n": 16,
     "pos": "n.",
     "word": "cotton",
-    "zh": "棉花"
+    "zh": "棉花",
+    "example_en": "The soft fabric of the shirt was made from 100% cotton.",
+    "example_zh": "襯衫的柔軟面料由100%棉製成。"
    },
    {
     "marks": [
@@ -486,7 +518,9 @@
     "n": 17,
     "pos": "n.",
     "word": "damage",
-    "zh": "損害"
+    "zh": "損害",
+    "example_en": "The storm caused significant damage to the buildings in the area.",
+    "example_zh": "風暴對該地區的建築物造成了嚴重破壞。"
    },
    {
     "marks": [
@@ -501,7 +535,9 @@
     "n": 18,
     "pos": "n.",
     "word": "flow",
-    "zh": "流動"
+    "zh": "流動",
+    "example_en": "The government needs to improve traffic flow.",
+    "example_zh": "政府需要改善交通流量。"
    },
    {
     "marks": [
@@ -516,7 +552,9 @@
     "n": 19,
     "pos": "n.",
     "word": "handle",
-    "zh": "把手"
+    "zh": "把手",
+    "example_en": "She turned the handle and opened the door.",
+    "example_zh": "她轉動把手開啟了門。"
    },
    {
     "marks": [
@@ -531,7 +569,9 @@
     "n": 20,
     "pos": "n.",
     "word": "lemonade",
-    "zh": "檸檬水"
+    "zh": "檸檬水",
+    "example_en": "They quenched their thirst with a glass of refreshing lemonade.",
+    "example_zh": "他們喝了一杯提神的檸檬水解渴。"
    },
    {
     "marks": [
@@ -546,7 +586,9 @@
     "n": 21,
     "pos": "n.",
     "word": "lightning",
-    "zh": "閃電"
+    "zh": "閃電",
+    "example_en": "The lightning illuminated the sky during the thunderstorm.",
+    "example_zh": "閃電在雷雨中照亮了天空。"
    },
    {
     "marks": [
@@ -561,7 +603,9 @@
     "n": 22,
     "pos": "n.",
     "word": "nephew",
-    "zh": "侄子；外甥"
+    "zh": "侄子；外甥",
+    "example_en": "He played with his nephew at the park, enjoying their time together.",
+    "example_zh": "他和他的侄子在公園裡玩耍，享受他們在一起的時光。"
    },
    {
     "marks": [
@@ -576,7 +620,9 @@
     "n": 23,
     "pos": "n.",
     "word": "poem",
-    "zh": "詩"
+    "zh": "詩",
+    "example_en": "She wrote a beautiful poem expressing her emotions and thoughts.",
+    "example_zh": "她寫了一首優美的詩，表達了她的情感和思想。"
    },
    {
     "marks": [
@@ -591,7 +637,9 @@
     "n": 24,
     "pos": "n.",
     "word": "pot",
-    "zh": "罐；鍋"
+    "zh": "罐；鍋",
+    "example_en": "The soup simmered in the pot on the stove, filling the kitchen with a delightful aroma.",
+    "example_zh": "湯在爐子上的鍋裡燉著，廚房裡瀰漫著令人愉悅的香氣。"
    },
    {
     "marks": [
@@ -606,7 +654,9 @@
     "n": 25,
     "pos": "n.",
     "word": "region",
-    "zh": "地區"
+    "zh": "地區",
+    "example_en": "They explored the scenic region and admired the natural beauty.",
+    "example_zh": "他們探索風景區，欣賞自然美景。"
    },
    {
     "marks": [
@@ -621,7 +671,9 @@
     "n": 26,
     "pos": "n.",
     "word": "sock",
-    "zh": "短襪"
+    "zh": "短襪",
+    "example_en": "She wore cozy socks to keep her feet warm during the cold winter days.",
+    "example_zh": "在寒冷的冬天，她穿著舒適的襪子讓雙腳保持溫暖。"
    }
   ]
  }

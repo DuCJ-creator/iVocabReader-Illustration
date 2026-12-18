@@ -188,6 +188,8 @@
       '<div><span class="pos">' + esc(mark.pos) + '</span>' +
       '<span class="gloss">' + esc(mark.gloss_zh) + "</span></div>" +
       '<p class="unit">' + formNote + "所屬單元：" + esc(mark.unit_id) + "</p>" +
+      (mark.example_en ? '<p class="example">' + esc(mark.example_en) + "</p>" : "") +
+      (mark.example_zh ? '<p class="example-zh">' + esc(mark.example_zh) + "</p>" : "") +
       '<button class="btn primary" id="pop-speak">🔊 唸這個單字</button></div>';
     root.querySelector(".pop-backdrop").addEventListener("click", closePopover);
     root.querySelector(".close").addEventListener("click", closePopover);
@@ -311,21 +313,30 @@
       });
       body += "</div>";
     } else {
-      var byUnit = {};
-      story.marks.forEach(function (mark, i) {
-        (byUnit[mark.unit_id] = byUnit[mark.unit_id] || []).push(i);
-      });
-      body = '<section class="endbox"><h2>本篇用到的單字（' + story.marks.length + " 個）</h2>";
+      var vocab = story.vocabulary || [];
+      var usedCount = vocab.filter(function (v) { return v.used; }).length;
+      body = '<section class="endbox"><h2>本篇單字表（共 ' + vocab.length +
+        " 個，文中用到 " + usedCount + " 個）</h2>" +
+        '<p class="vocab-note">點一下聽發音並看例句</p>';
       story.unit_ids.forEach(function (unitId) {
-        var idxs = byUnit[unitId];
-        if (!idxs || !idxs.length) return;
-        body += '<div class="vocab-group"><h3>' + esc(unitId) + "（" + idxs.length +
-          ' 個）</h3><div class="chips">';
-        idxs.forEach(function (i) {
-          body += '<button class="chip" data-mark="' + i + '">' +
-            esc(story.marks[i].word) + "</button>";
+        var entries = vocab.map(function (v, i) { return { v: v, i: i }; })
+          .filter(function (x) { return x.v.unit_id === unitId; });
+        if (!entries.length) return;
+        body += '<div class="vocab-group"><h3>' + esc(unitId) + "（" + entries.length +
+          ' 個）</h3><ul class="vocab-list">';
+        entries.forEach(function (x) {
+          var v = x.v;
+          body += '<li><button type="button" data-vocab="' + x.i +
+            '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
+            '<span class="n">' + v.n + '</span><span class="w">' +
+            '<span class="word">' + esc(v.word) + '</span> <span class="pos">' + esc(v.pos) + "</span>" +
+            (v.used ? "" : '<span class="unused">未用於本篇</span>') +
+            '<span class="zh">' + esc(v.gloss_zh) + "</span>" +
+            (v.example_en ? '<span class="example">' + esc(v.example_en) + "</span>" : "") +
+            (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
+            "</span>🔊</button></li>";
         });
-        body += "</div></div>";
+        body += "</ul></div>";
       });
       body += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button> ' +
         '<button class="btn" id="btn-storychart">📝 Story Chart 故事圖表</button></p>' +
@@ -445,6 +456,12 @@
         btn.setAttribute("aria-pressed", String(!zh.hidden));
       });
     });
+    document.querySelectorAll("[data-vocab]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var v = story.vocabulary[+el.getAttribute("data-vocab")];
+        showWord(v); speakWord(v.word);
+      });
+    });
     document.querySelectorAll("[data-mark]").forEach(function (el) {
       var open = function () { showWord(story.marks[+el.getAttribute("data-mark")]); };
       el.addEventListener("click", open);
@@ -534,7 +551,7 @@
     if (cache[id]) { renderStory(cache[id]); return; }
     document.getElementById("app").innerHTML =
       '<main class="wrap"><p class="loading">載入中…</p></main>';
-    fetch("data/" + id + ".json")
+    fetch("data/" + id + ".json?v=2")
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.json();

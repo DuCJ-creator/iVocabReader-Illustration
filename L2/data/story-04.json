@@ -217,7 +217,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "blank",
-    "zh": "空白的；空的"
+    "zh": "空白的；空的",
+    "example_en": "The page remains blank, waiting to be filled with words.",
+    "example_zh": "頁面仍然空白，等待著填滿文字。"
    },
    {
     "marks": [
@@ -232,7 +234,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "calm",
-    "zh": "寧靜的"
+    "zh": "寧靜的",
+    "example_en": "Taking deep breaths helped her stay calm during the exam.",
+    "example_zh": "深呼吸幫助她在考試期間保持冷靜。"
    },
    {
     "marks": [
@@ -247,7 +251,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "cruel",
-    "zh": "殘酷的"
+    "zh": "殘酷的",
+    "example_en": "It was cruel of him to ignore her feelings and break her heart.",
+    "example_zh": "他無視她的感受，傷了她的心，這太殘忍了。"
    },
    {
     "marks": [
@@ -262,7 +268,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "fit",
-    "zh": "適合的；恰當的；相稱的；健康的"
+    "zh": "適合的；恰當的；相稱的；健康的",
+    "example_en": "She worked out regularly to stay fit and maintain her health.",
+    "example_zh": "她定期鍛煉以保持健康。"
    },
    {
     "marks": [
@@ -277,7 +285,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "following",
-    "zh": "接著的"
+    "zh": "接著的",
+    "example_en": "Please answer the following questions.",
+    "example_zh": "請回答以下問題。"
    },
    {
     "marks": [
@@ -292,7 +302,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "healthy",
-    "zh": "健康的"
+    "zh": "健康的",
+    "example_en": "Eating a balanced diet is crucial for maintaining a healthy body.",
+    "example_zh": "均衡飲食對於保持健康的身體至關重要。"
    },
    {
     "marks": [
@@ -307,7 +319,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "juicy",
-    "zh": "多汁的"
+    "zh": "多汁的",
+    "example_en": "The watermelon was juicy and delicious, bursting with flavor.",
+    "example_zh": "西瓜多汁可口，味道鮮美。"
    },
    {
     "marks": [
@@ -322,7 +336,9 @@
     "n": 8,
     "pos": "adj.",
     "word": "lone",
-    "zh": "孤單的；無伴的"
+    "zh": "孤單的；無伴的",
+    "example_en": "He is like a lone star in the sky.",
+    "example_zh": "他就像天空中一顆孤獨的星星。"
    },
    {
     "marks": [
@@ -337,7 +353,9 @@
     "n": 9,
     "pos": "adj.",
     "word": "social",
-    "zh": "社會的；交際的"
+    "zh": "社會的；交際的",
+    "example_en": "She was a social butterfly, always surrounded by friends and acquaintances.",
+    "example_zh": "她是一位交際花，總是被朋友和熟人包圍。"
    },
    {
     "marks": [
@@ -352,7 +370,9 @@
     "n": 10,
     "pos": "adj.",
     "word": "thirsty",
-    "zh": "口渴的"
+    "zh": "口渴的",
+    "example_en": "After the intense workout, they were all feeling thirsty and reached for their water bottles.",
+    "example_zh": "經過激烈的鍛煉後，他們都感到口渴，紛紛伸手去拿水瓶。"
    },
    {
     "marks": [
@@ -367,7 +387,9 @@
     "n": 11,
     "pos": "adj.",
     "word": "wooden",
-    "zh": "木製的；僵硬的；笨拙的"
+    "zh": "木製的；僵硬的；笨拙的",
+    "example_en": "The cabin in the woods had a charming wooden exterior.",
+    "example_zh": "樹林裡的小屋有著迷人的木質外觀。"
    },
    {
     "marks": [
@@ -382,7 +404,9 @@
     "n": 12,
     "pos": "v.",
     "word": "branch",
-    "zh": "出枝；分支；分岔"
+    "zh": "出枝；分支；分岔",
+    "example_en": "The car accident happened where the road branched.",
+    "example_zh": "車禍就發生在岔道處。"
    },
    {
     "marks": [
@@ -397,7 +421,9 @@
     "n": 13,
     "pos": "v.",
     "word": "drop",
-    "zh": "（使）滴落；掉落；丟下"
+    "zh": "（使）滴落；掉落；丟下",
+    "example_en": "Be careful not to drop the vase.",
+    "example_zh": "小心不要讓花瓶掉落。"
    },
    {
     "marks": [
@@ -412,7 +438,9 @@
     "n": 14,
     "pos": "v.",
     "word": "enjoy",
-    "zh": "喜歡；享受"
+    "zh": "喜歡；享受",
+    "example_en": "They gathered around the bonfire to enjoy the warmth and each other's company.",
+    "example_zh": "他們圍坐在篝火旁，享受溫暖和彼此的陪伴。"
    },
    {
     "marks": [
@@ -427,7 +455,9 @@
     "n": 15,
     "pos": "v.",
     "word": "lend",
-    "zh": "出借"
+    "zh": "出借",
+    "example_en": "Can you lend me some money until I get my paycheck?",
+    "example_zh": "在我拿到工資之前你能藉給我一些錢嗎？"
    },
    {
     "marks": [
@@ -442,7 +472,9 @@
     "n": 16,
     "pos": "v.",
     "word": "maintain",
-    "zh": "維持；保養"
+    "zh": "維持；保養",
+    "example_en": "He followed a strict routine to maintain his physical fitness.",
+    "example_zh": "他遵循嚴格的生活習慣來保持身體健康。"
    },
    {
     "marks": [
@@ -457,7 +489,9 @@
     "n": 17,
     "pos": "v.",
     "word": "mix",
-    "zh": "混合"
+    "zh": "混合",
+    "example_en": "She decided to mix different ingredients to create a unique and flavorful dish.",
+    "example_zh": "她決定混合不同的食材來製作一道獨特而美味的菜餚。"
    },
    {
     "marks": [
@@ -472,7 +506,9 @@
     "n": 18,
     "pos": "v.",
     "word": "stream",
-    "zh": "流；蜂擁而進"
+    "zh": "流；蜂擁而進",
+    "example_en": "He fell over and blood streamed down his face.",
+    "example_zh": "他摔倒了，鮮血順著他的臉流下來。"
    },
    {
     "marks": [
@@ -487,7 +523,9 @@
     "n": 19,
     "pos": "v.",
     "word": "travel",
-    "zh": "旅行"
+    "zh": "旅行",
+    "example_en": "They loved to travel and explore new cultures and destinations.",
+    "example_zh": "他們喜歡旅行和探索新的文化和目的地。"
    },
    {
     "marks": [
@@ -502,7 +540,9 @@
     "n": 20,
     "pos": "adv.",
     "word": "cheap",
-    "zh": "便宜地；卑鄙地"
+    "zh": "便宜地；卑鄙地",
+    "example_en": "I bought this dress cheap from an internet auction site.",
+    "example_zh": "我從網上拍賣網站便宜地買了這件衣服。"
    },
    {
     "marks": [
@@ -517,7 +557,9 @@
     "n": 21,
     "pos": "prep.",
     "word": "upon",
-    "zh": "在……之上"
+    "zh": "在……之上",
+    "example_en": "Upon arriving at the airport, they were greeted by a warm breeze.",
+    "example_zh": "到達機場後，迎面而來的是一陣溫暖的微風。"
    },
    {
     "marks": [
@@ -532,7 +574,9 @@
     "n": 22,
     "pos": "n.",
     "word": "belief",
-    "zh": "相信；信仰"
+    "zh": "相信；信仰",
+    "example_en": "Despite the skepticism, her belief in herself never wavered.",
+    "example_zh": "儘管遭到質疑，她對自己的信心從未動搖。"
    },
    {
     "marks": [
@@ -547,7 +591,9 @@
     "n": 23,
     "pos": "n.",
     "word": "classic",
-    "zh": "古典著作；經典"
+    "zh": "古典著作；經典",
+    "example_en": "His new novel is considered a modern classic.",
+    "example_zh": "他的新小說被認為是現代經典。"
    },
    {
     "marks": [
@@ -562,7 +608,9 @@
     "n": 24,
     "pos": "n.",
     "word": "clothes",
-    "zh": "衣服"
+    "zh": "衣服",
+    "example_en": "She organized her clothes neatly in the wardrobe.",
+    "example_zh": "她把衣櫃裡的衣服整理得整整齊齊。"
    },
    {
     "marks": [
@@ -577,7 +625,9 @@
     "n": 25,
     "pos": "n.",
     "word": "contact",
-    "zh": "接觸；聯絡"
+    "zh": "接觸；聯絡",
+    "example_en": "She reached out to him through email to stay in contact.",
+    "example_zh": "她透過電子郵件與他聯絡以保持聯絡。"
    },
    {
     "marks": [
@@ -592,7 +642,9 @@
     "n": 26,
     "pos": "n.",
     "word": "crisis",
-    "zh": "危機；緊急關頭"
+    "zh": "危機；緊急關頭",
+    "example_en": "They managed to overcome the crisis with effective problem-solving.",
+    "example_zh": "他們透過有效解決問題成功克服了危機。"
    },
    {
     "marks": [
@@ -607,7 +659,9 @@
     "n": 27,
     "pos": "n.",
     "word": "fix",
-    "zh": "困境；窘境；解決方法；定位"
+    "zh": "困境；窘境；解決方法；定位",
+    "example_en": "I've got myself in a fix about incomes.",
+    "example_zh": "我讓自己陷入了一個收入困境。"
    },
    {
     "marks": [
@@ -622,7 +676,9 @@
     "n": 28,
     "pos": "n.",
     "word": "football",
-    "zh": "（美式）足球"
+    "zh": "（美式）足球",
+    "example_en": "The football match attracted a large crowd of enthusiastic fans.",
+    "example_zh": "這場足球比賽吸引了大批熱情的球迷。"
    },
    {
     "marks": [
@@ -637,7 +693,9 @@
     "n": 29,
     "pos": "n.",
     "word": "mass",
-    "zh": "團；塊"
+    "zh": "團；塊",
+    "example_en": "Dark masses of clouds gathered in the sky.",
+    "example_zh": "天空中烏雲密佈。"
    },
    {
     "marks": [
@@ -652,7 +710,9 @@
     "n": 30,
     "pos": "n.",
     "word": "medicine",
-    "zh": "藥"
+    "zh": "藥",
+    "example_en": "The doctor prescribed medicine to alleviate her symptoms.",
+    "example_zh": "醫生開了藥來緩解她的症狀。"
    },
    {
     "marks": [
@@ -667,7 +727,9 @@
     "n": 31,
     "pos": "n.",
     "word": "mirror",
-    "zh": "鏡子"
+    "zh": "鏡子",
+    "example_en": "She admired herself in the mirror, satisfied with her appearance.",
+    "example_zh": "她對著鏡子欣賞自己，對自己的容貌很滿意。"
    },
    {
     "marks": [
@@ -682,7 +744,9 @@
     "n": 32,
     "pos": "n.",
     "word": "pardon",
-    "zh": "原諒；寬恕；赦免"
+    "zh": "原諒；寬恕；赦免",
+    "example_en": "He asked her pardon for having cheated on her.",
+    "example_zh": "他請求她原諒對她的欺騙。"
    },
    {
     "marks": [
@@ -697,7 +761,9 @@
     "n": 33,
     "pos": "n.",
     "word": "positive",
-    "zh": "正面；正數；正片；（電池的）陽極；優勢"
+    "zh": "正面；正數；正片；（電池的）陽極；優勢",
+    "example_en": "Transform your weaknesses into positives.",
+    "example_zh": "將你的弱點轉化為優點。"
    },
    {
     "marks": [
@@ -712,7 +778,9 @@
     "n": 34,
     "pos": "n.",
     "word": "regular",
-    "zh": "正規兵；老客戶；長工；普通尺寸"
+    "zh": "正規兵；老客戶；長工；普通尺寸",
+    "example_en": "As one of our regulars, he can get discounts.",
+    "example_zh": "作為我們的常客之一，他可以獲得折扣。"
    },
    {
     "marks": [
@@ -727,7 +795,9 @@
     "n": 35,
     "pos": "n.",
     "word": "speed",
-    "zh": "速度"
+    "zh": "速度",
+    "example_en": "The train is picking up speed.",
+    "example_zh": "火車正在加速。"
    },
    {
     "marks": [
@@ -742,7 +812,9 @@
     "n": 36,
     "pos": "n.",
     "word": "spinach",
-    "zh": "菠菜"
+    "zh": "菠菜",
+    "example_en": "She added fresh spinach leaves to her salad for an extra dose of nutrients.",
+    "example_zh": "她在沙拉中新增了新鮮的菠菜葉，以獲取額外的營養成分。"
    }
   ]
  }

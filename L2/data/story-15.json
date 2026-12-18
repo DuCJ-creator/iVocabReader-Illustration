@@ -213,7 +213,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "dizzy",
-    "zh": "暈眩的"
+    "zh": "暈眩的",
+    "example_en": "After spinning around in circles, she felt dizzy and had to sit down.",
+    "example_zh": "轉了好幾圈後，她頭暈目眩，不得不坐下。"
    },
    {
     "marks": [
@@ -228,7 +230,9 @@
     "n": 2,
     "pos": "v.",
     "word": "alarm",
-    "zh": "向……報警；使驚慌不安"
+    "zh": "向……報警；使驚慌不安",
+    "example_en": "The bell alarmed everyone.",
+    "example_zh": "鈴聲使所有人惶恐不安。"
    },
    {
     "marks": [
@@ -243,7 +247,9 @@
     "n": 3,
     "pos": "v.",
     "word": "bind",
-    "zh": "捆；綁"
+    "zh": "捆；綁",
+    "example_en": "He used a rope to bind the boxes together for easy transport.",
+    "example_zh": "他用繩子把箱子綁在一起，方便運輸。"
    },
    {
     "marks": [
@@ -258,7 +264,9 @@
     "n": 4,
     "pos": "v.",
     "word": "control",
-    "zh": "控制"
+    "zh": "控制",
+    "example_en": "Learning to control your emotions is an important skill.",
+    "example_zh": "學會控制自己的情緒是一項重要的技能。"
    },
    {
     "marks": [
@@ -273,7 +281,9 @@
     "n": 5,
     "pos": "v.",
     "word": "film",
-    "zh": "把...拍成電影；生薄膜"
+    "zh": "把...拍成電影；生薄膜",
+    "example_en": "They were filming a documentary in the remote wilderness.",
+    "example_zh": "他們正在偏遠的荒野拍攝一部紀錄片。"
    },
    {
     "marks": [
@@ -288,7 +298,9 @@
     "n": 6,
     "pos": "v.",
     "word": "frighten",
-    "zh": "使害怕；使吃驚"
+    "zh": "使害怕；使吃驚",
+    "example_en": "The sudden loud noise frightened the children.",
+    "example_zh": "突如其來的巨響把孩子們嚇壞了。"
    },
    {
     "marks": [
@@ -303,7 +315,9 @@
     "n": 7,
     "pos": "v.",
     "word": "gather",
-    "zh": "集合"
+    "zh": "集合",
+    "example_en": "Friends and family gathered to celebrate the special occasion.",
+    "example_zh": "朋友和家人聚在一起慶祝這個特殊的日子。"
    },
    {
     "marks": [
@@ -318,7 +332,9 @@
     "n": 8,
     "pos": "v.",
     "word": "greet",
-    "zh": "問候；致敬"
+    "zh": "問候；致敬",
+    "example_en": "They greeted each other with warm hugs and smiles.",
+    "example_zh": "他們用溫暖的擁抱和微笑互相問候。"
    },
    {
     "marks": [
@@ -333,7 +349,9 @@
     "n": 9,
     "pos": "v.",
     "word": "paste",
-    "zh": "黏貼"
+    "zh": "黏貼",
+    "example_en": "She used glue to paste the pictures onto the poster.",
+    "example_zh": "她用膠水把照片貼到海報上。"
    },
    {
     "marks": [
@@ -348,7 +366,9 @@
     "n": 10,
     "pos": "v.",
     "word": "regard",
-    "zh": "把...看作；尊重"
+    "zh": "把...看作；尊重",
+    "example_en": "The artist's work was highly regarded by critics.",
+    "example_zh": "這位藝術家的作品受到評論家的高度評價。"
    },
    {
     "marks": [
@@ -363,7 +383,9 @@
     "n": 11,
     "pos": "v.",
     "word": "stage",
-    "zh": "上演；籌劃；發動"
+    "zh": "上演；籌劃；發動",
+    "example_en": "The school's drama club is staging a production of Aladdin.",
+    "example_zh": "學校的戲劇社正在上演阿拉丁。"
    },
    {
     "marks": [
@@ -378,7 +400,9 @@
     "n": 12,
     "pos": "v.",
     "word": "string",
-    "zh": "用線紮；掛"
+    "zh": "用線紮；掛",
+    "example_en": "He strang the package securely.",
+    "example_zh": "他用繩子把包裹繫牢。"
    },
    {
     "marks": [
@@ -393,7 +417,9 @@
     "n": 13,
     "pos": "v.",
     "word": "support",
-    "zh": "支持"
+    "zh": "支持",
+    "example_en": "All her friends and family support her studying abroad.",
+    "example_zh": "她的朋友和家人都支援她出國留學。"
    },
    {
     "marks": [
@@ -408,7 +434,9 @@
     "n": 14,
     "pos": "n.",
     "word": "bend",
-    "zh": "彎；拐彎"
+    "zh": "彎；拐彎",
+    "example_en": "The car passed a sharp bend with a high speed.",
+    "example_zh": "汽車告訴經過一個急轉彎。"
    },
    {
     "marks": [
@@ -423,7 +451,9 @@
     "n": 15,
     "pos": "n.",
     "word": "button",
-    "zh": "鈕扣"
+    "zh": "鈕扣",
+    "example_en": "She fastened the button on her shirt.",
+    "example_zh": "她係好襯衫上的鈕扣。"
    },
    {
     "marks": [
@@ -438,7 +468,9 @@
     "n": 16,
     "pos": "n.",
     "word": "catsup",
-    "zh": "番茄醬（同 ketchup）"
+    "zh": "番茄醬（同 ketchup）",
+    "example_en": "He added some catsup to his fries for extra flavor.",
+    "example_zh": "他在薯條中加入了一些番茄醬以增加風味。"
    },
    {
     "marks": [
@@ -453,7 +485,9 @@
     "n": 17,
     "pos": "n.",
     "word": "century",
-    "zh": "一世紀"
+    "zh": "一世紀",
+    "example_en": "The invention of electricity revolutionized the 20th century.",
+    "example_zh": "電力的發明徹底改變了20世紀。"
    },
    {
     "marks": [
@@ -468,7 +502,9 @@
     "n": 18,
     "pos": "n.",
     "word": "chocolate",
-    "zh": "巧克力"
+    "zh": "巧克力",
+    "example_en": "She couldn't resist the temptation of a piece of chocolate.",
+    "example_zh": "她無法抗拒一塊巧克力的誘惑。"
    },
    {
     "marks": [
@@ -483,7 +519,9 @@
     "n": 19,
     "pos": "n.",
     "word": "court",
-    "zh": "法庭；（網球等的）場地"
+    "zh": "法庭；（網球等的）場地",
+    "example_en": "The court ruled in favor of the plaintiff.",
+    "example_zh": "法院裁定原告勝訴。"
    },
    {
     "marks": [
@@ -498,7 +536,9 @@
     "n": 20,
     "pos": "n.",
     "word": "environment",
-    "zh": "環境"
+    "zh": "環境",
+    "example_en": "Protecting the environment is everyone's responsibility.",
+    "example_zh": "保護環境人人有責。"
    },
    {
     "marks": [
@@ -513,7 +553,9 @@
     "n": 21,
     "pos": "n.",
     "word": "item",
-    "zh": "項目；品目"
+    "zh": "項目；品目",
+    "example_en": "She carefully examined each item before making a purchase.",
+    "example_zh": "她在購買前仔細檢查了每件商品。"
    },
    {
     "marks": [
@@ -528,7 +570,9 @@
     "n": 22,
     "pos": "n.",
     "word": "jacket",
-    "zh": "夾克；外套"
+    "zh": "夾克；外套",
+    "example_en": "He wore a stylish jacket to the party.",
+    "example_zh": "他穿著一件時髦的夾克去參加聚會。"
    },
    {
     "marks": [
@@ -543,7 +587,9 @@
     "n": 23,
     "pos": "n.",
     "word": "kingdom",
-    "zh": "王國"
+    "zh": "王國",
+    "example_en": "The fantasy novel took place in a magical kingdom.",
+    "example_zh": "這部奇幻小說發生在一個神奇的王國。"
    },
    {
     "marks": [
@@ -558,7 +604,9 @@
     "n": 24,
     "pos": "n.",
     "word": "measurement",
-    "zh": "測量法；測定；尺寸"
+    "zh": "測量法；測定；尺寸",
+    "example_en": "Accurate measurement is crucial in scientific experiments.",
+    "example_zh": "精確測量在科學實驗中至關重要。"
    },
    {
     "marks": [
@@ -573,7 +621,9 @@
     "n": 25,
     "pos": "n.",
     "word": "prize",
-    "zh": "獎品"
+    "zh": "獎品",
+    "example_en": "He won the first prize in the art competition.",
+    "example_zh": "他在美術比賽中獲得一等獎。"
    },
    {
     "marks": [
@@ -588,7 +638,9 @@
     "n": 26,
     "pos": "n.",
     "word": "silk",
-    "zh": "蠶絲；綢布"
+    "zh": "蠶絲；綢布",
+    "example_en": "The dress was made of smooth and luxurious silk.",
+    "example_zh": "這件連衣裙是用光滑奢華的絲綢製成的。"
    }
   ]
  }

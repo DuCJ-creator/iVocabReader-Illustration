@@ -242,7 +242,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "backward",
-    "zh": "向後的；落後的"
+    "zh": "向後的；落後的",
+    "example_en": "He took a backward step to look at the picture on the wall.",
+    "example_zh": "他退後一步看牆上的畫。"
    },
    {
     "marks": [
@@ -257,7 +259,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "blind",
-    "zh": "瞎的；看不見的"
+    "zh": "瞎的；看不見的",
+    "example_en": "The blind man navigated the room with the help of his walking cane.",
+    "example_zh": "盲人拄著柺杖在房間裡走來走去。"
    },
    {
     "marks": [
@@ -272,7 +276,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "broad",
-    "zh": "寬廣的；寬闊的"
+    "zh": "寬廣的；寬闊的",
+    "example_en": "The road was broad, allowing for multiple lanes of traffic.",
+    "example_zh": "道路很寬闊，允許多條車道行駛。"
    },
    {
     "marks": [
@@ -287,7 +293,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "daily",
-    "zh": "每日的"
+    "zh": "每日的",
+    "example_en": "They followed their daily routine of exercise and meditation.",
+    "example_zh": "他們遵循日常鍛煉和冥想。"
    },
    {
     "marks": [
@@ -302,7 +310,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "military",
-    "zh": "軍事的"
+    "zh": "軍事的",
+    "example_en": "The military aircraft flew overhead, displaying its powerful capabilities.",
+    "example_zh": "軍機飛過頭頂，展現出強大的實力。"
    },
    {
     "marks": [
@@ -317,7 +327,9 @@
     "n": 6,
     "pos": "v.",
     "word": "bend",
-    "zh": "折彎；轉彎"
+    "zh": "折彎；轉彎",
+    "example_en": "He bent down to pick up the fallen book from the floor.",
+    "example_zh": "他彎下腰撿起掉在地上的書。"
    },
    {
     "marks": [
@@ -332,7 +344,9 @@
     "n": 7,
     "pos": "v.",
     "word": "complain",
-    "zh": "抱怨"
+    "zh": "抱怨",
+    "example_en": "She liked to complain about small inconveniences, but overall she was content.",
+    "example_zh": "她喜歡抱怨一些小的不便，但總的來說她很滿意。"
    },
    {
     "marks": [
@@ -347,7 +361,9 @@
     "n": 8,
     "pos": "v.",
     "word": "cough",
-    "zh": "咳嗽"
+    "zh": "咳嗽",
+    "example_en": "He couldn't stop coughing, which indicated he might be sick.",
+    "example_zh": "他不停地咳嗽，這表明他可能生病了。"
    },
    {
     "marks": [
@@ -362,7 +378,9 @@
     "n": 9,
     "pos": "v.",
     "word": "hop",
-    "zh": "單足跳；跳躍"
+    "zh": "單足跳；跳躍",
+    "example_en": "The rabbit hopped playfully in the garden.",
+    "example_zh": "兔子在花園裡嬉戲地跳著。"
    },
    {
     "marks": [
@@ -377,7 +395,9 @@
     "n": 10,
     "pos": "v.",
     "word": "mine",
-    "zh": "開礦；佈雷；破壞"
+    "zh": "開礦；佈雷；破壞",
+    "example_en": "The workers were tasked to mine for coal in the deep underground tunnels.",
+    "example_zh": "工人們的任務是在地下深處的隧道中開採煤炭。"
    },
    {
     "marks": [
@@ -392,7 +412,9 @@
     "n": 11,
     "pos": "v.",
     "word": "pepper",
-    "zh": "加胡椒粉於；使佈滿"
+    "zh": "加胡椒粉於；使佈滿",
+    "example_en": "She decided to pepper her pasta with a generous amount of freshly ground black pepper.",
+    "example_zh": "她決定在她的義大利麵上撒上大量現磨的黑胡椒粉。"
    },
    {
     "marks": [
@@ -407,7 +429,9 @@
     "n": 12,
     "pos": "v.",
     "word": "provide",
-    "zh": "供應；提供"
+    "zh": "供應；提供",
+    "example_en": "The organization provided assistance to those in need.",
+    "example_zh": "該組織向有需要的人提供援助。"
    },
    {
     "marks": [
@@ -422,7 +446,9 @@
     "n": 13,
     "pos": "v.",
     "word": "satisfy",
-    "zh": "使滿意"
+    "zh": "使滿意",
+    "example_en": "The delicious meal satisfied their hunger and cravings.",
+    "example_zh": "美味的飯菜滿足了他們的飢餓和渴望。"
    },
    {
     "marks": [
@@ -437,7 +463,9 @@
     "n": 14,
     "pos": "adv.",
     "word": "abroad",
-    "zh": "在國外"
+    "zh": "在國外",
+    "example_en": "They went on a trip abroad to explore new cultures and experiences.",
+    "example_zh": "他們出國旅行，探索新的文化和體驗。"
    },
    {
     "marks": [
@@ -452,7 +480,9 @@
     "n": 15,
     "pos": "prep.",
     "word": "beyond",
-    "zh": "越出；晚於；在……那一邊"
+    "zh": "越出；晚於；在……那一邊",
+    "example_en": "His curiosity went beyond the usual limits, and he constantly sought knowledge.",
+    "example_zh": "他的好奇心超出了通常的限度，他不斷地尋求知識。"
    },
    {
     "marks": [
@@ -467,7 +497,9 @@
     "n": 16,
     "pos": "conj.",
     "word": "wherever",
-    "zh": "無論在哪裡"
+    "zh": "無論在哪裡",
+    "example_en": "Wherever she goes, there are crowds of people waiting to see her.",
+    "example_zh": "無論她走到哪裡，都有成群結隊的人等著看她。"
    },
    {
     "marks": [
@@ -482,7 +514,9 @@
     "n": 17,
     "pos": "n.",
     "word": "beard",
-    "zh": "鬍子"
+    "zh": "鬍子",
+    "example_en": "He grew a beard to change his appearance.",
+    "example_zh": "他留鬍子是為了改變自己的外貌。"
    },
    {
     "marks": [
@@ -497,7 +531,9 @@
     "n": 18,
     "pos": "n.",
     "word": "beer",
-    "zh": "啤酒"
+    "zh": "啤酒",
+    "example_en": "He ordered a cold beer to quench his thirst.",
+    "example_zh": "他點了一杯冰鎮啤酒解渴。"
    },
    {
     "marks": [
@@ -512,7 +548,9 @@
     "n": 19,
     "pos": "n.",
     "word": "cereal",
-    "zh": "麥片"
+    "zh": "麥片",
+    "example_en": "He enjoyed a bowl of cereal with milk for breakfast.",
+    "example_zh": "他早餐吃了一碗加牛奶的麥片。"
    },
    {
     "marks": [
@@ -527,7 +565,9 @@
     "n": 20,
     "pos": "n.",
     "word": "circle",
-    "zh": "圓圈；集團"
+    "zh": "圓圈；集團",
+    "example_en": "They formed a circle, holding hands and singing together.",
+    "example_zh": "他們圍成一圈，手牽著手一起唱歌。"
    },
    {
     "marks": [
@@ -542,7 +582,9 @@
     "n": 21,
     "pos": "n.",
     "word": "delay",
-    "zh": "延遲；耽擱"
+    "zh": "延遲；耽擱",
+    "example_en": "We apologize for the delay in answering your letter.",
+    "example_zh": "來信收悉，遲復為歉。"
    },
    {
     "marks": [
@@ -557,7 +599,9 @@
     "n": 22,
     "pos": "n.",
     "word": "distance",
-    "zh": "距離"
+    "zh": "距離",
+    "example_en": "The distance between their houses seemed much farther than they anticipated.",
+    "example_zh": "他們的房子之間的距離似乎比他們預期的要遠得多。"
    },
    {
     "marks": [
@@ -572,7 +616,9 @@
     "n": 23,
     "pos": "n.",
     "word": "donkey",
-    "zh": "驢子"
+    "zh": "驢子",
+    "example_en": "The donkey carried heavy loads with great effort.",
+    "example_zh": "驢子費力地挑著重物。"
    },
    {
     "marks": [
@@ -587,7 +633,9 @@
     "n": 24,
     "pos": "n.",
     "word": "effort",
-    "zh": "努力"
+    "zh": "努力",
+    "example_en": "You should put more effort into your work.",
+    "example_zh": "你應該更加努力工作。"
    },
    {
     "marks": [
@@ -602,7 +650,9 @@
     "n": 25,
     "pos": "n.",
     "word": "favorite",
-    "zh": "特別喜愛的人（或物）（美式拼寫）"
+    "zh": "特別喜愛的人（或物）（美式拼寫）",
+    "example_en": "This song is a particular favorite of mine.",
+    "example_zh": "我尤其喜愛這首歌。"
    },
    {
     "marks": [
@@ -617,7 +667,9 @@
     "n": 26,
     "pos": "n.",
     "word": "glove",
-    "zh": "手套"
+    "zh": "手套",
+    "example_en": "He bought a pair of wool gloves for his girlfriend.",
+    "example_zh": "他給女朋友買了一雙羊毛手套。"
    },
    {
     "marks": [
@@ -632,7 +684,9 @@
     "n": 27,
     "pos": "n.",
     "word": "goat",
-    "zh": "山羊"
+    "zh": "山羊",
+    "example_en": "They watched the playful goat climb and jump on the rocks.",
+    "example_zh": "他們看著頑皮的山羊在岩石上攀爬跳躍。"
    },
    {
     "marks": [
@@ -647,7 +701,9 @@
     "n": 28,
     "pos": "n.",
     "word": "insect",
-    "zh": "昆蟲"
+    "zh": "昆蟲",
+    "example_en": "The buzzing sound indicated the presence of an insect.",
+    "example_zh": "嗡嗡聲表明有昆蟲存在。"
    },
    {
     "marks": [
@@ -662,7 +718,9 @@
     "n": 29,
     "pos": "n.",
     "word": "judgment",
-    "zh": "審判；裁判；判斷力"
+    "zh": "審判；裁判；判斷力",
+    "example_en": "She relied on her judgment to make important decisions.",
+    "example_zh": "她依靠自己的判斷力做出重要決定。"
    },
    {
     "marks": [
@@ -677,7 +735,9 @@
     "n": 30,
     "pos": "n.",
     "word": "lane",
-    "zh": "巷；小路；車道"
+    "zh": "巷；小路；車道",
+    "example_en": "The car swerved into the next lane to avoid an obstacle.",
+    "example_zh": "汽車急轉入下一條車道以避開障礙物。"
    },
    {
     "marks": [
@@ -692,7 +752,9 @@
     "n": 31,
     "pos": "n.",
     "word": "loss",
-    "zh": "損失"
+    "zh": "損失",
+    "example_en": "They experienced a loss when their team was defeated in the game.",
+    "example_zh": "當他們的球隊在比賽中被擊敗時，他們經歷了一場失利。"
    },
    {
     "marks": [
@@ -707,7 +769,9 @@
     "n": 32,
     "pos": "n.",
     "word": "minus",
-    "zh": "負號；缺點"
+    "zh": "負號；缺點",
+    "example_en": "Let's consider the pluses and minuses of changing the system.",
+    "example_zh": "我們考慮一下換系統的利弊。"
    },
    {
     "marks": [
@@ -722,7 +786,9 @@
     "n": 33,
     "pos": "n.",
     "word": "niece",
-    "zh": "姪女；外甥女"
+    "zh": "姪女；外甥女",
+    "example_en": "He proudly introduced his niece to his friends.",
+    "example_zh": "他自豪地把他的侄女介紹給他的朋友們。"
    },
    {
     "marks": [
@@ -737,7 +803,9 @@
     "n": 34,
     "pos": "n.",
     "word": "nut",
-    "zh": "核果；堅果"
+    "zh": "核果；堅果",
+    "example_en": "He cracked open a nut and enjoyed its contents.",
+    "example_zh": "他開啟一顆堅果，享用其中的內容。"
    },
    {
     "marks": [
@@ -752,7 +820,9 @@
     "n": 35,
     "pos": "n.",
     "word": "planet",
-    "zh": "行星"
+    "zh": "行星",
+    "example_en": "They studied the planets and their positions in the solar system.",
+    "example_zh": "他們研究了行星及其在太陽系中的位置。"
    },
    {
     "marks": [
@@ -767,7 +837,9 @@
     "n": 36,
     "pos": "n.",
     "word": "quarter",
-    "zh": "四分之一；美金25分；15分鐘"
+    "zh": "四分之一；美金25分；15分鐘",
+    "example_en": "She paid with a quarter for the vending machine.",
+    "example_zh": "她用25美分買了自動售貨機。"
    },
    {
     "marks": [
@@ -782,7 +854,9 @@
     "n": 37,
     "pos": "n.",
     "word": "quiz",
-    "zh": "小考；小測驗"
+    "zh": "小考；小測驗",
+    "example_en": "He studied hard to prepare for the quiz.",
+    "example_zh": "他努力學習準備小測驗。"
    },
    {
     "marks": [
@@ -797,7 +871,9 @@
     "n": 38,
     "pos": "n.",
     "word": "rush",
-    "zh": "急速行動；繁忙；搶購；（情感的）一陣湧現"
+    "zh": "急速行動；繁忙；搶購；（情感的）一陣湧現",
+    "example_en": "What's the rush?",
+    "example_zh": "幹嘛這麼急匆匆？"
    },
    {
     "marks": [
@@ -812,7 +888,9 @@
     "n": 39,
     "pos": "n.",
     "word": "sink",
-    "zh": "洗物槽；水槽"
+    "zh": "洗物槽；水槽",
+    "example_en": "The dirty dishes were washed in the sink.",
+    "example_zh": "臟盤子在水槽裡洗了。"
    },
    {
     "marks": [
@@ -827,7 +905,9 @@
     "n": 40,
     "pos": "n.",
     "word": "subject",
-    "zh": "主題；學科"
+    "zh": "主題；學科",
+    "example_en": "The subject of their discussion was the upcoming project.",
+    "example_zh": "他們討論的主題是即將開展的專案。"
    },
    {
     "marks": [
@@ -842,7 +922,9 @@
     "n": 41,
     "pos": "n.",
     "word": "toe",
-    "zh": "腳趾"
+    "zh": "腳趾",
+    "example_en": "He accidentally stubbed his toe on the furniture.",
+    "example_zh": "他不小心把腳趾絆到了傢俱上。"
    },
    {
     "marks": [
@@ -857,7 +939,9 @@
     "n": 42,
     "pos": "n.",
     "word": "toilet",
-    "zh": "馬桶；廁所"
+    "zh": "馬桶；廁所",
+    "example_en": "She went to the toilet to freshen up.",
+    "example_zh": "她去廁所梳洗一下。"
    },
    {
     "marks": [
@@ -872,7 +956,9 @@
     "n": 43,
     "pos": "n.",
     "word": "tooth",
-    "zh": "牙齒"
+    "zh": "牙齒",
+    "example_en": "He brushed his teeth before going to bed.",
+    "example_zh": "他在睡覺前刷了牙。"
    },
    {
     "marks": [
@@ -887,7 +973,9 @@
     "n": 44,
     "pos": "n.",
     "word": "tradition",
-    "zh": "傳統"
+    "zh": "傳統",
+    "example_en": "They celebrated their cultural tradition with festive ceremonies.",
+    "example_zh": "他們用節日儀式來慶祝他們的文化傳統。"
    },
    {
     "marks": [
@@ -902,7 +990,9 @@
     "n": 45,
     "pos": "n.",
     "word": "trial",
-    "zh": "審判；考驗"
+    "zh": "審判；考驗",
+    "example_en": "The defendant faced a trial to determine their guilt or innocence.",
+    "example_zh": "被告面臨審判以確定他們有罪或無罪。"
    }
   ]
  }

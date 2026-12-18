@@ -234,7 +234,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "childish",
-    "zh": "幼稚的"
+    "zh": "幼稚的",
+    "example_en": "His behavior was childish, reflecting his immaturity.",
+    "example_zh": "他的行為很幼稚，反映出他的不成熟。"
    },
    {
     "marks": [
@@ -249,7 +251,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "double",
-    "zh": "雙重的"
+    "zh": "雙重的",
+    "example_en": "She ordered a double espresso to give her an extra boost of energy.",
+    "example_zh": "她點了一份雙份濃縮咖啡來給她額外的能量。"
    },
    {
     "marks": [
@@ -264,7 +268,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "movable",
-    "zh": "可動的"
+    "zh": "可動的",
+    "example_en": "The furniture in the room was movable, allowing for easy rearrangement.",
+    "example_zh": "房間裡的傢俱是可移動的，便於重新佈置。"
    },
    {
     "marks": [
@@ -279,7 +285,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "shocked",
-    "zh": "震驚的"
+    "zh": "震驚的",
+    "example_en": "He was shocked by the sudden news of his friend's accident.",
+    "example_zh": "朋友出事的突如其來的訊息讓他大吃一驚。"
    },
    {
     "marks": [
@@ -294,7 +302,9 @@
     "n": 5,
     "pos": "v.",
     "word": "cancel",
-    "zh": "取消"
+    "zh": "取消",
+    "example_en": "They had to cancel the meeting due to unforeseen circumstances.",
+    "example_zh": "由於不可預見的情況，他們不得不取消會議。"
    },
    {
     "marks": [
@@ -309,7 +319,9 @@
     "n": 6,
     "pos": "v.",
     "word": "deny",
-    "zh": "否定"
+    "zh": "否定",
+    "example_en": "He would deny any involvement in the incident, despite the evidence against him.",
+    "example_zh": "儘管有對他不利的證據，但他會否認與該事件有任何牽連。"
    },
    {
     "marks": [
@@ -324,7 +336,9 @@
     "n": 7,
     "pos": "v.",
     "word": "discuss",
-    "zh": "討論"
+    "zh": "討論",
+    "example_en": "They sat down to discuss the details of the upcoming project.",
+    "example_zh": "他們坐下來討論即將開展的專案的細節。"
    },
    {
     "marks": [
@@ -339,7 +353,9 @@
     "n": 8,
     "pos": "v.",
     "word": "mirror",
-    "zh": "反映"
+    "zh": "反映",
+    "example_en": "She saw herself mirrored in the window.",
+    "example_zh": "她看到自己在窗玻璃上映出的影像。"
    },
    {
     "marks": [
@@ -354,7 +370,9 @@
     "n": 9,
     "pos": "v.",
     "word": "rush",
-    "zh": "催促；急送"
+    "zh": "催促；急送",
+    "example_en": "They had to rush to catch the train before it departed.",
+    "example_zh": "他們不得不趕在火車開走前趕上。"
    },
    {
     "marks": [
@@ -369,7 +387,9 @@
     "n": 10,
     "pos": "v.",
     "word": "score",
-    "zh": "得分"
+    "zh": "得分",
+    "example_en": "The striker scored a brilliant goal in the final minutes of the match, securing the victory for his team.",
+    "example_zh": "這位前鋒在比賽的最後幾分鐘打進了一個精彩的進球，為他的球隊鎖定了勝利。"
    },
    {
     "marks": [
@@ -384,7 +404,9 @@
     "n": 11,
     "pos": "v.",
     "word": "shower",
-    "zh": "傾注；洗淋浴"
+    "zh": "傾注；洗淋浴",
+    "example_en": "She showered refreshingly to cool off after a long day.",
+    "example_zh": "經過漫長的一天後，她洗了個清爽的淋浴來降溫。"
    },
    {
     "marks": [
@@ -399,7 +421,9 @@
     "n": 12,
     "pos": "adv.",
     "word": "nearby",
-    "zh": "在附近"
+    "zh": "在附近",
+    "example_en": "The grocery store is conveniently located nearby.",
+    "example_zh": "雜貨店就在附近，交通便利。"
    },
    {
     "marks": [
@@ -414,7 +438,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "nearly",
-    "zh": "幾乎；親密地"
+    "zh": "幾乎；親密地",
+    "example_en": "She nearly missed her flight due to heavy traffic.",
+    "example_zh": "由於交通擁堵，她差點錯過航班。"
    },
    {
     "marks": [
@@ -429,7 +455,9 @@
     "n": 14,
     "pos": "n.",
     "word": "basis",
-    "zh": "基礎"
+    "zh": "基礎",
+    "example_en": "The research was conducted on the basis of previous studies.",
+    "example_zh": "該研究是在以往研究的基礎上進行的。"
    },
    {
     "marks": [
@@ -444,7 +472,9 @@
     "n": 15,
     "pos": "n.",
     "word": "bean",
-    "zh": "豆莢；豆子"
+    "zh": "豆莢；豆子",
+    "example_en": "He cooked a delicious meal using beans as the main ingredient.",
+    "example_zh": "他用豆子作為主要原料做了一頓美味的飯菜。"
    },
    {
     "marks": [
@@ -459,7 +489,9 @@
     "n": 16,
     "pos": "n.",
     "word": "brush",
-    "zh": "刷子"
+    "zh": "刷子",
+    "example_en": "She used a brush to paint delicate strokes on the canvas.",
+    "example_zh": "她用畫筆在畫布上畫出細膩的筆觸。"
    },
    {
     "marks": [
@@ -474,7 +506,9 @@
     "n": 17,
     "pos": "n.",
     "word": "bundle",
-    "zh": "捆；大量"
+    "zh": "捆；大量",
+    "example_en": "He tied the items together in a bundle for easy carrying.",
+    "example_zh": "他把這些東西捆成一捆，以便於攜帶。"
    },
    {
     "marks": [
@@ -489,7 +523,9 @@
     "n": 18,
     "pos": "n.",
     "word": "citizen",
-    "zh": "市民；公民"
+    "zh": "市民；公民",
+    "example_en": "As a responsible citizen, he participated in community service activities.",
+    "example_zh": "作為一個負責任的公民，他參與了社群服務活動。"
    },
    {
     "marks": [
@@ -504,7 +540,9 @@
     "n": 19,
     "pos": "n.",
     "word": "cousin",
-    "zh": "表（堂）兄弟姊妹"
+    "zh": "表（堂）兄弟姊妹",
+    "example_en": "She visited her cousin during the summer vacation.",
+    "example_zh": "她在暑假期間拜訪了她的表妹。"
    },
    {
     "marks": [
@@ -519,7 +557,9 @@
     "n": 20,
     "pos": "n.",
     "word": "island",
-    "zh": "島嶼"
+    "zh": "島嶼",
+    "example_en": "They went on a tropical vacation to a beautiful island.",
+    "example_zh": "他們去一個美麗的島嶼度熱帶假期。"
    },
    {
     "marks": [
@@ -534,7 +574,9 @@
     "n": 21,
     "pos": "n.",
     "word": "kindergarten",
-    "zh": "幼稚園"
+    "zh": "幼稚園",
+    "example_en": "He enjoyed his time in kindergarten, playing and learning with other children.",
+    "example_zh": "他很享受在幼兒園的時光，和其他孩子一起玩耍和學習。"
    },
    {
     "marks": [
@@ -549,7 +591,9 @@
     "n": 22,
     "pos": "n.",
     "word": "link",
-    "zh": "環節；聯繫；連結"
+    "zh": "環節；聯繫；連結",
+    "example_en": "The website provides a link to additional resources for further information.",
+    "example_zh": "該網站提供了指向其他資源的連結以獲取更多資訊。"
    },
    {
     "marks": [
@@ -564,7 +608,9 @@
     "n": 23,
     "pos": "n.",
     "word": "needle",
-    "zh": "針"
+    "zh": "針",
+    "example_en": "She carefully threaded the needle to start sewing.",
+    "example_zh": "她小心翼翼地穿好針，開始縫紉。"
    },
    {
     "marks": [
@@ -579,7 +625,9 @@
     "n": 24,
     "pos": "n.",
     "word": "poison",
-    "zh": "毒物"
+    "zh": "毒物",
+    "example_en": "The plant contains a poison that should be handled with caution.",
+    "example_zh": "該植物含有一種有毒物質，應謹慎處理。"
    },
    {
     "marks": [
@@ -594,7 +642,9 @@
     "n": 25,
     "pos": "n.",
     "word": "science",
-    "zh": "科學"
+    "zh": "科學",
+    "example_en": "He had a strong interest in science and conducted experiments in his home lab.",
+    "example_zh": "他對科學有著濃厚的興趣，並在自己的家庭實驗室中進行了實驗。"
    },
    {
     "marks": [
@@ -609,7 +659,9 @@
     "n": 26,
     "pos": "n.",
     "word": "violin",
-    "zh": "小提琴"
+    "zh": "小提琴",
+    "example_en": "She played the violin beautifully, captivating the audience with her music.",
+    "example_zh": "她的小提琴演奏優美，用她的音樂徵服了觀眾。"
    },
    {
     "marks": [
@@ -624,7 +676,9 @@
     "n": 27,
     "pos": "n.",
     "word": "whisper",
-    "zh": "耳語；竊竊私語"
+    "zh": "耳語；竊竊私語",
+    "example_en": "They whispered to each other to avoid being overheard.",
+    "example_zh": "他們互相竊竊私語以免被偷聽。"
    },
    {
     "marks": [
@@ -639,7 +693,9 @@
     "n": 28,
     "pos": "n.",
     "word": "zebra",
-    "zh": "斑馬"
+    "zh": "斑馬",
+    "example_en": "The safari park had a variety of animals, including zebras with distinctive black and white stripes.",
+    "example_zh": "野生動物園有各種各樣的動物，包括帶有獨特黑白條紋的斑馬。"
    }
   ]
  }

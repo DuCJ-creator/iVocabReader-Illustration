@@ -242,7 +242,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "rare",
-    "zh": "罕見的"
+    "zh": "罕見的",
+    "example_en": "The rare species of bird could only be found in that specific area.",
+    "example_zh": "這種罕見的鳥類只能在特定區域找到。"
    },
    {
     "marks": [
@@ -257,7 +259,9 @@
     "n": 2,
     "pos": "v.",
     "word": "argue",
-    "zh": "爭論"
+    "zh": "爭論",
+    "example_en": "They often argue about trivial matters, but deep down they care for each other.",
+    "example_zh": "他們常常為了微不足道的事情爭吵，但內心深處他們互相關心。"
    },
    {
     "marks": [
@@ -272,7 +276,9 @@
     "n": 3,
     "pos": "v.",
     "word": "change",
-    "zh": "改變；更改"
+    "zh": "改變；更改",
+    "example_en": "Nothing has changed since he left.",
+    "example_zh": "自從他走後，什麼都沒變。"
    },
    {
     "marks": [
@@ -287,7 +293,9 @@
     "n": 4,
     "pos": "v.",
     "word": "link",
-    "zh": "聯繫；連結"
+    "zh": "聯繫；連結",
+    "example_en": "All his devices are linked.",
+    "example_zh": "他的所有裝置都連在一起。"
    },
    {
     "marks": [
@@ -302,7 +310,9 @@
     "n": 5,
     "pos": "v.",
     "word": "plate",
-    "zh": "鍍；電鍍"
+    "zh": "鍍；電鍍",
+    "example_en": "That is not a real gold ring; it's just a silver one plated with gold.",
+    "example_zh": "那個戒指不是金的，只是鍍了金的銀戒指。"
    },
    {
     "marks": [
@@ -317,7 +327,9 @@
     "n": 6,
     "pos": "v.",
     "word": "realize",
-    "zh": "認知；實現（美式拼寫）"
+    "zh": "認知；實現（美式拼寫）",
+    "example_en": "It took her a while to realize the impact of her words.",
+    "example_zh": "她花了一些時間才意識到她的話語所帶來的影響。"
    },
    {
     "marks": [
@@ -332,7 +344,9 @@
     "n": 7,
     "pos": "v.",
     "word": "suit",
-    "zh": "適合；相稱；彼此協調"
+    "zh": "適合；相稱；彼此協調",
+    "example_en": "Would it suit you if we meet at 4PM tomorrow?",
+    "example_zh": "我們明天下午四點見，可以嗎？"
    },
    {
     "marks": [
@@ -347,7 +361,9 @@
     "n": 8,
     "pos": "v.",
     "word": "treasure",
-    "zh": "珍愛"
+    "zh": "珍愛",
+    "example_en": "I treasure our friendship since childhood.",
+    "example_zh": "我珍惜我們童年就開始的友誼。"
    },
    {
     "marks": [
@@ -362,7 +378,9 @@
     "n": 9,
     "pos": "v.",
     "word": "wake",
-    "zh": "叫醒"
+    "zh": "叫醒",
+    "example_en": "The alarm clock woke her up from a deep sleep.",
+    "example_zh": "鬧鐘把她從沉睡中喚醒。"
    },
    {
     "marks": [
@@ -377,7 +395,9 @@
     "n": 10,
     "pos": "v.",
     "word": "wet",
-    "zh": "把……淋濕；弄濕；尿濕"
+    "zh": "把……淋濕；弄濕；尿濕",
+    "example_en": "The little boy wetted his bed.",
+    "example_zh": "那小男孩尿床了。"
    },
    {
     "marks": [
@@ -392,7 +412,9 @@
     "n": 11,
     "pos": "prep.",
     "word": "throughout",
-    "zh": "貫穿；自始至終；遍及"
+    "zh": "貫穿；自始至終；遍及",
+    "example_en": "Throughout the day, he worked tirelessly to finish his tasks.",
+    "example_zh": "一整天他都不知疲倦地工作來完成任務。"
    },
    {
     "marks": [
@@ -407,7 +429,9 @@
     "n": 12,
     "pos": "n.",
     "word": "excitement",
-    "zh": "刺激；興奮"
+    "zh": "刺激；興奮",
+    "example_en": "The anticipation filled the room with excitement.",
+    "example_zh": "房間裡充滿了期待的興奮氛圍。"
    },
    {
     "marks": [
@@ -422,7 +446,9 @@
     "n": 13,
     "pos": "n.",
     "word": "fence",
-    "zh": "柵欄；籬笆"
+    "zh": "柵欄；籬笆",
+    "example_en": "The dog barked loudly when it approached the fence.",
+    "example_zh": "當狗靠近圍欄時大聲吠叫。"
    },
    {
     "marks": [
@@ -437,7 +463,9 @@
     "n": 14,
     "pos": "n.",
     "word": "hospital",
-    "zh": "醫院"
+    "zh": "醫院",
+    "example_en": "She visited her friend in the hospital to offer support.",
+    "example_zh": "她去醫院探望朋友以提供支援。"
    },
    {
     "marks": [
@@ -452,7 +480,9 @@
     "n": 15,
     "pos": "n.",
     "word": "humor",
-    "zh": "幽默（美式拼寫）"
+    "zh": "幽默（美式拼寫）",
+    "example_en": "His witty humor always brought a smile to people's faces.",
+    "example_zh": "他機智的幽默總是能帶給人們笑容。"
    },
    {
     "marks": [
@@ -467,7 +497,9 @@
     "n": 16,
     "pos": "n.",
     "word": "ink",
-    "zh": "墨水"
+    "zh": "墨水",
+    "example_en": "The pen ran out of ink, so she needed to replace it.",
+    "example_zh": "這支筆沒有墨水了，所以她需要更換。"
    },
    {
     "marks": [
@@ -482,7 +514,9 @@
     "n": 17,
     "pos": "n.",
     "word": "judgement",
-    "zh": "判斷；評價；審判；裁判"
+    "zh": "判斷；評價；審判；裁判",
+    "example_en": "It's important to make fair judgments based on evidence.",
+    "example_zh": "根據證據做出公正的判斷很重要。"
    },
    {
     "marks": [
@@ -497,7 +531,9 @@
     "n": 18,
     "pos": "n.",
     "word": "listener",
-    "zh": "傾聽者"
+    "zh": "傾聽者",
+    "example_en": "She was known as a great listener, always lending an ear to others.",
+    "example_zh": "她以善於傾聽聞名，總是傾聽他人的需求。"
    },
    {
     "marks": [
@@ -512,7 +548,9 @@
     "n": 19,
     "pos": "n.",
     "word": "menu",
-    "zh": "菜單"
+    "zh": "菜單",
+    "example_en": "They examined the menu, trying to decide what to order.",
+    "example_zh": "他們檢視選單，試圖決定點什麼。"
    },
    {
     "marks": [
@@ -527,7 +565,9 @@
     "n": 20,
     "pos": "n.",
     "word": "pan",
-    "zh": "平鍋"
+    "zh": "平鍋",
+    "example_en": "She used a frying pan to cook the delicious breakfast.",
+    "example_zh": "她用平底鍋煮美味的早餐。"
    },
    {
     "marks": [
@@ -542,7 +582,9 @@
     "n": 21,
     "pos": "n.",
     "word": "promise",
-    "zh": "承諾；前途；希望"
+    "zh": "承諾；前途；希望",
+    "example_en": "He made a promise to always be there for his best friend.",
+    "example_zh": "他承諾總是在朋友身旁。"
    },
    {
     "marks": [
@@ -557,7 +599,9 @@
     "n": 22,
     "pos": "n.",
     "word": "restroom",
-    "zh": "廁所"
+    "zh": "廁所",
+    "example_en": "She urgently searched for the nearest restroom.",
+    "example_zh": "她急切尋找最近的洗手間。"
    },
    {
     "marks": [
@@ -572,7 +616,9 @@
     "n": 23,
     "pos": "n.",
     "word": "ruler",
-    "zh": "尺；統治者"
+    "zh": "尺；統治者",
+    "example_en": "The ruler helped her draw a straight line on the paper.",
+    "example_zh": "她用尺子在紙上畫了一條直線。"
    },
    {
     "marks": [
@@ -587,7 +633,9 @@
     "n": 24,
     "pos": "n.",
     "word": "shoot",
-    "zh": "幼芽；竹筍"
+    "zh": "幼芽；竹筍",
+    "example_en": "The bamboo shoot is delicious if well cooked.",
+    "example_zh": "竹筍只要煮得好，就很好吃。"
    },
    {
     "marks": [
@@ -602,7 +650,9 @@
     "n": 25,
     "pos": "n.",
     "word": "steam",
-    "zh": "蒸氣"
+    "zh": "蒸氣",
+    "example_en": "The hot tea created a cloud of steam.",
+    "example_zh": "熱茶產生了一團蒸汽。"
    },
    {
     "marks": [
@@ -617,7 +667,9 @@
     "n": 26,
     "pos": "n.",
     "word": "strike",
-    "zh": "攻擊；罷工；雷擊"
+    "zh": "攻擊；罷工；雷擊",
+    "example_en": "The workers went on strike to demand better working conditions.",
+    "example_zh": "工人們罷工要求改善工作條件。"
    },
    {
     "marks": [
@@ -632,7 +684,9 @@
     "n": 27,
     "pos": "n.",
     "word": "thief",
-    "zh": "小偷"
+    "zh": "小偷",
+    "example_en": "A thief broke into the house and stole valuable items.",
+    "example_zh": "小偷闖入房屋並偷走了貴重物品。"
    },
    {
     "marks": [
@@ -647,7 +701,9 @@
     "n": 28,
     "pos": "n.",
     "word": "trust",
-    "zh": "信任；信託"
+    "zh": "信任；信託",
+    "example_en": "Trust is the foundation of any strong relationship.",
+    "example_zh": "信任是任何牢固關係的基礎。"
    },
    {
     "marks": [
@@ -662,7 +718,9 @@
     "n": 29,
     "pos": "n.",
     "word": "truth",
-    "zh": "事實；真相"
+    "zh": "事實；真相",
+    "example_en": "She valued honesty and always spoke the truth.",
+    "example_zh": "她重視誠實，總是說真話。"
    },
    {
     "marks": [
@@ -677,7 +735,9 @@
     "n": 30,
     "pos": "n.",
     "word": "victory",
-    "zh": "勝利"
+    "zh": "勝利",
+    "example_en": "The team celebrated their victory with cheers and applause.",
+    "example_zh": "團隊歡呼鼓掌慶祝勝利。"
    },
    {
     "marks": [
@@ -692,7 +752,9 @@
     "n": 31,
     "pos": "n.",
     "word": "wool",
-    "zh": "羊毛；毛織品"
+    "zh": "羊毛；毛織品",
+    "example_en": "The soft wool sweater kept her warm in the cold weather.",
+    "example_zh": "那件柔軟的羊毛衫幫她在寒冷的天氣裡保暖。"
    }
   ]
  }

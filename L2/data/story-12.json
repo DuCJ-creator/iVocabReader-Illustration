@@ -238,7 +238,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "childlike",
-    "zh": "天真爛漫的"
+    "zh": "天真爛漫的",
+    "example_en": "Her childlike innocence and curiosity were endearing.",
+    "example_zh": "她的童心與好奇心令人喜愛。"
    },
    {
     "marks": [
@@ -253,7 +255,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "expensive",
-    "zh": "貴的"
+    "zh": "貴的",
+    "example_en": "The designer handbag was incredibly expensive.",
+    "example_zh": "這個設計師手袋非常昂貴。"
    },
    {
     "marks": [
@@ -268,7 +272,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "joint",
-    "zh": "共同的；聯合的"
+    "zh": "共同的；聯合的",
+    "example_en": "They opened a joint bank account together.",
+    "example_zh": "他們開了一個共同的銀行帳戶。"
    },
    {
     "marks": [
@@ -283,7 +289,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "powerful",
-    "zh": "強有力的"
+    "zh": "強有力的",
+    "example_en": "The speaker delivered a powerful speech that moved the audience.",
+    "example_zh": "演講者發表了一場感人的演講，感動了觀眾。"
    },
    {
     "marks": [
@@ -298,7 +306,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "teenage",
-    "zh": "十幾歲的；青少年的"
+    "zh": "十幾歲的；青少年的",
+    "example_en": "She was going through typical teenage challenges and emotions.",
+    "example_zh": "她正在經歷典型的青少年挑戰和情感。"
    },
    {
     "marks": [
@@ -313,7 +323,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "western",
-    "zh": "西方的"
+    "zh": "西方的",
+    "example_en": "They enjoyed watching western movies and learning about cowboy culture.",
+    "example_zh": "他們喜歡看西部電影，瞭解牛仔文化。"
    },
    {
     "marks": [
@@ -328,7 +340,9 @@
     "n": 7,
     "pos": "v.",
     "word": "burn",
-    "zh": "燒；燙傷"
+    "zh": "燒；燙傷",
+    "example_en": "The fire continued to burn brightly throughout the night.",
+    "example_zh": "火焰持續燃燒了整夜。"
    },
    {
     "marks": [
@@ -343,7 +357,9 @@
     "n": 8,
     "pos": "v.",
     "word": "drag",
-    "zh": "拉"
+    "zh": "拉",
+    "example_en": "He had to drag the heavy suitcase up the stairs.",
+    "example_zh": "他必須拖著沉重的行李箱上樓梯。"
    },
    {
     "marks": [
@@ -358,7 +374,9 @@
     "n": 9,
     "pos": "v.",
     "word": "function",
-    "zh": "起作用"
+    "zh": "起作用",
+    "example_en": "The couch sometimes functions as a bed.",
+    "example_zh": "這個沙發有時候被當作床來使用。"
    },
    {
     "marks": [
@@ -373,7 +391,9 @@
     "n": 10,
     "pos": "v.",
     "word": "hide",
-    "zh": "躲；隱藏"
+    "zh": "躲；隱藏",
+    "example_en": "They decided to hide the surprise gift in the closet.",
+    "example_zh": "他們決定把驚喜禮物藏在衣櫃裡。"
    },
    {
     "marks": [
@@ -388,7 +408,9 @@
     "n": 11,
     "pos": "v.",
     "word": "measure",
-    "zh": "測量；評估"
+    "zh": "測量；評估",
+    "example_en": "Please measure the length of the table before buying a tablecloth.",
+    "example_zh": "請在購買桌布之前測量桌子的長度。"
    },
    {
     "marks": [
@@ -403,7 +425,9 @@
     "n": 12,
     "pos": "v.",
     "word": "pound",
-    "zh": "敲打；（心等）劇跳；腳步沉重地走"
+    "zh": "敲打；（心等）劇跳；腳步沉重地走",
+    "example_en": "Someone is pounding at the door.",
+    "example_zh": "有人在砰砰敲門。"
    },
    {
     "marks": [
@@ -418,7 +442,9 @@
     "n": 13,
     "pos": "v.",
     "word": "prize",
-    "zh": "重視"
+    "zh": "重視",
+    "example_en": "We live in a society where privacy is prized.",
+    "example_zh": "我們生活在一個注重隱私的社會。"
    },
    {
     "marks": [
@@ -433,7 +459,9 @@
     "n": 14,
     "pos": "v.",
     "word": "pronounce",
-    "zh": "發……音"
+    "zh": "發……音",
+    "example_en": "It can be difficult to pronounce certain words in a foreign language.",
+    "example_zh": "要在外語中發音某些詞語可能很困難。"
    },
    {
     "marks": [
@@ -448,7 +476,9 @@
     "n": 15,
     "pos": "v.",
     "word": "reject",
-    "zh": "拒絕"
+    "zh": "拒絕",
+    "example_en": "She had to reject the job offer due to scheduling conflicts.",
+    "example_zh": "她因時間衝突而拒絕了這份工作。"
    },
    {
     "marks": [
@@ -463,7 +493,9 @@
     "n": 16,
     "pos": "v.",
     "word": "value",
-    "zh": "估價；重視"
+    "zh": "估價；重視",
+    "example_en": "Family and friendship are valued by her.",
+    "example_zh": "家庭和友誼是她所重視的。"
    },
    {
     "marks": [
@@ -478,7 +510,9 @@
     "n": 17,
     "pos": "adv.",
     "word": "aloud",
-    "zh": "大聲地"
+    "zh": "大聲地",
+    "example_en": "She read the story aloud to the children at the library.",
+    "example_zh": "她大聲朗讀故事給圖書館裡的孩子們聽。"
    },
    {
     "marks": [
@@ -493,7 +527,9 @@
     "n": 18,
     "pos": "n.",
     "word": "bakery",
-    "zh": "麵包店"
+    "zh": "麵包店",
+    "example_en": "The bakery sold freshly baked bread and pastries.",
+    "example_zh": "麵包店出售新鮮出爐的麵包和糕點。"
    },
    {
     "marks": [
@@ -508,7 +544,9 @@
     "n": 19,
     "pos": "n.",
     "word": "business",
-    "zh": "商業；事"
+    "zh": "商業；事",
+    "example_en": "He started his own business and became a successful entrepreneur.",
+    "example_zh": "他創業並成為一位成功的企業家。"
    },
    {
     "marks": [
@@ -523,7 +561,9 @@
     "n": 20,
     "pos": "n.",
     "word": "data",
-    "zh": "資料"
+    "zh": "資料",
+    "example_en": "The data showed a clear trend in customer preferences.",
+    "example_zh": "資料顯示了客戶偏好的明顯趨勢。"
    },
    {
     "marks": [
@@ -538,7 +578,9 @@
     "n": 21,
     "pos": "n.",
     "word": "dot",
-    "zh": "點；小圓點"
+    "zh": "點；小圓點",
+    "example_en": "He marked a small dot on the map to indicate their meeting point.",
+    "example_zh": "他在地圖上標出一個小點來表示他們的會合點。"
    },
    {
     "marks": [
@@ -553,7 +595,9 @@
     "n": 22,
     "pos": "n.",
     "word": "drum",
-    "zh": "鼓"
+    "zh": "鼓",
+    "example_en": "The drummer played a powerful rhythm on his drum, which energized the crowd.",
+    "example_zh": "鼓手演奏了一個有力的鼓點節奏，激勵了觀眾。"
    },
    {
     "marks": [
@@ -568,7 +612,9 @@
     "n": 23,
     "pos": "n.",
     "word": "eraser",
-    "zh": "橡皮擦；板擦"
+    "zh": "橡皮擦；板擦",
+    "example_en": "She used an eraser to correct the mistake on her paper.",
+    "example_zh": "她用橡皮擦改正了紙上的錯誤。"
    },
    {
     "marks": [
@@ -583,7 +629,9 @@
     "n": 24,
     "pos": "n.",
     "word": "fault",
-    "zh": "過錯；瑕疵"
+    "zh": "過錯；瑕疵",
+    "example_en": "It was his fault for not double-checking the instructions.",
+    "example_zh": "這是他的錯，沒有仔細檢查說明。"
    },
    {
     "marks": [
@@ -598,7 +646,9 @@
     "n": 25,
     "pos": "n.",
     "word": "habit",
-    "zh": "習慣"
+    "zh": "習慣",
+    "example_en": "Drinking water before bed became a nightly habit.",
+    "example_zh": "在睡前喝水成為每晚的習慣。"
    },
    {
     "marks": [
@@ -613,7 +663,9 @@
     "n": 26,
     "pos": "n.",
     "word": "jeans",
-    "zh": "牛仔褲"
+    "zh": "牛仔褲",
+    "example_en": "She wore a comfortable pair of jeans for the casual outing.",
+    "example_zh": "她穿著一條舒適的牛仔褲外出。"
    },
    {
     "marks": [
@@ -628,7 +680,9 @@
     "n": 27,
     "pos": "n.",
     "word": "joint",
-    "zh": "接頭；關節"
+    "zh": "接頭；關節",
+    "example_en": "There must be something wrong with his knee joint.",
+    "example_zh": "他的膝關節肯定有什麼不對。"
    },
    {
     "marks": [
@@ -643,7 +697,9 @@
     "n": 28,
     "pos": "n.",
     "word": "opinion",
-    "zh": "意見"
+    "zh": "意見",
+    "example_en": "Everyone is entitled to their own opinion.",
+    "example_zh": "每個人都有自己的觀點。"
    },
    {
     "marks": [
@@ -658,7 +714,9 @@
     "n": 29,
     "pos": "n.",
     "word": "passenger",
-    "zh": "乘客"
+    "zh": "乘客",
+    "example_en": "The passengers boarded the plane and found their seats.",
+    "example_zh": "乘客們登上飛機，找到了他們的座位。"
    },
    {
     "marks": [
@@ -673,7 +731,9 @@
     "n": 30,
     "pos": "n.",
     "word": "wing",
-    "zh": "翅膀"
+    "zh": "翅膀",
+    "example_en": "The bird spread its wings and took flight.",
+    "example_zh": "鳥展開翅膀，飛了起來。"
    }
   ]
  }

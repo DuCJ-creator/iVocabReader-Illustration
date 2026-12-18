@@ -192,7 +192,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "dumb",
-    "zh": "愚笨的；啞的"
+    "zh": "愚笨的；啞的",
+    "example_en": "We were all struck dumb with shock.",
+    "example_zh": "我們都驚訝得說不出話來。"
    },
    {
     "marks": [
@@ -207,7 +209,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "homesick",
-    "zh": "想家的"
+    "zh": "想家的",
+    "example_en": "I felt homesick while being away from my family and longing for the comfort of home.",
+    "example_zh": "我離開家時感到思鄉，渴望回到家的舒適與溫暖。"
    },
    {
     "marks": [
@@ -222,7 +226,9 @@
     "n": 3,
     "pos": "v.",
     "word": "contain",
-    "zh": "包含；容納"
+    "zh": "包含；容納",
+    "example_en": "The box was tightly sealed to contain the contents and prevent any spills.",
+    "example_zh": "這個盒子緊緊封住，以便盛放物品，防止任何洩漏。"
    },
    {
     "marks": [
@@ -237,7 +243,9 @@
     "n": 4,
     "pos": "v.",
     "word": "divide",
-    "zh": "分開；除以；分配"
+    "zh": "分開；除以；分配",
+    "example_en": "They decided to divide the tasks equally among the team members for better efficiency.",
+    "example_zh": "他們決定平均分配任務給團隊成員，以提高效率。"
    },
    {
     "marks": [
@@ -252,7 +260,9 @@
     "n": 5,
     "pos": "v.",
     "word": "earn",
-    "zh": "賺到"
+    "zh": "賺到",
+    "example_en": "He worked hard to earn a promotion and recognition for his dedication.",
+    "example_zh": "他努力工作以因為努力奉獻而獲得晉升和認可。"
    },
    {
     "marks": [
@@ -267,7 +277,9 @@
     "n": 6,
     "pos": "v.",
     "word": "flash",
-    "zh": "使閃光；使閃爍"
+    "zh": "使閃光；使閃爍",
+    "example_en": "The lightning flashed across the dark sky, illuminating the surroundings for a brief moment.",
+    "example_zh": "閃電在黑暗的天空中閃爍，短暫地照亮周圍環境。"
    },
    {
     "marks": [
@@ -282,7 +294,9 @@
     "n": 7,
     "pos": "v.",
     "word": "prefer",
-    "zh": "更喜歡"
+    "zh": "更喜歡",
+    "example_en": "I prefer watching movies over going to parties on the weekends.",
+    "example_zh": "我更喜歡週末看電影，而非去派對。"
    },
    {
     "marks": [
@@ -297,7 +311,9 @@
     "n": 8,
     "pos": "v.",
     "word": "stamp",
-    "zh": "頓足；蓋印"
+    "zh": "頓足；蓋印",
+    "example_en": "The officer stamped the date on the passport.",
+    "example_zh": "官員在護照上加蓋日期。"
    },
    {
     "marks": [
@@ -312,7 +328,9 @@
     "n": 9,
     "pos": "v.",
     "word": "struggle",
-    "zh": "掙扎；對抗"
+    "zh": "掙扎；對抗",
+    "example_en": "She had to struggle with the difficult math problem until she finally solved it.",
+    "example_zh": "她不得不與困難的數學問題搏鬥，直到最終解決了它。"
    },
    {
     "marks": [
@@ -327,7 +345,9 @@
     "n": 10,
     "pos": "v.",
     "word": "thunder",
-    "zh": "打雷；大聲斥責；威嚇；轟隆作響"
+    "zh": "打雷；大聲斥責；威嚇；轟隆作響",
+    "example_en": "“Sit still!” the teacher thundered.",
+    "example_zh": "「坐好了！」老師大聲怒喝。"
    },
    {
     "marks": [
@@ -342,7 +362,9 @@
     "n": 11,
     "pos": "adv.",
     "word": "firm",
-    "zh": "穩固地；牢固地"
+    "zh": "穩固地；牢固地",
+    "example_en": "He held firm to his principles.",
+    "example_zh": "他堅持自己的原則。"
    },
    {
     "marks": [
@@ -357,7 +379,9 @@
     "n": 12,
     "pos": "adv.",
     "word": "through",
-    "zh": "穿過"
+    "zh": "穿過",
+    "example_en": "We walked through the park, enjoying the beauty of nature and the fresh air.",
+    "example_zh": "我們穿過公園散步，享受大自然的美麗和新鮮空氣。"
    },
    {
     "marks": [
@@ -372,7 +396,9 @@
     "n": 13,
     "pos": "n.",
     "word": "apartment",
-    "zh": "公寓"
+    "zh": "公寓",
+    "example_en": "She rented a small apartment in the city to be closer to her workplace.",
+    "example_zh": "她租了一個小公寓，以便更接近她的工作場所。"
    },
    {
     "marks": [
@@ -387,7 +413,9 @@
     "n": 14,
     "pos": "n.",
     "word": "daily",
-    "zh": "日報"
+    "zh": "日報",
+    "example_en": "The story was in yesterday's Daily Mail.",
+    "example_zh": "這個故事刊登在昨天的每日郵報上。"
    },
    {
     "marks": [
@@ -402,7 +430,9 @@
     "n": 15,
     "pos": "n.",
     "word": "following",
-    "zh": "一批追隨者；下列事（或人員）"
+    "zh": "一批追隨者；下列事（或人員）",
+    "example_en": "The following is a summary of the research findings.",
+    "example_zh": "以下是研究結果的一個綜述。"
    },
    {
     "marks": [
@@ -417,7 +447,9 @@
     "n": 16,
     "pos": "n.",
     "word": "holder",
-    "zh": "持有者；支托物"
+    "zh": "持有者；支托物",
+    "example_en": "She held the candle in a candle holder to prevent it from tipping over.",
+    "example_zh": "她拿著蠟燭放在蠟燭臺上，以防止它倒下。"
    },
    {
     "marks": [
@@ -432,7 +464,9 @@
     "n": 17,
     "pos": "n.",
     "word": "jazz",
-    "zh": "爵士樂"
+    "zh": "爵士樂",
+    "example_en": "The jazz band played lively and soulful music, filling the room with rhythm and melody.",
+    "example_zh": "爵士樂團演奏活潑而充滿靈魂的音樂，房間充滿了節奏和旋律。"
    },
    {
     "marks": [
@@ -447,7 +481,9 @@
     "n": 18,
     "pos": "n.",
     "word": "papaya",
-    "zh": "木瓜"
+    "zh": "木瓜",
+    "example_en": "She enjoyed a ripe and juicy papaya for breakfast, savoring its tropical flavor.",
+    "example_zh": "她享受著成熟多汁的木瓜作為早餐，品味其熱帶風味。"
    },
    {
     "marks": [
@@ -462,7 +498,9 @@
     "n": 19,
     "pos": "n.",
     "word": "phone",
-    "zh": "電話"
+    "zh": "電話",
+    "example_en": "He answered the phone and spoke to the caller about the upcoming meeting.",
+    "example_zh": "他接起電話，與來電者談論即將到來的會議。"
    },
    {
     "marks": [
@@ -477,7 +515,9 @@
     "n": 20,
     "pos": "n.",
     "word": "reporter",
-    "zh": "記者"
+    "zh": "記者",
+    "example_en": "The reporter interviewed the mayor for the local news article.",
+    "example_zh": "記者訪問了市長，為當地的新聞文章提供資訊。"
    },
    {
     "marks": [
@@ -492,7 +532,9 @@
     "n": 21,
     "pos": "n.",
     "word": "straw",
-    "zh": "稻草；吸管"
+    "zh": "稻草；吸管",
+    "example_en": "She sipped her drink through a straw, enjoying the cool beverage on a hot day.",
+    "example_zh": "她用吸管啜飲著飲料，享受著炎熱天氣中的涼爽飲品。"
    },
    {
     "marks": [
@@ -507,7 +549,9 @@
     "n": 22,
     "pos": "n.",
     "word": "video",
-    "zh": "錄影；影片"
+    "zh": "錄影；影片",
+    "example_en": "They captured the memorable moments of their vacation on video to cherish the memories.",
+    "example_zh": "他們用錄影來捕捉假期的難忘時刻，珍藏回憶。"
    }
   ]
  }

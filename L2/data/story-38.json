@@ -226,7 +226,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "bony",
-    "zh": "骨的；似骨的"
+    "zh": "骨的；似骨的",
+    "example_en": "The old man had a bony appearance, with his thin and protruding bones.",
+    "example_zh": "老者骨瘦如柴，骨瘦如柴。"
    },
    {
     "marks": [
@@ -241,7 +243,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "dangerous",
-    "zh": "危險的"
+    "zh": "危險的",
+    "example_en": "It's important to be cautious around dangerous situations and take necessary precautions.",
+    "example_zh": "在危險情況下保持謹慎並採取必要的預防措施非常重要。"
    },
    {
     "marks": [
@@ -256,7 +260,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "forward",
-    "zh": "前面的；向前的"
+    "zh": "前面的；向前的",
+    "example_en": "No one can stop the forward movement of history.",
+    "example_zh": "沒有人可以阻擋歷史的前進。"
    },
    {
     "marks": [
@@ -271,7 +277,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "gentle",
-    "zh": "溫柔的"
+    "zh": "溫柔的",
+    "example_en": "She had a gentle touch and treated everyone with kindness.",
+    "example_zh": "她溫柔體貼，善待每一個人。"
    },
    {
     "marks": [
@@ -286,7 +294,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "separate",
-    "zh": "單獨的"
+    "zh": "單獨的",
+    "example_en": "Raw meat must be kept separate from cooked meat.",
+    "example_zh": "生肉和熟肉必須分開。"
    },
    {
     "marks": [
@@ -301,7 +311,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "single",
-    "zh": "單一的；獨身的"
+    "zh": "單一的；獨身的",
+    "example_en": "Being single allows you to focus on yourself and personal growth.",
+    "example_zh": "單身可以讓你專注於自己和個人成長。"
    },
    {
     "marks": [
@@ -316,7 +328,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "tasty",
-    "zh": "高雅的；大方的；好吃的"
+    "zh": "高雅的；大方的；好吃的",
+    "example_en": "The cake had a tasty flavor, leaving everyone satisfied.",
+    "example_zh": "蛋糕味道鮮美，讓每個人都很滿意。"
    },
    {
     "marks": [
@@ -331,7 +345,9 @@
     "n": 8,
     "pos": "v.",
     "word": "arrange",
-    "zh": "排列；整理"
+    "zh": "排列；整理",
+    "example_en": "She took the time to arrange the flowers beautifully in a vase.",
+    "example_zh": "她花時間把花漂亮地插在花瓶裡。"
    },
    {
     "marks": [
@@ -346,7 +362,9 @@
     "n": 9,
     "pos": "v.",
     "word": "bother",
-    "zh": "煩擾"
+    "zh": "煩擾",
+    "example_en": "Please don't bother him while he's working on an important project.",
+    "example_zh": "他正在處理重要專案時請不要打擾他。"
    },
    {
     "marks": [
@@ -361,7 +379,9 @@
     "n": 10,
     "pos": "v.",
     "word": "desert",
-    "zh": "遺棄；離棄；逃跑"
+    "zh": "遺棄；離棄；逃跑",
+    "example_en": "The family decided to desert the busy city life and move to a peaceful rural area.",
+    "example_zh": "一家人決定逃離繁忙的城市生活，搬到寧靜的農村。"
    },
    {
     "marks": [
@@ -376,7 +396,9 @@
     "n": 11,
     "pos": "v.",
     "word": "fail",
-    "zh": "失敗；不及格"
+    "zh": "失敗；不及格",
+    "example_en": "Despite their efforts, they couldn't help but feel like they were bound to fail.",
+    "example_zh": "儘管他們付出了努力，但他們還是忍不住覺得自己註定要失敗。"
    },
    {
     "marks": [
@@ -391,7 +413,9 @@
     "n": 12,
     "pos": "v.",
     "word": "pray",
-    "zh": "禱告"
+    "zh": "禱告",
+    "example_en": "He took a moment to pray and reflect on his thoughts.",
+    "example_zh": "他花了一點時間祈禱並反思自己的想法。"
    },
    {
     "marks": [
@@ -406,7 +430,9 @@
     "n": 13,
     "pos": "v.",
     "word": "require",
-    "zh": "需要"
+    "zh": "需要",
+    "example_en": "Keeping a pet requires a lot of care and attention.",
+    "example_zh": "養寵物需要很多的照顧和關心。"
    },
    {
     "marks": [
@@ -421,7 +447,9 @@
     "n": 14,
     "pos": "v.",
     "word": "result",
-    "zh": "發生"
+    "zh": "發生",
+    "example_en": "The intensive training and practice resulted in her winning the competition.",
+    "example_zh": "密集的訓練和練習使她贏得了比賽。"
    },
    {
     "marks": [
@@ -436,7 +464,9 @@
     "n": 15,
     "pos": "v.",
     "word": "select",
-    "zh": "挑選"
+    "zh": "挑選",
+    "example_en": "She carefully selected the best outfit for the occasion.",
+    "example_zh": "她精心挑選了最適合這個場合的服裝。"
    },
    {
     "marks": [
@@ -451,7 +481,9 @@
     "n": 16,
     "pos": "v.",
     "word": "share",
-    "zh": "分享"
+    "zh": "分享",
+    "example_en": "They decided to share the responsibilities and work as a team.",
+    "example_zh": "他們決定分擔責任並作為一個團隊工作。"
    },
    {
     "marks": [
@@ -466,7 +498,9 @@
     "n": 17,
     "pos": "v.",
     "word": "succeed",
-    "zh": "成功"
+    "zh": "成功",
+    "example_en": "With determination and perseverance, they were able to succeed in their endeavors.",
+    "example_zh": "憑藉決心和毅力，他們能夠在努力中取得成功。"
    },
    {
     "marks": [
@@ -481,7 +515,9 @@
     "n": 18,
     "pos": "prep.",
     "word": "per",
-    "zh": "每一"
+    "zh": "每一",
+    "example_en": "Rooms cost 50 dollars per person, per night.",
+    "example_zh": "房間的花費是每人每晚50元。"
    },
    {
     "marks": [
@@ -496,7 +532,9 @@
     "n": 19,
     "pos": "n.",
     "word": "cheat",
-    "zh": "騙子；欺詐；作弊"
+    "zh": "騙子；欺詐；作弊",
+    "example_en": "There's a cheat you can use to get to the next level in this game.",
+    "example_zh": "這個遊戲裡有一個小秘技可以讓你進入下一關。"
    },
    {
     "marks": [
@@ -511,7 +549,9 @@
     "n": 20,
     "pos": "n.",
     "word": "difficulty",
-    "zh": "困難"
+    "zh": "困難",
+    "example_en": "Overcoming difficulty requires resilience and a positive mindset.",
+    "example_zh": "克服困難需要韌性和積極的心態。"
    },
    {
     "marks": [
@@ -526,7 +566,9 @@
     "n": 21,
     "pos": "n.",
     "word": "fireman",
-    "zh": "消防隊員"
+    "zh": "消防隊員",
+    "example_en": "The fireman bravely entered the burning building to rescue those trapped inside.",
+    "example_zh": "消防員勇敢地進入燃燒的建築物，營救被困在裡面的人。"
    },
    {
     "marks": [
@@ -541,7 +583,9 @@
     "n": 22,
     "pos": "n.",
     "word": "hunger",
-    "zh": "饑餓"
+    "zh": "饑餓",
+    "example_en": "After a long day, hunger struck and they eagerly sat down for a meal.",
+    "example_zh": "漫長的一天過後，飢餓襲來，他們迫不及待地坐下來吃飯。"
    },
    {
     "marks": [
@@ -556,7 +600,9 @@
     "n": 23,
     "pos": "n.",
     "word": "napkin",
-    "zh": "餐巾"
+    "zh": "餐巾",
+    "example_en": "She used a napkin to wipe her mouth after enjoying the delicious meal.",
+    "example_zh": "享用完美味佳餚後，她用餐巾擦了擦嘴。"
    },
    {
     "marks": [
@@ -571,7 +617,9 @@
     "n": 24,
     "pos": "n.",
     "word": "plain",
-    "zh": "平原"
+    "zh": "平原",
+    "example_en": "Herds of buffalo roamed these plains.",
+    "example_zh": "成群的水牛在這些平原上漫遊。"
    },
    {
     "marks": [
@@ -586,7 +634,9 @@
     "n": 25,
     "pos": "n.",
     "word": "swallow",
-    "zh": "燕子；吞嚥"
+    "zh": "燕子；吞嚥",
+    "example_en": "I spotted a group of swallows flying in perfect formation, gracefully swooping and catching insects on the wing.",
+    "example_zh": "我看到一群燕子排著完美的隊形，飛翔中一邊優雅地俯衝到地面捕捉昆蟲。"
    },
    {
     "marks": [
@@ -601,7 +651,9 @@
     "n": 26,
     "pos": "n.",
     "word": "symbol",
-    "zh": "符號；象徵"
+    "zh": "符號；象徵",
+    "example_en": "Symbols have significant meanings and represent various concepts.",
+    "example_zh": "符號具有重要意義並代表各種概念。"
    },
    {
     "marks": [
@@ -616,7 +668,9 @@
     "n": 27,
     "pos": "n.",
     "word": "tunnel",
-    "zh": "隧道"
+    "zh": "隧道",
+    "example_en": "They drove through a dark tunnel, surrounded by walls of rock.",
+    "example_zh": "他們開車穿過一條漆黑的隧道，周圍是石牆。"
    }
   ]
  }

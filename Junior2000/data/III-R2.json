@@ -294,7 +294,10 @@
    "word": "biology",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "生物學"
+   "gloss_zh": "生物學",
+   "example_en": "She's majoring in biology in college.",
+   "example_zh": "她在大學主修生物學。",
+   "n": 6
   },
   {
    "para": 0,
@@ -304,7 +307,10 @@
    "word": "chemistry",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "化學"
+   "gloss_zh": "化學",
+   "example_en": "Chemistry is her favorite subject.",
+   "example_zh": "化學是她最喜歡的科目。",
+   "n": 12
   },
   {
    "para": 0,
@@ -314,7 +320,10 @@
    "word": "life",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "生活"
+   "gloss_zh": "生活",
+   "example_en": "He lived a long and happy life.",
+   "example_zh": "他過著幸福的長壽生活。",
+   "n": 11
   },
   {
    "para": 1,
@@ -324,7 +333,10 @@
    "word": "kindergarten",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "幼稚園"
+   "gloss_zh": "幼稚園",
+   "example_en": "She's excited to start kindergarten next year.",
+   "example_zh": "她很興奮明年要上幼稚園。",
+   "n": 8
   },
   {
    "para": 1,
@@ -334,7 +346,10 @@
    "word": "learn",
    "pos": "v.",
    "unit_id": "III-U10",
-   "gloss_zh": "學習"
+   "gloss_zh": "學習",
+   "example_en": "She learns quickly and remembers well.",
+   "example_zh": "她學得很快，記憶力也很好。",
+   "n": 10
   },
   {
    "para": 1,
@@ -344,7 +359,10 @@
    "word": "alphabet",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "字母"
+   "gloss_zh": "字母",
+   "example_en": "She's learning the alphabet in kindergarten.",
+   "example_zh": "她在幼稚園學習字母。",
+   "n": 1
   },
   {
    "para": 1,
@@ -354,7 +372,10 @@
    "word": "elementary school",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "小學"
+   "gloss_zh": "小學",
+   "example_en": "She teaches English at an elementary school.",
+   "example_zh": "她在一所小學教英語。",
+   "n": 22
   },
   {
    "para": 1,
@@ -364,7 +385,10 @@
    "word": "book",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "書本"
+   "gloss_zh": "書本",
+   "example_en": "She brought her favorite book to read.",
+   "example_zh": "她帶了她最喜歡的書來讀。",
+   "n": 8
   },
   {
    "para": 1,
@@ -374,7 +398,10 @@
    "word": "picture",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "照片;圖片"
+   "gloss_zh": "照片;圖片",
+   "example_en": "She hung a picture on the wall.",
+   "example_zh": "她把一幅畫掛在了牆上。",
+   "n": 3
   },
   {
    "para": 1,
@@ -384,7 +411,10 @@
    "word": "junior high school",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "國中"
+   "gloss_zh": "國中",
+   "example_en": "She's in junior high school, in the eighth grade.",
+   "example_zh": "她在國中八年級。",
+   "n": 7
   },
   {
    "para": 1,
@@ -394,7 +424,10 @@
    "word": "course",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "課程;路線"
+   "gloss_zh": "課程;路線",
+   "example_en": "She signed up for a photography course.",
+   "example_zh": "她報名了攝影課程。",
+   "n": 17
   },
   {
    "para": 1,
@@ -404,7 +437,10 @@
    "word": "geography",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "地理學"
+   "gloss_zh": "地理學",
+   "example_en": "Geography is the study of the Earth's surface.",
+   "example_zh": "地理學是對地球表面的研究。",
+   "n": 1
   },
   {
    "para": 1,
@@ -414,7 +450,10 @@
    "word": "mathematics",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "數學=math"
+   "gloss_zh": "數學=math",
+   "example_en": "Mathematics is his favorite subject.",
+   "example_zh": "數學是他最喜歡的科目。",
+   "n": 14
   },
   {
    "para": 1,
@@ -424,7 +463,10 @@
    "word": "English",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "英文"
+   "gloss_zh": "英文",
+   "example_en": "She's fluent in English and Spanish.",
+   "example_zh": "她能流利地說英語和西班牙語。",
+   "n": 23
   },
   {
    "para": 1,
@@ -434,7 +476,10 @@
    "word": "Chinese",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "中文"
+   "gloss_zh": "中文",
+   "example_en": "She's learning Chinese as a second language.",
+   "example_zh": "她正在學習中文作為第二語言。",
+   "n": 13
   },
   {
    "para": 1,
@@ -444,7 +489,10 @@
    "word": "history",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "歷史"
+   "gloss_zh": "歷史",
+   "example_en": "She's fascinated by ancient history.",
+   "example_zh": "她對古代歷史感到著迷。",
+   "n": 4
   },
   {
    "para": 1,
@@ -454,7 +502,10 @@
    "word": "art",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "美術"
+   "gloss_zh": "美術",
+   "example_en": "He's taking an art class this semester.",
+   "example_zh": "他這學期修了一門藝術課。",
+   "n": 3
   },
   {
    "para": 1,
@@ -464,7 +515,10 @@
    "word": "language",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "語言"
+   "gloss_zh": "語言",
+   "example_en": "She's fluent in several languages.",
+   "example_zh": "她能流利地講幾種語言。",
+   "n": 9
   },
   {
    "para": 2,
@@ -474,7 +528,10 @@
    "word": "lesson",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "功課;課業"
+   "gloss_zh": "功課;課業",
+   "example_en": "She learned an important lesson from her mistake.",
+   "example_zh": "她從自己的錯誤中學到了重要的教訓。",
+   "n": 11
   },
   {
    "para": 2,
@@ -484,7 +541,10 @@
    "word": "bell",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "鈴"
+   "gloss_zh": "鈴",
+   "example_en": "The bell rang, signaling the end of class.",
+   "example_zh": "鐘聲響起，標誌著課堂結束了。",
+   "n": 5
   },
   {
    "para": 2,
@@ -494,7 +554,10 @@
    "word": "chair",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "椅子"
+   "gloss_zh": "椅子",
+   "example_en": "He sat down on the chair next to the desk.",
+   "example_zh": "他坐在桌子旁邊的椅子上。",
+   "n": 10
   },
   {
    "para": 2,
@@ -504,7 +567,10 @@
    "word": "blackboard",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "黑板"
+   "gloss_zh": "黑板",
+   "example_en": "She wrote the answer on the blackboard.",
+   "example_zh": "她在黑板上寫下了答案。",
+   "n": 7
   },
   {
    "para": 2,
@@ -514,7 +580,10 @@
    "word": "chalk",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "粉筆"
+   "gloss_zh": "粉筆",
+   "example_en": "She wrote the answer on the blackboard with chalk.",
+   "example_zh": "她用粉筆在黑板上寫下了答案。",
+   "n": 11
   },
   {
    "para": 2,
@@ -524,7 +593,10 @@
    "word": "marker",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "麥克筆"
+   "gloss_zh": "麥克筆",
+   "example_en": "She used a marker to highlight the important parts.",
+   "example_zh": "她用標記筆標出了重要的部分。",
+   "n": 13
   },
   {
    "para": 2,
@@ -534,7 +606,10 @@
    "word": "dictionary",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "字典"
+   "gloss_zh": "字典",
+   "example_en": "She looked up the word in the dictionary.",
+   "example_zh": "她在字典裡查詞。",
+   "n": 19
   },
   {
    "para": 2,
@@ -544,7 +619,10 @@
    "word": "answer",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "回答"
+   "gloss_zh": "回答",
+   "example_en": "She wrote the wrong answer on the test.",
+   "example_zh": "她在考試上寫錯了答案。",
+   "n": 2
   },
   {
    "para": 2,
@@ -554,7 +632,10 @@
    "word": "eraser",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "橡皮擦"
+   "gloss_zh": "橡皮擦",
+   "example_en": "She used the eraser to correct her mistake.",
+   "example_zh": "她用橡皮擦改正了她的錯誤。",
+   "n": 24
   },
   {
    "para": 2,
@@ -564,7 +645,10 @@
    "word": "ink",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "墨水"
+   "gloss_zh": "墨水",
+   "example_en": "She spilled ink on her shirt.",
+   "example_zh": "她在襯衫上潑了墨水。",
+   "n": 6
   },
   {
    "para": 2,
@@ -574,7 +658,10 @@
    "word": "age",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "年齡"
+   "gloss_zh": "年齡",
+   "example_en": "His age is 30 years old.",
+   "example_zh": "他的年齡是30歲。",
+   "n": 2
   },
   {
    "para": 2,
@@ -584,7 +671,10 @@
    "word": "sleep",
    "pos": "v.",
    "unit_id": "III-U8",
-   "gloss_zh": "睡"
+   "gloss_zh": "睡",
+   "example_en": "She couldn't sleep because of the noise.",
+   "example_zh": "她因為噪音無法入睡。",
+   "n": 11
   },
   {
    "para": 3,
@@ -594,7 +684,10 @@
    "word": "program",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "節目"
+   "gloss_zh": "節目",
+   "example_en": "She watched her favorite TV program.",
+   "example_zh": "她看了她最喜歡的電視節目。",
+   "n": 6
   },
   {
    "para": 3,
@@ -604,7 +697,10 @@
    "word": "broadcast",
    "pos": "v./n.",
    "unit_id": "III-U6",
-   "gloss_zh": "廣播(節目)"
+   "gloss_zh": "廣播(節目)",
+   "example_en": "They broadcast the news live.",
+   "example_zh": "他們現場播報新聞。",
+   "n": 4
   },
   {
    "para": 3,
@@ -614,7 +710,10 @@
    "word": "live",
    "pos": "adj.",
    "unit_id": "III-U7",
-   "gloss_zh": "現場的;直播的"
+   "gloss_zh": "現場的;直播的",
+   "example_en": "They watched a live concert online.",
+   "example_zh": "他們在線觀看了一場現場音樂會。",
+   "n": 12
   },
   {
    "para": 3,
@@ -624,7 +723,10 @@
    "word": "scene",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "景色;場面"
+   "gloss_zh": "景色;場面",
+   "example_en": "They shot the scene on location.",
+   "example_zh": "他們在實地拍攝了這一場景。",
+   "n": 9
   },
   {
    "para": 3,
@@ -634,7 +736,10 @@
    "word": "cable",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "電纜線;有線電視"
+   "gloss_zh": "電纜線;有線電視",
+   "example_en": "They installed cable television in their home.",
+   "example_zh": "他們在家裡安裝了有線電視。",
+   "n": 6
   },
   {
    "para": 3,
@@ -644,7 +749,10 @@
    "word": "channel",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "頻道;管道"
+   "gloss_zh": "頻道;管道",
+   "example_en": "He changed the channel to watch a movie.",
+   "example_zh": "他換了一個頻道看電影。",
+   "n": 11
   },
   {
    "para": 3,
@@ -654,7 +762,10 @@
    "word": "news",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "新聞;消息"
+   "gloss_zh": "新聞;消息",
+   "example_en": "They watched the news every evening.",
+   "example_zh": "他們每天晚上看新聞。",
+   "n": 15
   },
   {
    "para": 3,
@@ -664,7 +775,10 @@
    "word": "film",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "底片;電影"
+   "gloss_zh": "底片;電影",
+   "example_en": "They watched a film at the cinema.",
+   "example_zh": "他們在電影院看了一部電影。",
+   "n": 8
   },
   {
    "para": 3,
@@ -674,7 +788,10 @@
    "word": "cartoon",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "卡通"
+   "gloss_zh": "卡通",
+   "example_en": "She enjoys watching cartoons on Saturday morning.",
+   "example_zh": "她喜歡在星期六早上看卡通片。",
+   "n": 8
   },
   {
    "para": 3,
@@ -684,7 +801,10 @@
    "word": "drama",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "戲劇"
+   "gloss_zh": "戲劇",
+   "example_en": "She enjoys watching Korean dramas.",
+   "example_zh": "她喜歡看韓劇。",
+   "n": 4
   },
   {
    "para": 3,
@@ -694,7 +814,10 @@
    "word": "advertisement",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "廣告"
+   "gloss_zh": "廣告",
+   "example_en": "She saw an advertisement for a new phone.",
+   "example_zh": "她看到了一個新手機的廣告。",
+   "n": 1
   },
   {
    "para": 3,
@@ -704,7 +827,10 @@
    "word": "sell",
    "pos": "v.",
    "unit_id": "III-U8",
-   "gloss_zh": "出售;賣出"
+   "gloss_zh": "出售;賣出",
+   "example_en": "They sell clothes online.",
+   "example_zh": "他們在網上銷售衣服。",
+   "n": 10
   },
   {
    "para": 3,
@@ -714,7 +840,10 @@
    "word": "camera",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "相機"
+   "gloss_zh": "相機",
+   "example_en": "He took a picture with his camera.",
+   "example_zh": "他用他的相機拍了一張照片。",
+   "n": 7
   },
   {
    "para": 3,
@@ -724,7 +853,10 @@
    "word": "photo",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "相片"
+   "gloss_zh": "相片",
+   "example_en": "She took a photo of the sunset.",
+   "example_zh": "她拍了日落的照片。",
+   "n": 2
   },
   {
    "para": 3,
@@ -734,7 +866,10 @@
    "word": "record",
    "pos": "v./n.",
    "unit_id": "III-U8",
-   "gloss_zh": "錄音;唱片"
+   "gloss_zh": "錄音;唱片",
+   "example_en": "She recorded the meeting for future reference.",
+   "example_zh": "她錄製了會議以便日後參考。",
+   "n": 7
   },
   {
    "para": 3,
@@ -744,7 +879,10 @@
    "word": "video",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "影像;影片"
+   "gloss_zh": "影像;影片",
+   "example_en": "They watched a video of their vacation.",
+   "example_zh": "他們看了他們度假的錄像。",
+   "n": 14
   },
   {
    "para": 3,
@@ -754,7 +892,10 @@
    "word": "tape",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "錄音帶;膠帶"
+   "gloss_zh": "錄音帶;膠帶",
+   "example_en": "He used duct tape to fix the leak.",
+   "example_zh": "他用膠帶修理漏水。",
+   "n": 13
   },
   {
    "para": 4,
@@ -764,7 +905,10 @@
    "word": "money",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "錢"
+   "gloss_zh": "錢",
+   "example_en": "She won a lot of money in the lottery.",
+   "example_zh": "她在彩票中贏了很多錢。",
+   "n": 14
   },
   {
    "para": 4,
@@ -774,7 +918,10 @@
    "word": "buy",
    "pos": "v.",
    "unit_id": "III-U6",
-   "gloss_zh": "購買"
+   "gloss_zh": "購買",
+   "example_en": "She went to the store to buy some groceries.",
+   "example_zh": "她去商店買了一些食品。",
+   "n": 5
   },
   {
    "para": 4,
@@ -784,7 +931,10 @@
    "word": "cheap",
    "pos": "adj.",
    "unit_id": "III-U6",
-   "gloss_zh": "便宜的"
+   "gloss_zh": "便宜的",
+   "example_en": "She found a cheap flight to Europe.",
+   "example_zh": "她找到了一張去歐洲的便宜機票。",
+   "n": 14
   },
   {
    "para": 4,
@@ -794,7 +944,10 @@
    "word": "expensive",
    "pos": "adj.",
    "unit_id": "III-U7",
-   "gloss_zh": "昂貴的"
+   "gloss_zh": "昂貴的",
+   "example_en": "The designer handbag was too expensive.",
+   "example_zh": "這個設計師手提包太貴了。",
+   "n": 6
   },
   {
    "para": 4,
@@ -804,7 +957,10 @@
    "word": "price",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "價格"
+   "gloss_zh": "價格",
+   "example_en": "The price of oil has risen sharply.",
+   "example_zh": "油價急劇上漲。",
+   "n": 5
   },
   {
    "para": 4,
@@ -814,7 +970,10 @@
    "word": "cost",
    "pos": "v.",
    "unit_id": "III-U6",
-   "gloss_zh": "花費"
+   "gloss_zh": "花費",
+   "example_en": "How much does it cost to repair the car?",
+   "example_zh": "修理汽車要多少錢？",
+   "n": 17
   },
   {
    "para": 4,
@@ -824,7 +983,10 @@
    "word": "pay",
    "pos": "v.",
    "unit_id": "III-U8",
-   "gloss_zh": "支付;付帳"
+   "gloss_zh": "支付;付帳",
+   "example_en": "He paid for the groceries with his credit card.",
+   "example_zh": "他用信用卡支付了食品買賬。",
+   "n": 1
   },
   {
    "para": 4,
@@ -834,7 +996,10 @@
    "word": "cash",
    "pos": "v./n.",
    "unit_id": "III-U6",
-   "gloss_zh": "兌現;現金"
+   "gloss_zh": "兌現;現金",
+   "example_en": "He paid for his lunch with cash.",
+   "example_zh": "他用現金支付了午餐。",
+   "n": 9
   },
   {
    "para": 4,
@@ -844,7 +1009,10 @@
    "word": "credit card",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "信用卡"
+   "gloss_zh": "信用卡",
+   "example_en": "She paid for the groceries with her credit card.",
+   "example_zh": "她用信用卡支付了食品買賬。",
+   "n": 18
   },
   {
    "para": 4,
@@ -854,7 +1022,10 @@
    "word": "dollar",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "元"
+   "gloss_zh": "元",
+   "example_en": "He paid twenty dollars for the shirt.",
+   "example_zh": "他花了20美元買了這件襯衫。",
+   "n": 3
   },
   {
    "para": 4,
@@ -864,7 +1035,10 @@
    "word": "coin",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "硬幣"
+   "gloss_zh": "硬幣",
+   "example_en": "He tossed a coin to decide.",
+   "example_zh": "他拋硬幣來決定。",
+   "n": 15
   },
   {
    "para": 4,
@@ -874,7 +1048,10 @@
    "word": "cent",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "一分"
+   "gloss_zh": "一分",
+   "example_en": "The candy costs ten cents.",
+   "example_zh": "這個糖果價格是十分錢。",
+   "n": 10
   },
   {
    "para": 4,
@@ -884,7 +1061,10 @@
    "word": "pound",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "磅(重量);英鎊"
+   "gloss_zh": "磅(重量);英鎊",
+   "example_en": "The apples cost two pounds per kilogram.",
+   "example_zh": "蘋果每公斤兩英鎊。",
+   "n": 4
   },
   {
    "para": 5,
@@ -894,7 +1074,10 @@
    "word": "charge",
    "pos": "v.",
    "unit_id": "III-U6",
-   "gloss_zh": "充電;索費"
+   "gloss_zh": "充電;索費",
+   "example_en": "They charge extra for shipping.",
+   "example_zh": "他們對運費收取額外費用。",
+   "n": 12
   },
   {
    "para": 5,
@@ -904,7 +1087,10 @@
    "word": "fee",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "費用"
+   "gloss_zh": "費用",
+   "example_en": "There's an additional fee for late payments.",
+   "example_zh": "遲付款有額外費用。",
+   "n": 7
   },
   {
    "para": 5,
@@ -914,7 +1100,10 @@
    "word": "bill",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "帳單;紙鈔"
+   "gloss_zh": "帳單;紙鈔",
+   "example_en": "He received a bill for the utilities.",
+   "example_zh": "他收到了水電費的帳單。",
+   "n": 3
   },
   {
    "para": 5,
@@ -924,7 +1113,10 @@
    "word": "charge",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "收費"
+   "gloss_zh": "收費",
+   "example_en": "There's a charge for using the gym.",
+   "example_zh": "使用健身房有費用。",
+   "n": 13
   },
   {
    "para": 5,
@@ -934,7 +1126,10 @@
    "word": "rent",
    "pos": "v./n.",
    "unit_id": "III-U8",
-   "gloss_zh": "出租;租金"
+   "gloss_zh": "出租;租金",
+   "example_en": "They decided to rent a house instead of buying one.",
+   "example_zh": "他們決定租房而不是買房。",
+   "n": 8
   },
   {
    "para": 5,
@@ -944,7 +1139,10 @@
    "word": "free",
    "pos": "adj.",
    "unit_id": "III-U7",
-   "gloss_zh": "自由的;免費的"
+   "gloss_zh": "自由的;免費的",
+   "example_en": "Admission is free for children under five.",
+   "example_zh": "五歲以下兒童免費入場。",
+   "n": 9
   },
   {
    "para": 5,
@@ -954,7 +1152,10 @@
    "word": "income",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "收入"
+   "gloss_zh": "收入",
+   "example_en": "She earns a high income as a lawyer.",
+   "example_zh": "作為一名律師，她收入很高。",
+   "n": 10
   },
   {
    "para": 5,
@@ -964,7 +1165,10 @@
    "word": "spend",
    "pos": "v.",
    "unit_id": "III-U8",
-   "gloss_zh": "花(錢、時間)"
+   "gloss_zh": "花(錢、時間)",
+   "example_en": "He spends a lot of money on gadgets.",
+   "example_zh": "他在小玩意上花了很多錢。",
+   "n": 12
   },
   {
    "para": 6,
@@ -974,7 +1178,10 @@
    "word": "discussion",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "討論"
+   "gloss_zh": "討論",
+   "example_en": "They had a discussion about the book.",
+   "example_zh": "他們就這本書進行了一次討論。",
+   "n": 20
   },
   {
    "para": 6,
@@ -984,7 +1191,10 @@
    "word": "conversation",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "對話"
+   "gloss_zh": "對話",
+   "example_en": "They had a conversation about their plans.",
+   "example_zh": "他們就他們的計劃進行了一次對話。",
+   "n": 16
   },
   {
    "para": 6,
@@ -994,7 +1204,10 @@
    "word": "group",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "小組"
+   "gloss_zh": "小組",
+   "example_en": "They worked together in a group.",
+   "example_zh": "他們在一個小組裡一起工作。",
+   "n": 3
   },
   {
    "para": 6,
@@ -1004,7 +1217,10 @@
    "word": "beginner",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "初學者"
+   "gloss_zh": "初學者",
+   "example_en": "She's a beginner at playing the piano.",
+   "example_zh": "她是個彈鋼琴的新手。",
+   "n": 4
   },
   {
    "para": 6,
@@ -1014,7 +1230,10 @@
    "word": "homework",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "功課"
+   "gloss_zh": "功課",
+   "example_en": "She stayed up late doing her homework.",
+   "example_zh": "她熬夜做家庭作業。",
+   "n": 5
   },
   {
    "para": 6,
@@ -1024,7 +1243,10 @@
    "word": "exam",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "考試"
+   "gloss_zh": "考試",
+   "example_en": "She's nervous about the math exam tomorrow.",
+   "example_zh": "她對明天的數學考試感到緊張。",
+   "n": 25
   },
   {
    "para": 6,
@@ -1034,7 +1256,10 @@
    "word": "grade",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "成績;年級"
+   "gloss_zh": "成績;年級",
+   "example_en": "She got a good grade on her history test.",
+   "example_zh": "她歷史考試得了好成績。",
+   "n": 2
   },
   {
    "para": 6,
@@ -1044,7 +1269,10 @@
    "word": "education",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "教育"
+   "gloss_zh": "教育",
+   "example_en": "She's passionate about education reform.",
+   "example_zh": "她對教育改革充滿熱情。",
+   "n": 21
   },
   {
    "para": 6,
@@ -1054,7 +1282,10 @@
    "word": "campus",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "校園"
+   "gloss_zh": "校園",
+   "example_en": "The campus is quiet on weekends.",
+   "example_zh": "週末校園很安靜。",
+   "n": 9
   },
   {
    "para": 6,
@@ -1064,7 +1295,10 @@
    "word": "club",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "俱樂部;社團"
+   "gloss_zh": "俱樂部;社團",
+   "example_en": "She joined the drama club at school.",
+   "example_zh": "她加入了學校的話劇社。",
+   "n": 14
   },
   {
    "para": 6,
@@ -1074,7 +1308,10 @@
    "word": "diary",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "日記"
+   "gloss_zh": "日記",
+   "example_en": "She wrote about her day in her diary.",
+   "example_zh": "她在日記裡寫了一天的事情。",
+   "n": 18
   },
   {
    "para": 7,
@@ -1084,7 +1321,10 @@
    "word": "culture",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "文化"
+   "gloss_zh": "文化",
+   "example_en": "They studied the culture of ancient Rome.",
+   "example_zh": "他們研究了古羅馬的文化。",
+   "n": 19
   },
   {
    "para": 7,
@@ -1094,7 +1334,10 @@
    "word": "custom",
    "pos": "n.",
    "unit_id": "III-U6",
-   "gloss_zh": "習俗"
+   "gloss_zh": "習俗",
+   "example_en": "It's a custom to exchange gifts on birthdays.",
+   "example_zh": "生日時互贈禮物是一種習俗。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1104,7 +1347,10 @@
    "word": "marry",
    "pos": "v.",
    "unit_id": "III-U7",
-   "gloss_zh": "結婚"
+   "gloss_zh": "結婚",
+   "example_en": "They plan to marry next spring.",
+   "example_zh": "他們計劃明年春天結婚。",
+   "n": 13
   },
   {
    "para": 7,
@@ -1114,7 +1360,10 @@
    "word": "wedding",
    "pos": "n.",
    "unit_id": "III-U8",
-   "gloss_zh": "婚禮"
+   "gloss_zh": "婚禮",
+   "example_en": "They're planning a big wedding.",
+   "example_zh": "他們正在策劃一場盛大的婚禮。",
+   "n": 15
   },
   {
    "para": 7,
@@ -1124,7 +1373,10 @@
    "word": "death",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "死亡"
+   "gloss_zh": "死亡",
+   "example_en": "The news of his death shocked everyone.",
+   "example_zh": "他去世的消息震驚了所有人。",
+   "n": 1
   },
   {
    "para": 7,
@@ -1134,7 +1386,10 @@
    "word": "die",
    "pos": "v.",
    "unit_id": "III-U7",
-   "gloss_zh": "死"
+   "gloss_zh": "死",
+   "example_en": "Many soldiers died in the battle.",
+   "example_zh": "許多士兵在戰役中喪生。",
+   "n": 2
   },
   {
    "para": 7,
@@ -1144,7 +1399,10 @@
    "word": "comb",
    "pos": "n./v.",
    "unit_id": "III-U6",
-   "gloss_zh": "梳子;梳"
+   "gloss_zh": "梳子;梳",
+   "example_en": "She combed her hair before the party.",
+   "example_zh": "她在派對前梳了梳頭。",
+   "n": 16
   },
   {
    "para": 8,
@@ -1154,7 +1412,10 @@
    "word": "college",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "學院;大學"
+   "gloss_zh": "學院;大學",
+   "example_en": "He's studying computer science in college.",
+   "example_zh": "他在大學主修計算機科學。",
+   "n": 15
   },
   {
    "para": 8,
@@ -1164,7 +1425,10 @@
    "word": "degree",
    "pos": "n.",
    "unit_id": "III-U9",
-   "gloss_zh": "度;學位"
+   "gloss_zh": "度;學位",
+   "example_en": "He earned a bachelor's degree in economics.",
+   "example_zh": "他獲得了經濟學學士學位。",
+   "n": 26
   },
   {
    "para": 8,
@@ -1174,7 +1438,10 @@
    "word": "major",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "主修"
+   "gloss_zh": "主修",
+   "example_en": "She's majoring in psychology.",
+   "example_zh": "她主修心理學。",
+   "n": 12
   },
   {
    "para": 8,
@@ -1184,7 +1451,10 @@
    "word": "minor",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "副修"
+   "gloss_zh": "副修",
+   "example_en": "She's minoring in art history.",
+   "example_zh": "她副修藝術史。",
+   "n": 15
   },
   {
    "para": 9,
@@ -1194,7 +1464,922 @@
    "word": "duty",
    "pos": "n.",
    "unit_id": "III-U7",
-   "gloss_zh": "義務;關稅"
+   "gloss_zh": "義務;關稅",
+   "example_en": "It's his duty to take care of his family.",
+   "example_zh": "照顧家人是他的責任。",
+   "n": 5
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "III-U6",
+   "n": 1,
+   "word": "advertisement",
+   "pos": "n.",
+   "gloss_zh": "廣告",
+   "example_en": "She saw an advertisement for a new phone.",
+   "example_zh": "她看到了一個新手機的廣告。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 2,
+   "word": "age",
+   "pos": "n.",
+   "gloss_zh": "年齡",
+   "example_en": "His age is 30 years old.",
+   "example_zh": "他的年齡是30歲。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 3,
+   "word": "bill",
+   "pos": "n.",
+   "gloss_zh": "帳單;紙鈔",
+   "example_en": "He received a bill for the utilities.",
+   "example_zh": "他收到了水電費的帳單。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 4,
+   "word": "broadcast",
+   "pos": "v./n.",
+   "gloss_zh": "廣播(節目)",
+   "example_en": "They broadcast the news live.",
+   "example_zh": "他們現場播報新聞。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 5,
+   "word": "buy",
+   "pos": "v.",
+   "gloss_zh": "購買",
+   "example_en": "She went to the store to buy some groceries.",
+   "example_zh": "她去商店買了一些食品。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 6,
+   "word": "cable",
+   "pos": "n.",
+   "gloss_zh": "電纜線;有線電視",
+   "example_en": "They installed cable television in their home.",
+   "example_zh": "他們在家裡安裝了有線電視。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 7,
+   "word": "camera",
+   "pos": "n.",
+   "gloss_zh": "相機",
+   "example_en": "He took a picture with his camera.",
+   "example_zh": "他用他的相機拍了一張照片。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 8,
+   "word": "cartoon",
+   "pos": "n.",
+   "gloss_zh": "卡通",
+   "example_en": "She enjoys watching cartoons on Saturday morning.",
+   "example_zh": "她喜歡在星期六早上看卡通片。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 9,
+   "word": "cash",
+   "pos": "v./n.",
+   "gloss_zh": "兌現;現金",
+   "example_en": "He paid for his lunch with cash.",
+   "example_zh": "他用現金支付了午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 10,
+   "word": "cent",
+   "pos": "n.",
+   "gloss_zh": "一分",
+   "example_en": "The candy costs ten cents.",
+   "example_zh": "這個糖果價格是十分錢。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 11,
+   "word": "channel",
+   "pos": "n.",
+   "gloss_zh": "頻道;管道",
+   "example_en": "He changed the channel to watch a movie.",
+   "example_zh": "他換了一個頻道看電影。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 12,
+   "word": "charge",
+   "pos": "v.",
+   "gloss_zh": "充電;索費",
+   "example_en": "They charge extra for shipping.",
+   "example_zh": "他們對運費收取額外費用。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 13,
+   "word": "charge",
+   "pos": "n.",
+   "gloss_zh": "收費",
+   "example_en": "There's a charge for using the gym.",
+   "example_zh": "使用健身房有費用。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 14,
+   "word": "cheap",
+   "pos": "adj.",
+   "gloss_zh": "便宜的",
+   "example_en": "She found a cheap flight to Europe.",
+   "example_zh": "她找到了一張去歐洲的便宜機票。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 15,
+   "word": "coin",
+   "pos": "n.",
+   "gloss_zh": "硬幣",
+   "example_en": "He tossed a coin to decide.",
+   "example_zh": "他拋硬幣來決定。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 16,
+   "word": "comb",
+   "pos": "n./v.",
+   "gloss_zh": "梳子;梳",
+   "example_en": "She combed her hair before the party.",
+   "example_zh": "她在派對前梳了梳頭。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 17,
+   "word": "cost",
+   "pos": "v.",
+   "gloss_zh": "花費",
+   "example_en": "How much does it cost to repair the car?",
+   "example_zh": "修理汽車要多少錢？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 18,
+   "word": "credit card",
+   "pos": "n.",
+   "gloss_zh": "信用卡",
+   "example_en": "She paid for the groceries with her credit card.",
+   "example_zh": "她用信用卡支付了食品買賬。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 19,
+   "word": "culture",
+   "pos": "n.",
+   "gloss_zh": "文化",
+   "example_en": "They studied the culture of ancient Rome.",
+   "example_zh": "他們研究了古羅馬的文化。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U6",
+   "n": 20,
+   "word": "custom",
+   "pos": "n.",
+   "gloss_zh": "習俗",
+   "example_en": "It's a custom to exchange gifts on birthdays.",
+   "example_zh": "生日時互贈禮物是一種習俗。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 1,
+   "word": "death",
+   "pos": "n.",
+   "gloss_zh": "死亡",
+   "example_en": "The news of his death shocked everyone.",
+   "example_zh": "他去世的消息震驚了所有人。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 2,
+   "word": "die",
+   "pos": "v.",
+   "gloss_zh": "死",
+   "example_en": "Many soldiers died in the battle.",
+   "example_zh": "許多士兵在戰役中喪生。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 3,
+   "word": "dollar",
+   "pos": "n.",
+   "gloss_zh": "元",
+   "example_en": "He paid twenty dollars for the shirt.",
+   "example_zh": "他花了20美元買了這件襯衫。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 4,
+   "word": "drama",
+   "pos": "n.",
+   "gloss_zh": "戲劇",
+   "example_en": "She enjoys watching Korean dramas.",
+   "example_zh": "她喜歡看韓劇。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 5,
+   "word": "duty",
+   "pos": "n.",
+   "gloss_zh": "義務;關稅",
+   "example_en": "It's his duty to take care of his family.",
+   "example_zh": "照顧家人是他的責任。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 6,
+   "word": "expensive",
+   "pos": "adj.",
+   "gloss_zh": "昂貴的",
+   "example_en": "The designer handbag was too expensive.",
+   "example_zh": "這個設計師手提包太貴了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 7,
+   "word": "fee",
+   "pos": "n.",
+   "gloss_zh": "費用",
+   "example_en": "There's an additional fee for late payments.",
+   "example_zh": "遲付款有額外費用。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 8,
+   "word": "film",
+   "pos": "n.",
+   "gloss_zh": "底片;電影",
+   "example_en": "They watched a film at the cinema.",
+   "example_zh": "他們在電影院看了一部電影。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 9,
+   "word": "free",
+   "pos": "adj.",
+   "gloss_zh": "自由的;免費的",
+   "example_en": "Admission is free for children under five.",
+   "example_zh": "五歲以下兒童免費入場。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 10,
+   "word": "income",
+   "pos": "n.",
+   "gloss_zh": "收入",
+   "example_en": "She earns a high income as a lawyer.",
+   "example_zh": "作為一名律師，她收入很高。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 11,
+   "word": "life",
+   "pos": "n.",
+   "gloss_zh": "生活",
+   "example_en": "He lived a long and happy life.",
+   "example_zh": "他過著幸福的長壽生活。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 12,
+   "word": "live",
+   "pos": "adj.",
+   "gloss_zh": "現場的;直播的",
+   "example_en": "They watched a live concert online.",
+   "example_zh": "他們在線觀看了一場現場音樂會。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 13,
+   "word": "marry",
+   "pos": "v.",
+   "gloss_zh": "結婚",
+   "example_en": "They plan to marry next spring.",
+   "example_zh": "他們計劃明年春天結婚。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 14,
+   "word": "money",
+   "pos": "n.",
+   "gloss_zh": "錢",
+   "example_en": "She won a lot of money in the lottery.",
+   "example_zh": "她在彩票中贏了很多錢。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U7",
+   "n": 15,
+   "word": "news",
+   "pos": "n.",
+   "gloss_zh": "新聞;消息",
+   "example_en": "They watched the news every evening.",
+   "example_zh": "他們每天晚上看新聞。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 1,
+   "word": "pay",
+   "pos": "v.",
+   "gloss_zh": "支付;付帳",
+   "example_en": "He paid for the groceries with his credit card.",
+   "example_zh": "他用信用卡支付了食品買賬。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 2,
+   "word": "photo",
+   "pos": "n.",
+   "gloss_zh": "相片",
+   "example_en": "She took a photo of the sunset.",
+   "example_zh": "她拍了日落的照片。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 3,
+   "word": "picture",
+   "pos": "n.",
+   "gloss_zh": "照片;圖片",
+   "example_en": "She hung a picture on the wall.",
+   "example_zh": "她把一幅畫掛在了牆上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 4,
+   "word": "pound",
+   "pos": "n.",
+   "gloss_zh": "磅(重量);英鎊",
+   "example_en": "The apples cost two pounds per kilogram.",
+   "example_zh": "蘋果每公斤兩英鎊。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 5,
+   "word": "price",
+   "pos": "n.",
+   "gloss_zh": "價格",
+   "example_en": "The price of oil has risen sharply.",
+   "example_zh": "油價急劇上漲。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 6,
+   "word": "program",
+   "pos": "n.",
+   "gloss_zh": "節目",
+   "example_en": "She watched her favorite TV program.",
+   "example_zh": "她看了她最喜歡的電視節目。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 7,
+   "word": "record",
+   "pos": "v./n.",
+   "gloss_zh": "錄音;唱片",
+   "example_en": "She recorded the meeting for future reference.",
+   "example_zh": "她錄製了會議以便日後參考。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 8,
+   "word": "rent",
+   "pos": "v./n.",
+   "gloss_zh": "出租;租金",
+   "example_en": "They decided to rent a house instead of buying one.",
+   "example_zh": "他們決定租房而不是買房。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 9,
+   "word": "scene",
+   "pos": "n.",
+   "gloss_zh": "景色;場面",
+   "example_en": "They shot the scene on location.",
+   "example_zh": "他們在實地拍攝了這一場景。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 10,
+   "word": "sell",
+   "pos": "v.",
+   "gloss_zh": "出售;賣出",
+   "example_en": "They sell clothes online.",
+   "example_zh": "他們在網上銷售衣服。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 11,
+   "word": "sleep",
+   "pos": "v.",
+   "gloss_zh": "睡",
+   "example_en": "She couldn't sleep because of the noise.",
+   "example_zh": "她因為噪音無法入睡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 12,
+   "word": "spend",
+   "pos": "v.",
+   "gloss_zh": "花(錢、時間)",
+   "example_en": "He spends a lot of money on gadgets.",
+   "example_zh": "他在小玩意上花了很多錢。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 13,
+   "word": "tape",
+   "pos": "n.",
+   "gloss_zh": "錄音帶;膠帶",
+   "example_en": "He used duct tape to fix the leak.",
+   "example_zh": "他用膠帶修理漏水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 14,
+   "word": "video",
+   "pos": "n.",
+   "gloss_zh": "影像;影片",
+   "example_en": "They watched a video of their vacation.",
+   "example_zh": "他們看了他們度假的錄像。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U8",
+   "n": 15,
+   "word": "wedding",
+   "pos": "n.",
+   "gloss_zh": "婚禮",
+   "example_en": "They're planning a big wedding.",
+   "example_zh": "他們正在策劃一場盛大的婚禮。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 1,
+   "word": "alphabet",
+   "pos": "n.",
+   "gloss_zh": "字母",
+   "example_en": "She's learning the alphabet in kindergarten.",
+   "example_zh": "她在幼稚園學習字母。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 2,
+   "word": "answer",
+   "pos": "n.",
+   "gloss_zh": "回答",
+   "example_en": "She wrote the wrong answer on the test.",
+   "example_zh": "她在考試上寫錯了答案。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 3,
+   "word": "art",
+   "pos": "n.",
+   "gloss_zh": "美術",
+   "example_en": "He's taking an art class this semester.",
+   "example_zh": "他這學期修了一門藝術課。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 4,
+   "word": "beginner",
+   "pos": "n.",
+   "gloss_zh": "初學者",
+   "example_en": "She's a beginner at playing the piano.",
+   "example_zh": "她是個彈鋼琴的新手。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 5,
+   "word": "bell",
+   "pos": "n.",
+   "gloss_zh": "鈴",
+   "example_en": "The bell rang, signaling the end of class.",
+   "example_zh": "鐘聲響起，標誌著課堂結束了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 6,
+   "word": "biology",
+   "pos": "n.",
+   "gloss_zh": "生物學",
+   "example_en": "She's majoring in biology in college.",
+   "example_zh": "她在大學主修生物學。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 7,
+   "word": "blackboard",
+   "pos": "n.",
+   "gloss_zh": "黑板",
+   "example_en": "She wrote the answer on the blackboard.",
+   "example_zh": "她在黑板上寫下了答案。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 8,
+   "word": "book",
+   "pos": "n.",
+   "gloss_zh": "書本",
+   "example_en": "She brought her favorite book to read.",
+   "example_zh": "她帶了她最喜歡的書來讀。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 9,
+   "word": "campus",
+   "pos": "n.",
+   "gloss_zh": "校園",
+   "example_en": "The campus is quiet on weekends.",
+   "example_zh": "週末校園很安靜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 10,
+   "word": "chair",
+   "pos": "n.",
+   "gloss_zh": "椅子",
+   "example_en": "He sat down on the chair next to the desk.",
+   "example_zh": "他坐在桌子旁邊的椅子上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 11,
+   "word": "chalk",
+   "pos": "n.",
+   "gloss_zh": "粉筆",
+   "example_en": "She wrote the answer on the blackboard with chalk.",
+   "example_zh": "她用粉筆在黑板上寫下了答案。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 12,
+   "word": "chemistry",
+   "pos": "n.",
+   "gloss_zh": "化學",
+   "example_en": "Chemistry is her favorite subject.",
+   "example_zh": "化學是她最喜歡的科目。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 13,
+   "word": "Chinese",
+   "pos": "n.",
+   "gloss_zh": "中文",
+   "example_en": "She's learning Chinese as a second language.",
+   "example_zh": "她正在學習中文作為第二語言。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 14,
+   "word": "club",
+   "pos": "n.",
+   "gloss_zh": "俱樂部;社團",
+   "example_en": "She joined the drama club at school.",
+   "example_zh": "她加入了學校的話劇社。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 15,
+   "word": "college",
+   "pos": "n.",
+   "gloss_zh": "學院;大學",
+   "example_en": "He's studying computer science in college.",
+   "example_zh": "他在大學主修計算機科學。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 16,
+   "word": "conversation",
+   "pos": "n.",
+   "gloss_zh": "對話",
+   "example_en": "They had a conversation about their plans.",
+   "example_zh": "他們就他們的計劃進行了一次對話。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 17,
+   "word": "course",
+   "pos": "n.",
+   "gloss_zh": "課程;路線",
+   "example_en": "She signed up for a photography course.",
+   "example_zh": "她報名了攝影課程。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 18,
+   "word": "diary",
+   "pos": "n.",
+   "gloss_zh": "日記",
+   "example_en": "She wrote about her day in her diary.",
+   "example_zh": "她在日記裡寫了一天的事情。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 19,
+   "word": "dictionary",
+   "pos": "n.",
+   "gloss_zh": "字典",
+   "example_en": "She looked up the word in the dictionary.",
+   "example_zh": "她在字典裡查詞。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 20,
+   "word": "discussion",
+   "pos": "n.",
+   "gloss_zh": "討論",
+   "example_en": "They had a discussion about the book.",
+   "example_zh": "他們就這本書進行了一次討論。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 21,
+   "word": "education",
+   "pos": "n.",
+   "gloss_zh": "教育",
+   "example_en": "She's passionate about education reform.",
+   "example_zh": "她對教育改革充滿熱情。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 22,
+   "word": "elementary school",
+   "pos": "n.",
+   "gloss_zh": "小學",
+   "example_en": "She teaches English at an elementary school.",
+   "example_zh": "她在一所小學教英語。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 23,
+   "word": "English",
+   "pos": "n.",
+   "gloss_zh": "英文",
+   "example_en": "She's fluent in English and Spanish.",
+   "example_zh": "她能流利地說英語和西班牙語。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 24,
+   "word": "eraser",
+   "pos": "n.",
+   "gloss_zh": "橡皮擦",
+   "example_en": "She used the eraser to correct her mistake.",
+   "example_zh": "她用橡皮擦改正了她的錯誤。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 25,
+   "word": "exam",
+   "pos": "n.",
+   "gloss_zh": "考試",
+   "example_en": "She's nervous about the math exam tomorrow.",
+   "example_zh": "她對明天的數學考試感到緊張。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 26,
+   "word": "degree",
+   "pos": "n.",
+   "gloss_zh": "度;學位",
+   "example_en": "He earned a bachelor's degree in economics.",
+   "example_zh": "他獲得了經濟學學士學位。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 1,
+   "word": "geography",
+   "pos": "n.",
+   "gloss_zh": "地理學",
+   "example_en": "Geography is the study of the Earth's surface.",
+   "example_zh": "地理學是對地球表面的研究。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 2,
+   "word": "grade",
+   "pos": "n.",
+   "gloss_zh": "成績;年級",
+   "example_en": "She got a good grade on her history test.",
+   "example_zh": "她歷史考試得了好成績。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 3,
+   "word": "group",
+   "pos": "n.",
+   "gloss_zh": "小組",
+   "example_en": "They worked together in a group.",
+   "example_zh": "他們在一個小組裡一起工作。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 4,
+   "word": "history",
+   "pos": "n.",
+   "gloss_zh": "歷史",
+   "example_en": "She's fascinated by ancient history.",
+   "example_zh": "她對古代歷史感到著迷。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 5,
+   "word": "homework",
+   "pos": "n.",
+   "gloss_zh": "功課",
+   "example_en": "She stayed up late doing her homework.",
+   "example_zh": "她熬夜做家庭作業。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 6,
+   "word": "ink",
+   "pos": "n.",
+   "gloss_zh": "墨水",
+   "example_en": "She spilled ink on her shirt.",
+   "example_zh": "她在襯衫上潑了墨水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 7,
+   "word": "junior high school",
+   "pos": "n.",
+   "gloss_zh": "國中",
+   "example_en": "She's in junior high school, in the eighth grade.",
+   "example_zh": "她在國中八年級。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 8,
+   "word": "kindergarten",
+   "pos": "n.",
+   "gloss_zh": "幼稚園",
+   "example_en": "She's excited to start kindergarten next year.",
+   "example_zh": "她很興奮明年要上幼稚園。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 9,
+   "word": "language",
+   "pos": "n.",
+   "gloss_zh": "語言",
+   "example_en": "She's fluent in several languages.",
+   "example_zh": "她能流利地講幾種語言。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 10,
+   "word": "learn",
+   "pos": "v.",
+   "gloss_zh": "學習",
+   "example_en": "She learns quickly and remembers well.",
+   "example_zh": "她學得很快，記憶力也很好。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 11,
+   "word": "lesson",
+   "pos": "n.",
+   "gloss_zh": "功課;課業",
+   "example_en": "She learned an important lesson from her mistake.",
+   "example_zh": "她從自己的錯誤中學到了重要的教訓。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 12,
+   "word": "major",
+   "pos": "n.",
+   "gloss_zh": "主修",
+   "example_en": "She's majoring in psychology.",
+   "example_zh": "她主修心理學。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 13,
+   "word": "marker",
+   "pos": "n.",
+   "gloss_zh": "麥克筆",
+   "example_en": "She used a marker to highlight the important parts.",
+   "example_zh": "她用標記筆標出了重要的部分。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 14,
+   "word": "mathematics",
+   "pos": "n.",
+   "gloss_zh": "數學=math",
+   "example_en": "Mathematics is his favorite subject.",
+   "example_zh": "數學是他最喜歡的科目。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U10",
+   "n": 15,
+   "word": "minor",
+   "pos": "n.",
+   "gloss_zh": "副修",
+   "example_en": "She's minoring in art history.",
+   "example_zh": "她副修藝術史。",
+   "used": true
   }
  ]
 }

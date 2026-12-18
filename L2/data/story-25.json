@@ -230,7 +230,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "bloody",
-    "zh": "流血的"
+    "zh": "流血的",
+    "example_en": "The injured soldier had a bloody wound that needed immediate attention.",
+    "example_zh": "受傷計程車兵傷口流血，需要立即處理。"
    },
    {
     "marks": [
@@ -245,7 +247,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "express",
-    "zh": "快遞的； 特快的"
+    "zh": "快遞的； 特快的",
+    "example_en": "To save time, you'd better take the express train.",
+    "example_zh": "你最好搭特快火車以節省時間。"
    },
    {
     "marks": [
@@ -260,7 +264,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "positive",
-    "zh": "正面的；確信的"
+    "zh": "正面的；確信的",
+    "example_en": "Despite the challenges, he maintained a positive attitude.",
+    "example_zh": "儘管困難重重，他仍保持積極的態度。"
    },
    {
     "marks": [
@@ -275,7 +281,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "present",
-    "zh": "出席的；當前的；現在式的"
+    "zh": "出席的；當前的；現在式的",
+    "example_en": "He is the present owner of the apartment.",
+    "example_zh": "他是這間公寓現在的屋主。"
    },
    {
     "marks": [
@@ -290,7 +298,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "secret",
-    "zh": "神秘的；保密的"
+    "zh": "神秘的；保密的",
+    "example_en": "The details of the contract remain secret.",
+    "example_zh": "合約的細節是保密的。"
    },
    {
     "marks": [
@@ -305,7 +315,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "standard",
-    "zh": "一般性的； 標準的"
+    "zh": "一般性的； 標準的",
+    "example_en": "They followed the standard procedures to complete the task.",
+    "example_zh": "他們按照標準程式完成任務。"
    },
    {
     "marks": [
@@ -320,7 +332,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "strict",
-    "zh": "嚴格的；嚴謹的"
+    "zh": "嚴格的；嚴謹的",
+    "example_en": "The teacher had strict rules that students had to follow.",
+    "example_zh": "老師有嚴格的規定，學生必須遵守。"
    },
    {
     "marks": [
@@ -335,7 +349,9 @@
     "n": 8,
     "pos": "v.",
     "word": "accept",
-    "zh": "接受"
+    "zh": "接受",
+    "example_en": "They accepted his proposal without hesitation.",
+    "example_zh": "他們毫不猶豫地接受了他的提議。"
    },
    {
     "marks": [
@@ -350,7 +366,9 @@
     "n": 9,
     "pos": "v.",
     "word": "apply",
-    "zh": "申請、塗抹"
+    "zh": "申請、塗抹",
+    "example_en": "He decided to apply for the job.",
+    "example_zh": "他決定申請這份工作。"
    },
    {
     "marks": [
@@ -365,7 +383,9 @@
     "n": 10,
     "pos": "v.",
     "word": "carpet",
-    "zh": "在…上鋪地毯；斥責"
+    "zh": "在…上鋪地毯；斥責",
+    "example_en": "They carpeted the living room.",
+    "example_zh": "他們在客廳鋪了一張新地毯。"
    },
    {
     "marks": [
@@ -380,7 +400,9 @@
     "n": 11,
     "pos": "v.",
     "word": "clown",
-    "zh": "開玩笑；裝傻"
+    "zh": "開玩笑；裝傻",
+    "example_en": "He loves to clown around and make people laugh with his silly antics.",
+    "example_zh": "他喜歡扮小丑，用他愚蠢的滑稽動作讓人們開懷大笑。"
    },
    {
     "marks": [
@@ -395,7 +417,9 @@
     "n": 12,
     "pos": "v.",
     "word": "disagree",
-    "zh": "不一致"
+    "zh": "不一致",
+    "example_en": "They disagreed on the best approach to solve the problem.",
+    "example_zh": "他們對解決問題的最佳方法意見不一。"
    },
    {
     "marks": [
@@ -410,7 +434,9 @@
     "n": 13,
     "pos": "v.",
     "word": "narrow",
-    "zh": "變窄；收縮；減少"
+    "zh": "變窄；收縮；減少",
+    "example_en": "The path narrowed as they ventured deeper into the forest.",
+    "example_zh": "當他們冒險深入森林時，道路變得狹窄。"
    },
    {
     "marks": [
@@ -425,7 +451,9 @@
     "n": 14,
     "pos": "prep.",
     "word": "through",
-    "zh": "經過"
+    "zh": "經過",
+    "example_en": "They walked through the park, enjoying the scenery.",
+    "example_zh": "他們穿過公園，欣賞風景。"
    },
    {
     "marks": [
@@ -440,7 +468,9 @@
     "n": 15,
     "pos": "n.",
     "word": "addition",
-    "zh": "加；附加"
+    "zh": "加；附加",
+    "example_en": "In addition to her regular duties, she took on extra responsibilities.",
+    "example_zh": "除了日常工作外，她還承擔了額外的責任。"
    },
    {
     "marks": [
@@ -455,7 +485,9 @@
     "n": 16,
     "pos": "n.",
     "word": "banker",
-    "zh": "銀行家；莊家"
+    "zh": "銀行家；莊家",
+    "example_en": "He worked as a banker at a prestigious financial institution.",
+    "example_zh": "他曾在一家著名的金融機構擔任銀行家。"
    },
    {
     "marks": [
@@ -470,7 +502,9 @@
     "n": 17,
     "pos": "n.",
     "word": "brief",
-    "zh": "概要；簡報"
+    "zh": "概要；簡報",
+    "example_en": "She gave a brief on the topic.",
+    "example_zh": "她就這個話題作了簡短的介紹。"
    },
    {
     "marks": [
@@ -485,7 +519,9 @@
     "n": 18,
     "pos": "n.",
     "word": "charge",
-    "zh": "費用；充電"
+    "zh": "費用；充電",
+    "example_en": "The store clerk rang up the items and gave them the total charge.",
+    "example_zh": "店員打電話給物品並告訴他們總費用。"
    },
    {
     "marks": [
@@ -500,7 +536,9 @@
     "n": 19,
     "pos": "n.",
     "word": "congratulation",
-    "zh": "祝賀（常用複數 congratulations）"
+    "zh": "祝賀（常用複數 congratulations）",
+    "example_en": "He extended his congratulations on their achievement.",
+    "example_zh": "他對他們的成就表示祝賀。"
    },
    {
     "marks": [
@@ -515,7 +553,9 @@
     "n": 20,
     "pos": "n.",
     "word": "courage",
-    "zh": "勇氣"
+    "zh": "勇氣",
+    "example_en": "It took a lot of courage for her to face her fears.",
+    "example_zh": "面對恐懼，她需要很大的勇氣。"
    },
    {
     "marks": [
@@ -530,7 +570,9 @@
     "n": 21,
     "pos": "n.",
     "word": "cross",
-    "zh": "十字架； 叉字型記號"
+    "zh": "十字架； 叉字型記號",
+    "example_en": "Put a cross if the answer is wrong.",
+    "example_zh": "如果答案錯誤，請劃叉。"
    },
    {
     "marks": [
@@ -545,7 +587,9 @@
     "n": 22,
     "pos": "n.",
     "word": "dryer",
-    "zh": "烘衣機"
+    "zh": "烘衣機",
+    "example_en": "She put her wet clothes in the dryer to dry them.",
+    "example_zh": "她把濕衣服放在烘乾機裡烘乾。"
    },
    {
     "marks": [
@@ -560,7 +604,9 @@
     "n": 23,
     "pos": "n.",
     "word": "extra",
-    "zh": "額外的人或錢；號外"
+    "zh": "額外的人或錢；號外",
+    "example_en": "There are no hidden extras in the restaurant.",
+    "example_zh": "這家飯店沒有額外的隱形消費。"
    },
    {
     "marks": [
@@ -575,7 +621,9 @@
     "n": 24,
     "pos": "n.",
     "word": "function",
-    "zh": "功能"
+    "zh": "功能",
+    "example_en": "The computer program had a specific function.",
+    "example_zh": "計算機程式具有特定的功能。"
    },
    {
     "marks": [
@@ -590,7 +638,9 @@
     "n": 25,
     "pos": "n.",
     "word": "garage",
-    "zh": "車庫；汽修廠"
+    "zh": "車庫；汽修廠",
+    "example_en": "They parked their car in the garage.",
+    "example_zh": "他們把車停在車庫裡。"
    },
    {
     "marks": [
@@ -605,7 +655,9 @@
     "n": 26,
     "pos": "n.",
     "word": "jeep",
-    "zh": "吉普車"
+    "zh": "吉普車",
+    "example_en": "They went on a thrilling adventure in their jeep.",
+    "example_zh": "他們開著吉普車進行了一場驚心動魄的冒險。"
    },
    {
     "marks": [
@@ -620,7 +672,9 @@
     "n": 27,
     "pos": "n.",
     "word": "marriage",
-    "zh": "結婚"
+    "zh": "結婚",
+    "example_en": "They celebrated their marriage with a beautiful ceremony.",
+    "example_zh": "他們用一個美麗的儀式來慶祝他們的婚姻。"
    },
    {
     "marks": [
@@ -635,7 +689,9 @@
     "n": 28,
     "pos": "n.",
     "word": "model",
-    "zh": "模型；模特兒"
+    "zh": "模型；模特兒",
+    "example_en": "She posed as a model for the fashion shoot.",
+    "example_zh": "她冒充時裝拍攝的模特。"
    },
    {
     "marks": [
@@ -650,7 +706,9 @@
     "n": 29,
     "pos": "n.",
     "word": "record",
-    "zh": "記錄；唱片"
+    "zh": "記錄；唱片",
+    "example_en": "He broke a world record in the swimming competition.",
+    "example_zh": "他在游泳比賽中打破了世界紀錄。"
    },
    {
     "marks": [
@@ -665,7 +723,9 @@
     "n": 30,
     "pos": "n.",
     "word": "safety",
-    "zh": "安全"
+    "zh": "安全",
+    "example_en": "Safety precautions were taken to ensure everyone's well-being.",
+    "example_zh": "採取了安全預防措施以確保每個人的福祉。"
    },
    {
     "marks": [
@@ -680,7 +740,9 @@
     "n": 31,
     "pos": "n.",
     "word": "standard",
-    "zh": "標準"
+    "zh": "標準",
+    "example_en": "The company followed industry standards in their operations.",
+    "example_zh": "該公司在其運營中遵循行業標準做法。"
    }
   ]
  }

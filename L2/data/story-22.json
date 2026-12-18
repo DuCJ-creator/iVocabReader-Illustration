@@ -234,7 +234,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "fair",
-    "zh": "公平的；美好的"
+    "zh": "公平的；美好的",
+    "example_en": "That was not a fair deal.",
+    "example_zh": "那個交易並不公平。"
    },
    {
     "marks": [
@@ -249,7 +251,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "foolish",
-    "zh": "愚蠢的"
+    "zh": "愚蠢的",
+    "example_en": "He made a foolish mistake by not studying for the exam.",
+    "example_zh": "他犯了一個愚蠢的錯誤，沒有為考試學習。"
    },
    {
     "marks": [
@@ -264,7 +268,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "male",
-    "zh": "男性的"
+    "zh": "男性的",
+    "example_en": "He is a male actor who has appeared in many films.",
+    "example_zh": "他是一位出演過多部電影的男演員。"
    },
    {
     "marks": [
@@ -279,7 +285,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "peaceful",
-    "zh": "寧靜的；和平的"
+    "zh": "寧靜的；和平的",
+    "example_en": "The garden was peaceful and filled with beautiful flowers.",
+    "example_zh": "花園很安靜，開滿了美麗的鮮花。"
    },
    {
     "marks": [
@@ -294,7 +302,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "pleasant",
-    "zh": "愉快的；美好的"
+    "zh": "愉快的；美好的",
+    "example_en": "We had a pleasant conversation over a cup of coffee.",
+    "example_zh": "我們邊喝咖啡邊愉快地交談。"
    },
    {
     "marks": [
@@ -309,7 +319,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "principal",
-    "zh": "主要的；本金的"
+    "zh": "主要的；本金的",
+    "example_en": "His principal concern is lack of time.",
+    "example_zh": "他主要的擔憂事時間不夠。"
    },
    {
     "marks": [
@@ -324,7 +336,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "rainy",
-    "zh": "下雨的；多雨的"
+    "zh": "下雨的；多雨的",
+    "example_en": "It was a rainy day, so they stayed indoors and watched movies.",
+    "example_zh": "那是一個下雨天，所以他們呆在室內看電影。"
    },
    {
     "marks": [
@@ -339,7 +353,9 @@
     "n": 8,
     "pos": "adj.",
     "word": "terrific",
-    "zh": "非常好的；可怕的"
+    "zh": "非常好的；可怕的",
+    "example_en": "The performance was terrific and received a standing ovation.",
+    "example_zh": "表演非常精彩，贏得了全場起立鼓掌。"
    },
    {
     "marks": [
@@ -354,7 +370,9 @@
     "n": 9,
     "pos": "v.",
     "word": "amount",
-    "zh": "合計"
+    "zh": "合計",
+    "example_en": "His annual earnings amount to over 2 million.",
+    "example_zh": "他每年的收入合計兩百多萬。"
    },
    {
     "marks": [
@@ -369,7 +387,9 @@
     "n": 10,
     "pos": "v.",
     "word": "delay",
-    "zh": "延緩；使延期"
+    "zh": "延緩；使延期",
+    "example_en": "The train was delayed due to technical issues.",
+    "example_zh": "由於技術問題，火車晚點了。"
    },
    {
     "marks": [
@@ -384,7 +404,9 @@
     "n": 11,
     "pos": "v.",
     "word": "pack",
-    "zh": "包裝"
+    "zh": "包裝",
+    "example_en": "They had to pack their belongings for the upcoming move.",
+    "example_zh": "他們不得不為即將到來的搬家收拾行李。"
    },
    {
     "marks": [
@@ -399,7 +421,9 @@
     "n": 12,
     "pos": "v.",
     "word": "package",
-    "zh": "把...打包；包裝"
+    "zh": "把...打包；包裝",
+    "example_en": "The products they ordered are all packaged and ready for delivery.",
+    "example_zh": "他們訂購的所有產品都已經包裝好準備運送了。"
    },
    {
     "marks": [
@@ -414,7 +438,9 @@
     "n": 13,
     "pos": "conj.",
     "word": "although",
-    "zh": "雖然"
+    "zh": "雖然",
+    "example_en": "Although it was raining, they still went for a walk.",
+    "example_zh": "儘管下著雨，他們還是出去散步了。"
    },
    {
     "marks": [
@@ -429,7 +455,9 @@
     "n": 14,
     "pos": "n.",
     "word": "apron",
-    "zh": "圍裙；工作裙"
+    "zh": "圍裙；工作裙",
+    "example_en": "She wore an apron while cooking in the kitchen.",
+    "example_zh": "她在廚房做飯時圍著圍裙。"
    },
    {
     "marks": [
@@ -444,7 +472,9 @@
     "n": 15,
     "pos": "n.",
     "word": "brain",
-    "zh": "腦；智力"
+    "zh": "腦；智力",
+    "example_en": "He used his brain to solve the challenging puzzle.",
+    "example_zh": "他用他的大腦解決了具有挑戰性的難題。"
    },
    {
     "marks": [
@@ -459,7 +489,9 @@
     "n": 16,
     "pos": "n.",
     "word": "computer",
-    "zh": "電腦"
+    "zh": "電腦",
+    "example_en": "She typed on her computer to finish her work.",
+    "example_zh": "她在電腦上打字以完成她的工作。"
    },
    {
     "marks": [
@@ -474,7 +506,9 @@
     "n": 17,
     "pos": "n.",
     "word": "county",
-    "zh": "郡； 縣"
+    "zh": "郡； 縣",
+    "example_en": "They lived in a small county town with friendly neighbors.",
+    "example_zh": "他們住在一個縣城裡，鄰居很友好。"
    },
    {
     "marks": [
@@ -489,7 +523,9 @@
     "n": 18,
     "pos": "n.",
     "word": "desire",
-    "zh": "渴望"
+    "zh": "渴望",
+    "example_en": "He had a strong desire to travel the world.",
+    "example_zh": "他有著周遊世界的強烈願望。"
    },
    {
     "marks": [
@@ -504,7 +540,9 @@
     "n": 19,
     "pos": "n.",
     "word": "dumpling",
-    "zh": "餃子"
+    "zh": "餃子",
+    "example_en": "They made delicious dumplings for dinner.",
+    "example_zh": "晚餐他們做了美味的餃子。"
    },
    {
     "marks": [
@@ -519,7 +557,9 @@
     "n": 20,
     "pos": "n.",
     "word": "elevator",
-    "zh": "電梯；升降機"
+    "zh": "電梯；升降機",
+    "example_en": "They took the elevator to the top floor of the building.",
+    "example_zh": "他們乘電梯來到大樓的頂層。"
    },
    {
     "marks": [
@@ -534,7 +574,9 @@
     "n": 21,
     "pos": "n.",
     "word": "event",
-    "zh": "事件"
+    "zh": "事件",
+    "example_en": "The event was a success with a large turnout of attendees.",
+    "example_zh": "活動取得圓滿成功，參加人數眾多。"
    },
    {
     "marks": [
@@ -549,7 +591,9 @@
     "n": 22,
     "pos": "n.",
     "word": "gardener",
-    "zh": "園丁；花匠"
+    "zh": "園丁；花匠",
+    "example_en": "The gardener took care of the plants and flowers.",
+    "example_zh": "園丁照料著花草。"
    },
    {
     "marks": [
@@ -564,7 +608,9 @@
     "n": 23,
     "pos": "n.",
     "word": "guy",
-    "zh": "傢伙；人"
+    "zh": "傢伙；人",
+    "example_en": "He's a nice guy who always helps others.",
+    "example_zh": "他是個好人，總是樂於助人。"
    },
    {
     "marks": [
@@ -579,7 +625,9 @@
     "n": 24,
     "pos": "n.",
     "word": "hippo",
-    "zh": "河馬"
+    "zh": "河馬",
+    "example_en": "They saw a hippo at the zoo during their visit.",
+    "example_zh": "他們在參觀期間在動物園看到了一頭河馬。"
    },
    {
     "marks": [
@@ -594,7 +642,9 @@
     "n": 25,
     "pos": "n.",
     "word": "poet",
-    "zh": "詩人"
+    "zh": "詩人",
+    "example_en": "The poet expressed her emotions through her poetry.",
+    "example_zh": "詩人透過詩歌表達了自己的情感。"
    },
    {
     "marks": [
@@ -609,7 +659,9 @@
     "n": 26,
     "pos": "n.",
     "word": "post",
-    "zh": "郵件；柱；樁；崗位；站；交易所"
+    "zh": "郵件；柱；樁；崗位；站；交易所",
+    "example_en": "My parcel got lost in the post.",
+    "example_zh": "我的包裹寄丟了。"
    },
    {
     "marks": [
@@ -624,7 +676,9 @@
     "n": 27,
     "pos": "n.",
     "word": "pound",
-    "zh": "磅"
+    "zh": "磅",
+    "example_en": "She weighed the package and found it to be 2 pounds.",
+    "example_zh": "她稱了重包裹，發現它重2磅。"
    },
    {
     "marks": [
@@ -639,7 +693,9 @@
     "n": 28,
     "pos": "n.",
     "word": "refrigerator",
-    "zh": "電冰箱"
+    "zh": "電冰箱",
+    "example_en": "They stored the groceries in the refrigerator to keep them fresh.",
+    "example_zh": "他們將雜貨存放在冰箱中以保持新鮮。"
    },
    {
     "marks": [
@@ -654,7 +710,9 @@
     "n": 29,
     "pos": "n.",
     "word": "relationship",
-    "zh": "關係"
+    "zh": "關係",
+    "example_en": "Their relationship was based on trust and mutual respect.",
+    "example_zh": "他們的關係建立在信任和相互尊重的基礎上。"
    },
    {
     "marks": [
@@ -669,7 +727,9 @@
     "n": 30,
     "pos": "n.",
     "word": "review",
-    "zh": "複習；評論"
+    "zh": "複習；評論",
+    "example_en": "He received a positive review for his performance.",
+    "example_zh": "他的表現得到了積極的評價。"
    },
    {
     "marks": [
@@ -684,7 +744,9 @@
     "n": 31,
     "pos": "n.",
     "word": "soccer",
-    "zh": "足球"
+    "zh": "足球",
+    "example_en": "They played soccer in the park on weekends.",
+    "example_zh": "他們週末在公園踢足球。"
    },
    {
     "marks": [
@@ -699,7 +761,9 @@
     "n": 32,
     "pos": "n.",
     "word": "spread",
-    "zh": "蔓延；普及；價格差異"
+    "zh": "蔓延；普及；價格差異",
+    "example_en": "The company has to prevent the spread of the information about the manager‘s bribery.",
+    "example_zh": "公司必須阻止關於經理受賄訊息的蔓延。"
    },
    {
     "marks": [
@@ -714,7 +778,9 @@
     "n": 33,
     "pos": "n.",
     "word": "stick",
-    "zh": "棍；棒；杖；枝條"
+    "zh": "棍；棒；杖；枝條",
+    "example_en": "He used a stick to draw pictures in the sand.",
+    "example_zh": "他用一根棍子在沙子上畫畫。"
    },
    {
     "marks": [
@@ -729,7 +795,9 @@
     "n": 34,
     "pos": "n.",
     "word": "stranger",
-    "zh": "陌生人"
+    "zh": "陌生人",
+    "example_en": "She encountered a stranger who offered her help.",
+    "example_zh": "她遇到了一個願意幫助她的陌生人。"
    },
    {
     "marks": [
@@ -744,7 +812,9 @@
     "n": 35,
     "pos": "n.",
     "word": "worth",
-    "zh": "價值"
+    "zh": "價值",
+    "example_en": "The antique vase was a ten-thousand-pound worth of money.",
+    "example_zh": "這個古董花瓶價值一萬英鎊。"
    }
   ]
  }

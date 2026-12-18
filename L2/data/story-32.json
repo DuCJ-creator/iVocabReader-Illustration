@@ -222,7 +222,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "flat",
-    "zh": "平的"
+    "zh": "平的",
+    "example_en": "The apartment had a spacious and comfortable flat layout.",
+    "example_zh": "公寓擁有寬敞舒適的平面佈局。"
    },
    {
     "marks": [
@@ -237,7 +239,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "rocky",
-    "zh": "岩石的；多岩石的"
+    "zh": "岩石的；多岩石的",
+    "example_en": "They climbed the rocky terrain to reach the mountain peak.",
+    "example_zh": "他們翻過崎嶇的地形，到達山頂。"
    },
    {
     "marks": [
@@ -252,7 +256,9 @@
     "n": 3,
     "pos": "v.",
     "word": "bark",
-    "zh": "狗叫"
+    "zh": "狗叫",
+    "example_en": "The dog began to bark loudly to alert its owner.",
+    "example_zh": "狗發出響亮的吠聲提醒主人。"
    },
    {
     "marks": [
@@ -267,7 +273,9 @@
     "n": 4,
     "pos": "v.",
     "word": "board",
-    "zh": "上車；上船"
+    "zh": "上車；上船",
+    "example_en": "The passengers eagerly lined up to board the plane for their vacation.",
+    "example_zh": "乘客們迫不及待地排隊登機度假。"
    },
    {
     "marks": [
@@ -282,7 +290,9 @@
     "n": 5,
     "pos": "v.",
     "word": "damage",
-    "zh": "損害"
+    "zh": "損害",
+    "example_en": "The storm's strong winds and heavy rain damaged several houses in the neighborhood.",
+    "example_zh": "風暴的強風和大雨損壞了附近的幾棟房屋。"
    },
    {
     "marks": [
@@ -297,7 +307,9 @@
     "n": 6,
     "pos": "v.",
     "word": "effect",
-    "zh": "造成；招致；實現"
+    "zh": "造成；招致；實現",
+    "example_en": "The new policies are expected to effect positive changes in the organization.",
+    "example_zh": "新政策有望對組織產生積極影響。"
    },
    {
     "marks": [
@@ -312,7 +324,9 @@
     "n": 7,
     "pos": "v.",
     "word": "review",
-    "zh": "溫習；回顧"
+    "zh": "溫習；回顧",
+    "example_en": "I need some time to review the documents before making a decision.",
+    "example_zh": "在做決定之前，我需要一些時間來重新看過這些檔案。"
    },
    {
     "marks": [
@@ -327,7 +341,9 @@
     "n": 8,
     "pos": "v.",
     "word": "slim",
-    "zh": "減肥；減少"
+    "zh": "減肥；減少",
+    "example_en": "She worked hard to slim down for her upcoming wedding.",
+    "example_zh": "她努力在婚禮即將到來前減肥。"
    },
    {
     "marks": [
@@ -342,7 +358,9 @@
     "n": 9,
     "pos": "v.",
     "word": "wed",
-    "zh": "娶；嫁"
+    "zh": "娶；嫁",
+    "example_en": "They decided to wed in a beautiful garden ceremony.",
+    "example_zh": "他們決定在美麗的花園舉行婚禮。"
    },
    {
     "marks": [
@@ -357,7 +375,9 @@
     "n": 10,
     "pos": "n.",
     "word": "argument",
-    "zh": "爭論"
+    "zh": "爭論",
+    "example_en": "The argument escalated into a heated disagreement.",
+    "example_zh": "爭論升級為激烈的分歧。"
    },
    {
     "marks": [
@@ -372,7 +392,9 @@
     "n": 11,
     "pos": "n.",
     "word": "blank",
-    "zh": "空白"
+    "zh": "空白",
+    "example_en": "If you cannot answer the question, leave a blank.",
+    "example_zh": "如果回答不了這個問題，就空著。"
    },
    {
     "marks": [
@@ -387,7 +409,9 @@
     "n": 12,
     "pos": "n.",
     "word": "broadcast",
-    "zh": "廣播；廣播節目；散佈；播種"
+    "zh": "廣播；廣播節目；散佈；播種",
+    "example_en": "We watched a live broadcast of the debate.",
+    "example_zh": "我們看了那場辯論的現場直播。"
    },
    {
     "marks": [
@@ -402,7 +426,9 @@
     "n": 13,
     "pos": "n.",
     "word": "cock",
-    "zh": "公雞"
+    "zh": "公雞",
+    "example_en": "The cock crowed loudly in the morning.",
+    "example_zh": "清晨，公雞大聲啼叫。"
    },
    {
     "marks": [
@@ -417,7 +443,9 @@
     "n": 14,
     "pos": "n.",
     "word": "department",
-    "zh": "部門"
+    "zh": "部門",
+    "example_en": "She worked in the marketing department of a large company.",
+    "example_zh": "她在一家大公司的市場部工作。"
    },
    {
     "marks": [
@@ -432,7 +460,9 @@
     "n": 15,
     "pos": "n.",
     "word": "dew",
-    "zh": "露水；朝氣"
+    "zh": "露水；朝氣",
+    "example_en": "The morning dew covered the grass, creating a glistening effect.",
+    "example_zh": "晨露覆蓋在草地上，營造出閃閃發光的效果。"
    },
    {
     "marks": [
@@ -447,7 +477,9 @@
     "n": 16,
     "pos": "n.",
     "word": "disagreement",
-    "zh": "意見不一；不一致"
+    "zh": "意見不一；不一致",
+    "example_en": "They had a disagreement over the decision, resulting in a tense argument.",
+    "example_zh": "他們對這個決定有不同意見，導致了緊張的爭論。"
    },
    {
     "marks": [
@@ -462,7 +494,9 @@
     "n": 17,
     "pos": "n.",
     "word": "double",
-    "zh": "兩倍；極相似的對應物／人"
+    "zh": "兩倍；極相似的對應物／人",
+    "example_en": "She is the double of her mother.",
+    "example_zh": "她和她媽媽長得一模一樣。"
    },
    {
     "marks": [
@@ -477,7 +511,9 @@
     "n": 18,
     "pos": "n.",
     "word": "drop",
-    "zh": "（一）滴；點滴；空投；點藥水；下降；減少"
+    "zh": "（一）滴；點滴；空投；點藥水；下降；減少",
+    "example_en": "The company had a drastic drop in profits last year.",
+    "example_zh": "公司去年利潤大幅下降。"
    },
    {
     "marks": [
@@ -492,7 +528,9 @@
     "n": 19,
     "pos": "n.",
     "word": "fool",
-    "zh": "呆子"
+    "zh": "呆子",
+    "example_en": "He felt like a fool after realizing his mistake.",
+    "example_zh": "意識到自己的錯誤後，他覺得自己像個傻瓜。"
    },
    {
     "marks": [
@@ -507,7 +545,9 @@
     "n": 20,
     "pos": "n.",
     "word": "hop",
-    "zh": "單足跳；跳躍；短途旅行"
+    "zh": "單足跳；跳躍；短途旅行",
+    "example_en": "He crossed the stream with one hop.",
+    "example_zh": "他一躍跨過小溪。"
    },
    {
     "marks": [
@@ -522,7 +562,9 @@
     "n": 21,
     "pos": "n.",
     "word": "lid",
-    "zh": "蓋子"
+    "zh": "蓋子",
+    "example_en": "She closed the lid tightly to keep the food fresh.",
+    "example_zh": "她緊緊地蓋上蓋子，以保持食物新鮮。"
    },
    {
     "marks": [
@@ -537,7 +579,9 @@
     "n": 22,
     "pos": "n.",
     "word": "magician",
-    "zh": "魔術師"
+    "zh": "魔術師",
+    "example_en": "The magician performed incredible tricks that amazed the audience.",
+    "example_zh": "魔術師表演了不可思議的魔術，讓觀眾驚嘆不已。"
    },
    {
     "marks": [
@@ -552,7 +596,9 @@
     "n": 23,
     "pos": "n.",
     "word": "novel",
-    "zh": "小說"
+    "zh": "小說",
+    "example_en": "He wrote a captivating novel that became a bestseller.",
+    "example_zh": "他寫了一部引人入勝的小說，成為暢銷書。"
    },
    {
     "marks": [
@@ -567,7 +613,9 @@
     "n": 24,
     "pos": "n.",
     "word": "pat",
-    "zh": "輕拍"
+    "zh": "輕拍",
+    "example_en": "She gave him a friendly pat on the back.",
+    "example_zh": "她友好地拍了拍他的背。"
    },
    {
     "marks": [
@@ -582,7 +630,9 @@
     "n": 25,
     "pos": "n.",
     "word": "path",
-    "zh": "小徑；路線"
+    "zh": "小徑；路線",
+    "example_en": "They walked along the winding path in the forest.",
+    "example_zh": "他們沿著林中蜿蜒的小路走著。"
    },
    {
     "marks": [
@@ -597,7 +647,9 @@
     "n": 26,
     "pos": "n.",
     "word": "picnic",
-    "zh": "野餐"
+    "zh": "野餐",
+    "example_en": "The family enjoyed a delightful picnic in the park.",
+    "example_zh": "一家人在公園裡享受了愉快的野餐。"
    },
    {
     "marks": [
@@ -612,7 +664,9 @@
     "n": 27,
     "pos": "n.",
     "word": "port",
-    "zh": "港"
+    "zh": "港",
+    "example_en": "The ship docked at the bustling port to unload its cargo.",
+    "example_zh": "船停靠在熙熙攘攘的港口卸貨。"
    },
    {
     "marks": [
@@ -627,7 +681,9 @@
     "n": 28,
     "pos": "n.",
     "word": "reality",
-    "zh": "現實；真實"
+    "zh": "現實；真實",
+    "example_en": "She refuses to face reality.",
+    "example_zh": "她拒絕面對現實。"
    },
    {
     "marks": [
@@ -642,7 +698,9 @@
     "n": 29,
     "pos": "n.",
     "word": "requirement",
-    "zh": "需要；必需品"
+    "zh": "需要；必需品",
+    "example_en": "Meeting the deadline was a requirement for the project.",
+    "example_zh": "趕上期限是該專案的要求。"
    },
    {
     "marks": [
@@ -657,7 +715,9 @@
     "n": 30,
     "pos": "n.",
     "word": "sauce",
-    "zh": "調味醬"
+    "zh": "調味醬",
+    "example_en": "She poured the delicious sauce over the pasta.",
+    "example_zh": "她把美味的醬汁倒在義大利麵上。"
    },
    {
     "marks": [
@@ -672,7 +732,9 @@
     "n": 31,
     "pos": "n.",
     "word": "tent",
-    "zh": "帳篷"
+    "zh": "帳篷",
+    "example_en": "They set up a tent in the camping area.",
+    "example_zh": "他們在露營區搭起了帳篷。"
    },
    {
     "marks": [
@@ -687,7 +749,9 @@
     "n": 32,
     "pos": "n.",
     "word": "wire",
-    "zh": "金屬線"
+    "zh": "金屬線",
+    "example_en": "The wires were carefully connected to ensure proper functionality.",
+    "example_zh": "電線經過仔細連線以確保正常執行。"
    }
   ]
  }

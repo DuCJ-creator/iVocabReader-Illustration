@@ -217,7 +217,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "measurable",
-    "zh": "可測量的；可預見的"
+    "zh": "可測量的；可預見的",
+    "example_en": "The scientist conducted experiments to obtain measurable results.",
+    "example_zh": "科學家進行實驗以獲得可測量的結果。"
    },
    {
     "marks": [
@@ -232,7 +234,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "national",
-    "zh": "國家的"
+    "zh": "國家的",
+    "example_en": "The national anthem was played before the start of the game.",
+    "example_zh": "比賽開始前奏響了國歌。"
    },
    {
     "marks": [
@@ -247,7 +251,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "straight",
-    "zh": "直的"
+    "zh": "直的",
+    "example_en": "She walked in a straight line towards her destination.",
+    "example_zh": "她筆直地朝目的地走去。"
    },
    {
     "marks": [
@@ -262,7 +268,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "usual",
-    "zh": "例常的；平常的"
+    "zh": "例常的；平常的",
+    "example_en": "It was his usual routine to brush his teeth before going to bed.",
+    "example_zh": "睡覺前刷牙是他的一貫作風。"
    },
    {
     "marks": [
@@ -277,7 +285,9 @@
     "n": 5,
     "pos": "v.",
     "word": "brush",
-    "zh": "刷"
+    "zh": "刷",
+    "example_en": "She brushes her hair every morning to keep it smooth and untangled.",
+    "example_zh": "她每天早上梳理頭髮，以保持頭髮順滑且不打結。"
    },
    {
     "marks": [
@@ -292,7 +302,9 @@
     "n": 6,
     "pos": "v.",
     "word": "complete",
-    "zh": "完成"
+    "zh": "完成",
+    "example_en": "He worked diligently to complete the project before the deadline.",
+    "example_zh": "他努力工作，在截止日期前完成了專案。"
    },
    {
     "marks": [
@@ -307,7 +319,9 @@
     "n": 7,
     "pos": "v.",
     "word": "curtain",
-    "zh": "（用簾子）遮掉"
+    "zh": "（用簾子）遮掉",
+    "example_en": "She curtained the windows to block out the sunlight.",
+    "example_zh": "她拉上窗簾，擋住陽光。"
    },
    {
     "marks": [
@@ -322,7 +336,9 @@
     "n": 8,
     "pos": "v.",
     "word": "deliver",
-    "zh": "遞送；發表；傳達"
+    "zh": "遞送；發表；傳達",
+    "example_en": "The courier will deliver the package to your doorstep.",
+    "example_zh": "快遞員會將包裹送到您家門口。"
    },
    {
     "marks": [
@@ -337,7 +353,9 @@
     "n": 9,
     "pos": "v.",
     "word": "develop",
-    "zh": "發展；開發"
+    "zh": "發展；開發",
+    "example_en": "The team worked together to develop a new software application.",
+    "example_zh": "該團隊共同開發了一個新的軟體應用程式。"
    },
    {
     "marks": [
@@ -352,7 +370,9 @@
     "n": 10,
     "pos": "v.",
     "word": "nod",
-    "zh": "點頭"
+    "zh": "點頭",
+    "example_en": "I asked him if he would help me and he nodded.",
+    "example_zh": "我問他是否願意幫助我，他點點頭。"
    },
    {
     "marks": [
@@ -367,7 +387,9 @@
     "n": 11,
     "pos": "v.",
     "word": "praise",
-    "zh": "讚美"
+    "zh": "讚美",
+    "example_en": "The teacher praised the student for their excellent performance.",
+    "example_zh": "老師表揚了學生的出色表現。"
    },
    {
     "marks": [
@@ -382,7 +404,9 @@
     "n": 12,
     "pos": "v.",
     "word": "pump",
-    "zh": "跳動；用泵輸送"
+    "zh": "跳動；用泵輸送",
+    "example_en": "The mechanic needs to pump air into the bicycle tire before going for a ride.",
+    "example_zh": "機械師需要在騎行前將空氣泵入腳踏車輪胎。"
    },
    {
     "marks": [
@@ -397,7 +421,9 @@
     "n": 13,
     "pos": "v.",
     "word": "respect",
-    "zh": "尊敬；尊重"
+    "zh": "尊敬；尊重",
+    "example_en": "We should respect different opinions and listen to each other's perspectives.",
+    "example_zh": "我們應該尊重不同的意見，傾聽彼此的觀點。"
    },
    {
     "marks": [
@@ -412,7 +438,9 @@
     "n": 14,
     "pos": "v.",
     "word": "slip",
-    "zh": "滑動；鬆脫；溜過"
+    "zh": "滑動；鬆脫；溜過",
+    "example_en": "She accidentally slipped on the wet floor.",
+    "example_zh": "她不小心在濕地板上滑倒了。"
    },
    {
     "marks": [
@@ -427,7 +455,9 @@
     "n": 15,
     "pos": "v.",
     "word": "sweep",
-    "zh": "掃"
+    "zh": "掃",
+    "example_en": "She grabbed a broom to sweep the fallen leaves in the yard.",
+    "example_zh": "她抓起掃帚掃院子裡的落葉。"
    },
    {
     "marks": [
@@ -442,7 +472,9 @@
     "n": 16,
     "pos": "n.",
     "word": "belt",
-    "zh": "腰帶"
+    "zh": "腰帶",
+    "example_en": "He tightened his belt to make his pants fit better.",
+    "example_zh": "他勒緊腰帶，讓褲子更合身。"
    },
    {
     "marks": [
@@ -457,7 +489,9 @@
     "n": 17,
     "pos": "n.",
     "word": "chopstick",
-    "zh": "筷子"
+    "zh": "筷子",
+    "example_en": "She used chopsticks to eat her favorite Asian cuisine.",
+    "example_zh": "她用筷子吃她最喜歡的亞洲美食。"
    },
    {
     "marks": [
@@ -472,7 +506,9 @@
     "n": 18,
     "pos": "n.",
     "word": "claim",
-    "zh": "主張"
+    "zh": "主張",
+    "example_en": "He made a claim for insurance coverage after the accident.",
+    "example_zh": "事故發生後，他向保險索賠。"
    },
    {
     "marks": [
@@ -487,7 +523,9 @@
     "n": 19,
     "pos": "n.",
     "word": "Confucius",
-    "zh": "孔子"
+    "zh": "孔子",
+    "example_en": "Confucius was a Chinese philosopher and teacher.",
+    "example_zh": "孔子是中國的哲學家和教師。"
    },
    {
     "marks": [
@@ -502,7 +540,9 @@
     "n": 20,
     "pos": "n.",
     "word": "error",
-    "zh": "錯誤"
+    "zh": "錯誤",
+    "example_en": "There was an error in the calculation that needed to be corrected.",
+    "example_zh": "計算中有錯誤需要更正。"
    },
    {
     "marks": [
@@ -517,7 +557,9 @@
     "n": 21,
     "pos": "n.",
     "word": "hanger",
-    "zh": "衣架"
+    "zh": "衣架",
+    "example_en": "She hung her clothes on the hanger in the closet.",
+    "example_zh": "她把衣服掛在壁櫥的衣架上。"
    },
    {
     "marks": [
@@ -532,7 +574,9 @@
     "n": 22,
     "pos": "n.",
     "word": "industry",
-    "zh": "企業；行業"
+    "zh": "企業；行業",
+    "example_en": "The industry was growing rapidly, creating new job opportunities.",
+    "example_zh": "該行業發展迅速，創造了新的就業機會。"
    },
    {
     "marks": [
@@ -547,7 +591,9 @@
     "n": 23,
     "pos": "n.",
     "word": "melon",
-    "zh": "瓜"
+    "zh": "瓜",
+    "example_en": "He sliced open the melon to enjoy its sweet flesh.",
+    "example_zh": "他把甜瓜切開，享受甜甜的果肉。"
    },
    {
     "marks": [
@@ -562,7 +608,9 @@
     "n": 24,
     "pos": "n.",
     "word": "spelling",
-    "zh": "拼字；拼寫；拼法"
+    "zh": "拼字；拼寫；拼法",
+    "example_en": "She checked her spelling before submitting the essay.",
+    "example_zh": "她在提交論文之前檢查了拼寫。"
    },
    {
     "marks": [
@@ -577,7 +625,9 @@
     "n": 25,
     "pos": "n.",
     "word": "swan",
-    "zh": "天鵝"
+    "zh": "天鵝",
+    "example_en": "The graceful swan glided across the calm lake.",
+    "example_zh": "優雅的天鵝滑過平靜的湖面。"
    },
    {
     "marks": [
@@ -592,7 +642,9 @@
     "n": 26,
     "pos": "n.",
     "word": "tongue",
-    "zh": "舌頭"
+    "zh": "舌頭",
+    "example_en": "He accidentally bit his tongue while eating.",
+    "example_zh": "他吃飯時不小心咬到了舌頭。"
    }
   ]
  }

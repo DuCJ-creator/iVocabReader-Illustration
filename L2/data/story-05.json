@@ -221,7 +221,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "former",
-    "zh": "前者的；以前的"
+    "zh": "前者的；以前的",
+    "example_en": "The former employee returned to visit their old colleagues.",
+    "example_zh": "前任員工回訪了他們的舊同事。"
    },
    {
     "marks": [
@@ -236,7 +238,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "instant",
-    "zh": "即時的"
+    "zh": "即時的",
+    "example_en": "He prepared an instant cup of coffee using the coffee machine.",
+    "example_zh": "他使用咖啡機立刻泡了一杯咖啡。"
    },
    {
     "marks": [
@@ -251,7 +255,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "recent",
-    "zh": "最近的"
+    "zh": "最近的",
+    "example_en": "In recent times, there has been an increase in online shopping.",
+    "example_zh": "近年來，網上購物有顯著增長。"
    },
    {
     "marks": [
@@ -266,7 +272,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "royal",
-    "zh": "皇家的"
+    "zh": "皇家的",
+    "example_en": "The royal couple arrived at the charity gala in a luxurious carriage.",
+    "example_zh": "皇室夫婦乘坐豪華馬車出席了慈善晚宴。"
    },
    {
     "marks": [
@@ -281,7 +289,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "snowy",
-    "zh": "似雪的；多雪的"
+    "zh": "似雪的；多雪的",
+    "example_en": "The children enjoyed playing in the snowy park during winter.",
+    "example_zh": "孩子們在下雪的公園裡玩得很開心。"
    },
    {
     "marks": [
@@ -296,7 +306,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "southern",
-    "zh": "南方的；向南方的"
+    "zh": "南方的；向南方的",
+    "example_en": "The southern region of the country is known for its warm climate.",
+    "example_zh": "南部地區以其溫暖的氣候而聞名。"
    },
    {
     "marks": [
@@ -311,7 +323,9 @@
     "n": 7,
     "pos": "v.",
     "word": "cure",
-    "zh": "治癒"
+    "zh": "治癒",
+    "example_en": "They found how to cure the rare disease after years of research.",
+    "example_zh": "他們在多年的研究後找到了治癒這稀有疾病的方法。"
    },
    {
     "marks": [
@@ -326,7 +340,9 @@
     "n": 8,
     "pos": "v.",
     "word": "hire",
-    "zh": "雇用"
+    "zh": "雇用",
+    "example_en": "The company decided to hire a new marketing manager.",
+    "example_zh": "公司決定聘請一名新的市場經理。"
    },
    {
     "marks": [
@@ -341,7 +357,9 @@
     "n": 9,
     "pos": "v.",
     "word": "include",
-    "zh": "包含"
+    "zh": "包含",
+    "example_en": "The vacation package includes flights, accommodation, and meals.",
+    "example_zh": "度假套餐包括機票、住宿和膳食。"
    },
    {
     "marks": [
@@ -356,7 +374,9 @@
     "n": 10,
     "pos": "v.",
     "word": "lock",
-    "zh": "鎖住"
+    "zh": "鎖住",
+    "example_en": "Please lock the door before leaving the house.",
+    "example_zh": "請在離開房屋前鎖好門。"
    },
    {
     "marks": [
@@ -371,7 +391,9 @@
     "n": 11,
     "pos": "v.",
     "word": "separate",
-    "zh": "分隔；分開"
+    "zh": "分隔；分開",
+    "example_en": "They decided to separate their personal and professional lives.",
+    "example_zh": "他們決定將個人生活和工作分開。"
    },
    {
     "marks": [
@@ -386,7 +408,9 @@
     "n": 12,
     "pos": "adv.",
     "word": "backwards",
-    "zh": "向後；倒向原處"
+    "zh": "向後；倒向原處",
+    "example_en": "He tried to read the book backwards, starting from the last page.",
+    "example_zh": "他試圖倒讀這本書，從最後一頁開始。"
    },
    {
     "marks": [
@@ -401,7 +425,9 @@
     "n": 13,
     "pos": "adv.",
     "word": "besides",
-    "zh": "並且；況且"
+    "zh": "並且；況且",
+    "example_en": "I don't really want to go. Besides, it's too late now.",
+    "example_zh": "我實在不想去。而且，現在已經太晚了。"
    },
    {
     "marks": [
@@ -416,7 +442,9 @@
     "n": 14,
     "pos": "n.",
     "word": "ability",
-    "zh": "能力；專門技能"
+    "zh": "能力；專門技能",
+    "example_en": "She has the ability to solve complex mathematical problems.",
+    "example_zh": "她有能力解決複雜的數學問題。"
    },
    {
     "marks": [
@@ -431,7 +459,9 @@
     "n": 15,
     "pos": "n.",
     "word": "bookcase",
-    "zh": "書架"
+    "zh": "書架",
+    "example_en": "The bookcase in the living room is filled with novels and textbooks.",
+    "example_zh": "客廳的書架上擺滿了小說和教科書。"
    },
    {
     "marks": [
@@ -446,7 +476,9 @@
     "n": 16,
     "pos": "n.",
     "word": "crab",
-    "zh": "螃蟹"
+    "zh": "螃蟹",
+    "example_en": "They went to the beach and collected seashells and crabs.",
+    "example_zh": "他們去海灘收集貝殼和螃蟹。"
    },
    {
     "marks": [
@@ -461,7 +493,9 @@
     "n": 17,
     "pos": "n.",
     "word": "emotion",
-    "zh": "情緒"
+    "zh": "情緒",
+    "example_en": "She expressed her emotion through a heartfelt poem.",
+    "example_zh": "她透過一首真摯的詩表達了自己的情感。"
    },
    {
     "marks": [
@@ -476,7 +510,9 @@
     "n": 18,
     "pos": "n.",
     "word": "flour",
-    "zh": "麵粉"
+    "zh": "麵粉",
+    "example_en": "She used flour, sugar, and butter to bake a delicious cake.",
+    "example_zh": "她用麵粉、糖和牛油烤了一個美味的蛋糕。"
    },
    {
     "marks": [
@@ -491,7 +527,9 @@
     "n": 19,
     "pos": "n.",
     "word": "hammer",
-    "zh": "鎚"
+    "zh": "鎚",
+    "example_en": "He used a hammer to fix the loose nail in the wooden table.",
+    "example_zh": "他用鐵鎚修理了木桌上的鬆動釘子。"
    },
    {
     "marks": [
@@ -506,7 +544,9 @@
     "n": 20,
     "pos": "n.",
     "word": "lantern",
-    "zh": "燈籠"
+    "zh": "燈籠",
+    "example_en": "They carried a lantern to light their way in the dark forest.",
+    "example_zh": "他們帶著燈籠在黑暗的森林裡照明。"
    },
    {
     "marks": [
@@ -521,7 +561,9 @@
     "n": 21,
     "pos": "n.",
     "word": "length",
-    "zh": "距離；長度"
+    "zh": "距離；長度",
+    "example_en": "The length of the marathon is 26.2 miles.",
+    "example_zh": "馬拉松的長度是26.2英里。"
    },
    {
     "marks": [
@@ -536,7 +578,9 @@
     "n": 22,
     "pos": "n.",
     "word": "loser",
-    "zh": "輸家"
+    "zh": "輸家",
+    "example_en": "He felt like a loser after losing the game.",
+    "example_zh": "他輸了比賽後感到自己像個失敗者。"
    },
    {
     "marks": [
@@ -551,7 +595,9 @@
     "n": 23,
     "pos": "n.",
     "word": "method",
-    "zh": "方法"
+    "zh": "方法",
+    "example_en": "They developed a new method to increase productivity.",
+    "example_zh": "他們開發了一種提高生產力的新方法。"
    },
    {
     "marks": [
@@ -566,7 +612,9 @@
     "n": 24,
     "pos": "n.",
     "word": "necklace",
-    "zh": "項鍊"
+    "zh": "項鍊",
+    "example_en": "She received a beautiful necklace as a birthday gift.",
+    "example_zh": "她收到了一條漂亮的項鍊作為生日禮物。"
    },
    {
     "marks": [
@@ -581,7 +629,9 @@
     "n": 25,
     "pos": "n.",
     "word": "onion",
-    "zh": "洋蔥"
+    "zh": "洋蔥",
+    "example_en": "He chopped an onion to add to the soup.",
+    "example_zh": "他切碎了洋蔥放進湯裡。"
    },
    {
     "marks": [
@@ -596,7 +646,9 @@
     "n": 26,
     "pos": "n.",
     "word": "peace",
-    "zh": "和平"
+    "zh": "和平",
+    "example_en": "The two nations signed a peace treaty to end the conflict.",
+    "example_zh": "兩國簽署了和平條約，結束了衝突。"
    },
    {
     "marks": [
@@ -611,7 +663,9 @@
     "n": 27,
     "pos": "n.",
     "word": "population",
-    "zh": "人口"
+    "zh": "人口",
+    "example_en": "The population of the city has been steadily growing.",
+    "example_zh": "該城市的人口一直在穩步增長。"
    },
    {
     "marks": [
@@ -626,7 +680,9 @@
     "n": 28,
     "pos": "n.",
     "word": "squirrel",
-    "zh": "松鼠"
+    "zh": "松鼠",
+    "example_en": "A squirrel climbed up the tree and hid its acorns.",
+    "example_zh": "一隻松鼠爬上樹上藏起了它的橡實。"
    },
    {
     "marks": [
@@ -641,7 +697,9 @@
     "n": 29,
     "pos": "n.",
     "word": "target",
-    "zh": "目標"
+    "zh": "目標",
+    "example_en": "The archer aimed at the target and released the arrow.",
+    "example_zh": "射箭手瞄準目標，放開了箭。"
    },
    {
     "marks": [
@@ -656,7 +714,9 @@
     "n": 30,
     "pos": "n.",
     "word": "topic",
-    "zh": "論題；話題"
+    "zh": "論題；話題",
+    "example_en": "They had a lively discussion on the topic of climate change.",
+    "example_zh": "他們就氣候變化這一話題展開了熱烈討論。"
    },
    {
     "marks": [
@@ -671,7 +731,9 @@
     "n": 31,
     "pos": "n.",
     "word": "treat",
-    "zh": "款待"
+    "zh": "款待",
+    "example_en": "She bought a treat for her dog at the pet store.",
+    "example_zh": "她在寵物店給她的狗買了一份零食。"
    },
    {
     "marks": [
@@ -686,7 +748,9 @@
     "n": 32,
     "pos": "n.",
     "word": "turkey",
-    "zh": "火雞"
+    "zh": "火雞",
+    "example_en": "They roasted a turkey for Thanksgiving dinner.",
+    "example_zh": "他們烤了一隻火雞做為感恩節的晚餐。"
    },
    {
     "marks": [
@@ -701,7 +765,9 @@
     "n": 33,
     "pos": "n.",
     "word": "weekday",
-    "zh": "工作日"
+    "zh": "工作日",
+    "example_en": "Monday is the first weekday of the week.",
+    "example_zh": "週一是每個禮拜的第一個工作日。"
    }
   ]
  }

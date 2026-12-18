@@ -466,7 +466,10 @@
    "word": "in",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "在…裡面"
+   "gloss_zh": "在…裡面",
+   "example_en": "He's sitting in the car.",
+   "example_zh": "他坐在車裡。",
+   "n": 18
   },
   {
    "para": 0,
@@ -476,7 +479,10 @@
    "word": "into",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "到…裡面"
+   "gloss_zh": "到…裡面",
+   "example_en": "He walked into the room.",
+   "example_zh": "他走進了房間。",
+   "n": 20
   },
   {
    "para": 0,
@@ -486,7 +492,10 @@
    "word": "very",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "非常地"
+   "gloss_zh": "非常地",
+   "example_en": "She was very happy with her new job.",
+   "example_zh": "她對她的新工作感到非常開心。",
+   "n": 7
   },
   {
    "para": 0,
@@ -496,7 +505,10 @@
    "word": "not",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "不是的"
+   "gloss_zh": "不是的",
+   "example_en": "He's not happy with the decision.",
+   "example_zh": "他對這個決定不滿意。",
+   "n": 17
   },
   {
    "para": 0,
@@ -506,7 +518,10 @@
    "word": "just",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "只是"
+   "gloss_zh": "只是",
+   "example_en": "I just finished my homework.",
+   "example_zh": "我剛剛完成了我的作業。",
+   "n": 23
   },
   {
    "para": 0,
@@ -516,7 +531,10 @@
    "word": "for",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "為了"
+   "gloss_zh": "為了",
+   "example_en": "He's been waiting for an hour.",
+   "example_zh": "他已經等了一個小時了。",
+   "n": 4
   },
   {
    "para": 0,
@@ -526,7 +544,10 @@
    "word": "the",
    "pos": "determ.",
    "unit_id": "II-U24",
-   "gloss_zh": "這(那)"
+   "gloss_zh": "這(那)",
+   "example_en": "The book on the table is mine.",
+   "example_zh": "桌子上的書是我的。",
+   "n": 3
   },
   {
    "para": 0,
@@ -536,7 +557,10 @@
    "word": "themselves",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "他們自己"
+   "gloss_zh": "他們自己",
+   "example_en": "They painted the house themselves.",
+   "example_zh": "他們自己油漆了房子。",
+   "n": 5
   },
   {
    "para": 0,
@@ -546,7 +570,10 @@
    "word": "on",
    "pos": "prep.",
    "unit_id": "II-U22",
-   "gloss_zh": "在…上面"
+   "gloss_zh": "在…上面",
+   "example_en": "The book is on the table.",
+   "example_zh": "這本書在桌子上。",
+   "n": 22
   },
   {
    "para": 0,
@@ -556,7 +583,10 @@
    "word": "without",
    "pos": "prep.",
    "unit_id": "II-U25",
-   "gloss_zh": "沒有"
+   "gloss_zh": "沒有",
+   "example_en": "He managed to finish without any help.",
+   "example_zh": "他成功完成了，沒有任何幫助。",
+   "n": 20
   },
   {
    "para": 0,
@@ -566,7 +596,10 @@
    "word": "we",
    "pos": "pron.",
    "unit_id": "II-U25",
-   "gloss_zh": "我們"
+   "gloss_zh": "我們",
+   "example_en": "We are going to the beach tomorrow.",
+   "example_zh": "我們明天要去海灘。",
+   "n": 8
   },
   {
    "para": 0,
@@ -576,7 +609,10 @@
    "word": "it",
    "pos": "pron.",
    "unit_id": "II-U21",
-   "gloss_zh": "它(牠)"
+   "gloss_zh": "它(牠)",
+   "example_en": "It is raining outside.",
+   "example_zh": "外面正在下雨。",
+   "n": 21
   },
   {
    "para": 1,
@@ -586,7 +622,10 @@
    "word": "you",
    "pos": "pron.",
    "unit_id": "II-U25",
-   "gloss_zh": "你（們）"
+   "gloss_zh": "你（們）",
+   "example_en": "You are my best friend.",
+   "example_zh": "你是我最好的朋友。",
+   "n": 23
   },
   {
    "para": 1,
@@ -596,7 +635,10 @@
    "word": "may",
    "pos": "aux.",
    "unit_id": "II-U22",
-   "gloss_zh": "可以;可能"
+   "gloss_zh": "可以;可能",
+   "example_en": "You may go now.",
+   "example_zh": "你現在可以走了。",
+   "n": 2
   },
   {
    "para": 1,
@@ -606,7 +648,10 @@
    "word": "much",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "許多的"
+   "gloss_zh": "許多的",
+   "example_en": "He doesn't have much money.",
+   "example_zh": "他沒有太多的錢。",
+   "n": 6
   },
   {
    "para": 1,
@@ -616,7 +661,10 @@
    "word": "inside",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "在…裡面"
+   "gloss_zh": "在…裡面",
+   "example_en": "She's waiting inside the house.",
+   "example_zh": "她在房子裡等著。",
+   "n": 19
   },
   {
    "para": 1,
@@ -626,7 +674,10 @@
    "word": "its",
    "pos": "adj.",
    "unit_id": "II-U21",
-   "gloss_zh": "它的"
+   "gloss_zh": "它的",
+   "example_en": "The cat washed its face.",
+   "example_zh": "貓舔了舔它的臉。",
+   "n": 22
   },
   {
    "para": 1,
@@ -636,7 +687,10 @@
    "word": "here",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "這裡"
+   "gloss_zh": "這裡",
+   "example_en": "He's waiting for you here.",
+   "example_zh": "他在這裡等你。",
+   "n": 11
   },
   {
    "para": 1,
@@ -646,7 +700,10 @@
    "word": "there",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "那裡;有"
+   "gloss_zh": "那裡;有",
+   "example_en": "There is a bird in the tree.",
+   "example_zh": "樹上有一隻鳥。",
+   "n": 7
   },
   {
    "para": 1,
@@ -656,7 +713,10 @@
    "word": "however",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "然而"
+   "gloss_zh": "然而",
+   "example_en": "However, she still wanted to go.",
+   "example_zh": "然而，她仍然想去。",
+   "n": 16
   },
   {
    "para": 1,
@@ -666,7 +726,10 @@
    "word": "up",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "向上"
+   "gloss_zh": "向上",
+   "example_en": "He looked up at the sky.",
+   "example_zh": "他抬頭看著天空。",
+   "n": 3
   },
   {
    "para": 1,
@@ -676,7 +739,10 @@
    "word": "how",
    "pos": "interj.",
    "unit_id": "II-U21",
-   "gloss_zh": "如何"
+   "gloss_zh": "如何",
+   "example_en": "How beautiful your new dress is!",
+   "example_zh": "妳的新裙子好漂亮啊！",
+   "n": 15
   },
   {
    "para": 1,
@@ -686,7 +752,10 @@
    "word": "so",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "很;非常"
+   "gloss_zh": "很;非常",
+   "example_en": "He was so hungry that he ate up the whole pizza very quickly.",
+   "example_zh": "他太餓了，以至於很快就吃光了整個披薩。",
+   "n": 16
   },
   {
    "para": 1,
@@ -696,7 +765,10 @@
    "word": "what",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "什麼"
+   "gloss_zh": "什麼",
+   "example_en": "What do you want for dinner?",
+   "example_zh": "你想吃什麼晚餐？",
+   "n": 10
   },
   {
    "para": 1,
@@ -706,7 +778,10 @@
    "word": "outside",
    "pos": "prep./adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "外面(的)"
+   "gloss_zh": "外面(的)",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "n": 29
   },
   {
    "para": 2,
@@ -716,7 +791,10 @@
    "word": "from",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "從…"
+   "gloss_zh": "從…",
+   "example_en": "He comes from France.",
+   "example_zh": "他來自法國。",
+   "n": 5
   },
   {
    "para": 2,
@@ -726,7 +804,10 @@
    "word": "through",
    "pos": "prep.",
    "unit_id": "II-U24",
-   "gloss_zh": "穿過;透過"
+   "gloss_zh": "穿過;透過",
+   "example_en": "We walked through the forest.",
+   "example_zh": "我們穿過了森林。",
+   "n": 13
   },
   {
    "para": 2,
@@ -736,7 +817,10 @@
    "word": "their",
    "pos": "adj.",
    "unit_id": "II-U24",
-   "gloss_zh": "他們的"
+   "gloss_zh": "他們的",
+   "example_en": "Their house is painted blue.",
+   "example_zh": "他們的房子漆成了藍色。",
+   "n": 4
   },
   {
    "para": 2,
@@ -746,7 +830,10 @@
    "word": "to",
    "pos": "prep.",
    "unit_id": "II-U24",
-   "gloss_zh": "到;至"
+   "gloss_zh": "到;至",
+   "example_en": "He went to the store to buy groceries.",
+   "example_zh": "他去商店買菜。",
+   "n": 15
   },
   {
    "para": 2,
@@ -756,7 +843,10 @@
    "word": "with",
    "pos": "prep.",
    "unit_id": "II-U25",
-   "gloss_zh": "和…一起"
+   "gloss_zh": "和…一起",
+   "example_en": "She went shopping with her friends.",
+   "example_zh": "她和她的朋友一起去購物。",
+   "n": 19
   },
   {
    "para": 2,
@@ -766,7 +856,10 @@
    "word": "many",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "許多(可數)"
+   "gloss_zh": "許多(可數)",
+   "example_en": "She has many books.",
+   "example_zh": "她有很多書。",
+   "n": 1
   },
   {
    "para": 2,
@@ -776,7 +869,10 @@
    "word": "together",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "一起"
+   "gloss_zh": "一起",
+   "example_en": "Let's work together to finish the project.",
+   "example_zh": "我們一起努力完成這個項目。",
+   "n": 16
   },
   {
    "para": 2,
@@ -786,7 +882,10 @@
    "word": "most",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "大部份的"
+   "gloss_zh": "大部份的",
+   "example_en": "Most people prefer tea over coffee.",
+   "example_zh": "大多數人喜歡茶而不是咖啡。",
+   "n": 5
   },
   {
    "para": 3,
@@ -796,7 +895,10 @@
    "word": "of",
    "pos": "prep.",
    "unit_id": "II-U22",
-   "gloss_zh": "...的;屬於"
+   "gloss_zh": "...的;屬於",
+   "example_en": "The cup is made of glass.",
+   "example_zh": "這個杯子是玻璃製的。",
+   "n": 19
   },
   {
    "para": 3,
@@ -806,7 +908,10 @@
    "word": "finally",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "最後;終於"
+   "gloss_zh": "最後;終於",
+   "example_en": "Finally, he found the key.",
+   "example_zh": "最後，他找到了鑰匙。",
+   "n": 3
   },
   {
    "para": 3,
@@ -816,7 +921,10 @@
    "word": "like",
    "pos": "prep.",
    "unit_id": "II-U21",
-   "gloss_zh": "和…一樣"
+   "gloss_zh": "和…一樣",
+   "example_en": "He looks like his father.",
+   "example_zh": "他看起來像他父親。",
+   "n": 26
   },
   {
    "para": 3,
@@ -826,7 +934,10 @@
    "word": "this",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "這"
+   "gloss_zh": "這",
+   "example_en": "This is the house I grew up in.",
+   "example_zh": "這就是我長大的房子。",
+   "n": 11
   },
   {
    "para": 5,
@@ -836,7 +947,10 @@
    "word": "out",
    "pos": "prep.",
    "unit_id": "II-U22",
-   "gloss_zh": "向外"
+   "gloss_zh": "向外",
+   "example_en": "The cat ran out of the house.",
+   "example_zh": "貓跑出了房子。",
+   "n": 28
   },
   {
    "para": 5,
@@ -846,7 +960,10 @@
    "word": "once",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "一旦;一次"
+   "gloss_zh": "一旦;一次",
+   "example_en": "She visited Paris once.",
+   "example_zh": "她曾經去過巴黎一次。",
+   "n": 23
   },
   {
    "para": 5,
@@ -856,7 +973,10 @@
    "word": "nearly",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "幾乎;差不多"
+   "gloss_zh": "幾乎;差不多",
+   "example_en": "It's nearly midnight.",
+   "example_zh": "快要午夜了。",
+   "n": 10
   },
   {
    "para": 6,
@@ -866,7 +986,10 @@
    "word": "something",
    "pos": "n.",
    "unit_id": "II-U23",
-   "gloss_zh": "某事"
+   "gloss_zh": "某事",
+   "example_en": "She has something to tell you.",
+   "example_zh": "她有事情要告訴你。",
+   "n": 19
   },
   {
    "para": 6,
@@ -876,7 +999,10 @@
    "word": "if",
    "pos": "conj.",
    "unit_id": "II-U21",
-   "gloss_zh": "假如;如果"
+   "gloss_zh": "假如;如果",
+   "example_en": "If it rains, we'll stay indoors.",
+   "example_zh": "如果下雨，我們就會呆在室內。",
+   "n": 17
   },
   {
    "para": 6,
@@ -886,7 +1012,10 @@
    "word": "piece",
    "pos": "n.",
    "unit_id": "II-U23",
-   "gloss_zh": "一張(片、塊)"
+   "gloss_zh": "一張(片、塊)",
+   "example_en": "She cut a piece of cake for herself.",
+   "example_zh": "她切了一塊蛋糕給自己。",
+   "n": 3
   },
   {
    "para": 6,
@@ -896,7 +1025,10 @@
    "word": "while",
    "pos": "conj.",
    "unit_id": "II-U25",
-   "gloss_zh": "當…時"
+   "gloss_zh": "當…時",
+   "example_en": "She reads a book while waiting for the bus.",
+   "example_zh": "她在等公車的時候讀書。",
+   "n": 15
   },
   {
    "para": 6,
@@ -906,7 +1038,10 @@
    "word": "still",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "仍然"
+   "gloss_zh": "仍然",
+   "example_en": "He is still waiting for your call.",
+   "example_zh": "他還在等你的電話。",
+   "n": 23
   },
   {
    "para": 6,
@@ -916,7 +1051,10 @@
    "word": "sometimes",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "有時候"
+   "gloss_zh": "有時候",
+   "example_en": "Sometimes I like to stay home and relax.",
+   "example_zh": "有時候我喜歡呆在家裡放鬆。",
+   "n": 20
   },
   {
    "para": 6,
@@ -926,7 +1064,10 @@
    "word": "seldom",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "很少"
+   "gloss_zh": "很少",
+   "example_en": "He seldom goes out on weekends.",
+   "example_zh": "他週末很少外出。",
+   "n": 10
   },
   {
    "para": 6,
@@ -936,7 +1077,10 @@
    "word": "pretty",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "非常地"
+   "gloss_zh": "非常地",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿上新裙子顯得很漂亮。",
+   "n": 5
   },
   {
    "para": 6,
@@ -946,7 +1090,10 @@
    "word": "quite",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "非常地"
+   "gloss_zh": "非常地",
+   "example_en": "She's quite good at playing the piano.",
+   "example_zh": "她彈鋼琴相當不錯。",
+   "n": 7
   },
   {
    "para": 6,
@@ -956,7 +1103,10 @@
    "word": "too",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "也(肯定句)"
+   "gloss_zh": "也(肯定句)",
+   "example_en": "She ate too much cake at the party.",
+   "example_zh": "她在派對上吃了太多蛋糕。",
+   "n": 17
   },
   {
    "para": 7,
@@ -966,7 +1116,10 @@
    "word": "until",
    "pos": "prep.",
    "unit_id": "II-U25",
-   "gloss_zh": "直到…時"
+   "gloss_zh": "直到…時",
+   "example_en": "They waited until dawn.",
+   "example_zh": "他們等到天亮。",
+   "n": 2
   },
   {
    "para": 7,
@@ -976,7 +1129,10 @@
    "word": "they",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "他們"
+   "gloss_zh": "他們",
+   "example_en": "They are going on vacation next month.",
+   "example_zh": "他們下個月要去度假。",
+   "n": 10
   },
   {
    "para": 7,
@@ -986,7 +1142,10 @@
    "word": "loaf",
    "pos": "n.",
    "unit_id": "II-U21",
-   "gloss_zh": "條(吐司)"
+   "gloss_zh": "條(吐司)",
+   "example_en": "She bought a loaf of bread.",
+   "example_zh": "她買了一條麵包。",
+   "n": 27
   },
   {
    "para": 7,
@@ -996,7 +1155,10 @@
    "word": "our",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "我們的"
+   "gloss_zh": "我們的",
+   "example_en": "Our house is located near the park.",
+   "example_zh": "我們的房子位於公園附近。",
+   "n": 27
   },
   {
    "para": 7,
@@ -1006,7 +1168,10 @@
    "word": "goodbye",
    "pos": "interj.",
    "unit_id": "II-U21",
-   "gloss_zh": "再見"
+   "gloss_zh": "再見",
+   "example_en": "\"Goodbye,\" she said, as she waved.",
+   "example_zh": "「再見，」她揮手道。",
+   "n": 6
   },
   {
    "para": 7,
@@ -1016,7 +1181,10 @@
    "word": "nothing",
    "pos": "n.",
    "unit_id": "II-U22",
-   "gloss_zh": "沒什麼"
+   "gloss_zh": "沒什麼",
+   "example_en": "There's nothing to worry about.",
+   "example_zh": "沒有什麼好擔心的。",
+   "n": 18
   },
   {
    "para": 7,
@@ -1026,7 +1194,10 @@
    "word": "someone",
    "pos": "n.",
    "unit_id": "II-U23",
-   "gloss_zh": "某人"
+   "gloss_zh": "某人",
+   "example_en": "Someone is knocking on the door.",
+   "example_zh": "有人在敲門。",
+   "n": 18
   },
   {
    "para": 7,
@@ -1036,7 +1207,10 @@
    "word": "where",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "在哪裡"
+   "gloss_zh": "在哪裡",
+   "example_en": "Where is the nearest bus stop?",
+   "example_zh": "最近的公車站在哪裡？",
+   "n": 12
   },
   {
    "para": 7,
@@ -1046,7 +1220,10 @@
    "word": "my",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "我的"
+   "gloss_zh": "我的",
+   "example_en": "My car is parked outside.",
+   "example_zh": "我的車停在外面。",
+   "n": 8
   },
   {
    "para": 7,
@@ -1056,7 +1233,10 @@
    "word": "really",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "真正地"
+   "gloss_zh": "真正地",
+   "example_en": "I really enjoyed the concert.",
+   "example_zh": "我真的很喜歡這場音樂會。",
+   "n": 9
   },
   {
    "para": 8,
@@ -1066,7 +1246,10 @@
    "word": "some",
    "pos": "determ.",
    "unit_id": "II-U23",
-   "gloss_zh": "一些"
+   "gloss_zh": "一些",
+   "example_en": "She has some money in her wallet.",
+   "example_zh": "她的錢包裡有一些錢。",
+   "n": 17
   },
   {
    "para": 8,
@@ -1076,7 +1259,10 @@
    "word": "she",
    "pos": "pron.",
    "unit_id": "II-U23",
-   "gloss_zh": "她"
+   "gloss_zh": "她",
+   "example_en": "She is going to the party tonight.",
+   "example_zh": "她今晚要去參加聚會。",
+   "n": 13
   },
   {
    "para": 8,
@@ -1086,7 +1272,10 @@
    "word": "her",
    "pos": "adj.",
    "unit_id": "II-U21",
-   "gloss_zh": "她的"
+   "gloss_zh": "她的",
+   "example_en": "She took off her coat.",
+   "example_zh": "她脫下了她的外套。",
+   "n": 10
   },
   {
    "para": 8,
@@ -1096,7 +1285,10 @@
    "word": "his",
    "pos": "adj.",
    "unit_id": "II-U21",
-   "gloss_zh": "他的"
+   "gloss_zh": "他的",
+   "example_en": "He lost his keys.",
+   "example_zh": "他丟了他的鑰匙。",
+   "n": 14
   },
   {
    "para": 8,
@@ -1106,7 +1298,10 @@
    "word": "he",
    "pos": "pron.",
    "unit_id": "II-U21",
-   "gloss_zh": "他"
+   "gloss_zh": "他",
+   "example_en": "He is my brother.",
+   "example_zh": "他是我哥哥。",
+   "n": 8
   },
   {
    "para": 8,
@@ -1116,7 +1311,10 @@
    "word": "often",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "經常"
+   "gloss_zh": "經常",
+   "example_en": "She often goes jogging in the morning.",
+   "example_zh": "她經常在早上去慢跑。",
+   "n": 20
   },
   {
    "para": 8,
@@ -1126,7 +1324,10 @@
    "word": "less",
    "pos": "adj.",
    "unit_id": "II-U21",
-   "gloss_zh": "較少的"
+   "gloss_zh": "較少的",
+   "example_en": "There is less sugar in this recipe.",
+   "example_zh": "這個食譜中糖的量比較少。",
+   "n": 25
   },
   {
    "para": 8,
@@ -1136,7 +1337,10 @@
    "word": "more",
    "pos": "adj./adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "更多的;更多;更甚"
+   "gloss_zh": "更多的;更多;更甚",
+   "example_en": "We need more time to finish the project.",
+   "example_zh": "我們需要更多時間來完成這個項目。",
+   "n": 4
   },
   {
    "para": 8,
@@ -1146,7 +1350,10 @@
    "word": "than",
    "pos": "conj.",
    "unit_id": "II-U24",
-   "gloss_zh": "比"
+   "gloss_zh": "比",
+   "example_en": "She is taller than her sister.",
+   "example_zh": "她比她妹妹高。",
+   "n": 1
   },
   {
    "para": 8,
@@ -1156,7 +1363,10 @@
    "word": "perhaps",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "或許;可能"
+   "gloss_zh": "或許;可能",
+   "example_en": "Perhaps we should go home.",
+   "example_zh": "或許我們應該回家。",
+   "n": 2
   },
   {
    "para": 8,
@@ -1166,7 +1376,10 @@
    "word": "that",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "那"
+   "gloss_zh": "那",
+   "example_en": "That is my car parked over there.",
+   "example_zh": "那是我的車停在那裡。",
+   "n": 2
   },
   {
    "para": 8,
@@ -1176,7 +1389,10 @@
    "word": "why",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "為什麼"
+   "gloss_zh": "為什麼",
+   "example_en": "Why did you do that?",
+   "example_zh": "你為什麼這樣做？",
+   "n": 18
   },
   {
    "para": 8,
@@ -1186,7 +1402,10 @@
    "word": "under",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "在...下面"
+   "gloss_zh": "在...下面",
+   "example_en": "The cat hid under the bed.",
+   "example_zh": "貓躲在床底下。",
+   "n": 1
   },
   {
    "para": 8,
@@ -1196,7 +1415,10 @@
    "word": "far",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "遙遠地"
+   "gloss_zh": "遙遠地",
+   "example_en": "The house is not far from here.",
+   "example_zh": "這座房子離這裡不遠。",
+   "n": 1
   },
   {
    "para": 8,
@@ -1206,7 +1428,10 @@
    "word": "over",
    "pos": "prep.",
    "unit_id": "II-U22",
-   "gloss_zh": "在…之上"
+   "gloss_zh": "在…之上",
+   "example_en": "He climbed over the fence.",
+   "example_zh": "他爬過了籬笆。",
+   "n": 30
   },
   {
    "para": 9,
@@ -1216,7 +1441,10 @@
    "word": "later",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "較晚"
+   "gloss_zh": "較晚",
+   "example_en": "She'll call you later.",
+   "example_zh": "她過會兒會給你打電話。",
+   "n": 24
   },
   {
    "para": 9,
@@ -1226,7 +1454,10 @@
    "word": "or",
    "pos": "conj.",
    "unit_id": "II-U22",
-   "gloss_zh": "或;或者"
+   "gloss_zh": "或;或者",
+   "example_en": "You can have tea or coffee.",
+   "example_zh": "你可以喝茶或咖啡。",
+   "n": 26
   },
   {
    "para": 9,
@@ -1236,7 +1467,10 @@
    "word": "pile",
    "pos": "n.",
    "unit_id": "II-U23",
-   "gloss_zh": "一堆"
+   "gloss_zh": "一堆",
+   "example_en": "There was a pile of books on the table.",
+   "example_zh": "桌子上堆滿了書。",
+   "n": 4
   },
   {
    "para": 9,
@@ -1246,7 +1480,10 @@
    "word": "since",
    "pos": "prep.",
    "unit_id": "II-U23",
-   "gloss_zh": "自從…以來"
+   "gloss_zh": "自從…以來",
+   "example_en": "He has been here since last week.",
+   "example_zh": "他從上星期開始就在這裡了。",
+   "n": 15
   },
   {
    "para": 9,
@@ -1256,7 +1493,10 @@
    "word": "till",
    "pos": "prep.",
    "unit_id": "II-U24",
-   "gloss_zh": "直到"
+   "gloss_zh": "直到",
+   "example_en": "They played games till midnight.",
+   "example_zh": "他們玩遊戲直到午夜。",
+   "n": 14
   },
   {
    "para": 9,
@@ -1266,7 +1506,10 @@
    "word": "then",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "然後"
+   "gloss_zh": "然後",
+   "example_en": "She was young then.",
+   "example_zh": "那時候她還年輕。",
+   "n": 6
   },
   {
    "para": 9,
@@ -1276,7 +1519,10 @@
    "word": "over",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "結束的"
+   "gloss_zh": "結束的",
+   "example_en": "The show is over.",
+   "example_zh": "節目結束了。",
+   "n": 31
   },
   {
    "para": 9,
@@ -1286,7 +1532,10 @@
    "word": "upon",
    "pos": "prep.",
    "unit_id": "II-U25",
-   "gloss_zh": "在...之上"
+   "gloss_zh": "在...之上",
+   "example_en": "The knight rode upon his horse.",
+   "example_zh": "騎士騎在他的馬上。",
+   "n": 4
   },
   {
    "para": 10,
@@ -1296,7 +1545,10 @@
    "word": "few",
    "pos": "adj.",
    "unit_id": "II-U21",
-   "gloss_zh": "一些"
+   "gloss_zh": "一些",
+   "example_en": "She has a few friends in this city.",
+   "example_zh": "她在這個城市有一些朋友。",
+   "n": 2
   },
   {
    "para": 10,
@@ -1306,7 +1558,10 @@
    "word": "therefore",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "因此"
+   "gloss_zh": "因此",
+   "example_en": "She was sick, therefore she couldn't go.",
+   "example_zh": "她生病了，因此她不能去。",
+   "n": 8
   },
   {
    "para": 10,
@@ -1316,7 +1571,10 @@
    "word": "must",
    "pos": "aux.",
    "unit_id": "II-U22",
-   "gloss_zh": "必須;一定要"
+   "gloss_zh": "必須;一定要",
+   "example_en": "You must finish your homework before dinner.",
+   "example_zh": "你必須在晚餐前完成你的作業。",
+   "n": 7
   },
   {
    "para": 10,
@@ -1326,7 +1584,10 @@
    "word": "should",
    "pos": "aux.",
    "unit_id": "II-U23",
-   "gloss_zh": "應該"
+   "gloss_zh": "應該",
+   "example_en": "You should listen to your parents.",
+   "example_zh": "你應該聽你的父母的話。",
+   "n": 14
   },
   {
    "para": 10,
@@ -1336,7 +1597,10 @@
    "word": "never",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "從不"
+   "gloss_zh": "從不",
+   "example_en": "She never goes to bed before midnight.",
+   "example_zh": "她從不在午夜前上床睡覺。",
+   "n": 12
   },
   {
    "para": 10,
@@ -1346,7 +1610,10 @@
    "word": "no",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "不是;沒有"
+   "gloss_zh": "不是;沒有",
+   "example_en": "He said no to the offer.",
+   "example_zh": "他拒絕了這個提議。",
+   "n": 13
   },
   {
    "para": 10,
@@ -1356,7 +1623,10 @@
    "word": "nobody",
    "pos": "pron.",
    "unit_id": "II-U22",
-   "gloss_zh": "沒有人"
+   "gloss_zh": "沒有人",
+   "example_en": "Nobody was home when I arrived.",
+   "example_zh": "我到達時沒有人在家。",
+   "n": 14
   },
   {
    "para": 10,
@@ -1366,7 +1636,10 @@
    "word": "neither",
    "pos": "conj.",
    "unit_id": "II-U22",
-   "gloss_zh": "兩者都不"
+   "gloss_zh": "兩者都不",
+   "example_en": "Neither of them knew the answer.",
+   "example_zh": "他們中沒有人知道答案。",
+   "n": 11
   },
   {
    "para": 10,
@@ -1376,7 +1649,10 @@
    "word": "nor",
    "pos": "conj.",
    "unit_id": "II-U22",
-   "gloss_zh": "也不"
+   "gloss_zh": "也不",
+   "example_en": "She didn't know him, nor did she care to.",
+   "example_zh": "她不認識他，也不關心他。",
+   "n": 16
   },
   {
    "para": 10,
@@ -1386,7 +1662,10 @@
    "word": "none",
    "pos": "pron.",
    "unit_id": "II-U22",
-   "gloss_zh": "沒有一個(人或物)"
+   "gloss_zh": "沒有一個(人或物)",
+   "example_en": "None of the cakes were left.",
+   "example_zh": "這些蛋糕都沒有剩下。",
+   "n": 15
   },
   {
    "para": 10,
@@ -1396,7 +1675,10 @@
    "word": "these",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "這些"
+   "gloss_zh": "這些",
+   "example_en": "These are the books I borrowed.",
+   "example_zh": "這些是我借的書。",
+   "n": 9
   },
   {
    "para": 10,
@@ -1406,7 +1688,10 @@
    "word": "probably",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "或許;很有可能"
+   "gloss_zh": "或許;很有可能",
+   "example_en": "It will probably rain later.",
+   "example_zh": "後來可能會下雨。",
+   "n": 6
   },
   {
    "para": 10,
@@ -1416,7 +1701,10 @@
    "word": "rather",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "寧可"
+   "gloss_zh": "寧可",
+   "example_en": "She found the movie rather boring.",
+   "example_zh": "她覺得電影相當無聊。",
+   "n": 8
   },
   {
    "para": 10,
@@ -1426,7 +1714,10 @@
    "word": "only",
    "pos": "adv./adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "僅有的;只是;唯一的"
+   "gloss_zh": "僅有的;只是;唯一的",
+   "example_en": "She was the only person in the room.",
+   "example_zh": "她是房間裡唯一的人。",
+   "n": 25
   },
   {
    "para": 11,
@@ -1436,7 +1727,10 @@
    "word": "hello",
    "pos": "interj.",
    "unit_id": "II-U21",
-   "gloss_zh": "哈囉"
+   "gloss_zh": "哈囉",
+   "example_en": "\"Hello,\" she said, smiling.",
+   "example_zh": "「你好，」她笑著說。",
+   "n": 9
   },
   {
    "para": 11,
@@ -1446,7 +1740,10 @@
    "word": "shall",
    "pos": "aux.",
    "unit_id": "II-U23",
-   "gloss_zh": "將要"
+   "gloss_zh": "將要",
+   "example_en": "Shall we go for a walk?",
+   "example_zh": "我們去散步好嗎？",
+   "n": 12
   },
   {
    "para": 11,
@@ -1456,7 +1753,10 @@
    "word": "pair",
    "pos": "n.",
    "unit_id": "II-U23",
-   "gloss_zh": "一對;一雙"
+   "gloss_zh": "一對;一雙",
+   "example_en": "She bought a pair of shoes.",
+   "example_zh": "她買了一雙鞋。",
+   "n": 1
   },
   {
    "para": 11,
@@ -1466,7 +1766,10 @@
    "word": "those",
    "pos": "pron.",
    "unit_id": "II-U24",
-   "gloss_zh": "那些"
+   "gloss_zh": "那些",
+   "example_en": "Those are the flowers you planted.",
+   "example_zh": "那些是你種的花。",
+   "n": 12
   },
   {
    "para": 11,
@@ -1476,7 +1779,10 @@
    "word": "several",
    "pos": "adj.",
    "unit_id": "II-U23",
-   "gloss_zh": "幾個的;數個的"
+   "gloss_zh": "幾個的;數個的",
+   "example_en": "She bought several books at the bookstore.",
+   "example_zh": "她在書店買了幾本書。",
+   "n": 11
   },
   {
    "para": 11,
@@ -1486,7 +1792,10 @@
    "word": "whose",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "誰的"
+   "gloss_zh": "誰的",
+   "example_en": "Whose dog is barking outside?",
+   "example_zh": "外面叫的是誰家的狗？",
+   "n": 17
   },
   {
    "para": 11,
@@ -1496,7 +1805,10 @@
    "word": "who",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "誰"
+   "gloss_zh": "誰",
+   "example_en": "Who is that man standing over there?",
+   "example_zh": "那個站在那裡的人是誰？",
+   "n": 16
   },
   {
    "para": 11,
@@ -1506,7 +1818,10 @@
    "word": "which",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "哪個"
+   "gloss_zh": "哪個",
+   "example_en": "Which dress do you prefer?",
+   "example_zh": "你更喜歡哪一條裙子？",
+   "n": 14
   },
   {
    "para": 11,
@@ -1516,7 +1831,10 @@
    "word": "when",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "何時"
+   "gloss_zh": "何時",
+   "example_en": "When will you arrive?",
+   "example_zh": "你什麼時候會到達？",
+   "n": 11
   },
   {
    "para": 11,
@@ -1526,7 +1844,10 @@
    "word": "whether",
    "pos": "int p.",
    "unit_id": "II-U25",
-   "gloss_zh": "是否"
+   "gloss_zh": "是否",
+   "example_en": "I wonder whether it will rain tomorrow.",
+   "example_zh": "我想知道明天是否會下雨。",
+   "n": 13
   },
   {
    "para": 12,
@@ -1536,7 +1857,10 @@
    "word": "OK",
    "pos": "interj.",
    "unit_id": "II-U22",
-   "gloss_zh": "可以的;同意的"
+   "gloss_zh": "可以的;同意的",
+   "example_en": "\"OK, I understand,\" he said.",
+   "example_zh": "「好的，我明白了，」他說。",
+   "n": 21
   },
   {
    "para": 12,
@@ -1546,7 +1870,10 @@
    "word": "yes",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "是的"
+   "gloss_zh": "是的",
+   "example_en": "Yes, I will attend the meeting.",
+   "example_zh": "是的，我會參加會議。",
+   "n": 21
   },
   {
    "para": 12,
@@ -1556,7 +1883,10 @@
    "word": "yet",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "尚未"
+   "gloss_zh": "尚未",
+   "example_en": "Have you finished your homework yet?",
+   "example_zh": "你的作業完成了嗎？",
+   "n": 22
   },
   {
    "para": 12,
@@ -1566,7 +1896,10 @@
    "word": "usually",
    "pos": "adv.",
    "unit_id": "II-U25",
-   "gloss_zh": "通常"
+   "gloss_zh": "通常",
+   "example_en": "He usually takes the bus to work.",
+   "example_zh": "他通常搭公車去上班。",
+   "n": 6
   },
   {
    "para": 12,
@@ -1576,7 +1909,10 @@
    "word": "were",
    "pos": "v.",
    "unit_id": "II-U25",
-   "gloss_zh": "是"
+   "gloss_zh": "是",
+   "example_en": "They were at the park yesterday.",
+   "example_zh": "他們昨天在公園。",
+   "n": 9
   },
   {
    "para": 12,
@@ -1586,7 +1922,10 @@
    "word": "your",
    "pos": "adj.",
    "unit_id": "II-U25",
-   "gloss_zh": "你的"
+   "gloss_zh": "你的",
+   "example_en": "Is this your book?",
+   "example_zh": "這是你的書嗎？",
+   "n": 24
   },
   {
    "para": 12,
@@ -1596,7 +1935,10 @@
    "word": "myself",
    "pos": "pron.",
    "unit_id": "II-U22",
-   "gloss_zh": "我自己"
+   "gloss_zh": "我自己",
+   "example_en": "I made dinner myself.",
+   "example_zh": "我自己做了晚餐。",
+   "n": 9
   },
   {
    "para": 12,
@@ -1606,7 +1948,10 @@
    "word": "somewhere",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "某處"
+   "gloss_zh": "某處",
+   "example_en": "I left my keys somewhere in the house.",
+   "example_zh": "我把鑰匙放在家裡的某處了。",
+   "n": 21
   },
   {
    "para": 12,
@@ -1616,7 +1961,10 @@
    "word": "soon",
    "pos": "adv.",
    "unit_id": "II-U23",
-   "gloss_zh": "很快地;不久"
+   "gloss_zh": "很快地;不久",
+   "example_en": "She will be home soon.",
+   "example_zh": "她很快就會回家了。",
+   "n": 22
   },
   {
    "para": 12,
@@ -1626,7 +1974,10 @@
    "word": "toward",
    "pos": "prep.",
    "unit_id": "II-U24",
-   "gloss_zh": "向;朝"
+   "gloss_zh": "向;朝",
+   "example_en": "The road leads toward the city.",
+   "example_zh": "這條路通往城市。",
+   "n": 18
   },
   {
    "para": 12,
@@ -1636,7 +1987,10 @@
    "word": "twice",
    "pos": "adv.",
    "unit_id": "II-U24",
-   "gloss_zh": "兩次"
+   "gloss_zh": "兩次",
+   "example_en": "She called twice, but he didn't answer.",
+   "example_zh": "她打了兩次電話，但他沒有接。",
+   "n": 19
   },
   {
    "para": 12,
@@ -1646,7 +2000,10 @@
    "word": "hardly",
    "pos": "adv.",
    "unit_id": "II-U21",
-   "gloss_zh": "幾乎不;簡直不"
+   "gloss_zh": "幾乎不;簡直不",
+   "example_en": "She hardly ever goes to bed before midnight.",
+   "example_zh": "她幾乎從不在午夜前上床睡覺。",
+   "n": 7
   },
   {
    "para": 14,
@@ -1656,7 +2013,10 @@
    "word": "hey",
    "pos": "interj.",
    "unit_id": "II-U21",
-   "gloss_zh": "嘿"
+   "gloss_zh": "嘿",
+   "example_en": "\"Hey! What's up?\" he shouted.",
+   "example_zh": "「嘿！你好嗎？」他喊道。",
+   "n": 12
   },
   {
    "para": 14,
@@ -1666,7 +2026,1252 @@
    "word": "maybe",
    "pos": "adv.",
    "unit_id": "II-U22",
-   "gloss_zh": "可能;也許"
+   "gloss_zh": "可能;也許",
+   "example_en": "Maybe he'll call later.",
+   "example_zh": "也許他過會兒會打電話。",
+   "n": 3
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "II-U21",
+   "n": 1,
+   "word": "far",
+   "pos": "adv.",
+   "gloss_zh": "遙遠地",
+   "example_en": "The house is not far from here.",
+   "example_zh": "這座房子離這裡不遠。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 2,
+   "word": "few",
+   "pos": "adj.",
+   "gloss_zh": "一些",
+   "example_en": "She has a few friends in this city.",
+   "example_zh": "她在這個城市有一些朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 3,
+   "word": "finally",
+   "pos": "adv.",
+   "gloss_zh": "最後;終於",
+   "example_en": "Finally, he found the key.",
+   "example_zh": "最後，他找到了鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 4,
+   "word": "for",
+   "pos": "prep.",
+   "gloss_zh": "為了",
+   "example_en": "He's been waiting for an hour.",
+   "example_zh": "他已經等了一個小時了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 5,
+   "word": "from",
+   "pos": "prep.",
+   "gloss_zh": "從…",
+   "example_en": "He comes from France.",
+   "example_zh": "他來自法國。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 6,
+   "word": "goodbye",
+   "pos": "interj.",
+   "gloss_zh": "再見",
+   "example_en": "\"Goodbye,\" she said, as she waved.",
+   "example_zh": "「再見，」她揮手道。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 7,
+   "word": "hardly",
+   "pos": "adv.",
+   "gloss_zh": "幾乎不;簡直不",
+   "example_en": "She hardly ever goes to bed before midnight.",
+   "example_zh": "她幾乎從不在午夜前上床睡覺。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 8,
+   "word": "he",
+   "pos": "pron.",
+   "gloss_zh": "他",
+   "example_en": "He is my brother.",
+   "example_zh": "他是我哥哥。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 9,
+   "word": "hello",
+   "pos": "interj.",
+   "gloss_zh": "哈囉",
+   "example_en": "\"Hello,\" she said, smiling.",
+   "example_zh": "「你好，」她笑著說。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 10,
+   "word": "her",
+   "pos": "adj.",
+   "gloss_zh": "她的",
+   "example_en": "She took off her coat.",
+   "example_zh": "她脫下了她的外套。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 11,
+   "word": "here",
+   "pos": "adv.",
+   "gloss_zh": "這裡",
+   "example_en": "He's waiting for you here.",
+   "example_zh": "他在這裡等你。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 12,
+   "word": "hey",
+   "pos": "interj.",
+   "gloss_zh": "嘿",
+   "example_en": "\"Hey! What's up?\" he shouted.",
+   "example_zh": "「嘿！你好嗎？」他喊道。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 13,
+   "word": "hi",
+   "pos": "interj.",
+   "gloss_zh": "嗨",
+   "example_en": "\"Hi there,\" she said, waving.",
+   "example_zh": "「嗨，你好，」她揮手道。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 14,
+   "word": "his",
+   "pos": "adj.",
+   "gloss_zh": "他的",
+   "example_en": "He lost his keys.",
+   "example_zh": "他丟了他的鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 15,
+   "word": "how",
+   "pos": "interj.",
+   "gloss_zh": "如何",
+   "example_en": "How beautiful your new dress is!",
+   "example_zh": "妳的新裙子好漂亮啊！",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 16,
+   "word": "however",
+   "pos": "adv.",
+   "gloss_zh": "然而",
+   "example_en": "However, she still wanted to go.",
+   "example_zh": "然而，她仍然想去。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 17,
+   "word": "if",
+   "pos": "conj.",
+   "gloss_zh": "假如;如果",
+   "example_en": "If it rains, we'll stay indoors.",
+   "example_zh": "如果下雨，我們就會呆在室內。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 18,
+   "word": "in",
+   "pos": "prep.",
+   "gloss_zh": "在…裡面",
+   "example_en": "He's sitting in the car.",
+   "example_zh": "他坐在車裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 19,
+   "word": "inside",
+   "pos": "prep.",
+   "gloss_zh": "在…裡面",
+   "example_en": "She's waiting inside the house.",
+   "example_zh": "她在房子裡等著。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 20,
+   "word": "into",
+   "pos": "prep.",
+   "gloss_zh": "到…裡面",
+   "example_en": "He walked into the room.",
+   "example_zh": "他走進了房間。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 21,
+   "word": "it",
+   "pos": "pron.",
+   "gloss_zh": "它(牠)",
+   "example_en": "It is raining outside.",
+   "example_zh": "外面正在下雨。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 22,
+   "word": "its",
+   "pos": "adj.",
+   "gloss_zh": "它的",
+   "example_en": "The cat washed its face.",
+   "example_zh": "貓舔了舔它的臉。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 23,
+   "word": "just",
+   "pos": "adv.",
+   "gloss_zh": "只是",
+   "example_en": "I just finished my homework.",
+   "example_zh": "我剛剛完成了我的作業。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 24,
+   "word": "later",
+   "pos": "adv.",
+   "gloss_zh": "較晚",
+   "example_en": "She'll call you later.",
+   "example_zh": "她過會兒會給你打電話。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 25,
+   "word": "less",
+   "pos": "adj.",
+   "gloss_zh": "較少的",
+   "example_en": "There is less sugar in this recipe.",
+   "example_zh": "這個食譜中糖的量比較少。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 26,
+   "word": "like",
+   "pos": "prep.",
+   "gloss_zh": "和…一樣",
+   "example_en": "He looks like his father.",
+   "example_zh": "他看起來像他父親。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U21",
+   "n": 27,
+   "word": "loaf",
+   "pos": "n.",
+   "gloss_zh": "條(吐司)",
+   "example_en": "She bought a loaf of bread.",
+   "example_zh": "她買了一條麵包。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 1,
+   "word": "many",
+   "pos": "adj.",
+   "gloss_zh": "許多(可數)",
+   "example_en": "She has many books.",
+   "example_zh": "她有很多書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 2,
+   "word": "may",
+   "pos": "aux.",
+   "gloss_zh": "可以;可能",
+   "example_en": "You may go now.",
+   "example_zh": "你現在可以走了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 3,
+   "word": "maybe",
+   "pos": "adv.",
+   "gloss_zh": "可能;也許",
+   "example_en": "Maybe he'll call later.",
+   "example_zh": "也許他過會兒會打電話。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 4,
+   "word": "more",
+   "pos": "adj./adv.",
+   "gloss_zh": "更多的;更多;更甚",
+   "example_en": "We need more time to finish the project.",
+   "example_zh": "我們需要更多時間來完成這個項目。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 5,
+   "word": "most",
+   "pos": "adj.",
+   "gloss_zh": "大部份的",
+   "example_en": "Most people prefer tea over coffee.",
+   "example_zh": "大多數人喜歡茶而不是咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 6,
+   "word": "much",
+   "pos": "adj.",
+   "gloss_zh": "許多的",
+   "example_en": "He doesn't have much money.",
+   "example_zh": "他沒有太多的錢。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 7,
+   "word": "must",
+   "pos": "aux.",
+   "gloss_zh": "必須;一定要",
+   "example_en": "You must finish your homework before dinner.",
+   "example_zh": "你必須在晚餐前完成你的作業。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 8,
+   "word": "my",
+   "pos": "adj.",
+   "gloss_zh": "我的",
+   "example_en": "My car is parked outside.",
+   "example_zh": "我的車停在外面。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 9,
+   "word": "myself",
+   "pos": "pron.",
+   "gloss_zh": "我自己",
+   "example_en": "I made dinner myself.",
+   "example_zh": "我自己做了晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 10,
+   "word": "nearly",
+   "pos": "adv.",
+   "gloss_zh": "幾乎;差不多",
+   "example_en": "It's nearly midnight.",
+   "example_zh": "快要午夜了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 11,
+   "word": "neither",
+   "pos": "conj.",
+   "gloss_zh": "兩者都不",
+   "example_en": "Neither of them knew the answer.",
+   "example_zh": "他們中沒有人知道答案。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 12,
+   "word": "never",
+   "pos": "adv.",
+   "gloss_zh": "從不",
+   "example_en": "She never goes to bed before midnight.",
+   "example_zh": "她從不在午夜前上床睡覺。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 13,
+   "word": "no",
+   "pos": "adv.",
+   "gloss_zh": "不是;沒有",
+   "example_en": "He said no to the offer.",
+   "example_zh": "他拒絕了這個提議。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 14,
+   "word": "nobody",
+   "pos": "pron.",
+   "gloss_zh": "沒有人",
+   "example_en": "Nobody was home when I arrived.",
+   "example_zh": "我到達時沒有人在家。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 15,
+   "word": "none",
+   "pos": "pron.",
+   "gloss_zh": "沒有一個(人或物)",
+   "example_en": "None of the cakes were left.",
+   "example_zh": "這些蛋糕都沒有剩下。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 16,
+   "word": "nor",
+   "pos": "conj.",
+   "gloss_zh": "也不",
+   "example_en": "She didn't know him, nor did she care to.",
+   "example_zh": "她不認識他，也不關心他。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 17,
+   "word": "not",
+   "pos": "adj.",
+   "gloss_zh": "不是的",
+   "example_en": "He's not happy with the decision.",
+   "example_zh": "他對這個決定不滿意。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 18,
+   "word": "nothing",
+   "pos": "n.",
+   "gloss_zh": "沒什麼",
+   "example_en": "There's nothing to worry about.",
+   "example_zh": "沒有什麼好擔心的。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 19,
+   "word": "of",
+   "pos": "prep.",
+   "gloss_zh": "...的;屬於",
+   "example_en": "The cup is made of glass.",
+   "example_zh": "這個杯子是玻璃製的。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 20,
+   "word": "often",
+   "pos": "adv.",
+   "gloss_zh": "經常",
+   "example_en": "She often goes jogging in the morning.",
+   "example_zh": "她經常在早上去慢跑。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 21,
+   "word": "OK",
+   "pos": "interj.",
+   "gloss_zh": "可以的;同意的",
+   "example_en": "\"OK, I understand,\" he said.",
+   "example_zh": "「好的，我明白了，」他說。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 22,
+   "word": "on",
+   "pos": "prep.",
+   "gloss_zh": "在…上面",
+   "example_en": "The book is on the table.",
+   "example_zh": "這本書在桌子上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 23,
+   "word": "once",
+   "pos": "adv.",
+   "gloss_zh": "一旦;一次",
+   "example_en": "She visited Paris once.",
+   "example_zh": "她曾經去過巴黎一次。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 24,
+   "word": "oneself",
+   "pos": "pron.",
+   "gloss_zh": "自己",
+   "example_en": "One should learn to rely on oneself.",
+   "example_zh": "人應該學會依靠自己。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 25,
+   "word": "only",
+   "pos": "adv./adj.",
+   "gloss_zh": "僅有的;只是;唯一的",
+   "example_en": "She was the only person in the room.",
+   "example_zh": "她是房間裡唯一的人。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 26,
+   "word": "or",
+   "pos": "conj.",
+   "gloss_zh": "或;或者",
+   "example_en": "You can have tea or coffee.",
+   "example_zh": "你可以喝茶或咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 27,
+   "word": "our",
+   "pos": "adj.",
+   "gloss_zh": "我們的",
+   "example_en": "Our house is located near the park.",
+   "example_zh": "我們的房子位於公園附近。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 28,
+   "word": "out",
+   "pos": "prep.",
+   "gloss_zh": "向外",
+   "example_en": "The cat ran out of the house.",
+   "example_zh": "貓跑出了房子。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 29,
+   "word": "outside",
+   "pos": "prep./adj.",
+   "gloss_zh": "外面(的)",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 30,
+   "word": "over",
+   "pos": "prep.",
+   "gloss_zh": "在…之上",
+   "example_en": "He climbed over the fence.",
+   "example_zh": "他爬過了籬笆。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U22",
+   "n": 31,
+   "word": "over",
+   "pos": "adj.",
+   "gloss_zh": "結束的",
+   "example_en": "The show is over.",
+   "example_zh": "節目結束了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 1,
+   "word": "pair",
+   "pos": "n.",
+   "gloss_zh": "一對;一雙",
+   "example_en": "She bought a pair of shoes.",
+   "example_zh": "她買了一雙鞋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 2,
+   "word": "perhaps",
+   "pos": "adv.",
+   "gloss_zh": "或許;可能",
+   "example_en": "Perhaps we should go home.",
+   "example_zh": "或許我們應該回家。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 3,
+   "word": "piece",
+   "pos": "n.",
+   "gloss_zh": "一張(片、塊)",
+   "example_en": "She cut a piece of cake for herself.",
+   "example_zh": "她切了一塊蛋糕給自己。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 4,
+   "word": "pile",
+   "pos": "n.",
+   "gloss_zh": "一堆",
+   "example_en": "There was a pile of books on the table.",
+   "example_zh": "桌子上堆滿了書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 5,
+   "word": "pretty",
+   "pos": "adv.",
+   "gloss_zh": "非常地",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿上新裙子顯得很漂亮。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 6,
+   "word": "probably",
+   "pos": "adv.",
+   "gloss_zh": "或許;很有可能",
+   "example_en": "It will probably rain later.",
+   "example_zh": "後來可能會下雨。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 7,
+   "word": "quite",
+   "pos": "adv.",
+   "gloss_zh": "非常地",
+   "example_en": "She's quite good at playing the piano.",
+   "example_zh": "她彈鋼琴相當不錯。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 8,
+   "word": "rather",
+   "pos": "adv.",
+   "gloss_zh": "寧可",
+   "example_en": "She found the movie rather boring.",
+   "example_zh": "她覺得電影相當無聊。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 9,
+   "word": "really",
+   "pos": "adv.",
+   "gloss_zh": "真正地",
+   "example_en": "I really enjoyed the concert.",
+   "example_zh": "我真的很喜歡這場音樂會。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 10,
+   "word": "seldom",
+   "pos": "adv.",
+   "gloss_zh": "很少",
+   "example_en": "He seldom goes out on weekends.",
+   "example_zh": "他週末很少外出。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 11,
+   "word": "several",
+   "pos": "adj.",
+   "gloss_zh": "幾個的;數個的",
+   "example_en": "She bought several books at the bookstore.",
+   "example_zh": "她在書店買了幾本書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 12,
+   "word": "shall",
+   "pos": "aux.",
+   "gloss_zh": "將要",
+   "example_en": "Shall we go for a walk?",
+   "example_zh": "我們去散步好嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 13,
+   "word": "she",
+   "pos": "pron.",
+   "gloss_zh": "她",
+   "example_en": "She is going to the party tonight.",
+   "example_zh": "她今晚要去參加聚會。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 14,
+   "word": "should",
+   "pos": "aux.",
+   "gloss_zh": "應該",
+   "example_en": "You should listen to your parents.",
+   "example_zh": "你應該聽你的父母的話。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 15,
+   "word": "since",
+   "pos": "prep.",
+   "gloss_zh": "自從…以來",
+   "example_en": "He has been here since last week.",
+   "example_zh": "他從上星期開始就在這裡了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 16,
+   "word": "so",
+   "pos": "adv.",
+   "gloss_zh": "很;非常",
+   "example_en": "He was so hungry that he ate up the whole pizza very quickly.",
+   "example_zh": "他太餓了，以至於很快就吃光了整個披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 17,
+   "word": "some",
+   "pos": "determ.",
+   "gloss_zh": "一些",
+   "example_en": "She has some money in her wallet.",
+   "example_zh": "她的錢包裡有一些錢。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 18,
+   "word": "someone",
+   "pos": "n.",
+   "gloss_zh": "某人",
+   "example_en": "Someone is knocking on the door.",
+   "example_zh": "有人在敲門。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 19,
+   "word": "something",
+   "pos": "n.",
+   "gloss_zh": "某事",
+   "example_en": "She has something to tell you.",
+   "example_zh": "她有事情要告訴你。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 20,
+   "word": "sometimes",
+   "pos": "adv.",
+   "gloss_zh": "有時候",
+   "example_en": "Sometimes I like to stay home and relax.",
+   "example_zh": "有時候我喜歡呆在家裡放鬆。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 21,
+   "word": "somewhere",
+   "pos": "adv.",
+   "gloss_zh": "某處",
+   "example_en": "I left my keys somewhere in the house.",
+   "example_zh": "我把鑰匙放在家裡的某處了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 22,
+   "word": "soon",
+   "pos": "adv.",
+   "gloss_zh": "很快地;不久",
+   "example_en": "She will be home soon.",
+   "example_zh": "她很快就會回家了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U23",
+   "n": 23,
+   "word": "still",
+   "pos": "adv.",
+   "gloss_zh": "仍然",
+   "example_en": "He is still waiting for your call.",
+   "example_zh": "他還在等你的電話。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 1,
+   "word": "than",
+   "pos": "conj.",
+   "gloss_zh": "比",
+   "example_en": "She is taller than her sister.",
+   "example_zh": "她比她妹妹高。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 2,
+   "word": "that",
+   "pos": "pron.",
+   "gloss_zh": "那",
+   "example_en": "That is my car parked over there.",
+   "example_zh": "那是我的車停在那裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 3,
+   "word": "the",
+   "pos": "determ.",
+   "gloss_zh": "這(那)",
+   "example_en": "The book on the table is mine.",
+   "example_zh": "桌子上的書是我的。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 4,
+   "word": "their",
+   "pos": "adj.",
+   "gloss_zh": "他們的",
+   "example_en": "Their house is painted blue.",
+   "example_zh": "他們的房子漆成了藍色。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 5,
+   "word": "themselves",
+   "pos": "pron.",
+   "gloss_zh": "他們自己",
+   "example_en": "They painted the house themselves.",
+   "example_zh": "他們自己油漆了房子。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 6,
+   "word": "then",
+   "pos": "adv.",
+   "gloss_zh": "然後",
+   "example_en": "She was young then.",
+   "example_zh": "那時候她還年輕。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 7,
+   "word": "there",
+   "pos": "adv.",
+   "gloss_zh": "那裡;有",
+   "example_en": "There is a bird in the tree.",
+   "example_zh": "樹上有一隻鳥。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 8,
+   "word": "therefore",
+   "pos": "adv.",
+   "gloss_zh": "因此",
+   "example_en": "She was sick, therefore she couldn't go.",
+   "example_zh": "她生病了，因此她不能去。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 9,
+   "word": "these",
+   "pos": "pron.",
+   "gloss_zh": "這些",
+   "example_en": "These are the books I borrowed.",
+   "example_zh": "這些是我借的書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 10,
+   "word": "they",
+   "pos": "pron.",
+   "gloss_zh": "他們",
+   "example_en": "They are going on vacation next month.",
+   "example_zh": "他們下個月要去度假。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 11,
+   "word": "this",
+   "pos": "pron.",
+   "gloss_zh": "這",
+   "example_en": "This is the house I grew up in.",
+   "example_zh": "這就是我長大的房子。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 12,
+   "word": "those",
+   "pos": "pron.",
+   "gloss_zh": "那些",
+   "example_en": "Those are the flowers you planted.",
+   "example_zh": "那些是你種的花。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 13,
+   "word": "through",
+   "pos": "prep.",
+   "gloss_zh": "穿過;透過",
+   "example_en": "We walked through the forest.",
+   "example_zh": "我們穿過了森林。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 14,
+   "word": "till",
+   "pos": "prep.",
+   "gloss_zh": "直到",
+   "example_en": "They played games till midnight.",
+   "example_zh": "他們玩遊戲直到午夜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 15,
+   "word": "to",
+   "pos": "prep.",
+   "gloss_zh": "到;至",
+   "example_en": "He went to the store to buy groceries.",
+   "example_zh": "他去商店買菜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 16,
+   "word": "together",
+   "pos": "adv.",
+   "gloss_zh": "一起",
+   "example_en": "Let's work together to finish the project.",
+   "example_zh": "我們一起努力完成這個項目。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 17,
+   "word": "too",
+   "pos": "adv.",
+   "gloss_zh": "也(肯定句)",
+   "example_en": "She ate too much cake at the party.",
+   "example_zh": "她在派對上吃了太多蛋糕。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 18,
+   "word": "toward",
+   "pos": "prep.",
+   "gloss_zh": "向;朝",
+   "example_en": "The road leads toward the city.",
+   "example_zh": "這條路通往城市。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U24",
+   "n": 19,
+   "word": "twice",
+   "pos": "adv.",
+   "gloss_zh": "兩次",
+   "example_en": "She called twice, but he didn't answer.",
+   "example_zh": "她打了兩次電話，但他沒有接。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 1,
+   "word": "under",
+   "pos": "adv.",
+   "gloss_zh": "在...下面",
+   "example_en": "The cat hid under the bed.",
+   "example_zh": "貓躲在床底下。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 2,
+   "word": "until",
+   "pos": "prep.",
+   "gloss_zh": "直到…時",
+   "example_en": "They waited until dawn.",
+   "example_zh": "他們等到天亮。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 3,
+   "word": "up",
+   "pos": "adv.",
+   "gloss_zh": "向上",
+   "example_en": "He looked up at the sky.",
+   "example_zh": "他抬頭看著天空。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 4,
+   "word": "upon",
+   "pos": "prep.",
+   "gloss_zh": "在...之上",
+   "example_en": "The knight rode upon his horse.",
+   "example_zh": "騎士騎在他的馬上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 5,
+   "word": "upstairs",
+   "pos": "adj./adv./n.",
+   "gloss_zh": "樓上(的/地)",
+   "example_en": "Their bedrooms are upstairs.",
+   "example_zh": "他們的臥室在樓上。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 6,
+   "word": "usually",
+   "pos": "adv.",
+   "gloss_zh": "通常",
+   "example_en": "He usually takes the bus to work.",
+   "example_zh": "他通常搭公車去上班。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 7,
+   "word": "very",
+   "pos": "adv.",
+   "gloss_zh": "非常地",
+   "example_en": "She was very happy with her new job.",
+   "example_zh": "她對她的新工作感到非常開心。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 8,
+   "word": "we",
+   "pos": "pron.",
+   "gloss_zh": "我們",
+   "example_en": "We are going to the beach tomorrow.",
+   "example_zh": "我們明天要去海灘。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 9,
+   "word": "were",
+   "pos": "v.",
+   "gloss_zh": "是",
+   "example_en": "They were at the park yesterday.",
+   "example_zh": "他們昨天在公園。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 10,
+   "word": "what",
+   "pos": "int p.",
+   "gloss_zh": "什麼",
+   "example_en": "What do you want for dinner?",
+   "example_zh": "你想吃什麼晚餐？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 11,
+   "word": "when",
+   "pos": "int p.",
+   "gloss_zh": "何時",
+   "example_en": "When will you arrive?",
+   "example_zh": "你什麼時候會到達？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 12,
+   "word": "where",
+   "pos": "int p.",
+   "gloss_zh": "在哪裡",
+   "example_en": "Where is the nearest bus stop?",
+   "example_zh": "最近的公車站在哪裡？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 13,
+   "word": "whether",
+   "pos": "int p.",
+   "gloss_zh": "是否",
+   "example_en": "I wonder whether it will rain tomorrow.",
+   "example_zh": "我想知道明天是否會下雨。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 14,
+   "word": "which",
+   "pos": "int p.",
+   "gloss_zh": "哪個",
+   "example_en": "Which dress do you prefer?",
+   "example_zh": "你更喜歡哪一條裙子？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 15,
+   "word": "while",
+   "pos": "conj.",
+   "gloss_zh": "當…時",
+   "example_en": "She reads a book while waiting for the bus.",
+   "example_zh": "她在等公車的時候讀書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 16,
+   "word": "who",
+   "pos": "int p.",
+   "gloss_zh": "誰",
+   "example_en": "Who is that man standing over there?",
+   "example_zh": "那個站在那裡的人是誰？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 17,
+   "word": "whose",
+   "pos": "int p.",
+   "gloss_zh": "誰的",
+   "example_en": "Whose dog is barking outside?",
+   "example_zh": "外面叫的是誰家的狗？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 18,
+   "word": "why",
+   "pos": "int p.",
+   "gloss_zh": "為什麼",
+   "example_en": "Why did you do that?",
+   "example_zh": "你為什麼這樣做？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 19,
+   "word": "with",
+   "pos": "prep.",
+   "gloss_zh": "和…一起",
+   "example_en": "She went shopping with her friends.",
+   "example_zh": "她和她的朋友一起去購物。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 20,
+   "word": "without",
+   "pos": "prep.",
+   "gloss_zh": "沒有",
+   "example_en": "He managed to finish without any help.",
+   "example_zh": "他成功完成了，沒有任何幫助。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 21,
+   "word": "yes",
+   "pos": "adv.",
+   "gloss_zh": "是的",
+   "example_en": "Yes, I will attend the meeting.",
+   "example_zh": "是的，我會參加會議。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 22,
+   "word": "yet",
+   "pos": "adv.",
+   "gloss_zh": "尚未",
+   "example_en": "Have you finished your homework yet?",
+   "example_zh": "你的作業完成了嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 23,
+   "word": "you",
+   "pos": "pron.",
+   "gloss_zh": "你（們）",
+   "example_en": "You are my best friend.",
+   "example_zh": "你是我最好的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U25",
+   "n": 24,
+   "word": "your",
+   "pos": "adj.",
+   "gloss_zh": "你的",
+   "example_en": "Is this your book?",
+   "example_zh": "這是你的書嗎？",
+   "used": true
   }
  ]
 }

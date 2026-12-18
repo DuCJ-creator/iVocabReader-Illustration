@@ -226,7 +226,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "choice",
-    "zh": "上等的；優選的"
+    "zh": "上等的；優選的",
+    "example_en": "She had a choice bouquet of vibrant flowers for her graduation celebration.",
+    "example_zh": "她為她的畢業慶典精心準備了一束鮮豔的鮮花。"
    },
    {
     "marks": [
@@ -241,7 +243,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "colorful",
-    "zh": "色彩鮮豔的；富有色彩的"
+    "zh": "色彩鮮豔的；富有色彩的",
+    "example_en": "The painting was vibrant and colorful, with hues of red and blue.",
+    "example_zh": "這幅畫充滿活力，色彩鮮豔，有紅色和藍色的色調。"
    },
    {
     "marks": [
@@ -256,7 +260,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "crazy",
-    "zh": "古怪的；著迷的"
+    "zh": "古怪的；著迷的",
+    "example_en": "He always comes up with crazy ideas that surprise everyone.",
+    "example_zh": "他總是想出讓每個人都驚訝的瘋狂想法。"
    },
    {
     "marks": [
@@ -271,7 +277,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "international",
-    "zh": "國際的"
+    "zh": "國際的",
+    "example_en": "The conference had participants from different international locations.",
+    "example_zh": "會議有來自不同國際地點的與會者。"
    },
    {
     "marks": [
@@ -286,7 +294,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "patient",
-    "zh": "有耐心的"
+    "zh": "有耐心的",
+    "example_en": "The patient dog calmly waited for its owner to return home.",
+    "example_zh": "狗狗耐心等待主人回家。"
    },
    {
     "marks": [
@@ -301,7 +311,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "perfect",
-    "zh": "完美的"
+    "zh": "完美的",
+    "example_en": "She made a perfect score on the exam, answering all the questions correctly.",
+    "example_zh": "她在考試中取得了滿分，正確回答了所有問題。"
    },
    {
     "marks": [
@@ -316,7 +328,9 @@
     "n": 7,
     "pos": "adj.",
     "word": "wild",
-    "zh": "野生的；無法無天的"
+    "zh": "野生的；無法無天的",
+    "example_en": "They encountered wild animals during their safari in Africa.",
+    "example_zh": "他們在非洲遊獵期間遇到了野生動物。"
    },
    {
     "marks": [
@@ -331,7 +345,9 @@
     "n": 8,
     "pos": "adj.",
     "word": "windy",
-    "zh": "多風的"
+    "zh": "多風的",
+    "example_en": "It was a windy day, and the trees swayed in the breeze.",
+    "example_zh": "那天刮風，樹木在微風中搖曳。"
    },
    {
     "marks": [
@@ -346,7 +362,9 @@
     "n": 9,
     "pos": "v.",
     "word": "dress",
-    "zh": "穿著；為……穿衣"
+    "zh": "穿著；為……穿衣",
+    "example_en": "She will dress in her finest attire for the elegant gala.",
+    "example_zh": "她將穿著她最好的服裝參加那個高雅的晚會。"
    },
    {
     "marks": [
@@ -361,7 +379,9 @@
     "n": 10,
     "pos": "v.",
     "word": "govern",
-    "zh": "統治；管理"
+    "zh": "統治；管理",
+    "example_en": "The government works to govern and manage the country.",
+    "example_zh": "政府致力於治理和管理國家。"
    },
    {
     "marks": [
@@ -376,7 +396,9 @@
     "n": 11,
     "pos": "v.",
     "word": "log",
-    "zh": "伐（林木）；記錄"
+    "zh": "伐（林木）；記錄",
+    "example_en": "The hikers decided to log their journey in a journal to capture their experiences and memories.",
+    "example_zh": "徒步旅行者決定在日記中記錄他們的旅程，以記錄他們的經歷和記憶。"
    },
    {
     "marks": [
@@ -391,7 +413,9 @@
     "n": 12,
     "pos": "v.",
     "word": "post",
-    "zh": "郵寄；發表"
+    "zh": "郵寄；發表",
+    "example_en": "She posted a message on social media to share her thoughts.",
+    "example_zh": "她在社交媒體上寫了一篇帖子來分享她的想法。"
    },
    {
     "marks": [
@@ -406,7 +430,9 @@
     "n": 13,
     "pos": "v.",
     "word": "section",
-    "zh": "把……分成段（或組）；切片"
+    "zh": "把……分成段（或組）；切片",
+    "example_en": "The chef will section the grapefruit into individual segments for the fruit salad.",
+    "example_zh": "廚師會將葡萄柚分成單獨的部分用於水果沙拉。"
    },
    {
     "marks": [
@@ -421,7 +447,9 @@
     "n": 14,
     "pos": "n.",
     "word": "album",
-    "zh": "相簿；集郵簿；唱片集"
+    "zh": "相簿；集郵簿；唱片集",
+    "example_en": "He collected stamps and stored them in an album.",
+    "example_zh": "他收集郵票並將它們存放在一本相簿中。"
    },
    {
     "marks": [
@@ -436,7 +464,9 @@
     "n": 15,
     "pos": "n.",
     "word": "almond",
-    "zh": "杏仁"
+    "zh": "杏仁",
+    "example_en": "She enjoyed snacking on almonds as a healthy treat.",
+    "example_zh": "她喜歡吃杏仁作為一種健康的零食。"
    },
    {
     "marks": [
@@ -451,7 +481,9 @@
     "n": 16,
     "pos": "n.",
     "word": "armchair",
-    "zh": "扶手椅"
+    "zh": "扶手椅",
+    "example_en": "He sat back on the comfortable armchair to relax.",
+    "example_zh": "他靠在舒適的扶手椅上放鬆。"
    },
    {
     "marks": [
@@ -466,7 +498,9 @@
     "n": 17,
     "pos": "n.",
     "word": "bamboo",
-    "zh": "竹子"
+    "zh": "竹子",
+    "example_en": "This chair is made of bamboo.",
+    "example_zh": "這椅子是竹子做的。"
    },
    {
     "marks": [
@@ -481,7 +515,9 @@
     "n": 18,
     "pos": "n.",
     "word": "blackboard",
-    "zh": "黑板"
+    "zh": "黑板",
+    "example_en": "The teacher wrote on the blackboard to illustrate the lesson.",
+    "example_zh": "老師在黑板上寫字來說明課文。"
    },
    {
     "marks": [
@@ -496,7 +532,9 @@
     "n": 19,
     "pos": "n.",
     "word": "cable",
-    "zh": "纜索；電線；有線電視"
+    "zh": "纜索；電線；有線電視",
+    "example_en": "They connected the cable to the television for better reception.",
+    "example_zh": "他們將電纜連線到電視上以獲得更好的接收效果。"
    },
    {
     "marks": [
@@ -511,7 +549,9 @@
     "n": 20,
     "pos": "n.",
     "word": "comb",
-    "zh": "梳子"
+    "zh": "梳子",
+    "example_en": "She used a wide-toothed comb to untangle her hair after swimming.",
+    "example_zh": "游泳後，她用寬齒梳子梳理頭髮。"
    },
    {
     "marks": [
@@ -526,7 +566,9 @@
     "n": 21,
     "pos": "n.",
     "word": "division",
-    "zh": "區域；部分；除法；分歧"
+    "zh": "區域；部分；除法；分歧",
+    "example_en": "Division is a mathematical operation that involves splitting numbers.",
+    "example_zh": "除法是一種涉及拆分數字的數學運算。"
    },
    {
     "marks": [
@@ -541,7 +583,9 @@
     "n": 22,
     "pos": "n.",
     "word": "encouragement",
-    "zh": "鼓勵"
+    "zh": "鼓勵",
+    "example_en": "He received encouragement from his friends to pursue his dreams.",
+    "example_zh": "他從朋友那裡得到鼓勵去追求他的夢想。"
    },
    {
     "marks": [
@@ -556,7 +600,9 @@
     "n": 23,
     "pos": "n.",
     "word": "fighter",
-    "zh": "戰士"
+    "zh": "戰士",
+    "example_en": "The fighter trained hard for the upcoming match.",
+    "example_zh": "拳擊手為即將到來的比賽刻苦訓練。"
    },
    {
     "marks": [
@@ -571,7 +617,9 @@
     "n": 24,
     "pos": "n.",
     "word": "figure",
-    "zh": "人物；外形；數字；圖表"
+    "zh": "人物；外形；數字；圖表",
+    "example_en": "She drew a figure on the paper, showcasing her artistic skills.",
+    "example_zh": "她在紙上畫了一個圖形，展示了她的藝術技巧。"
    },
    {
     "marks": [
@@ -586,7 +634,9 @@
     "n": 25,
     "pos": "n.",
     "word": "golf",
-    "zh": "高爾夫球"
+    "zh": "高爾夫球",
+    "example_en": "He enjoyed playing golf on weekends.",
+    "example_zh": "他喜歡在週末打高爾夫球。"
    },
    {
     "marks": [
@@ -601,7 +651,9 @@
     "n": 26,
     "pos": "n.",
     "word": "lick",
-    "zh": "舔（一口）"
+    "zh": "舔（一口）",
+    "example_en": "Can I have a lick of your ice cream?",
+    "example_zh": "我能嚐一口你的冰淇淋嗎？"
    },
    {
     "marks": [
@@ -616,7 +668,9 @@
     "n": 27,
     "pos": "n.",
     "word": "meal",
-    "zh": "餐"
+    "zh": "餐",
+    "example_en": "They had a delicious meal together at the restaurant.",
+    "example_zh": "他們在餐廳一起享用了一頓美餐。"
    },
    {
     "marks": [
@@ -631,7 +685,9 @@
     "n": 28,
     "pos": "n.",
     "word": "million",
-    "zh": "百萬"
+    "zh": "百萬",
+    "example_en": "He earned over a million after winning the lottery.",
+    "example_zh": "中了彩票後，他成了百萬富翁。"
    },
    {
     "marks": [
@@ -646,7 +702,9 @@
     "n": 29,
     "pos": "n.",
     "word": "puppy",
-    "zh": "小狗"
+    "zh": "小狗",
+    "example_en": "They adopted two puppies.",
+    "example_zh": "他們領養了兩隻小狗。"
    },
    {
     "marks": [
@@ -661,7 +719,9 @@
     "n": 30,
     "pos": "n.",
     "word": "salad",
-    "zh": "沙拉"
+    "zh": "沙拉",
+    "example_en": "She prepared a fresh salad with vegetables from her garden.",
+    "example_zh": "她用自家花園裡的蔬菜準備了一份新鮮沙拉。"
    },
    {
     "marks": [
@@ -676,7 +736,9 @@
     "n": 31,
     "pos": "n.",
     "word": "stage",
-    "zh": "舞台；（進展的）階段"
+    "zh": "舞台；（進展的）階段",
+    "example_en": "The actors performed on stage in front of a live audience.",
+    "example_zh": "演員們在現場觀眾面前登臺表演。"
    },
    {
     "marks": [
@@ -691,7 +753,9 @@
     "n": 32,
     "pos": "n.",
     "word": "width",
-    "zh": "寬度"
+    "zh": "寬度",
+    "example_en": "The width of the river was too wide to swim across.",
+    "example_zh": "這條河太寬了，無法游泳。"
    }
   ]
  }

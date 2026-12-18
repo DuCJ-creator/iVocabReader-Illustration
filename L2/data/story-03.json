@@ -221,7 +221,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "generous",
-    "zh": "慷慨的"
+    "zh": "慷慨的",
+    "example_en": "The generous donor contributed a substantial amount to the cause.",
+    "example_zh": "慷慨的捐助者為該事業貢獻了大量的資金。"
    },
    {
     "marks": [
@@ -236,7 +238,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "lovely",
-    "zh": "動人的"
+    "zh": "動人的",
+    "example_en": "The sunset painted a lovely palette of colors across the sky.",
+    "example_zh": "夕陽在天空中繪製出美麗多彩的調色盤。"
    },
    {
     "marks": [
@@ -251,7 +255,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "ugly",
-    "zh": "醜的"
+    "zh": "醜的",
+    "example_en": "The old painting had an ugly stain in the corner.",
+    "example_zh": "古畫的角落有一個醜陋的汙漬。"
    },
    {
     "marks": [
@@ -266,7 +272,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "used",
-    "zh": "習慣於；舊的；用舊了的"
+    "zh": "習慣於；舊的；用舊了的",
+    "example_en": "I bought a used car from a local dealership.",
+    "example_zh": "我從當地經銷商那裡購買了一輛二手車。"
    },
    {
     "marks": [
@@ -281,7 +289,9 @@
     "n": 5,
     "pos": "v.",
     "word": "bottle",
-    "zh": "把……裝入瓶中；約束"
+    "zh": "把……裝入瓶中；約束",
+    "example_en": "She decided to bottle the homemade sauce for later use.",
+    "example_zh": "她決定將自製的醬汁裝瓶以備後用。"
    },
    {
     "marks": [
@@ -296,7 +306,9 @@
     "n": 6,
     "pos": "v.",
     "word": "puzzle",
-    "zh": "使迷惑"
+    "zh": "使迷惑",
+    "example_en": "The riddle he presented puzzled the participants at the puzzle-solving event.",
+    "example_zh": "他提出的謎語讓參加解謎活動的參與者感到困惑。"
    },
    {
     "marks": [
@@ -311,7 +323,9 @@
     "n": 7,
     "pos": "v.",
     "word": "sort",
-    "zh": "把……分類"
+    "zh": "把……分類",
+    "example_en": "She helped me sort through my closet and organize my clothes.",
+    "example_zh": "她幫助我整理衣櫃並整理衣物。"
    },
    {
     "marks": [
@@ -326,7 +340,9 @@
     "n": 8,
     "pos": "adv.",
     "word": "backward",
-    "zh": "向後地；落後地"
+    "zh": "向後地；落後地",
+    "example_en": "He wrote his name backward on the foggy mirror.",
+    "example_zh": "他在模糊的鏡子上倒寫了自己的名字。"
    },
    {
     "marks": [
@@ -341,7 +357,9 @@
     "n": 9,
     "pos": "adv.",
     "word": "without",
-    "zh": "在沒有（或缺少）的情況下"
+    "zh": "在沒有（或缺少）的情況下",
+    "example_en": "I prefer a room with furniture but I can do without.",
+    "example_zh": "我更喜歡有傢俱的房間，但也可以沒有。"
    },
    {
     "marks": [
@@ -356,7 +374,9 @@
     "n": 10,
     "pos": "n.",
     "word": "burger",
-    "zh": "漢堡牛肉餅"
+    "zh": "漢堡牛肉餅",
+    "example_en": "She enjoyed her burger meal.",
+    "example_zh": "她享受了她的漢堡餐。"
    },
    {
     "marks": [
@@ -371,7 +391,9 @@
     "n": 11,
     "pos": "n.",
     "word": "candle",
-    "zh": "蠟燭"
+    "zh": "蠟燭",
+    "example_en": "The scented candle filled the room with a warm and inviting aroma.",
+    "example_zh": "香薰蠟燭讓房間充滿了溫暖和誘人的香氣。"
    },
    {
     "marks": [
@@ -386,7 +408,9 @@
     "n": 12,
     "pos": "n.",
     "word": "carpet",
-    "zh": "地毯"
+    "zh": "地毯",
+    "example_en": "The soft carpet felt luxurious under my feet.",
+    "example_zh": "柔軟的地毯在我的腳下感覺豪華。"
    },
    {
     "marks": [
@@ -401,7 +425,9 @@
     "n": 13,
     "pos": "n.",
     "word": "cassette",
-    "zh": "卡式磁帶"
+    "zh": "卡式磁帶",
+    "example_en": "I found an old cassette in a dusty box in the attic.",
+    "example_zh": "我在閣樓的一個塵土飛揚的盒子裡發現了一盒舊的磁帶。"
    },
    {
     "marks": [
@@ -416,7 +442,9 @@
     "n": 14,
     "pos": "n.",
     "word": "castle",
-    "zh": "城堡"
+    "zh": "城堡",
+    "example_en": "The castle stood tall and majestic on the hilltop.",
+    "example_zh": "城堡高聳而莊嚴地矗立在山頂上。"
    },
    {
     "marks": [
@@ -431,7 +459,9 @@
     "n": 15,
     "pos": "n.",
     "word": "decision",
-    "zh": "決定"
+    "zh": "決定",
+    "example_en": "After much deliberation, she made a difficult decision.",
+    "example_zh": "經過深思熟慮，她做出了一個困難的決定。"
    },
    {
     "marks": [
@@ -446,7 +476,9 @@
     "n": 16,
     "pos": "n.",
     "word": "dolphin",
-    "zh": "海豚"
+    "zh": "海豚",
+    "example_en": "We watched in awe as the dolphin gracefully leaped out of the water.",
+    "example_zh": "我們驚嘆地看著海豚優雅地躍出水面。"
    },
    {
     "marks": [
@@ -461,7 +493,9 @@
     "n": 17,
     "pos": "n.",
     "word": "hum",
-    "zh": "嗡嗡聲"
+    "zh": "嗡嗡聲",
+    "example_en": "The garden is full of the hum of bees.",
+    "example_zh": "花園到處是蜜蜂的嗡嗡聲。"
    },
    {
     "marks": [
@@ -476,7 +510,9 @@
     "n": 18,
     "pos": "n.",
     "word": "male",
-    "zh": "男性；雄性動物"
+    "zh": "男性；雄性動物",
+    "example_en": "The suspected is a white male aged about 30.",
+    "example_zh": "嫌疑人是一個大約30歲的白人男性。"
    },
    {
     "marks": [
@@ -491,7 +527,9 @@
     "n": 19,
     "pos": "n.",
     "word": "museum",
-    "zh": "博物館"
+    "zh": "博物館",
+    "example_en": "We spent the afternoon exploring the exhibits in the museum.",
+    "example_zh": "我們花了下午時間在博物館探索展品。"
    },
    {
     "marks": [
@@ -506,7 +544,9 @@
     "n": 20,
     "pos": "n.",
     "word": "object",
-    "zh": "物件"
+    "zh": "物件",
+    "example_en": "The shiny object caught my attention as it glittered in the sunlight.",
+    "example_zh": "那個閃亮的物體在陽光下閃耀，引起了我的注意。"
    },
    {
     "marks": [
@@ -521,7 +561,9 @@
     "n": 21,
     "pos": "n.",
     "word": "sandwich",
-    "zh": "三明治"
+    "zh": "三明治",
+    "example_en": "I made a delicious sandwich with fresh ingredients for lunch.",
+    "example_zh": "我用新鮮的食材做了一份美味的三明治作為午餐。"
    },
    {
     "marks": [
@@ -536,7 +578,9 @@
     "n": 22,
     "pos": "n.",
     "word": "swing",
-    "zh": "鞦韆；搖擺音樂"
+    "zh": "鞦韆；搖擺音樂",
+    "example_en": "The children laughed and giggled as they took turns on the swing.",
+    "example_zh": "孩子們輪流在鞦韆上笑個不停。"
    },
    {
     "marks": [
@@ -551,7 +595,9 @@
     "n": 23,
     "pos": "n.",
     "word": "visitor",
-    "zh": "訪客"
+    "zh": "訪客",
+    "example_en": "The curious visitor marveled at the intricate artwork in the gallery.",
+    "example_zh": "好奇的遊客對畫廊裡錯綜複雜的藝術品感到驚嘆。"
    }
   ]
  }

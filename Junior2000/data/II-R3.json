@@ -354,7 +354,10 @@
    "word": "nature",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "大自然;性質"
+   "gloss_zh": "大自然;性質",
+   "example_en": "Nature has a way of healing and rejuvenating the soul.",
+   "example_zh": "自然有治癒和恢復靈魂的方式。",
+   "n": 20
   },
   {
    "para": 0,
@@ -364,7 +367,10 @@
    "word": "thing",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "東西;事物"
+   "gloss_zh": "東西;事物",
+   "example_en": "I forgot to bring my things with me.",
+   "example_zh": "我忘了帶我的東西。",
+   "n": 12
   },
   {
    "para": 0,
@@ -374,7 +380,10 @@
    "word": "ant",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "螞蟻"
+   "gloss_zh": "螞蟻",
+   "example_en": "Look at that ant carrying a big piece of food!",
+   "example_zh": "看那隻螞蟻在運送一大塊食物！",
+   "n": 2
   },
   {
    "para": 0,
@@ -384,7 +393,10 @@
    "word": "elephant",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "大象"
+   "gloss_zh": "大象",
+   "example_en": "Elephants are the largest land animals on earth.",
+   "example_zh": "象是地球上最大的陸地動物。",
+   "n": 11
   },
   {
    "para": 0,
@@ -394,7 +406,10 @@
    "word": "environment",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "環境"
+   "gloss_zh": "環境",
+   "example_en": "It's important to protect the environment for future generations.",
+   "example_zh": "保護環境對未來的世代很重要。",
+   "n": 12
   },
   {
    "para": 0,
@@ -404,7 +419,10 @@
    "word": "animal",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "動物"
+   "gloss_zh": "動物",
+   "example_en": "The zoo is home to many different kinds of animals.",
+   "example_zh": "動物園裡有許多不同種類的動物。",
+   "n": 1
   },
   {
    "para": 0,
@@ -414,7 +432,10 @@
    "word": "forest",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "森林"
+   "gloss_zh": "森林",
+   "example_en": "We went for a hike in the forest yesterday.",
+   "example_zh": "我們昨天去森林裡遠足了。",
+   "n": 5
   },
   {
    "para": 0,
@@ -424,7 +445,10 @@
    "word": "natural",
    "pos": "adj.",
    "unit_id": "II-U15",
-   "gloss_zh": "自然的"
+   "gloss_zh": "自然的",
+   "example_en": "It's important to use natural ingredients in cooking.",
+   "example_zh": "烹飪中使用天然食材很重要。",
+   "n": 19
   },
   {
    "para": 0,
@@ -434,7 +458,10 @@
    "word": "bird",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "鳥"
+   "gloss_zh": "鳥",
+   "example_en": "I heard a bird singing outside my window this morning.",
+   "example_zh": "今天早上我聽到窗外有鳥兒在歌唱。",
+   "n": 7
   },
   {
    "para": 0,
@@ -444,7 +471,10 @@
    "word": "insect",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "昆蟲"
+   "gloss_zh": "昆蟲",
+   "example_en": "Insects play an important role in pollinating flowers.",
+   "example_zh": "昆蟲在授粉花朵中發揮著重要作用。",
+   "n": 2
   },
   {
    "para": 1,
@@ -454,7 +484,10 @@
    "word": "mountain",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "山"
+   "gloss_zh": "山",
+   "example_en": "We climbed to the top of the mountain to watch the sunrise.",
+   "example_zh": "我們爬到山頂上觀看日出。",
+   "n": 16
   },
   {
    "para": 1,
@@ -464,7 +497,10 @@
    "word": "leaf",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "樹葉"
+   "gloss_zh": "樹葉",
+   "example_en": "The tree's leaves rustled in the breeze.",
+   "example_zh": "樹葉在微風中沙沙作響。",
+   "n": 10
   },
   {
    "para": 1,
@@ -474,7 +510,10 @@
    "word": "nest",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "巢"
+   "gloss_zh": "巢",
+   "example_en": "The birds built a nest in the tree outside our window.",
+   "example_zh": "鳥兒在我們窗外的樹上築巢。",
+   "n": 21
   },
   {
    "para": 1,
@@ -484,7 +523,10 @@
    "word": "duck",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "鴨子"
+   "gloss_zh": "鴨子",
+   "example_en": "The ducklings followed their mother into the pond.",
+   "example_zh": "小鴨跟著媽媽進入池塘。",
+   "n": 7
   },
   {
    "para": 1,
@@ -494,7 +536,10 @@
    "word": "lake",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "湖"
+   "gloss_zh": "湖",
+   "example_en": "We went boating on the lake last weekend.",
+   "example_zh": "上個週末我們在湖上划船。",
+   "n": 7
   },
   {
    "para": 1,
@@ -504,7 +549,10 @@
    "word": "goose",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "鵝"
+   "gloss_zh": "鵝",
+   "example_en": "The mother goose led her goslings to the pond.",
+   "example_zh": "雌鵝帶著她的小雛鳥去了池塘。",
+   "n": 9
   },
   {
    "para": 1,
@@ -514,7 +562,10 @@
    "word": "moon",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "月亮"
+   "gloss_zh": "月亮",
+   "example_en": "The moon shone brightly in the night sky.",
+   "example_zh": "月亮在夜空中照耀著。",
+   "n": 14
   },
   {
    "para": 1,
@@ -524,7 +575,10 @@
    "word": "deer",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "鹿"
+   "gloss_zh": "鹿",
+   "example_en": "We spotted a deer in the forest during our hike.",
+   "example_zh": "我們在遠足途中在森林裡發現了一隻鹿。",
+   "n": 1
   },
   {
    "para": 1,
@@ -534,7 +588,10 @@
    "word": "grass",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "青草"
+   "gloss_zh": "青草",
+   "example_en": "The grass was soft and green under our feet.",
+   "example_zh": "草地在我們腳下柔軟而綠。",
+   "n": 10
   },
   {
    "para": 1,
@@ -544,7 +601,10 @@
    "word": "monkey",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "猴子"
+   "gloss_zh": "猴子",
+   "example_en": "The monkey swung from branch to branch in the trees.",
+   "example_zh": "猴子在樹上的枝條間搖擺著。",
+   "n": 13
   },
   {
    "para": 2,
@@ -554,7 +614,10 @@
    "word": "bee",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "蜜蜂"
+   "gloss_zh": "蜜蜂",
+   "example_en": "Bees are important pollinators for many plants.",
+   "example_zh": "蜜蜂對許多植物來說是重要的授粉者。",
+   "n": 6
   },
   {
    "para": 2,
@@ -564,7 +627,10 @@
    "word": "flower",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "花"
+   "gloss_zh": "花",
+   "example_en": "The garden was filled with colorful flowers.",
+   "example_zh": "花園裡到處都是五彩繽紛的花朵。",
+   "n": 4
   },
   {
    "para": 2,
@@ -574,7 +640,10 @@
    "word": "butterfly",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "蝴蝶"
+   "gloss_zh": "蝴蝶",
+   "example_en": "The butterfly gracefully fluttered from flower to flower.",
+   "example_zh": "蝴蝶優雅地從花朵飛舞到花朵。",
+   "n": 10
   },
   {
    "para": 2,
@@ -584,7 +653,10 @@
    "word": "cockroach",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "蟑螂"
+   "gloss_zh": "蟑螂",
+   "example_en": "I found a cockroach in the kitchen and screamed.",
+   "example_zh": "我在廚房裡發現了一隻蟑螂，然後尖叫了。",
+   "n": 14
   },
   {
    "para": 2,
@@ -594,7 +666,10 @@
    "word": "mosquito",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "蚊子"
+   "gloss_zh": "蚊子",
+   "example_en": "I got bitten by a mosquito while camping.",
+   "example_zh": "我在露營時被蚊子叮咬了。",
+   "n": 15
   },
   {
    "para": 2,
@@ -604,7 +679,10 @@
    "word": "bite",
    "pos": "v.",
    "unit_id": "II-U12",
-   "gloss_zh": "咬;叮"
+   "gloss_zh": "咬;叮",
+   "example_en": "The mosquito will bite if you don't use insect repellent.",
+   "example_zh": "如果你不使用驅蚊劑，蚊子會叮咬你。",
+   "n": 8
   },
   {
    "para": 2,
@@ -614,7 +692,10 @@
    "word": "bug",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "蟲子"
+   "gloss_zh": "蟲子",
+   "example_en": "There's a bug crawling across the kitchen floor.",
+   "example_zh": "有一隻蟲子在廚房地板上爬行。",
+   "n": 9
   },
   {
    "para": 3,
@@ -624,7 +705,10 @@
    "word": "paper",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "紙張"
+   "gloss_zh": "紙張",
+   "example_en": "Can you hand me a piece of paper?",
+   "example_zh": "你能給我一張紙嗎？",
+   "n": 2
   },
   {
    "para": 3,
@@ -634,7 +718,10 @@
    "word": "toy",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "玩具"
+   "gloss_zh": "玩具",
+   "example_en": "She bought a new toy for her son's birthday.",
+   "example_zh": "她為兒子的生日買了一個新玩具。",
+   "n": 14
   },
   {
    "para": 3,
@@ -644,7 +731,10 @@
    "word": "cotton",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "棉花"
+   "gloss_zh": "棉花",
+   "example_en": "Cotton is a soft and breathable fabric.",
+   "example_zh": "棉花是一種柔軟透氣的面料。",
+   "n": 15
   },
   {
    "para": 3,
@@ -654,7 +744,10 @@
    "word": "package",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "包裹"
+   "gloss_zh": "包裹",
+   "example_en": "This package is for you.",
+   "example_zh": "這個包裹是給你的。",
+   "n": 1
   },
   {
    "para": 3,
@@ -664,7 +757,10 @@
    "word": "fire",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "火"
+   "gloss_zh": "火",
+   "example_en": "The firefighters worked hard to extinguish the fire.",
+   "example_zh": "消防員們努力撲滅火災。",
+   "n": 2
   },
   {
    "para": 4,
@@ -674,7 +770,10 @@
    "word": "raincoat",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "雨衣"
+   "gloss_zh": "雨衣",
+   "example_en": "Don't forget to bring your raincoat.",
+   "example_zh": "別忘了帶上你的雨衣。",
+   "n": 8
   },
   {
    "para": 4,
@@ -684,7 +783,10 @@
    "word": "umbrella",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "雨傘"
+   "gloss_zh": "雨傘",
+   "example_en": "Don't forget to bring your umbrella.",
+   "example_zh": "別忘了帶上你的雨傘。",
+   "n": 16
   },
   {
    "para": 4,
@@ -694,7 +796,10 @@
    "word": "ticket",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "票券"
+   "gloss_zh": "票券",
+   "example_en": "Do you have a ticket for the concert?",
+   "example_zh": "你有音樂會的門票嗎？",
+   "n": 13
   },
   {
    "para": 4,
@@ -704,7 +809,10 @@
    "word": "coast",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "海岸"
+   "gloss_zh": "海岸",
+   "example_en": "The beach house is right on the coast.",
+   "example_zh": "海灘別墅就在海岸邊。",
+   "n": 13
   },
   {
    "para": 4,
@@ -714,7 +822,10 @@
    "word": "frog",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "青蛙"
+   "gloss_zh": "青蛙",
+   "example_en": "The sound of frogs croaking filled the night air.",
+   "example_zh": "青蛙的叫聲充滿了夜空。",
+   "n": 7
   },
   {
    "para": 4,
@@ -724,7 +835,10 @@
    "word": "bear",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "熊"
+   "gloss_zh": "熊",
+   "example_en": "We saw a bear in the forest while hiking.",
+   "example_zh": "我們在森林裡遠足時看到了一隻熊。",
+   "n": 5
   },
   {
    "para": 4,
@@ -734,7 +848,10 @@
    "word": "bark",
    "pos": "v./n.",
    "unit_id": "II-U12",
-   "gloss_zh": "吠;狗叫聲"
+   "gloss_zh": "吠;狗叫聲",
+   "example_en": "The dog began to bark loudly when the doorbell rang.",
+   "example_zh": "當門鈴響時，狗開始大聲吠叫。",
+   "n": 3
   },
   {
    "para": 4,
@@ -744,7 +861,10 @@
    "word": "mud",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "泥漿;泥巴"
+   "gloss_zh": "泥漿;泥巴",
+   "example_en": "The children played in the mud after the rain.",
+   "example_zh": "雨後孩子們在泥濘中玩耍。",
+   "n": 18
   },
   {
    "para": 4,
@@ -754,7 +874,10 @@
    "word": "island",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "島嶼"
+   "gloss_zh": "島嶼",
+   "example_en": "We went snorkeling around the coral reef near the island.",
+   "example_zh": "我們在島附近的珊瑚礁周圍浮潛。",
+   "n": 3
   },
   {
    "para": 5,
@@ -764,7 +887,10 @@
    "word": "kangaroo",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "袋鼠"
+   "gloss_zh": "袋鼠",
+   "example_en": "Kangaroos are native to Australia.",
+   "example_zh": "袋鼠是澳大利亞的特有動物。",
+   "n": 4
   },
   {
    "para": 5,
@@ -774,7 +900,10 @@
    "word": "koala",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "無尾熊"
+   "gloss_zh": "無尾熊",
+   "example_en": "Koalas sleep for up to 18 hours a day.",
+   "example_zh": "考拉每天睡覺時間長達18個小時。",
+   "n": 6
   },
   {
    "para": 5,
@@ -784,7 +913,10 @@
    "word": "grow",
    "pos": "v.",
    "unit_id": "II-U14",
-   "gloss_zh": "成長;種植"
+   "gloss_zh": "成長;種植",
+   "example_en": "Plants need sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "n": 11
   },
   {
    "para": 5,
@@ -794,7 +926,10 @@
    "word": "eagle",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "老鷹"
+   "gloss_zh": "老鷹",
+   "example_en": "An eagle soared high above the mountains.",
+   "example_zh": "一隻鷹在山上高高飛翔。",
+   "n": 8
   },
   {
    "para": 5,
@@ -804,7 +939,10 @@
    "word": "land",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "陸地"
+   "gloss_zh": "陸地",
+   "example_en": "The airplane landed safely at the airport.",
+   "example_zh": "飛機在機場安全降落。",
+   "n": 9
   },
   {
    "para": 5,
@@ -814,7 +952,10 @@
    "word": "bat",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "蝙蝠"
+   "gloss_zh": "蝙蝠",
+   "example_en": "Bats are nocturnal creatures that fly at night.",
+   "example_zh": "蝙蝠是夜行性動物，夜間飛行。",
+   "n": 4
   },
   {
    "para": 6,
@@ -824,7 +965,10 @@
    "word": "male",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "雄性動物"
+   "gloss_zh": "雄性動物",
+   "example_en": "The male peacock displays his colorful feathers.",
+   "example_zh": "雄孔雀展示著它多彩的羽毛。",
+   "n": 12
   },
   {
    "para": 6,
@@ -834,7 +978,10 @@
    "word": "female",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "雌性動物"
+   "gloss_zh": "雌性動物",
+   "example_en": "The female bird sat patiently on her nest.",
+   "example_zh": "雌鳥耐心地坐在她的巢上。",
+   "n": 1
   },
   {
    "para": 7,
@@ -844,7 +991,10 @@
    "word": "fox",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "狐狸"
+   "gloss_zh": "狐狸",
+   "example_en": "The fox darted into the bushes when it saw us.",
+   "example_zh": "當它看到我們時，狐狸跑進了灌木叢。",
+   "n": 6
   },
   {
    "para": 7,
@@ -854,7 +1004,10 @@
    "word": "mouse",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "老鼠;滑鼠"
+   "gloss_zh": "老鼠;滑鼠",
+   "example_en": "There was a mouse scurrying across the kitchen floor.",
+   "example_zh": "有一隻老鼠在廚房地板上躥動。",
+   "n": 17
   },
   {
    "para": 7,
@@ -864,7 +1017,10 @@
    "word": "lion",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "獅子"
+   "gloss_zh": "獅子",
+   "example_en": "The lion roared loudly in the jungle.",
+   "example_zh": "獅子在叢林中大聲吼叫。",
+   "n": 11
   },
   {
    "para": 7,
@@ -874,7 +1030,10 @@
    "word": "hill",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "小山坡"
+   "gloss_zh": "小山坡",
+   "example_en": "We climbed to the top of the hill for a better view.",
+   "example_zh": "我們爬到山頂上，以便欣賞更好的景色。",
+   "n": 13
   },
   {
    "para": 7,
@@ -884,7 +1043,10 @@
    "word": "sheet",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "一張(紙);被單"
+   "gloss_zh": "一張(紙);被單",
+   "example_en": "Please change the bed sheet.",
+   "example_zh": "請換床單。",
+   "n": 10
   },
   {
    "para": 8,
@@ -894,7 +1056,10 @@
    "word": "fish",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "魚"
+   "gloss_zh": "魚",
+   "example_en": "We caught some fish while fishing at the lake.",
+   "example_zh": "我們在湖裡釣魚時捕捉了一些魚。",
+   "n": 3
   },
   {
    "para": 8,
@@ -904,7 +1069,10 @@
    "word": "crab",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "螃蟹"
+   "gloss_zh": "螃蟹",
+   "example_en": "We caught crabs at the beach yesterday.",
+   "example_zh": "昨天我們在海灘上捉了螃蟹。",
+   "n": 17
   },
   {
    "para": 8,
@@ -914,7 +1082,10 @@
    "word": "dolphin",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "海豚"
+   "gloss_zh": "海豚",
+   "example_en": "We saw dolphins swimming alongside our boat.",
+   "example_zh": "我們看到海豚在我們的船旁遊泳。",
+   "n": 5
   },
   {
    "para": 8,
@@ -924,7 +1095,10 @@
    "word": "ice",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "冰"
+   "gloss_zh": "冰",
+   "example_en": "The ice in my drink has melted.",
+   "example_zh": "我的飲料裡的冰已經融化了。",
+   "n": 1
   },
   {
    "para": 9,
@@ -934,7 +1108,10 @@
    "word": "dinosaur",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "恐龍"
+   "gloss_zh": "恐龍",
+   "example_en": "Dinosaurs roamed the earth millions of years ago.",
+   "example_zh": "恐龍在幾百萬年前漫遊在地球上。",
+   "n": 3
   },
   {
    "para": 9,
@@ -944,7 +1121,10 @@
    "word": "earth",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "地球"
+   "gloss_zh": "地球",
+   "example_en": "The earth rotates on its axis once every 24 hours.",
+   "example_zh": "地球每24小時繞著自己的軸旋轉一次。",
+   "n": 9
   },
   {
    "para": 9,
@@ -954,7 +1134,10 @@
    "word": "desert",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "沙漠"
+   "gloss_zh": "沙漠",
+   "example_en": "The Sahara Desert is the largest hot desert in the world.",
+   "example_zh": "撒哈拉沙漠是世界上最大的熱沙漠。",
+   "n": 2
   },
   {
    "para": 10,
@@ -964,7 +1147,10 @@
    "word": "cow",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "母牛;奶牛"
+   "gloss_zh": "母牛;奶牛",
+   "example_en": "The cows were grazing peacefully in the field.",
+   "example_zh": "牛在田裡平靜地吃草。",
+   "n": 16
   },
   {
    "para": 10,
@@ -974,7 +1160,10 @@
    "word": "goat",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "山羊"
+   "gloss_zh": "山羊",
+   "example_en": "The goat nibbled on the grass in the meadow.",
+   "example_zh": "山羊在草地上咀嚼草。",
+   "n": 8
   },
   {
    "para": 10,
@@ -984,7 +1173,10 @@
    "word": "horse",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "馬"
+   "gloss_zh": "馬",
+   "example_en": "The horse galloped across the open field.",
+   "example_zh": "馬在開闊的田野上飛奔。",
+   "n": 15
   },
   {
    "para": 10,
@@ -994,7 +1186,10 @@
    "word": "donkey",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "驢子"
+   "gloss_zh": "驢子",
+   "example_en": "The donkey carried heavy loads up the mountain.",
+   "example_zh": "驢子背負著沉重的負荷上山。",
+   "n": 6
   },
   {
    "para": 10,
@@ -1004,7 +1199,10 @@
    "word": "hen",
    "pos": "n.",
    "unit_id": "II-U14",
-   "gloss_zh": "母雞"
+   "gloss_zh": "母雞",
+   "example_en": "The hen laid an egg every morning.",
+   "example_zh": "母雞每天早上下蛋。",
+   "n": 12
   },
   {
    "para": 10,
@@ -1014,7 +1212,10 @@
    "word": "chicken",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "小雞;雞肉"
+   "gloss_zh": "小雞;雞肉",
+   "example_en": "We had fried chicken for dinner last night.",
+   "example_zh": "昨晚我們吃了炸雞。",
+   "n": 12
   },
   {
    "para": 10,
@@ -1024,7 +1225,10 @@
    "word": "lamb",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "小羊"
+   "gloss_zh": "小羊",
+   "example_en": "We had roast lamb for dinner last night.",
+   "example_zh": "昨晚我們吃了烤羊肉。",
+   "n": 8
   },
   {
    "para": 10,
@@ -1034,7 +1238,10 @@
    "word": "dog",
    "pos": "n.",
    "unit_id": "II-U13",
-   "gloss_zh": "狗"
+   "gloss_zh": "狗",
+   "example_en": "My dog loves to play fetch in the park.",
+   "example_zh": "我的狗喜歡在公園裡玩接球遊戲。",
+   "n": 4
   },
   {
    "para": 10,
@@ -1044,7 +1251,10 @@
    "word": "cat",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "貓"
+   "gloss_zh": "貓",
+   "example_en": "My cat loves to curl up by the fireplace.",
+   "example_zh": "我的貓喜歡在壁爐旁打盹。",
+   "n": 11
   },
   {
    "para": 10,
@@ -1054,7 +1264,10 @@
    "word": "kitten",
    "pos": "n.",
    "unit_id": "II-U15",
-   "gloss_zh": "小貓"
+   "gloss_zh": "小貓",
+   "example_en": "The kitten played with a ball of yarn.",
+   "example_zh": "小貓和一團毛線玩耍。",
+   "n": 5
   },
   {
    "para": 11,
@@ -1064,7 +1277,10 @@
    "word": "postcard",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "明信片"
+   "gloss_zh": "明信片",
+   "example_en": "He sent me a postcard from his vacation.",
+   "example_zh": "他從度假地給我寄了一張明信片。",
+   "n": 7
   },
   {
    "para": 11,
@@ -1074,7 +1290,10 @@
    "word": "stamp",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "郵票"
+   "gloss_zh": "郵票",
+   "example_en": "He collects rare stamps from around the world.",
+   "example_zh": "他收集來自世界各地的稀有郵票。",
+   "n": 11
   },
   {
    "para": 11,
@@ -1084,7 +1303,10 @@
    "word": "pin",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "大頭針;別針"
+   "gloss_zh": "大頭針;別針",
+   "example_en": "She fastened her scarf with a pin.",
+   "example_zh": "她用別針固定了她的圍巾。",
+   "n": 5
   },
   {
    "para": 11,
@@ -1094,7 +1316,10 @@
    "word": "pen",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "筆"
+   "gloss_zh": "筆",
+   "example_en": "Please sign your name with this pen.",
+   "example_zh": "請用這支筆簽名。",
+   "n": 4
   },
   {
    "para": 11,
@@ -1104,7 +1329,10 @@
    "word": "paste",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "漿糊"
+   "gloss_zh": "漿糊",
+   "example_en": "Use paste to stick the paper to the wall.",
+   "example_zh": "用膠水把紙貼在牆上。",
+   "n": 3
   },
   {
    "para": 11,
@@ -1114,7 +1342,10 @@
    "word": "pipe",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "管子"
+   "gloss_zh": "管子",
+   "example_en": "The plumber fixed the broken pipe.",
+   "example_zh": "水管工修理了破裂的管道。",
+   "n": 6
   },
   {
    "para": 11,
@@ -1124,7 +1355,10 @@
    "word": "wheel",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "輪胎"
+   "gloss_zh": "輪胎",
+   "example_en": "The wheel of the bicycle was flat.",
+   "example_zh": "自行車的輪胎漏氣了。",
+   "n": 17
   },
   {
    "para": 12,
@@ -1134,7 +1368,10 @@
    "word": "tube",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "管子"
+   "gloss_zh": "管子",
+   "example_en": "Please squeeze the toothpaste from the tube.",
+   "example_zh": "請擠出牙膏管中的牙膏。",
+   "n": 15
   },
   {
    "para": 12,
@@ -1144,7 +1381,832 @@
    "word": "rope",
    "pos": "n.",
    "unit_id": "II-U11",
-   "gloss_zh": "繩索"
+   "gloss_zh": "繩索",
+   "example_en": "We tied the boat to the dock with a rope.",
+   "example_zh": "我們用繩子把船綁在碼頭上。",
+   "n": 9
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "II-U11",
+   "n": 1,
+   "word": "package",
+   "pos": "n.",
+   "gloss_zh": "包裹",
+   "example_en": "This package is for you.",
+   "example_zh": "這個包裹是給你的。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 2,
+   "word": "paper",
+   "pos": "n.",
+   "gloss_zh": "紙張",
+   "example_en": "Can you hand me a piece of paper?",
+   "example_zh": "你能給我一張紙嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 3,
+   "word": "paste",
+   "pos": "n.",
+   "gloss_zh": "漿糊",
+   "example_en": "Use paste to stick the paper to the wall.",
+   "example_zh": "用膠水把紙貼在牆上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 4,
+   "word": "pen",
+   "pos": "n.",
+   "gloss_zh": "筆",
+   "example_en": "Please sign your name with this pen.",
+   "example_zh": "請用這支筆簽名。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 5,
+   "word": "pin",
+   "pos": "n.",
+   "gloss_zh": "大頭針;別針",
+   "example_en": "She fastened her scarf with a pin.",
+   "example_zh": "她用別針固定了她的圍巾。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 6,
+   "word": "pipe",
+   "pos": "n.",
+   "gloss_zh": "管子",
+   "example_en": "The plumber fixed the broken pipe.",
+   "example_zh": "水管工修理了破裂的管道。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 7,
+   "word": "postcard",
+   "pos": "n.",
+   "gloss_zh": "明信片",
+   "example_en": "He sent me a postcard from his vacation.",
+   "example_zh": "他從度假地給我寄了一張明信片。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 8,
+   "word": "raincoat",
+   "pos": "n.",
+   "gloss_zh": "雨衣",
+   "example_en": "Don't forget to bring your raincoat.",
+   "example_zh": "別忘了帶上你的雨衣。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 9,
+   "word": "rope",
+   "pos": "n.",
+   "gloss_zh": "繩索",
+   "example_en": "We tied the boat to the dock with a rope.",
+   "example_zh": "我們用繩子把船綁在碼頭上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 10,
+   "word": "sheet",
+   "pos": "n.",
+   "gloss_zh": "一張(紙);被單",
+   "example_en": "Please change the bed sheet.",
+   "example_zh": "請換床單。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 11,
+   "word": "stamp",
+   "pos": "n.",
+   "gloss_zh": "郵票",
+   "example_en": "He collects rare stamps from around the world.",
+   "example_zh": "他收集來自世界各地的稀有郵票。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 12,
+   "word": "thing",
+   "pos": "n.",
+   "gloss_zh": "東西;事物",
+   "example_en": "I forgot to bring my things with me.",
+   "example_zh": "我忘了帶我的東西。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 13,
+   "word": "ticket",
+   "pos": "n.",
+   "gloss_zh": "票券",
+   "example_en": "Do you have a ticket for the concert?",
+   "example_zh": "你有音樂會的門票嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 14,
+   "word": "toy",
+   "pos": "n.",
+   "gloss_zh": "玩具",
+   "example_en": "She bought a new toy for her son's birthday.",
+   "example_zh": "她為兒子的生日買了一個新玩具。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 15,
+   "word": "tube",
+   "pos": "n.",
+   "gloss_zh": "管子",
+   "example_en": "Please squeeze the toothpaste from the tube.",
+   "example_zh": "請擠出牙膏管中的牙膏。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 16,
+   "word": "umbrella",
+   "pos": "n.",
+   "gloss_zh": "雨傘",
+   "example_en": "Don't forget to bring your umbrella.",
+   "example_zh": "別忘了帶上你的雨傘。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U11",
+   "n": 17,
+   "word": "wheel",
+   "pos": "n.",
+   "gloss_zh": "輪胎",
+   "example_en": "The wheel of the bicycle was flat.",
+   "example_zh": "自行車的輪胎漏氣了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 1,
+   "word": "animal",
+   "pos": "n.",
+   "gloss_zh": "動物",
+   "example_en": "The zoo is home to many different kinds of animals.",
+   "example_zh": "動物園裡有許多不同種類的動物。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 2,
+   "word": "ant",
+   "pos": "n.",
+   "gloss_zh": "螞蟻",
+   "example_en": "Look at that ant carrying a big piece of food!",
+   "example_zh": "看那隻螞蟻在運送一大塊食物！",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 3,
+   "word": "bark",
+   "pos": "v./n.",
+   "gloss_zh": "吠;狗叫聲",
+   "example_en": "The dog began to bark loudly when the doorbell rang.",
+   "example_zh": "當門鈴響時，狗開始大聲吠叫。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 4,
+   "word": "bat",
+   "pos": "n.",
+   "gloss_zh": "蝙蝠",
+   "example_en": "Bats are nocturnal creatures that fly at night.",
+   "example_zh": "蝙蝠是夜行性動物，夜間飛行。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 5,
+   "word": "bear",
+   "pos": "n.",
+   "gloss_zh": "熊",
+   "example_en": "We saw a bear in the forest while hiking.",
+   "example_zh": "我們在森林裡遠足時看到了一隻熊。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 6,
+   "word": "bee",
+   "pos": "n.",
+   "gloss_zh": "蜜蜂",
+   "example_en": "Bees are important pollinators for many plants.",
+   "example_zh": "蜜蜂對許多植物來說是重要的授粉者。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 7,
+   "word": "bird",
+   "pos": "n.",
+   "gloss_zh": "鳥",
+   "example_en": "I heard a bird singing outside my window this morning.",
+   "example_zh": "今天早上我聽到窗外有鳥兒在歌唱。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 8,
+   "word": "bite",
+   "pos": "v.",
+   "gloss_zh": "咬;叮",
+   "example_en": "The mosquito will bite if you don't use insect repellent.",
+   "example_zh": "如果你不使用驅蚊劑，蚊子會叮咬你。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 9,
+   "word": "bug",
+   "pos": "n.",
+   "gloss_zh": "蟲子",
+   "example_en": "There's a bug crawling across the kitchen floor.",
+   "example_zh": "有一隻蟲子在廚房地板上爬行。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 10,
+   "word": "butterfly",
+   "pos": "n.",
+   "gloss_zh": "蝴蝶",
+   "example_en": "The butterfly gracefully fluttered from flower to flower.",
+   "example_zh": "蝴蝶優雅地從花朵飛舞到花朵。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 11,
+   "word": "cat",
+   "pos": "n.",
+   "gloss_zh": "貓",
+   "example_en": "My cat loves to curl up by the fireplace.",
+   "example_zh": "我的貓喜歡在壁爐旁打盹。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 12,
+   "word": "chicken",
+   "pos": "n.",
+   "gloss_zh": "小雞;雞肉",
+   "example_en": "We had fried chicken for dinner last night.",
+   "example_zh": "昨晚我們吃了炸雞。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 13,
+   "word": "coast",
+   "pos": "n.",
+   "gloss_zh": "海岸",
+   "example_en": "The beach house is right on the coast.",
+   "example_zh": "海灘別墅就在海岸邊。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 14,
+   "word": "cockroach",
+   "pos": "n.",
+   "gloss_zh": "蟑螂",
+   "example_en": "I found a cockroach in the kitchen and screamed.",
+   "example_zh": "我在廚房裡發現了一隻蟑螂，然後尖叫了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 15,
+   "word": "cotton",
+   "pos": "n.",
+   "gloss_zh": "棉花",
+   "example_en": "Cotton is a soft and breathable fabric.",
+   "example_zh": "棉花是一種柔軟透氣的面料。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 16,
+   "word": "cow",
+   "pos": "n.",
+   "gloss_zh": "母牛;奶牛",
+   "example_en": "The cows were grazing peacefully in the field.",
+   "example_zh": "牛在田裡平靜地吃草。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U12",
+   "n": 17,
+   "word": "crab",
+   "pos": "n.",
+   "gloss_zh": "螃蟹",
+   "example_en": "We caught crabs at the beach yesterday.",
+   "example_zh": "昨天我們在海灘上捉了螃蟹。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 1,
+   "word": "deer",
+   "pos": "n.",
+   "gloss_zh": "鹿",
+   "example_en": "We spotted a deer in the forest during our hike.",
+   "example_zh": "我們在遠足途中在森林裡發現了一隻鹿。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 2,
+   "word": "desert",
+   "pos": "n.",
+   "gloss_zh": "沙漠",
+   "example_en": "The Sahara Desert is the largest hot desert in the world.",
+   "example_zh": "撒哈拉沙漠是世界上最大的熱沙漠。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 3,
+   "word": "dinosaur",
+   "pos": "n.",
+   "gloss_zh": "恐龍",
+   "example_en": "Dinosaurs roamed the earth millions of years ago.",
+   "example_zh": "恐龍在幾百萬年前漫遊在地球上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 4,
+   "word": "dog",
+   "pos": "n.",
+   "gloss_zh": "狗",
+   "example_en": "My dog loves to play fetch in the park.",
+   "example_zh": "我的狗喜歡在公園裡玩接球遊戲。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 5,
+   "word": "dolphin",
+   "pos": "n.",
+   "gloss_zh": "海豚",
+   "example_en": "We saw dolphins swimming alongside our boat.",
+   "example_zh": "我們看到海豚在我們的船旁遊泳。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 6,
+   "word": "donkey",
+   "pos": "n.",
+   "gloss_zh": "驢子",
+   "example_en": "The donkey carried heavy loads up the mountain.",
+   "example_zh": "驢子背負著沉重的負荷上山。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 7,
+   "word": "duck",
+   "pos": "n.",
+   "gloss_zh": "鴨子",
+   "example_en": "The ducklings followed their mother into the pond.",
+   "example_zh": "小鴨跟著媽媽進入池塘。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 8,
+   "word": "eagle",
+   "pos": "n.",
+   "gloss_zh": "老鷹",
+   "example_en": "An eagle soared high above the mountains.",
+   "example_zh": "一隻鷹在山上高高飛翔。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 9,
+   "word": "earth",
+   "pos": "n.",
+   "gloss_zh": "地球",
+   "example_en": "The earth rotates on its axis once every 24 hours.",
+   "example_zh": "地球每24小時繞著自己的軸旋轉一次。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 10,
+   "word": "earthquake",
+   "pos": "n.",
+   "gloss_zh": "地震",
+   "example_en": "The earthquake caused widespread damage to buildings.",
+   "example_zh": "地震對建築物造成了廣泛的破壞。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 11,
+   "word": "elephant",
+   "pos": "n.",
+   "gloss_zh": "大象",
+   "example_en": "Elephants are the largest land animals on earth.",
+   "example_zh": "象是地球上最大的陸地動物。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U13",
+   "n": 12,
+   "word": "environment",
+   "pos": "n.",
+   "gloss_zh": "環境",
+   "example_en": "It's important to protect the environment for future generations.",
+   "example_zh": "保護環境對未來的世代很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 1,
+   "word": "female",
+   "pos": "n.",
+   "gloss_zh": "雌性動物",
+   "example_en": "The female bird sat patiently on her nest.",
+   "example_zh": "雌鳥耐心地坐在她的巢上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 2,
+   "word": "fire",
+   "pos": "n.",
+   "gloss_zh": "火",
+   "example_en": "The firefighters worked hard to extinguish the fire.",
+   "example_zh": "消防員們努力撲滅火災。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 3,
+   "word": "fish",
+   "pos": "n.",
+   "gloss_zh": "魚",
+   "example_en": "We caught some fish while fishing at the lake.",
+   "example_zh": "我們在湖裡釣魚時捕捉了一些魚。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 4,
+   "word": "flower",
+   "pos": "n.",
+   "gloss_zh": "花",
+   "example_en": "The garden was filled with colorful flowers.",
+   "example_zh": "花園裡到處都是五彩繽紛的花朵。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 5,
+   "word": "forest",
+   "pos": "n.",
+   "gloss_zh": "森林",
+   "example_en": "We went for a hike in the forest yesterday.",
+   "example_zh": "我們昨天去森林裡遠足了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 6,
+   "word": "fox",
+   "pos": "n.",
+   "gloss_zh": "狐狸",
+   "example_en": "The fox darted into the bushes when it saw us.",
+   "example_zh": "當它看到我們時，狐狸跑進了灌木叢。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 7,
+   "word": "frog",
+   "pos": "n.",
+   "gloss_zh": "青蛙",
+   "example_en": "The sound of frogs croaking filled the night air.",
+   "example_zh": "青蛙的叫聲充滿了夜空。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 8,
+   "word": "goat",
+   "pos": "n.",
+   "gloss_zh": "山羊",
+   "example_en": "The goat nibbled on the grass in the meadow.",
+   "example_zh": "山羊在草地上咀嚼草。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 9,
+   "word": "goose",
+   "pos": "n.",
+   "gloss_zh": "鵝",
+   "example_en": "The mother goose led her goslings to the pond.",
+   "example_zh": "雌鵝帶著她的小雛鳥去了池塘。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 10,
+   "word": "grass",
+   "pos": "n.",
+   "gloss_zh": "青草",
+   "example_en": "The grass was soft and green under our feet.",
+   "example_zh": "草地在我們腳下柔軟而綠。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 11,
+   "word": "grow",
+   "pos": "v.",
+   "gloss_zh": "成長;種植",
+   "example_en": "Plants need sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 12,
+   "word": "hen",
+   "pos": "n.",
+   "gloss_zh": "母雞",
+   "example_en": "The hen laid an egg every morning.",
+   "example_zh": "母雞每天早上下蛋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 13,
+   "word": "hill",
+   "pos": "n.",
+   "gloss_zh": "小山坡",
+   "example_en": "We climbed to the top of the hill for a better view.",
+   "example_zh": "我們爬到山頂上，以便欣賞更好的景色。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 14,
+   "word": "hippo",
+   "pos": "n.",
+   "gloss_zh": "河馬",
+   "example_en": "The hippo submerged itself in the river to keep cool.",
+   "example_zh": "河馬浸泡在河裡，以保持涼爽。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U14",
+   "n": 15,
+   "word": "horse",
+   "pos": "n.",
+   "gloss_zh": "馬",
+   "example_en": "The horse galloped across the open field.",
+   "example_zh": "馬在開闊的田野上飛奔。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 1,
+   "word": "ice",
+   "pos": "n.",
+   "gloss_zh": "冰",
+   "example_en": "The ice in my drink has melted.",
+   "example_zh": "我的飲料裡的冰已經融化了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 2,
+   "word": "insect",
+   "pos": "n.",
+   "gloss_zh": "昆蟲",
+   "example_en": "Insects play an important role in pollinating flowers.",
+   "example_zh": "昆蟲在授粉花朵中發揮著重要作用。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 3,
+   "word": "island",
+   "pos": "n.",
+   "gloss_zh": "島嶼",
+   "example_en": "We went snorkeling around the coral reef near the island.",
+   "example_zh": "我們在島附近的珊瑚礁周圍浮潛。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 4,
+   "word": "kangaroo",
+   "pos": "n.",
+   "gloss_zh": "袋鼠",
+   "example_en": "Kangaroos are native to Australia.",
+   "example_zh": "袋鼠是澳大利亞的特有動物。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 5,
+   "word": "kitten",
+   "pos": "n.",
+   "gloss_zh": "小貓",
+   "example_en": "The kitten played with a ball of yarn.",
+   "example_zh": "小貓和一團毛線玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 6,
+   "word": "koala",
+   "pos": "n.",
+   "gloss_zh": "無尾熊",
+   "example_en": "Koalas sleep for up to 18 hours a day.",
+   "example_zh": "考拉每天睡覺時間長達18個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 7,
+   "word": "lake",
+   "pos": "n.",
+   "gloss_zh": "湖",
+   "example_en": "We went boating on the lake last weekend.",
+   "example_zh": "上個週末我們在湖上划船。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 8,
+   "word": "lamb",
+   "pos": "n.",
+   "gloss_zh": "小羊",
+   "example_en": "We had roast lamb for dinner last night.",
+   "example_zh": "昨晚我們吃了烤羊肉。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 9,
+   "word": "land",
+   "pos": "n.",
+   "gloss_zh": "陸地",
+   "example_en": "The airplane landed safely at the airport.",
+   "example_zh": "飛機在機場安全降落。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 10,
+   "word": "leaf",
+   "pos": "n.",
+   "gloss_zh": "樹葉",
+   "example_en": "The tree's leaves rustled in the breeze.",
+   "example_zh": "樹葉在微風中沙沙作響。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 11,
+   "word": "lion",
+   "pos": "n.",
+   "gloss_zh": "獅子",
+   "example_en": "The lion roared loudly in the jungle.",
+   "example_zh": "獅子在叢林中大聲吼叫。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 12,
+   "word": "male",
+   "pos": "n.",
+   "gloss_zh": "雄性動物",
+   "example_en": "The male peacock displays his colorful feathers.",
+   "example_zh": "雄孔雀展示著它多彩的羽毛。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 13,
+   "word": "monkey",
+   "pos": "n.",
+   "gloss_zh": "猴子",
+   "example_en": "The monkey swung from branch to branch in the trees.",
+   "example_zh": "猴子在樹上的枝條間搖擺著。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 14,
+   "word": "moon",
+   "pos": "n.",
+   "gloss_zh": "月亮",
+   "example_en": "The moon shone brightly in the night sky.",
+   "example_zh": "月亮在夜空中照耀著。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 15,
+   "word": "mosquito",
+   "pos": "n.",
+   "gloss_zh": "蚊子",
+   "example_en": "I got bitten by a mosquito while camping.",
+   "example_zh": "我在露營時被蚊子叮咬了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 16,
+   "word": "mountain",
+   "pos": "n.",
+   "gloss_zh": "山",
+   "example_en": "We climbed to the top of the mountain to watch the sunrise.",
+   "example_zh": "我們爬到山頂上觀看日出。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 17,
+   "word": "mouse",
+   "pos": "n.",
+   "gloss_zh": "老鼠;滑鼠",
+   "example_en": "There was a mouse scurrying across the kitchen floor.",
+   "example_zh": "有一隻老鼠在廚房地板上躥動。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 18,
+   "word": "mud",
+   "pos": "n.",
+   "gloss_zh": "泥漿;泥巴",
+   "example_en": "The children played in the mud after the rain.",
+   "example_zh": "雨後孩子們在泥濘中玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 19,
+   "word": "natural",
+   "pos": "adj.",
+   "gloss_zh": "自然的",
+   "example_en": "It's important to use natural ingredients in cooking.",
+   "example_zh": "烹飪中使用天然食材很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 20,
+   "word": "nature",
+   "pos": "n.",
+   "gloss_zh": "大自然;性質",
+   "example_en": "Nature has a way of healing and rejuvenating the soul.",
+   "example_zh": "自然有治癒和恢復靈魂的方式。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U15",
+   "n": 21,
+   "word": "nest",
+   "pos": "n.",
+   "gloss_zh": "巢",
+   "example_en": "The birds built a nest in the tree outside our window.",
+   "example_zh": "鳥兒在我們窗外的樹上築巢。",
+   "used": true
   }
  ]
 }

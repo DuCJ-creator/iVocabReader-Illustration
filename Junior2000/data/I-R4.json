@@ -406,7 +406,10 @@
    "word": "go",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "去"
+   "gloss_zh": "去",
+   "example_en": "I need to go to the store to buy groceries.",
+   "example_zh": "我需要去商店買食品。",
+   "n": 5
   },
   {
    "para": 0,
@@ -416,7 +419,10 @@
    "word": "gather",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "聚集"
+   "gloss_zh": "聚集",
+   "example_en": "Let's gather all the necessary materials.",
+   "example_zh": "讓我們收集所有必要的材料。",
+   "n": 2
   },
   {
    "para": 0,
@@ -426,7 +432,10 @@
    "word": "improve",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "改善"
+   "gloss_zh": "改善",
+   "example_en": "She wants to improve her English skills.",
+   "example_zh": "她想提高她的英語水平。",
+   "n": 3
   },
   {
    "para": 0,
@@ -436,7 +445,10 @@
    "word": "get",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "得到"
+   "gloss_zh": "得到",
+   "example_en": "I'll get the book for you from the library.",
+   "example_zh": "我會從圖書館為你取書。",
+   "n": 3
   },
   {
    "para": 0,
@@ -446,7 +458,10 @@
    "word": "meet",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "遇見"
+   "gloss_zh": "遇見",
+   "example_en": "Let's meet for coffee tomorrow.",
+   "example_zh": "我們明天見面喝咖啡吧。",
+   "n": 5
   },
   {
    "para": 0,
@@ -456,7 +471,10 @@
    "word": "own",
    "pos": "v./n.",
    "unit_id": "I-U19",
-   "gloss_zh": "擁有;自己"
+   "gloss_zh": "擁有;自己",
+   "example_en": "She owns a beautiful house by the beach.",
+   "example_zh": "她在海灘邊擁有一座美麗的房子。",
+   "n": 18
   },
   {
    "para": 0,
@@ -466,7 +484,10 @@
    "word": "have",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "有;擁有"
+   "gloss_zh": "有;擁有",
+   "example_en": "I have a lot of work to do today.",
+   "example_zh": "我今天有很多工作要做。",
+   "n": 14
   },
   {
    "para": 0,
@@ -476,7 +497,10 @@
    "word": "open",
    "pos": "v./adj.",
    "unit_id": "I-U19",
-   "gloss_zh": "打開;開放的;開著的"
+   "gloss_zh": "打開;開放的;開著的",
+   "example_en": "The door is open.",
+   "example_zh": "門是敞開的。",
+   "n": 17
   },
   {
    "para": 1,
@@ -486,7 +510,10 @@
    "word": "leave",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "離開"
+   "gloss_zh": "離開",
+   "example_en": "Don't leave your belongings unattended.",
+   "example_zh": "不要把你的物品無人看管。",
+   "n": 10
   },
   {
    "para": 1,
@@ -496,7 +523,10 @@
    "word": "prepare",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "準備"
+   "gloss_zh": "準備",
+   "example_en": "Let's prepare dinner together.",
+   "example_zh": "讓我們一起準備晚餐。",
+   "n": 9
   },
   {
    "para": 1,
@@ -506,7 +536,10 @@
    "word": "need",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "需要"
+   "gloss_zh": "需要",
+   "example_en": "I need your help with this project.",
+   "example_zh": "我需要你幫忙這個項目。",
+   "n": 10
   },
   {
    "para": 1,
@@ -516,7 +549,10 @@
    "word": "include",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "包含"
+   "gloss_zh": "包含",
+   "example_en": "Does the price include taxes?",
+   "example_zh": "這個價格包括稅款嗎？",
+   "n": 4
   },
   {
    "para": 1,
@@ -526,7 +562,10 @@
    "word": "print",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "印刷"
+   "gloss_zh": "印刷",
+   "example_en": "Can you print this document for me?",
+   "example_zh": "你能給我列印這份文件嗎？",
+   "n": 10
   },
   {
    "para": 1,
@@ -536,7 +575,10 @@
    "word": "lose",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "失去;喪失"
+   "gloss_zh": "失去;喪失",
+   "example_en": "I always lose my keys.",
+   "example_zh": "我總是丟了我的鑰匙。",
+   "n": 17
   },
   {
    "para": 1,
@@ -546,7 +588,10 @@
    "word": "omit",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "省略;刪去"
+   "gloss_zh": "省略;刪去",
+   "example_en": "Please don't omit any details from your report.",
+   "example_zh": "請不要在你的報告中遺漏任何細節。",
+   "n": 16
   },
   {
    "para": 1,
@@ -556,7 +601,10 @@
    "word": "lie",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "說謊"
+   "gloss_zh": "說謊",
+   "example_en": "She lied about her age.",
+   "example_zh": "她對自己的年齡說謊。",
+   "n": 13
   },
   {
    "para": 1,
@@ -566,7 +614,10 @@
    "word": "kill",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "殺害"
+   "gloss_zh": "殺害",
+   "example_en": "He accidentally killed the spider.",
+   "example_zh": "他不小心殺死了蜘蛛。",
+   "n": 3
   },
   {
    "para": 1,
@@ -576,7 +627,10 @@
    "word": "punish",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "處罰"
+   "gloss_zh": "處罰",
+   "example_en": "He was punished for breaking the rules.",
+   "example_zh": "他因為違反規則而受到懲罰。",
+   "n": 17
   },
   {
    "para": 1,
@@ -586,7 +640,10 @@
    "word": "promise",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "承諾"
+   "gloss_zh": "承諾",
+   "example_en": "He promised to come to my birthday party.",
+   "example_zh": "他答應來參加我的生日派對。",
+   "n": 12
   },
   {
    "para": 1,
@@ -596,7 +653,10 @@
    "word": "obey",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "服從"
+   "gloss_zh": "服從",
+   "example_en": "Children should learn to obey their parents.",
+   "example_zh": "孩子們應該學會聽從父母的話。",
+   "n": 13
   },
   {
    "para": 1,
@@ -606,7 +666,10 @@
    "word": "ignore",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "忽視"
+   "gloss_zh": "忽視",
+   "example_en": "Don't ignore your responsibilities.",
+   "example_zh": "不要忽視你的責任。",
+   "n": 1
   },
   {
    "para": 1,
@@ -616,7 +679,10 @@
    "word": "practice",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "練習"
+   "gloss_zh": "練習",
+   "example_en": "You need to practice your guitar every day.",
+   "example_zh": "你需要每天練習你的吉他。",
+   "n": 6
   },
   {
    "para": 1,
@@ -626,7 +692,10 @@
    "word": "miss",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "錯過"
+   "gloss_zh": "錯過",
+   "example_en": "I miss my family when I'm away.",
+   "example_zh": "我離開時想念我的家人。",
+   "n": 7
   },
   {
    "para": 1,
@@ -636,7 +705,10 @@
    "word": "invite",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "邀請;招待"
+   "gloss_zh": "邀請;招待",
+   "example_en": "They invited me to their wedding.",
+   "example_zh": "他們邀請我去參加他們的婚禮。",
+   "n": 11
   },
   {
    "para": 1,
@@ -646,7 +718,10 @@
    "word": "join",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "加入;連結"
+   "gloss_zh": "加入;連結",
+   "example_en": "Would you like to join us for dinner?",
+   "example_zh": "你願意和我們一起吃晚餐嗎？",
+   "n": 12
   },
   {
    "para": 2,
@@ -656,7 +731,10 @@
    "word": "introduce",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "介紹"
+   "gloss_zh": "介紹",
+   "example_en": "Let me introduce you to my friend.",
+   "example_zh": "讓我向你介紹我的朋友。",
+   "n": 9
   },
   {
    "para": 2,
@@ -666,7 +744,10 @@
    "word": "guide",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "引導"
+   "gloss_zh": "引導",
+   "example_en": "He will guide you through the process.",
+   "example_zh": "他會指導你完成這個過程。",
+   "n": 9
   },
   {
    "para": 2,
@@ -676,7 +757,10 @@
    "word": "pardon",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "原諒;寬恕"
+   "gloss_zh": "原諒;寬恕",
+   "example_en": "Pardon me, could you repeat that?",
+   "example_zh": "對不起，你能重複一遍嗎？",
+   "n": 1
   },
   {
    "para": 2,
@@ -686,7 +770,10 @@
    "word": "mean",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "表示…的意思"
+   "gloss_zh": "表示…的意思",
+   "example_en": "What does this word mean?",
+   "example_zh": "這個詞是什麼意思？",
+   "n": 4
   },
   {
    "para": 2,
@@ -696,7 +783,10 @@
    "word": "limit",
    "pos": "v./n.",
    "unit_id": "I-U18",
-   "gloss_zh": "限制;限度"
+   "gloss_zh": "限制;限度",
+   "example_en": "There's a limit to how much you can spend.",
+   "example_zh": "你能花多少錢有一個限制。",
+   "n": 15
   },
   {
    "para": 2,
@@ -706,7 +796,10 @@
    "word": "greet",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "問候;迎接"
+   "gloss_zh": "問候;迎接",
+   "example_en": "She greeted him warmly at the door.",
+   "example_zh": "她在門口熱情地迎接了他。",
+   "n": 6
   },
   {
    "para": 2,
@@ -716,7 +809,10 @@
    "word": "hug",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "擁抱"
+   "gloss_zh": "擁抱",
+   "example_en": "She hugged her friend tightly.",
+   "example_zh": "她緊緊地擁抱了她的朋友。",
+   "n": 21
   },
   {
    "para": 2,
@@ -726,7 +822,10 @@
    "word": "lock",
    "pos": "v./n.",
    "unit_id": "I-U18",
-   "gloss_zh": "鎖住;鎖"
+   "gloss_zh": "鎖住;鎖",
+   "example_en": "Don't forget to lock the door when you leave.",
+   "example_zh": "離開時別忘了鎖門。",
+   "n": 16
   },
   {
    "para": 2,
@@ -736,7 +835,10 @@
    "word": "hope",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "希望"
+   "gloss_zh": "希望",
+   "example_en": "I hope everything goes well for you.",
+   "example_zh": "我希望一切都會順利。",
+   "n": 20
   },
   {
    "para": 2,
@@ -746,7 +848,10 @@
    "word": "guess",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "猜測"
+   "gloss_zh": "猜測",
+   "example_en": "Can you guess what he's thinking?",
+   "example_zh": "你能猜到他在想什麼嗎？",
+   "n": 8
   },
   {
    "para": 2,
@@ -756,7 +861,10 @@
    "word": "mind",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "留意;介意"
+   "gloss_zh": "留意;介意",
+   "example_en": "Do you mind if I open the window?",
+   "example_zh": "我打開窗戶你介意嗎？",
+   "n": 6
   },
   {
    "para": 2,
@@ -766,7 +874,10 @@
    "word": "keep",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "保持;保留"
+   "gloss_zh": "保持;保留",
+   "example_en": "Please keep this secret between us.",
+   "example_zh": "請把這個秘密放在我們之間。",
+   "n": 1
   },
   {
    "para": 3,
@@ -776,7 +887,10 @@
    "word": "notice",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "注意到;告知"
+   "gloss_zh": "注意到;告知",
+   "example_en": "Did you notice anything strange?",
+   "example_zh": "你有沒有注意到任何奇怪的地方？",
+   "n": 12
   },
   {
    "para": 3,
@@ -786,7 +900,10 @@
    "word": "hop",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "跳過;躍過"
+   "gloss_zh": "跳過;躍過",
+   "example_en": "The rabbit likes to hop around in the garden.",
+   "example_zh": "兔子喜歡在花園裡跳來跳去。",
+   "n": 19
   },
   {
    "para": 3,
@@ -796,7 +913,10 @@
    "word": "jump",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "跳"
+   "gloss_zh": "跳",
+   "example_en": "The cat jumped onto the table.",
+   "example_zh": "貓跳到了桌子上。",
+   "n": 13
   },
   {
    "para": 3,
@@ -806,7 +926,10 @@
    "word": "kick",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "踢"
+   "gloss_zh": "踢",
+   "example_en": "He kicked the ball into the goal.",
+   "example_zh": "他將球踢進了球門。",
+   "n": 2
   },
   {
    "para": 3,
@@ -816,7 +939,10 @@
    "word": "pause",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "暫停;中斷"
+   "gloss_zh": "暫停;中斷",
+   "example_en": "Let's pause for a moment and think about this.",
+   "example_zh": "讓我們停下來想一想這件事。",
+   "n": 3
   },
   {
    "para": 3,
@@ -826,7 +952,10 @@
    "word": "knock",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "敲;擊;打"
+   "gloss_zh": "敲;擊;打",
+   "example_en": "Someone knocked on the door.",
+   "example_zh": "有人敲了門。",
+   "n": 4
   },
   {
    "para": 3,
@@ -836,7 +965,10 @@
    "word": "hide",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "把…藏起來"
+   "gloss_zh": "把…藏起來",
+   "example_en": "He likes to hide behind the curtains and scare people.",
+   "example_zh": "他喜歡藏在窗簾後面嚇人。",
+   "n": 16
   },
   {
    "para": 3,
@@ -846,7 +978,10 @@
    "word": "lay",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "放置;產卵"
+   "gloss_zh": "放置;產卵",
+   "example_en": "Please lay the table for dinner.",
+   "example_zh": "請為晚餐擺好桌子。",
+   "n": 8
   },
   {
    "para": 3,
@@ -856,7 +991,10 @@
    "word": "indicate",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "指出"
+   "gloss_zh": "指出",
+   "example_en": "The sign indicates the way to the beach.",
+   "example_zh": "標誌指示著去海灘的路。",
+   "n": 6
   },
   {
    "para": 3,
@@ -866,7 +1004,10 @@
    "word": "help",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "幫助"
+   "gloss_zh": "幫助",
+   "example_en": "Can you help me move this table?",
+   "example_zh": "你能幫我搬這張桌子嗎？",
+   "n": 15
   },
   {
    "para": 4,
@@ -876,7 +1017,10 @@
    "word": "know",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "知道"
+   "gloss_zh": "知道",
+   "example_en": "I know the answer to that question.",
+   "example_zh": "我知道那個問題的答案。",
+   "n": 5
   },
   {
    "para": 4,
@@ -886,7 +1030,10 @@
    "word": "insist",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "堅持"
+   "gloss_zh": "堅持",
+   "example_en": "She insists on doing things her own way.",
+   "example_zh": "她堅持按照她自己的方式做事。",
+   "n": 7
   },
   {
    "para": 4,
@@ -896,7 +1043,10 @@
    "word": "produce",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "製造;出產"
+   "gloss_zh": "製造;出產",
+   "example_en": "This factory produces cars.",
+   "example_zh": "這家工廠生產汽車。",
+   "n": 11
   },
   {
    "para": 4,
@@ -906,7 +1056,10 @@
    "word": "provide",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "提供;供給"
+   "gloss_zh": "提供;供給",
+   "example_en": "The hotel will provide towels for guests.",
+   "example_zh": "酒店會為客人提供毛巾。",
+   "n": 14
   },
   {
    "para": 4,
@@ -916,7 +1069,10 @@
    "word": "protect",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "保護"
+   "gloss_zh": "保護",
+   "example_en": "It's important to protect the environment.",
+   "example_zh": "保護環境很重要。",
+   "n": 13
   },
   {
    "para": 4,
@@ -926,7 +1082,10 @@
    "word": "match",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "相配"
+   "gloss_zh": "相配",
+   "example_en": "The curtains match the sofa perfectly.",
+   "example_zh": "窗簾與沙發完美匹配。",
+   "n": 3
   },
   {
    "para": 4,
@@ -936,7 +1095,10 @@
    "word": "master",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "精通"
+   "gloss_zh": "精通",
+   "example_en": "It takes years to master a skill.",
+   "example_zh": "掌握一項技能需要幾年時間。",
+   "n": 2
   },
   {
    "para": 4,
@@ -946,7 +1108,10 @@
    "word": "increase",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "增加"
+   "gloss_zh": "增加",
+   "example_en": "The price of oil has increased recently.",
+   "example_zh": "油價最近有所上漲。",
+   "n": 5
   },
   {
    "para": 4,
@@ -956,7 +1121,10 @@
    "word": "hold",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "舉行;抓住"
+   "gloss_zh": "舉行;抓住",
+   "example_en": "Please hold the door open for me.",
+   "example_zh": "請為我把門打開。",
+   "n": 18
   },
   {
    "para": 5,
@@ -966,7 +1134,10 @@
    "word": "lead",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "領導"
+   "gloss_zh": "領導",
+   "example_en": "She will lead the team to victory.",
+   "example_zh": "她將帶領團隊取得勝利。",
+   "n": 9
   },
   {
    "para": 5,
@@ -976,7 +1147,10 @@
    "word": "move",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "行動;移動"
+   "gloss_zh": "行動;移動",
+   "example_en": "It's hard to move heavy furniture alone.",
+   "example_zh": "獨自搬動重家具很難。",
+   "n": 9
   },
   {
    "para": 5,
@@ -986,7 +1160,10 @@
    "word": "guard",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "保衛;看守"
+   "gloss_zh": "保衛;看守",
+   "example_en": "Security guards patrol the building at night.",
+   "example_zh": "保安在夜間巡邏建築物。",
+   "n": 7
   },
   {
    "para": 5,
@@ -996,7 +1173,10 @@
    "word": "hang",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "把…掛起"
+   "gloss_zh": "把…掛起",
+   "example_en": "Hang your coat on the hook, please.",
+   "example_zh": "請把你的外套掛在掛鉤上。",
+   "n": 12
   },
   {
    "para": 6,
@@ -1006,7 +1186,10 @@
    "word": "pick",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "摘取;挑選"
+   "gloss_zh": "摘取;挑選",
+   "example_en": "He picked up the pen from the floor.",
+   "example_zh": "他從地板上撿起筆。",
+   "n": 4
   },
   {
    "para": 6,
@@ -1016,7 +1199,10 @@
    "word": "object",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "反對"
+   "gloss_zh": "反對",
+   "example_en": "She objected to the proposal.",
+   "example_zh": "她反對這個提議。",
+   "n": 14
   },
   {
    "para": 6,
@@ -1026,7 +1212,10 @@
    "word": "let",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "讓"
+   "gloss_zh": "讓",
+   "example_en": "Let me know if you need any help.",
+   "example_zh": "如果你需要幫助，告訴我。",
+   "n": 12
   },
   {
    "para": 6,
@@ -1036,7 +1225,10 @@
    "word": "hit",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "打擊;襲擊"
+   "gloss_zh": "打擊;襲擊",
+   "example_en": "He hit the ball with all his might.",
+   "example_zh": "他全力擊打了這個球。",
+   "n": 17
   },
   {
    "para": 6,
@@ -1046,7 +1238,10 @@
    "word": "laugh",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "笑"
+   "gloss_zh": "笑",
+   "example_en": "The joke made everyone laugh.",
+   "example_zh": "這個笑話讓每個人都笑了。",
+   "n": 7
   },
   {
    "para": 6,
@@ -1056,7 +1251,10 @@
    "word": "make",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "製做;泡(茶)"
+   "gloss_zh": "製做;泡(茶)",
+   "example_en": "Can you make a cake for the party?",
+   "example_zh": "你能為派對做個蛋糕嗎？",
+   "n": 1
   },
   {
    "para": 6,
@@ -1066,7 +1264,10 @@
    "word": "pull",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "拉回;推著"
+   "gloss_zh": "拉回;推著",
+   "example_en": "He pulled the rope with all his strength.",
+   "example_zh": "他用盡全力拉著繩子。",
+   "n": 15
   },
   {
    "para": 6,
@@ -1076,7 +1277,10 @@
    "word": "offer",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "提供"
+   "gloss_zh": "提供",
+   "example_en": "Can I offer you some advice?",
+   "example_zh": "我能給你一些建議嗎？",
+   "n": 15
   },
   {
    "para": 6,
@@ -1086,7 +1290,10 @@
    "word": "lend",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "借(出)"
+   "gloss_zh": "借(出)",
+   "example_en": "Can you lend me your pen for a moment?",
+   "example_zh": "你能借給我你的筆嗎？",
+   "n": 11
   },
   {
    "para": 6,
@@ -1096,7 +1303,10 @@
    "word": "please",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "取悅;請"
+   "gloss_zh": "取悅;請",
+   "example_en": "Could you please turn off the lights?",
+   "example_zh": "你能請關燈嗎？",
+   "n": 5
   },
   {
    "para": 6,
@@ -1106,7 +1316,10 @@
    "word": "praise",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "讚美"
+   "gloss_zh": "讚美",
+   "example_en": "She praised him for his hard work.",
+   "example_zh": "她讚揚他的辛勤工作。",
+   "n": 7
   },
   {
    "para": 7,
@@ -1116,7 +1329,10 @@
    "word": "imagine",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "想像"
+   "gloss_zh": "想像",
+   "example_en": "Can you imagine living on another planet?",
+   "example_zh": "你能想像在另一個星球上生活嗎？",
+   "n": 2
   },
   {
    "para": 7,
@@ -1126,7 +1342,10 @@
    "word": "invent",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "發明"
+   "gloss_zh": "發明",
+   "example_en": "He hopes to invent something revolutionary.",
+   "example_zh": "他希望發明一些革命性的東西。",
+   "n": 10
   },
   {
    "para": 7,
@@ -1136,7 +1355,10 @@
    "word": "mix",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "混合"
+   "gloss_zh": "混合",
+   "example_en": "Mix the ingredients together in a bowl.",
+   "example_zh": "在碗裡將材料混合在一起。",
+   "n": 8
   },
   {
    "para": 7,
@@ -1146,7 +1368,10 @@
    "word": "puzzle",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "使困惑"
+   "gloss_zh": "使困惑",
+   "example_en": "His behavior puzzled me.",
+   "example_zh": "他的行為讓我感到困惑。",
+   "n": 20
   },
   {
    "para": 7,
@@ -1156,7 +1381,10 @@
    "word": "hunt",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "狩獵"
+   "gloss_zh": "狩獵",
+   "example_en": "They went out to hunt for treasure.",
+   "example_zh": "他們出去尋找寶藏。",
+   "n": 22
   },
   {
    "para": 7,
@@ -1166,7 +1394,10 @@
    "word": "lack",
    "pos": "v./n.",
    "unit_id": "I-U18",
-   "gloss_zh": "缺乏"
+   "gloss_zh": "缺乏",
+   "example_en": "The team lacks experience in this area.",
+   "example_zh": "這個團隊在這個領域缺乏經驗。",
+   "n": 6
   },
   {
    "para": 8,
@@ -1176,7 +1407,10 @@
    "word": "pass",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "通過"
+   "gloss_zh": "通過",
+   "example_en": "Can you pass the salt, please?",
+   "example_zh": "你能請過鹽嗎？",
+   "n": 2
   },
   {
    "para": 8,
@@ -1186,7 +1420,10 @@
    "word": "lift",
    "pos": "v.",
    "unit_id": "I-U18",
-   "gloss_zh": "舉起"
+   "gloss_zh": "舉起",
+   "example_en": "Can you lift this box for me?",
+   "example_zh": "你能幫我把這個箱子抬起來嗎？",
+   "n": 14
   },
   {
    "para": 8,
@@ -1196,7 +1433,10 @@
    "word": "push",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "推;推動"
+   "gloss_zh": "推;推動",
+   "example_en": "Push the door to open it.",
+   "example_zh": "推開門。",
+   "n": 18
   },
   {
    "para": 8,
@@ -1206,7 +1446,10 @@
    "word": "hammer",
    "pos": "v./n.",
    "unit_id": "I-U16",
-   "gloss_zh": "敲打;鎚子"
+   "gloss_zh": "敲打;鎚子",
+   "example_en": "He hammered the nail into the wall.",
+   "example_zh": "他把釘子錘進了牆裡。",
+   "n": 10
   },
   {
    "para": 8,
@@ -1216,7 +1459,10 @@
    "word": "handle",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "處理;控制"
+   "gloss_zh": "處理;控制",
+   "example_en": "She knows how to handle difficult situations.",
+   "example_zh": "她知道如何處理困難情況。",
+   "n": 11
   },
   {
    "para": 8,
@@ -1226,7 +1472,10 @@
    "word": "pump",
    "pos": "v./n.",
    "unit_id": "I-U20",
-   "gloss_zh": "抽送;打氣筒;抽水機"
+   "gloss_zh": "抽送;打氣筒;抽水機",
+   "example_en": "You need to pump up the bicycle tires.",
+   "example_zh": "你需要給自行車輪子打氣。",
+   "n": 16
   },
   {
    "para": 8,
@@ -1236,7 +1485,10 @@
    "word": "put",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "投入;放置"
+   "gloss_zh": "投入;放置",
+   "example_en": "Put the books on the shelf, please.",
+   "example_zh": "請把書放在書架上。",
+   "n": 19
   },
   {
    "para": 9,
@@ -1246,7 +1498,10 @@
    "word": "hurry",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "急忙;倉促"
+   "gloss_zh": "急忙;倉促",
+   "example_en": "We need to hurry or we'll be late.",
+   "example_zh": "我們需要趕快，否則就要遲到了。",
+   "n": 23
   },
   {
    "para": 9,
@@ -1256,7 +1511,10 @@
    "word": "nod",
    "pos": "v.",
    "unit_id": "I-U19",
-   "gloss_zh": "點頭"
+   "gloss_zh": "點頭",
+   "example_en": "She nodded in agreement.",
+   "example_zh": "她點頭表示同意。",
+   "n": 11
   },
   {
    "para": 10,
@@ -1266,7 +1524,10 @@
    "word": "gain",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "獲得;贏得"
+   "gloss_zh": "獲得;贏得",
+   "example_en": "He hopes to gain experience from this internship.",
+   "example_zh": "他希望從這份實習中獲得經驗。",
+   "n": 1
   },
   {
    "para": 10,
@@ -1276,7 +1537,10 @@
    "word": "happen",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "發生"
+   "gloss_zh": "發生",
+   "example_en": "What happened at the meeting yesterday?",
+   "example_zh": "昨天的會議上發生了什麼事？",
+   "n": 13
   },
   {
    "para": 10,
@@ -1286,7 +1550,10 @@
    "word": "pray",
    "pos": "v.",
    "unit_id": "I-U20",
-   "gloss_zh": "祈禱;祈求"
+   "gloss_zh": "祈禱;祈求",
+   "example_en": "She prayed for good weather on her wedding day.",
+   "example_zh": "她祈禱她的婚禮那天天氣好。",
+   "n": 8
   },
   {
    "para": 10,
@@ -1296,7 +1563,10 @@
    "word": "give",
    "pos": "v.",
    "unit_id": "I-U16",
-   "gloss_zh": "送給;給"
+   "gloss_zh": "送給;給",
+   "example_en": "Can you give me a hand with this?",
+   "example_zh": "你能幫我一下嗎？",
+   "n": 4
   },
   {
    "para": 11,
@@ -1306,7 +1576,922 @@
    "word": "inspire",
    "pos": "v.",
    "unit_id": "I-U17",
-   "gloss_zh": "激勵"
+   "gloss_zh": "激勵",
+   "example_en": "Her courage inspired us all.",
+   "example_zh": "她的勇氣激勵了我們所有人。",
+   "n": 8
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "I-U16",
+   "n": 1,
+   "word": "gain",
+   "pos": "v.",
+   "gloss_zh": "獲得;贏得",
+   "example_en": "He hopes to gain experience from this internship.",
+   "example_zh": "他希望從這份實習中獲得經驗。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 2,
+   "word": "gather",
+   "pos": "v.",
+   "gloss_zh": "聚集",
+   "example_en": "Let's gather all the necessary materials.",
+   "example_zh": "讓我們收集所有必要的材料。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 3,
+   "word": "get",
+   "pos": "v.",
+   "gloss_zh": "得到",
+   "example_en": "I'll get the book for you from the library.",
+   "example_zh": "我會從圖書館為你取書。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 4,
+   "word": "give",
+   "pos": "v.",
+   "gloss_zh": "送給;給",
+   "example_en": "Can you give me a hand with this?",
+   "example_zh": "你能幫我一下嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 5,
+   "word": "go",
+   "pos": "v.",
+   "gloss_zh": "去",
+   "example_en": "I need to go to the store to buy groceries.",
+   "example_zh": "我需要去商店買食品。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 6,
+   "word": "greet",
+   "pos": "v.",
+   "gloss_zh": "問候;迎接",
+   "example_en": "She greeted him warmly at the door.",
+   "example_zh": "她在門口熱情地迎接了他。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 7,
+   "word": "guard",
+   "pos": "v.",
+   "gloss_zh": "保衛;看守",
+   "example_en": "Security guards patrol the building at night.",
+   "example_zh": "保安在夜間巡邏建築物。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 8,
+   "word": "guess",
+   "pos": "v.",
+   "gloss_zh": "猜測",
+   "example_en": "Can you guess what he's thinking?",
+   "example_zh": "你能猜到他在想什麼嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 9,
+   "word": "guide",
+   "pos": "v.",
+   "gloss_zh": "引導",
+   "example_en": "He will guide you through the process.",
+   "example_zh": "他會指導你完成這個過程。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 10,
+   "word": "hammer",
+   "pos": "v./n.",
+   "gloss_zh": "敲打;鎚子",
+   "example_en": "He hammered the nail into the wall.",
+   "example_zh": "他把釘子錘進了牆裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 11,
+   "word": "handle",
+   "pos": "v.",
+   "gloss_zh": "處理;控制",
+   "example_en": "She knows how to handle difficult situations.",
+   "example_zh": "她知道如何處理困難情況。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 12,
+   "word": "hang",
+   "pos": "v.",
+   "gloss_zh": "把…掛起",
+   "example_en": "Hang your coat on the hook, please.",
+   "example_zh": "請把你的外套掛在掛鉤上。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 13,
+   "word": "happen",
+   "pos": "v.",
+   "gloss_zh": "發生",
+   "example_en": "What happened at the meeting yesterday?",
+   "example_zh": "昨天的會議上發生了什麼事？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 14,
+   "word": "have",
+   "pos": "v.",
+   "gloss_zh": "有;擁有",
+   "example_en": "I have a lot of work to do today.",
+   "example_zh": "我今天有很多工作要做。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 15,
+   "word": "help",
+   "pos": "v.",
+   "gloss_zh": "幫助",
+   "example_en": "Can you help me move this table?",
+   "example_zh": "你能幫我搬這張桌子嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 16,
+   "word": "hide",
+   "pos": "v.",
+   "gloss_zh": "把…藏起來",
+   "example_en": "He likes to hide behind the curtains and scare people.",
+   "example_zh": "他喜歡藏在窗簾後面嚇人。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 17,
+   "word": "hit",
+   "pos": "v.",
+   "gloss_zh": "打擊;襲擊",
+   "example_en": "He hit the ball with all his might.",
+   "example_zh": "他全力擊打了這個球。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 18,
+   "word": "hold",
+   "pos": "v.",
+   "gloss_zh": "舉行;抓住",
+   "example_en": "Please hold the door open for me.",
+   "example_zh": "請為我把門打開。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 19,
+   "word": "hop",
+   "pos": "v.",
+   "gloss_zh": "跳過;躍過",
+   "example_en": "The rabbit likes to hop around in the garden.",
+   "example_zh": "兔子喜歡在花園裡跳來跳去。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 20,
+   "word": "hope",
+   "pos": "v.",
+   "gloss_zh": "希望",
+   "example_en": "I hope everything goes well for you.",
+   "example_zh": "我希望一切都會順利。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 21,
+   "word": "hug",
+   "pos": "v.",
+   "gloss_zh": "擁抱",
+   "example_en": "She hugged her friend tightly.",
+   "example_zh": "她緊緊地擁抱了她的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 22,
+   "word": "hunt",
+   "pos": "v.",
+   "gloss_zh": "狩獵",
+   "example_en": "They went out to hunt for treasure.",
+   "example_zh": "他們出去尋找寶藏。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U16",
+   "n": 23,
+   "word": "hurry",
+   "pos": "v.",
+   "gloss_zh": "急忙;倉促",
+   "example_en": "We need to hurry or we'll be late.",
+   "example_zh": "我們需要趕快，否則就要遲到了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 1,
+   "word": "ignore",
+   "pos": "v.",
+   "gloss_zh": "忽視",
+   "example_en": "Don't ignore your responsibilities.",
+   "example_zh": "不要忽視你的責任。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 2,
+   "word": "imagine",
+   "pos": "v.",
+   "gloss_zh": "想像",
+   "example_en": "Can you imagine living on another planet?",
+   "example_zh": "你能想像在另一個星球上生活嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 3,
+   "word": "improve",
+   "pos": "v.",
+   "gloss_zh": "改善",
+   "example_en": "She wants to improve her English skills.",
+   "example_zh": "她想提高她的英語水平。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 4,
+   "word": "include",
+   "pos": "v.",
+   "gloss_zh": "包含",
+   "example_en": "Does the price include taxes?",
+   "example_zh": "這個價格包括稅款嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 5,
+   "word": "increase",
+   "pos": "v.",
+   "gloss_zh": "增加",
+   "example_en": "The price of oil has increased recently.",
+   "example_zh": "油價最近有所上漲。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 6,
+   "word": "indicate",
+   "pos": "v.",
+   "gloss_zh": "指出",
+   "example_en": "The sign indicates the way to the beach.",
+   "example_zh": "標誌指示著去海灘的路。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 7,
+   "word": "insist",
+   "pos": "v.",
+   "gloss_zh": "堅持",
+   "example_en": "She insists on doing things her own way.",
+   "example_zh": "她堅持按照她自己的方式做事。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 8,
+   "word": "inspire",
+   "pos": "v.",
+   "gloss_zh": "激勵",
+   "example_en": "Her courage inspired us all.",
+   "example_zh": "她的勇氣激勵了我們所有人。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 9,
+   "word": "introduce",
+   "pos": "v.",
+   "gloss_zh": "介紹",
+   "example_en": "Let me introduce you to my friend.",
+   "example_zh": "讓我向你介紹我的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 10,
+   "word": "invent",
+   "pos": "v.",
+   "gloss_zh": "發明",
+   "example_en": "He hopes to invent something revolutionary.",
+   "example_zh": "他希望發明一些革命性的東西。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 11,
+   "word": "invite",
+   "pos": "v.",
+   "gloss_zh": "邀請;招待",
+   "example_en": "They invited me to their wedding.",
+   "example_zh": "他們邀請我去參加他們的婚禮。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 12,
+   "word": "join",
+   "pos": "v.",
+   "gloss_zh": "加入;連結",
+   "example_en": "Would you like to join us for dinner?",
+   "example_zh": "你願意和我們一起吃晚餐嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U17",
+   "n": 13,
+   "word": "jump",
+   "pos": "v.",
+   "gloss_zh": "跳",
+   "example_en": "The cat jumped onto the table.",
+   "example_zh": "貓跳到了桌子上。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 1,
+   "word": "keep",
+   "pos": "v.",
+   "gloss_zh": "保持;保留",
+   "example_en": "Please keep this secret between us.",
+   "example_zh": "請把這個秘密放在我們之間。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 2,
+   "word": "kick",
+   "pos": "v.",
+   "gloss_zh": "踢",
+   "example_en": "He kicked the ball into the goal.",
+   "example_zh": "他將球踢進了球門。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 3,
+   "word": "kill",
+   "pos": "v.",
+   "gloss_zh": "殺害",
+   "example_en": "He accidentally killed the spider.",
+   "example_zh": "他不小心殺死了蜘蛛。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 4,
+   "word": "knock",
+   "pos": "v.",
+   "gloss_zh": "敲;擊;打",
+   "example_en": "Someone knocked on the door.",
+   "example_zh": "有人敲了門。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 5,
+   "word": "know",
+   "pos": "v.",
+   "gloss_zh": "知道",
+   "example_en": "I know the answer to that question.",
+   "example_zh": "我知道那個問題的答案。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 6,
+   "word": "lack",
+   "pos": "v./n.",
+   "gloss_zh": "缺乏",
+   "example_en": "The team lacks experience in this area.",
+   "example_zh": "這個團隊在這個領域缺乏經驗。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 7,
+   "word": "laugh",
+   "pos": "v.",
+   "gloss_zh": "笑",
+   "example_en": "The joke made everyone laugh.",
+   "example_zh": "這個笑話讓每個人都笑了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 8,
+   "word": "lay",
+   "pos": "v.",
+   "gloss_zh": "放置;產卵",
+   "example_en": "Please lay the table for dinner.",
+   "example_zh": "請為晚餐擺好桌子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 9,
+   "word": "lead",
+   "pos": "v.",
+   "gloss_zh": "領導",
+   "example_en": "She will lead the team to victory.",
+   "example_zh": "她將帶領團隊取得勝利。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 10,
+   "word": "leave",
+   "pos": "v.",
+   "gloss_zh": "離開",
+   "example_en": "Don't leave your belongings unattended.",
+   "example_zh": "不要把你的物品無人看管。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 11,
+   "word": "lend",
+   "pos": "v.",
+   "gloss_zh": "借(出)",
+   "example_en": "Can you lend me your pen for a moment?",
+   "example_zh": "你能借給我你的筆嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 12,
+   "word": "let",
+   "pos": "v.",
+   "gloss_zh": "讓",
+   "example_en": "Let me know if you need any help.",
+   "example_zh": "如果你需要幫助，告訴我。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 13,
+   "word": "lie",
+   "pos": "v.",
+   "gloss_zh": "說謊",
+   "example_en": "She lied about her age.",
+   "example_zh": "她對自己的年齡說謊。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 14,
+   "word": "lift",
+   "pos": "v.",
+   "gloss_zh": "舉起",
+   "example_en": "Can you lift this box for me?",
+   "example_zh": "你能幫我把這個箱子抬起來嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 15,
+   "word": "limit",
+   "pos": "v./n.",
+   "gloss_zh": "限制;限度",
+   "example_en": "There's a limit to how much you can spend.",
+   "example_zh": "你能花多少錢有一個限制。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 16,
+   "word": "lock",
+   "pos": "v./n.",
+   "gloss_zh": "鎖住;鎖",
+   "example_en": "Don't forget to lock the door when you leave.",
+   "example_zh": "離開時別忘了鎖門。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U18",
+   "n": 17,
+   "word": "lose",
+   "pos": "v.",
+   "gloss_zh": "失去;喪失",
+   "example_en": "I always lose my keys.",
+   "example_zh": "我總是丟了我的鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 1,
+   "word": "make",
+   "pos": "v.",
+   "gloss_zh": "製做;泡(茶)",
+   "example_en": "Can you make a cake for the party?",
+   "example_zh": "你能為派對做個蛋糕嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 2,
+   "word": "master",
+   "pos": "v.",
+   "gloss_zh": "精通",
+   "example_en": "It takes years to master a skill.",
+   "example_zh": "掌握一項技能需要幾年時間。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 3,
+   "word": "match",
+   "pos": "v.",
+   "gloss_zh": "相配",
+   "example_en": "The curtains match the sofa perfectly.",
+   "example_zh": "窗簾與沙發完美匹配。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 4,
+   "word": "mean",
+   "pos": "v.",
+   "gloss_zh": "表示…的意思",
+   "example_en": "What does this word mean?",
+   "example_zh": "這個詞是什麼意思？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 5,
+   "word": "meet",
+   "pos": "v.",
+   "gloss_zh": "遇見",
+   "example_en": "Let's meet for coffee tomorrow.",
+   "example_zh": "我們明天見面喝咖啡吧。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 6,
+   "word": "mind",
+   "pos": "v.",
+   "gloss_zh": "留意;介意",
+   "example_en": "Do you mind if I open the window?",
+   "example_zh": "我打開窗戶你介意嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 7,
+   "word": "miss",
+   "pos": "v.",
+   "gloss_zh": "錯過",
+   "example_en": "I miss my family when I'm away.",
+   "example_zh": "我離開時想念我的家人。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 8,
+   "word": "mix",
+   "pos": "v.",
+   "gloss_zh": "混合",
+   "example_en": "Mix the ingredients together in a bowl.",
+   "example_zh": "在碗裡將材料混合在一起。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 9,
+   "word": "move",
+   "pos": "v.",
+   "gloss_zh": "行動;移動",
+   "example_en": "It's hard to move heavy furniture alone.",
+   "example_zh": "獨自搬動重家具很難。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 10,
+   "word": "need",
+   "pos": "v.",
+   "gloss_zh": "需要",
+   "example_en": "I need your help with this project.",
+   "example_zh": "我需要你幫忙這個項目。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 11,
+   "word": "nod",
+   "pos": "v.",
+   "gloss_zh": "點頭",
+   "example_en": "She nodded in agreement.",
+   "example_zh": "她點頭表示同意。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 12,
+   "word": "notice",
+   "pos": "v.",
+   "gloss_zh": "注意到;告知",
+   "example_en": "Did you notice anything strange?",
+   "example_zh": "你有沒有注意到任何奇怪的地方？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 13,
+   "word": "obey",
+   "pos": "v.",
+   "gloss_zh": "服從",
+   "example_en": "Children should learn to obey their parents.",
+   "example_zh": "孩子們應該學會聽從父母的話。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 14,
+   "word": "object",
+   "pos": "v.",
+   "gloss_zh": "反對",
+   "example_en": "She objected to the proposal.",
+   "example_zh": "她反對這個提議。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 15,
+   "word": "offer",
+   "pos": "v.",
+   "gloss_zh": "提供",
+   "example_en": "Can I offer you some advice?",
+   "example_zh": "我能給你一些建議嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 16,
+   "word": "omit",
+   "pos": "v.",
+   "gloss_zh": "省略;刪去",
+   "example_en": "Please don't omit any details from your report.",
+   "example_zh": "請不要在你的報告中遺漏任何細節。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 17,
+   "word": "open",
+   "pos": "v./adj.",
+   "gloss_zh": "打開;開放的;開著的",
+   "example_en": "The door is open.",
+   "example_zh": "門是敞開的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U19",
+   "n": 18,
+   "word": "own",
+   "pos": "v./n.",
+   "gloss_zh": "擁有;自己",
+   "example_en": "She owns a beautiful house by the beach.",
+   "example_zh": "她在海灘邊擁有一座美麗的房子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 1,
+   "word": "pardon",
+   "pos": "v.",
+   "gloss_zh": "原諒;寬恕",
+   "example_en": "Pardon me, could you repeat that?",
+   "example_zh": "對不起，你能重複一遍嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 2,
+   "word": "pass",
+   "pos": "v.",
+   "gloss_zh": "通過",
+   "example_en": "Can you pass the salt, please?",
+   "example_zh": "你能請過鹽嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 3,
+   "word": "pause",
+   "pos": "v.",
+   "gloss_zh": "暫停;中斷",
+   "example_en": "Let's pause for a moment and think about this.",
+   "example_zh": "讓我們停下來想一想這件事。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 4,
+   "word": "pick",
+   "pos": "v.",
+   "gloss_zh": "摘取;挑選",
+   "example_en": "He picked up the pen from the floor.",
+   "example_zh": "他從地板上撿起筆。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 5,
+   "word": "please",
+   "pos": "v.",
+   "gloss_zh": "取悅;請",
+   "example_en": "Could you please turn off the lights?",
+   "example_zh": "你能請關燈嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 6,
+   "word": "practice",
+   "pos": "v.",
+   "gloss_zh": "練習",
+   "example_en": "You need to practice your guitar every day.",
+   "example_zh": "你需要每天練習你的吉他。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 7,
+   "word": "praise",
+   "pos": "v.",
+   "gloss_zh": "讚美",
+   "example_en": "She praised him for his hard work.",
+   "example_zh": "她讚揚他的辛勤工作。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 8,
+   "word": "pray",
+   "pos": "v.",
+   "gloss_zh": "祈禱;祈求",
+   "example_en": "She prayed for good weather on her wedding day.",
+   "example_zh": "她祈禱她的婚禮那天天氣好。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 9,
+   "word": "prepare",
+   "pos": "v.",
+   "gloss_zh": "準備",
+   "example_en": "Let's prepare dinner together.",
+   "example_zh": "讓我們一起準備晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 10,
+   "word": "print",
+   "pos": "v.",
+   "gloss_zh": "印刷",
+   "example_en": "Can you print this document for me?",
+   "example_zh": "你能給我列印這份文件嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 11,
+   "word": "produce",
+   "pos": "v.",
+   "gloss_zh": "製造;出產",
+   "example_en": "This factory produces cars.",
+   "example_zh": "這家工廠生產汽車。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 12,
+   "word": "promise",
+   "pos": "v.",
+   "gloss_zh": "承諾",
+   "example_en": "He promised to come to my birthday party.",
+   "example_zh": "他答應來參加我的生日派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 13,
+   "word": "protect",
+   "pos": "v.",
+   "gloss_zh": "保護",
+   "example_en": "It's important to protect the environment.",
+   "example_zh": "保護環境很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 14,
+   "word": "provide",
+   "pos": "v.",
+   "gloss_zh": "提供;供給",
+   "example_en": "The hotel will provide towels for guests.",
+   "example_zh": "酒店會為客人提供毛巾。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 15,
+   "word": "pull",
+   "pos": "v.",
+   "gloss_zh": "拉回;推著",
+   "example_en": "He pulled the rope with all his strength.",
+   "example_zh": "他用盡全力拉著繩子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 16,
+   "word": "pump",
+   "pos": "v./n.",
+   "gloss_zh": "抽送;打氣筒;抽水機",
+   "example_en": "You need to pump up the bicycle tires.",
+   "example_zh": "你需要給自行車輪子打氣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 17,
+   "word": "punish",
+   "pos": "v.",
+   "gloss_zh": "處罰",
+   "example_en": "He was punished for breaking the rules.",
+   "example_zh": "他因為違反規則而受到懲罰。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 18,
+   "word": "push",
+   "pos": "v.",
+   "gloss_zh": "推;推動",
+   "example_en": "Push the door to open it.",
+   "example_zh": "推開門。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 19,
+   "word": "put",
+   "pos": "v.",
+   "gloss_zh": "投入;放置",
+   "example_en": "Put the books on the shelf, please.",
+   "example_zh": "請把書放在書架上。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U20",
+   "n": 20,
+   "word": "puzzle",
+   "pos": "v.",
+   "gloss_zh": "使困惑",
+   "example_en": "His behavior puzzled me.",
+   "example_zh": "他的行為讓我感到困惑。",
+   "used": true
   }
  ]
 }

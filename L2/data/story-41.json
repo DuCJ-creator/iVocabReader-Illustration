@@ -234,7 +234,9 @@
     "n": 1,
     "pos": "adj.",
     "word": "asleep",
-    "zh": "睡著的"
+    "zh": "睡著的",
+    "example_en": "She fell asleep quickly after a long day.",
+    "example_zh": "經過漫長的一天，她很快就睡著了。"
    },
    {
     "marks": [
@@ -249,7 +251,9 @@
     "n": 2,
     "pos": "adj.",
     "word": "cloudy",
-    "zh": "多雲的；陰天的"
+    "zh": "多雲的；陰天的",
+    "example_en": "The sky was cloudy, with gray clouds covering the sun.",
+    "example_zh": "天空多雲，灰色的烏雲遮住了太陽。"
    },
    {
     "marks": [
@@ -264,7 +268,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "eastern",
-    "zh": "東方的；東部的"
+    "zh": "東方的；東部的",
+    "example_en": "They traveled to an eastern province to explore its rich culture.",
+    "example_zh": "他們前往東部省份探索其豐富的文化。"
    },
    {
     "marks": [
@@ -279,7 +285,9 @@
     "n": 4,
     "pos": "adj.",
     "word": "helpful",
-    "zh": "有益的；有幫助的；樂於助人的"
+    "zh": "有益的；有幫助的；樂於助人的",
+    "example_en": "He was helpful, always willing to lend a hand to those in need.",
+    "example_zh": "他樂於助人，總是願意向有需要的人伸出援手。"
    },
    {
     "marks": [
@@ -294,7 +302,9 @@
     "n": 5,
     "pos": "adj.",
     "word": "polite",
-    "zh": "有禮貌的"
+    "zh": "有禮貌的",
+    "example_en": "She was polite and greeted everyone with a smile.",
+    "example_zh": "她彬彬有禮，微笑著和每個人打招呼。"
    },
    {
     "marks": [
@@ -309,7 +319,9 @@
     "n": 6,
     "pos": "adj.",
     "word": "rapid",
-    "zh": "迅速的"
+    "zh": "迅速的",
+    "example_en": "The car sped away at a rapid pace.",
+    "example_zh": "車子飛快地開走了。"
    },
    {
     "marks": [
@@ -324,7 +336,9 @@
     "n": 7,
     "pos": "v.",
     "word": "aid",
-    "zh": "幫助；有助於"
+    "zh": "幫助；有助於",
+    "example_en": "The organization aims to aid communities in need by providing access to clean water and medical supplies.",
+    "example_zh": "該組織旨在透過提供清潔水和醫療用品來幫助有需要的社群。"
    },
    {
     "marks": [
@@ -339,7 +353,9 @@
     "n": 8,
     "pos": "v.",
     "word": "blind",
-    "zh": "使看不見"
+    "zh": "使看不見",
+    "example_en": "The intense glare from the sun momentarily blinded him as he stepped outside.",
+    "example_zh": "當他走到外面時，強烈的刺眼陽光使他瞬間失明。"
    },
    {
     "marks": [
@@ -354,7 +370,9 @@
     "n": 9,
     "pos": "v.",
     "word": "conflict",
-    "zh": "矛盾；衝突"
+    "zh": "矛盾；衝突",
+    "example_en": "The differing opinions on the issue often conflict with each other, leading to heated debates.",
+    "example_zh": "對這個問題的不同意見經常相互衝突，導致激烈的爭論。"
    },
    {
     "marks": [
@@ -369,7 +387,9 @@
     "n": 10,
     "pos": "v.",
     "word": "drug",
-    "zh": "使服麻醉藥；使服毒品"
+    "zh": "使服麻醉藥；使服毒品",
+    "example_en": "The suspect was arrested for attempting to drug his victim with a sedative.",
+    "example_zh": "嫌犯因試圖給受害人注射鎮靜劑而被捕。"
    },
    {
     "marks": [
@@ -384,7 +404,9 @@
     "n": 11,
     "pos": "v.",
     "word": "form",
-    "zh": "形成；組成"
+    "zh": "形成；組成",
+    "example_en": "The students formed a study group to collaborate and help each other prepare for the exam.",
+    "example_zh": "學生們組成了一個學習小組，相互協作，互相幫助準備考試。"
    },
    {
     "marks": [
@@ -399,7 +421,9 @@
     "n": 12,
     "pos": "v.",
     "word": "imagine",
-    "zh": "想像"
+    "zh": "想像",
+    "example_en": "She could imagine the beautiful scenery as described in the book.",
+    "example_zh": "她可以想像書中描述的美麗風景。"
    },
    {
     "marks": [
@@ -414,7 +438,9 @@
     "n": 13,
     "pos": "v.",
     "word": "phrase",
-    "zh": "用言語表達"
+    "zh": "用言語表達",
+    "example_en": "She struggled to phrase her thoughts in a concise and articulate manner.",
+    "example_zh": "她努力用簡潔明瞭的方式表達自己的想法。"
    },
    {
     "marks": [
@@ -429,7 +455,9 @@
     "n": 14,
     "pos": "v.",
     "word": "sign",
-    "zh": "簽字；做信號"
+    "zh": "簽字；做信號",
+    "example_en": "The player was signing autographs for a group of fans.",
+    "example_zh": "球員正在為一群球迷簽名。"
    },
    {
     "marks": [
@@ -444,7 +472,9 @@
     "n": 15,
     "pos": "v.",
     "word": "supply",
-    "zh": "供給；供應"
+    "zh": "供給；供應",
+    "example_en": "The store owner will supply the shelves with fresh produce every morning.",
+    "example_zh": "店主每天早上都會為貨架供應新鮮農產品。"
    },
    {
     "marks": [
@@ -459,7 +489,9 @@
     "n": 16,
     "pos": "v.",
     "word": "track",
-    "zh": "跟蹤；追蹤；沿著（道路）走"
+    "zh": "跟蹤；追蹤；沿著（道路）走",
+    "example_en": "The detective tried to track the movements of the suspect through surveillance footage.",
+    "example_zh": "偵探試圖透過監視畫面追蹤嫌疑人的行蹤。"
    },
    {
     "marks": [
@@ -474,7 +506,9 @@
     "n": 17,
     "pos": "adv.",
     "word": "daily",
-    "zh": "每日；每天"
+    "zh": "每日；每天",
+    "example_en": "She goes for a run daily to maintain her fitness.",
+    "example_zh": "她每天都會跑步以保持健康。"
    },
    {
     "marks": [
@@ -489,7 +523,9 @@
     "n": 18,
     "pos": "n.",
     "word": "bark",
-    "zh": "吠聲；樹皮"
+    "zh": "吠聲；樹皮",
+    "example_en": "I set the log on the ground and shaved off the bark.",
+    "example_zh": "我把原木放在地上，把樹皮刮掉。"
    },
    {
     "marks": [
@@ -504,7 +540,9 @@
     "n": 19,
     "pos": "n.",
     "word": "bottle",
-    "zh": "瓶子"
+    "zh": "瓶子",
+    "example_en": "She drank water from a bottle to quench her thirst.",
+    "example_zh": "她從瓶子裡喝水解渴。"
    },
    {
     "marks": [
@@ -519,7 +557,9 @@
     "n": 20,
     "pos": "n.",
     "word": "branch",
-    "zh": "樹枝；支部"
+    "zh": "樹枝；支部",
+    "example_en": "He climbed up the tree and grabbed a branch to swing on.",
+    "example_zh": "他爬上樹，抓起一根樹枝盪鞦韆。"
    },
    {
     "marks": [
@@ -534,7 +574,9 @@
     "n": 21,
     "pos": "n.",
     "word": "bun",
-    "zh": "小圓麵包"
+    "zh": "小圓麵包",
+    "example_en": "They enjoyed a warm bun from the bakery.",
+    "example_zh": "他們享用了麵包店的熱麵包。"
    },
    {
     "marks": [
@@ -549,7 +591,9 @@
     "n": 22,
     "pos": "n.",
     "word": "diary",
-    "zh": "日記"
+    "zh": "日記",
+    "example_en": "She wrote her thoughts and experiences in her diary.",
+    "example_zh": "她在日記中寫下了自己的想法和經歷。"
    },
    {
     "marks": [
@@ -564,7 +608,9 @@
     "n": 23,
     "pos": "n.",
     "word": "display",
-    "zh": "展覽；展示"
+    "zh": "展覽；展示",
+    "example_en": "The museum had an impressive display of ancient artifacts.",
+    "example_zh": "博物館展出了令人印象深刻的古代文物。"
    },
    {
     "marks": [
@@ -579,7 +625,9 @@
     "n": 24,
     "pos": "n.",
     "word": "fail",
-    "zh": "不及格"
+    "zh": "不及格",
+    "example_en": "I got three passes and one fail.",
+    "example_zh": "我考試三門及格，一門不及格。"
    },
    {
     "marks": [
@@ -594,7 +642,9 @@
     "n": 25,
     "pos": "n.",
     "word": "hunt",
-    "zh": "打獵；搜尋"
+    "zh": "打獵；搜尋",
+    "example_en": "Good luck with your job hunt.",
+    "example_zh": "祝你找工作順利。"
    },
    {
     "marks": [
@@ -609,7 +659,9 @@
     "n": 26,
     "pos": "n.",
     "word": "library",
-    "zh": "圖書館"
+    "zh": "圖書館",
+    "example_en": "He borrowed books from the library to expand his knowledge.",
+    "example_zh": "他從圖書館借書來擴充套件他的知識。"
    },
    {
     "marks": [
@@ -624,7 +676,9 @@
     "n": 27,
     "pos": "n.",
     "word": "match",
-    "zh": "比賽"
+    "zh": "比賽",
+    "example_en": "They are playing an important match against another school.",
+    "example_zh": "他們正在和另一所學校進行一場重要的比賽。"
    },
    {
     "marks": [
@@ -639,7 +693,9 @@
     "n": 28,
     "pos": "n.",
     "word": "prisoner",
-    "zh": "囚犯；俘虜"
+    "zh": "囚犯；俘虜",
+    "example_en": "The prisoner was locked in a cell for his crimes.",
+    "example_zh": "犯人因犯罪被關在牢房裡。"
    },
    {
     "marks": [
@@ -654,7 +710,9 @@
     "n": 29,
     "pos": "n.",
     "word": "term",
-    "zh": "術語；學期"
+    "zh": "術語；學期",
+    "example_en": "The academic term started with new subjects and challenges.",
+    "example_zh": "學期開始於新的科目和挑戰。"
    },
    {
     "marks": [
@@ -669,7 +727,9 @@
     "n": 30,
     "pos": "n.",
     "word": "typhoon",
-    "zh": "颱風"
+    "zh": "颱風",
+    "example_en": "The typhoon brought strong winds and heavy rain, causing damage.",
+    "example_zh": "颱風帶來強風和暴雨，造成破壞。"
    },
    {
     "marks": [
@@ -684,7 +744,9 @@
     "n": 31,
     "pos": "n.",
     "word": "yard",
-    "zh": "庭院；碼（3英呎）"
+    "zh": "庭院；碼（3英呎）",
+    "example_en": "They played in the yard, enjoying the sunshine and fresh air.",
+    "example_zh": "他們在院子裡玩耍，享受陽光和新鮮空氣。"
    }
   ]
  }
