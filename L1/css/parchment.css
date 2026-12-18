@@ -11,6 +11,7 @@
 :root[data-site="l1"] { --parch-accent: #123b31; --parch-warm: #a03d24; }
 :root[data-site="l2"] { --parch-accent: #9c452c; --parch-warm: #8c3b24; }
 :root[data-site="junior2000"] { --parch-accent: #2f7a73; --parch-warm: #25665f; }
+:root[data-site="l3"] { --parch-accent: #232a5e; --parch-warm: #8a6414; }
 
 /* Warm desk behind the book while reading. */
 body:has(#reader-main) {
@@ -213,6 +214,7 @@ body:has(#reader-main) footer.site { color: #6f5a3e; }
 :root[data-site="l1"] { --cover-deep: #0d2b21; --cover-mid: #17402f; }
 :root[data-site="l2"] { --cover-deep: #6e2f1a; --cover-mid: #8f4125; }
 :root[data-site="junior2000"] { --cover-deep: #173f3a; --cover-mid: #21554e; }
+:root[data-site="l3"] { --cover-deep: #141b3d; --cover-mid: #232a5e; }
 :root { --gilt: #d8b36a; --gilt-dim: rgba(216, 179, 106, .55); }
 
 #reader-main:has(.cover-slide),
@@ -286,15 +288,12 @@ body:has(#reader-main) footer.site { color: #6f5a3e; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-/* Gilt-stamped title. */
+/* Solid gilt title (no metallic gradient lettering — DU 2026-12-18:
+   gradient metal text on a metal ground is unreadable). Solid #f0dfb4
+   on the deep cloth covers is 5.4:1 or better on every site. */
 .cover-slide h1, .cover-slide h2 {
-  color: #eccf8d;
-  background: linear-gradient(180deg, #f6e2a8 0%, #d8b36a 48%,
-    #a97f36 72%, #e9cd8a 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .65));
+  color: #f0dfb4;
+  -webkit-text-fill-color: #f0dfb4;
 }
 .cover-slide .zh, .cover-slide .title-zh { color: #f0dfb4; }
 .cover-slide .facts { color: rgba(245, 233, 201, .82); }
