@@ -149,7 +149,7 @@
     "sentences": [
      {
       "en": "During our boat ride, we spotted a fishing spot and decided to try our luck.",
-      "zh": "乘船途中，我們發現了一個釣魚地點，決定試試運氣。"
+      "zh": "搭船途中，我們發現了一個釣魚地點，決定試試運氣。"
      },
      {
       "en": "We baited our hooks and cast our lines, hoping for a catch.",
@@ -186,7 +186,7 @@
      },
      {
       "en": "Our final stop was a cozy café near the harbor, where we enjoyed a hearty meal—my favorite chicken liver and the fish we had freshly caught.",
-      "zh": "我們的最後一站是港邊一間舒適的咖啡館，我們在那裡享用了一頓豐盛的餐點——我最愛的雞肝，以及我們剛釣到的魚。"
+      "zh": "我們的最後一站是港邊一間舒適的咖啡廳，我們在那裡享用了一頓豐盛的餐點——我最愛的雞肝，以及我們剛釣到的魚。"
      },
      {
       "en": "My stomach was full, and my heart was happy.",
@@ -243,7 +243,7 @@
     "pos": "adj.",
     "zh": "令人滿意的",
     "example_en": "The service provided by the company was satisfactory, meeting the customer's expectations.",
-    "example_zh": "公司提供的服務令人滿意，滿足了客戶的期望。",
+    "example_zh": "公司提供的服務令人滿意，滿足了顧客的期望。",
     "marks": [
      {
       "form": "satisfactory",
@@ -428,7 +428,7 @@
     "n": 14,
     "word": "harbor",
     "pos": "n.",
-    "zh": "港灣；海港（美式拼寫）",
+    "zh": "港灣；海港（美式拼字）",
     "example_en": "The harbor was filled with boats and ships from around the world.",
     "example_zh": "港口停滿了來自世界各地的船隻。",
     "marks": [

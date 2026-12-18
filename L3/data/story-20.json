@@ -280,7 +280,7 @@
     "pos": "adj.",
     "zh": "教育的",
     "example_en": "The museum offers educational programs for students of all ages.",
-    "example_zh": "博物館為所有年齡段的學生提供教育專案。",
+    "example_zh": "博物館為所有年齡層的學生提供教育專案。",
     "marks": [
      {
       "form": "educational",
@@ -450,7 +450,7 @@
     "pos": "v.",
     "zh": "履行；執行；表演；演奏",
     "example_en": "The talented dancers performed a stunning routine on stage.",
-    "example_zh": "才華橫溢的舞者在舞臺上表演了令人驚嘆的舞蹈動作。",
+    "example_zh": "才華橫溢的舞者在舞台上表演了令人驚嘆的舞蹈動作。",
     "marks": [
      {
       "form": "performed",
@@ -467,7 +467,7 @@
     "pos": "v.",
     "zh": "減少；縮小；降低",
     "example_en": "She implemented a plan to reduce waste and promote recycling.",
-    "example_zh": "她實施了一項減少廢棄物和促進回收再利用的計劃。",
+    "example_zh": "她實施了一項減少廢棄物和促進回收再利用的計畫。",
     "marks": [
      {
       "form": "reducing",
@@ -501,7 +501,7 @@
     "pos": "v.",
     "zh": "發訊號；打訊號",
     "example_en": "The traffic light turned red, signaling the cars to stop.",
-    "example_zh": "交通燈變成了紅色，示意車輛停下來。",
+    "example_zh": "紅綠燈變成了紅色，示意車輛停下來。",
     "marks": [
      {
       "form": "signaled",
@@ -567,7 +567,7 @@
     "n": 20,
     "word": "chop",
     "pos": "n.",
-    "zh": "肋骨肉",
+    "zh": "肋排",
     "example_en": "The shop has lamb chops on sale.",
     "example_zh": "這家店有特價羊排。",
     "marks": [
@@ -584,7 +584,7 @@
     "n": 21,
     "word": "cycle",
     "pos": "n.",
-    "zh": "週期；循環；腳踏車／摩托車",
+    "zh": "週期；循環；腳踏車／機車",
     "example_en": "The cycle of the seasons brings changes in the weather.",
     "example_zh": "季節的循環帶來天氣的變化。",
     "marks": [
@@ -652,7 +652,7 @@
     "n": 25,
     "word": "kit",
     "pos": "n.",
-    "zh": "成套工具；配套元件",
+    "zh": "成套工具；配件",
     "example_en": "The survival kit contained essential items for emergencies.",
     "example_zh": "生存工具包包含緊急情況下的必需品。",
     "marks": [
@@ -669,7 +669,7 @@
     "n": 26,
     "word": "poster",
     "pos": "n.",
-    "zh": "招貼；海報；廣告（畫）",
+    "zh": "海報；海報；廣告（畫）",
     "example_en": "The poster advertised the upcoming concert.",
     "example_zh": "海報宣傳即將舉行的音樂會。",
     "marks": [
@@ -737,7 +737,7 @@
     "n": 30,
     "word": "tickle",
     "pos": "n.",
-    "zh": "呵癢；癢感；使人癢的東西",
+    "zh": "搔癢；癢感；使人癢的東西",
     "example_en": "I have a tickle in my throat.",
     "example_zh": "我喉嚨有點發癢。",
     "marks": [

@@ -90,7 +90,7 @@
      },
      {
       "en": "To achieve this, we tried to promote the use of bicycles and establish more pedestrian zones.",
-      "zh": "為了達成這個目標，我們試著推廣騎自行車，並設立更多行人專用區。"
+      "zh": "為了達成這個目標，我們試著推廣騎腳踏車，並設立更多行人專用區。"
      }
     ]
    },
@@ -269,7 +269,7 @@
     "n": 3,
     "word": "humorous",
     "pos": "adj.",
-    "zh": "幽默的（美式拼寫）",
+    "zh": "幽默的（美式拼字）",
     "example_en": "He told a humorous joke that made everyone laugh.",
     "example_zh": "他講了一個幽默的笑話，逗得大家哈哈大笑。",
     "marks": [
@@ -441,7 +441,7 @@
     "pos": "v.",
     "zh": "給...配備職員",
     "example_en": "The company plans to staff the new department with experienced professionals.",
-    "example_zh": "公司計劃為新部門配備經驗豐富的專業人員。",
+    "example_zh": "公司計畫為新部門配備經驗豐富的專業人員。",
     "marks": [
      {
       "form": "staffed",

@@ -112,7 +112,7 @@
      },
      {
       "en": "I laughed because I didn't see how a pickle could help, but it did make me feel better.",
-      "zh": "我笑了，因為我看不出醃黃瓜能幫上什麼忙，但它真的讓我感覺好多了。"
+      "zh": "我笑了，因為我看不出醃小黃瓜能幫上什麼忙，但它真的讓我感覺好多了。"
      }
     ]
    },
@@ -341,9 +341,9 @@
     "n": 8,
     "word": "pickle",
     "pos": "v.",
-    "zh": "醃製；將……做成泡菜",
+    "zh": "醃製；將……醃成醃菜",
     "example_en": "She decided to pickle the cucumbers from her garden to preserve them for the winter.",
-    "example_zh": "她決定將花園裡的黃瓜醃製起來以備過冬。",
+    "example_zh": "她決定將花園裡的小黃瓜醃製起來以備過冬。",
     "marks": [
      {
       "form": "pickled",
@@ -358,7 +358,7 @@
     "n": 9,
     "word": "process",
     "pos": "v.",
-    "zh": "加工；沖洗（膠卷）；處理",
+    "zh": "加工；沖洗（底片）；處理",
     "example_en": "They need to process the raw materials before they can be used in manufacturing.",
     "example_zh": "他們需要對原料進行加工，然後才能用於製造。",
     "marks": [
