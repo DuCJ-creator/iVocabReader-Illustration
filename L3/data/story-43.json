@@ -256,7 +256,7 @@
     "pos": "adj.",
     "zh": "邪惡的",
     "example_en": "The villain in the story had an evil plan to take over the city.",
-    "example_zh": "故事中的惡棍有一個接管這座城市的邪惡計劃。",
+    "example_zh": "故事中的惡棍有一個接管這座城市的邪惡計畫。",
     "marks": [
      {
       "form": "evil",
@@ -424,7 +424,7 @@
     "n": 14,
     "word": "athlete",
     "pos": "n.",
-    "zh": "運動員；體育家",
+    "zh": "運動員",
     "example_en": "The athlete trained hard to compete in the upcoming marathon.",
     "example_zh": "為了參加即將到來的馬拉松比賽，這位運動員刻苦訓練。",
     "marks": [
@@ -645,9 +645,9 @@
     "n": 27,
     "word": "yawn",
     "pos": "n.",
-    "zh": "哈欠",
+    "zh": "呵欠",
     "example_en": "He let out a big yawn, feeling tired from the long day.",
-    "example_zh": "他打了個哈欠，因為漫長的一天感到疲倦。",
+    "example_zh": "他打了個呵欠，因為漫長的一天感到疲倦。",
     "marks": [
      {
       "form": "yawn",

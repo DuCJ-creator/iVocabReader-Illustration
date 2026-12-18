@@ -222,7 +222,7 @@
     "pos": "adj.",
     "zh": "應支付的；欠款的",
     "example_en": "The assignment is due next week, so make sure to submit it on time.",
-    "example_zh": "作業將於下週到期，因此請務必按時提交。",
+    "example_zh": "作業將於下週到期，因此請務必按時繳交。",
     "marks": [
      {
       "form": "due",
@@ -271,7 +271,7 @@
     "n": 5,
     "word": "cycle",
     "pos": "v.",
-    "zh": "循環；輪轉；騎行",
+    "zh": "循環；輪轉；騎乘",
     "example_en": "He cycles to work every day to stay fit.",
     "example_zh": "他每天騎腳踏車上班以保持健康。",
     "marks": [
@@ -356,7 +356,7 @@
     "n": 10,
     "word": "memorize",
     "pos": "v.",
-    "zh": "記住；背熟（美式拼寫）",
+    "zh": "記住；背熟（美式拼字）",
     "example_en": "She had to memorize a long list of vocabulary words for the exam.",
     "example_zh": "為了考試，她不得不背熟一長串單字。",
     "marks": [

@@ -346,7 +346,7 @@
     "pos": "v.",
     "zh": "使成凹；挖坑於",
     "example_en": "The surface of the moon is pitted with craters.",
-    "example_zh": "月球表面佈滿隕石坑。",
+    "example_zh": "月球表面布滿隕石坑。",
     "marks": [
      {
       "form": "pitted",
@@ -548,9 +548,9 @@
     "n": 20,
     "word": "flock",
     "pos": "n.",
-    "zh": "（飛禽；牲畜等的）群；人群；群眾",
+    "zh": "（飛禽；牲畜等的）群；人群；民眾",
     "example_en": "A flock of birds flew across the sky in a graceful formation.",
-    "example_zh": "一群鳥兒以優美的隊形飛過天空。",
+    "example_zh": "一群鳥以優美的隊形飛過天空。",
     "marks": [
      {
       "form": "flock",
@@ -735,9 +735,9 @@
     "n": 31,
     "word": "tissue",
     "pos": "n.",
-    "zh": "紙巾；面紙；（動植物的）組織",
+    "zh": "面紙；面紙；（動植物的）組織",
     "example_en": "She used a tissue to wipe away her tears.",
-    "example_zh": "她用紙巾擦乾眼淚。",
+    "example_zh": "她用面紙擦乾眼淚。",
     "marks": [
      {
       "form": "tissue",

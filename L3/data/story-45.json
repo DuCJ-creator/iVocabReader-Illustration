@@ -200,7 +200,7 @@
     "n": 2,
     "word": "commercial",
     "pos": "adj.",
-    "zh": "商業的；商務的；盈利的",
+    "zh": "商業的；商務的；獲利的",
     "example_en": "The movie was not a commercial success.",
     "example_zh": "這部電影在商業上並不成功。",
     "marks": [
@@ -508,7 +508,7 @@
     "pos": "n.",
     "zh": "（價格的）下跌；沾醬",
     "example_en": "The fondue party was a hit, with a variety of delicious dips, including melted chocolate, cheese, and savory sauces, for everyone to enjoy.",
-    "example_zh": "起司鍋派對很受歡迎，有各種美味的沾醬，包括融化的巧克力、乳酪和鹹味醬汁，供每個人享用。",
+    "example_zh": "起司鍋派對很受歡迎，有各種美味的沾醬，包括融化的巧克力、起司和鹹味醬汁，供每個人享用。",
     "marks": [
      {
       "form": "dips",
@@ -523,7 +523,7 @@
     "n": 21,
     "word": "flavor",
     "pos": "n.",
-    "zh": "味；味道 （美式拼寫）",
+    "zh": "味；味道 （美式拼字）",
     "example_en": "This yogurt comes in ten different flavors.",
     "example_zh": "這種優格有十種不同的口味。",
     "marks": [

@@ -474,7 +474,7 @@
     "pos": "v.",
     "zh": "作答；回答",
     "example_en": "He promptly responded to the email within an hour.",
-    "example_zh": "他在一小時內迅速回復了郵件。",
+    "example_zh": "他在一小時內迅速回覆了郵件。",
     "marks": [
      {
       "form": "responded",
@@ -506,7 +506,7 @@
     "n": 16,
     "word": "starve",
     "pos": "v.",
-    "zh": "餓死；餓得慌；渴望",
+    "zh": "餓死；餓壞了；渴望",
     "example_en": "They starved for days in the wilderness without any food.",
     "example_zh": "他們在曠野裡餓了好幾天，沒有任何食物。",
     "marks": [
@@ -627,7 +627,7 @@
     "pos": "n.",
     "zh": "定義；釋義",
     "example_en": "The dictionary provides the definition of unfamiliar words.",
-    "example_zh": "字典提供了生詞的定義。",
+    "example_zh": "字典提供了生字的定義。",
     "marks": [
      {
       "form": "definition",

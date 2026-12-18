@@ -167,7 +167,7 @@
      },
      {
       "en": "The city's network of music supporters had come together in a remarkable show of unity.",
-      "zh": "這座城市的音樂支持者網絡以令人讚嘆的團結姿態凝聚在一起。"
+      "zh": "這座城市的音樂支持者社群以令人讚嘆的團結姿態凝聚在一起。"
      }
     ]
    },
@@ -295,7 +295,7 @@
     "n": 7,
     "word": "honor",
     "pos": "v.",
-    "zh": "表揚；使增光；承兌；支付（美式拼寫）",
+    "zh": "表揚；使增光；承兌；支付（美式拼字）",
     "example_en": "They will honor her with a special award ceremony.",
     "example_zh": "他們將頒獎表揚她。",
     "marks": [
@@ -416,7 +416,7 @@
     "pos": "n.",
     "zh": "音樂會；演奏會",
     "example_en": "They attended a live concert by their favorite band.",
-    "example_zh": "他們參加了他們最喜歡的樂隊的現場音樂會。",
+    "example_zh": "他們參加了他們最喜歡的樂團的現場音樂會。",
     "marks": [
      {
       "form": "concert",
@@ -550,9 +550,9 @@
     "n": 22,
     "word": "pickle",
     "pos": "n.",
-    "zh": "醃黃瓜；泡菜；鹽滷",
+    "zh": "醃小黃瓜；醃菜",
     "example_en": "He enjoyed eating pickles with his sandwich.",
-    "example_zh": "他喜歡配著三明治吃醃黃瓜。",
+    "example_zh": "他喜歡配著三明治吃醃小黃瓜。",
     "marks": [
      {
       "form": "pickle",
