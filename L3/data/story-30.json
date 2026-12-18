@@ -106,7 +106,7 @@
      },
      {
       "en": "After his lunch, he took a short nap, dreaming of adventures and far-off places. ",
-      "zh": "午餐後，他小睡了一會兒，夢見冒險和遙遠的地方。"
+      "zh": "午餐後，他小睡了一下，夢見冒險和遙遠的地方。"
      },
      {
       "en": "His imagination ran wild, and he felt like being crowned as a prince in a royal wagon connected to two white horses by leather straps.",
@@ -306,7 +306,7 @@
     "pos": "v.",
     "zh": "把…編入預算",
     "example_en": "They needed to carefully budget their expenses to save money for their upcoming vacation.",
-    "example_zh": "他們需要仔細預算開支，為即將到來的假期省錢。",
+    "example_zh": "他們需要仔細預算支出，為即將到來的假期省錢。",
     "marks": [
      {
       "form": "budget",
@@ -627,9 +627,9 @@
     "n": 26,
     "word": "nap",
     "pos": "n.",
-    "zh": "打盹兒",
+    "zh": "打盹",
     "example_en": "He took a short nap to recharge his energy.",
-    "example_zh": "他小睡了一會兒以補充能量。",
+    "example_zh": "他小睡了一下以補充能量。",
     "marks": [
      {
       "form": "nap",

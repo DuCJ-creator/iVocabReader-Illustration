@@ -182,7 +182,7 @@
      },
      {
       "en": "Every time a liquid changed color, or an explosion went off, a roar of excitement echoed from the crowd.",
-      "zh": "每當液體變色或爆炸發生，群眾中就會爆出興奮的歡呼聲。"
+      "zh": "每當液體變色或爆炸發生，民眾中就會爆出興奮的歡呼聲。"
      }
     ]
    },
@@ -191,7 +191,7 @@
     "sentences": [
      {
       "en": "Throughout the day, various presentations and performances kept the crowd engaged. ",
-      "zh": "整天，各種演講與表演讓群眾全神貫注。"
+      "zh": "整天，各種演講與表演讓民眾全神貫注。"
      },
      {
       "en": "A scientist outlined the history of space exploration, sharing tales that stirred the imagination of everyone. ",
@@ -295,7 +295,7 @@
     "pos": "v.",
     "zh": "用斧頭劈；裁撤；解雇",
     "example_en": "The company decided to axe several unprofitable projects.",
-    "example_zh": "公司決定砍掉幾個不盈利的專案。",
+    "example_zh": "公司決定砍掉幾個虧損的專案。",
     "marks": [
      {
       "form": "axe",
@@ -633,7 +633,7 @@
     "n": 24,
     "word": "nanny",
     "pos": "n.",
-    "zh": "保姆",
+    "zh": "保母",
     "example_en": "The nanny took care of the children while their parents were at work.",
     "example_zh": "父母外出工作時，保母負責照顧孩子。",
     "marks": [
@@ -652,7 +652,7 @@
     "pos": "n.",
     "zh": "本地人；原住民",
     "example_en": "The indigenous tribe has a deep connection to the land as they are natives of this region.",
-    "example_zh": "原住民族群與這片土地有著深厚的聯繫，因為他們是這個地區的原住民。",
+    "example_zh": "原住民族群與這片土地有著深厚的聯絡，因為他們是這個地區的原住民。",
     "marks": [
      {
       "form": "native",
@@ -737,7 +737,7 @@
     "pos": "n.",
     "zh": "唾液；口水；岬",
     "example_en": "She used a little spit on a tissue to wipe the mirror clean.",
-    "example_zh": "她用紙巾沾了點口水，把鏡子擦乾淨。",
+    "example_zh": "她用面紙沾了點口水，把鏡子擦乾淨。",
     "marks": [
      {
       "form": "spit",

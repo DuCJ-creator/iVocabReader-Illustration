@@ -124,7 +124,7 @@
     "sentences": [
      {
       "en": "After a while, we came across a small clearing where a group of monkeys were playing. ",
-      "zh": "過了一會兒，我們來到一小片空地，一群猴子正在那裡玩耍。"
+      "zh": "過了一下，我們來到一小片空地，一群猴子正在那裡玩耍。"
      },
      {
       "en": "They grinned mischievously at us as we watched them. ",
@@ -557,7 +557,7 @@
     "n": 17,
     "word": "centimeter",
     "pos": "n.",
-    "zh": "公分（美式拼寫）",
+    "zh": "公分（美式拼字）",
     "example_en": "He measured the length in centimeters.",
     "example_zh": "他以公分為單位測量長度。",
     "marks": [

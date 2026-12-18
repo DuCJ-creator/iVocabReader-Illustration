@@ -462,9 +462,9 @@
     "n": 13,
     "word": "bump",
     "pos": "n.",
-    "zh": "重擊；猛撞；減速帶",
+    "zh": "重擊；猛撞；減速丘",
     "example_en": "The car hit a bump on the road, causing a jolt.",
-    "example_zh": "汽車撞到路上的減速帶，引起顛簸。",
+    "example_zh": "汽車撞到路上的減速丘，引起顛簸。",
     "marks": [
      {
       "form": "bumps",
@@ -700,7 +700,7 @@
     "n": 27,
     "word": "signal",
     "pos": "n.",
-    "zh": "訊號；暗號；交通指示燈",
+    "zh": "訊號；暗號；紅綠燈",
     "example_en": "He gave a hand signal to indicate that he was turning.",
     "example_zh": "他打了個手勢，表示他要轉彎了。",
     "marks": [
