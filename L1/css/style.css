@@ -219,3 +219,20 @@ footer.site a { color: inherit; }
 .vocab-list .w .example-zh { display: block; font-size: .8125rem; color: var(--dim); }
 .popover .example { margin: .35rem 0 0; font-size: .9rem; }
 .popover .example-zh { margin: .15rem 0 0; font-size: .85rem; color: var(--dim); }
+
+/* example-sentence read-aloud */
+.example-row { display: flex; align-items: flex-start; gap: .5rem; }
+.example-row .example { flex: 1; min-width: 0; }
+.btn-ex-speak {
+  display: inline-flex; width: 2.25rem; height: 2.25rem; flex-shrink: 0;
+  align-items: center; justify-content: center; border: none; border-radius: 999px;
+  background: var(--surface-alt); color: var(--accent); cursor: pointer; padding: 0;
+}
+.btn-ex-speak svg { width: 16px; height: 16px; }
+.vocab-list button.vocab-main { padding-bottom: .25rem; }
+.vocab-list .example-block { padding: 0 1rem .75rem 3.25rem; }
+.vocab-list .example-block .example { display: block; margin-top: .25rem; font-size: .875rem; }
+.vocab-list .example-block .example-zh { display: block; font-size: .8125rem; color: var(--dim); }
+.vocab-list .btn-ex-speak { width: 2.25rem; padding: 0; }
+.popover .example-row .example { margin: .35rem 0 0; }
+.popover .btn-ex-speak { margin-top: .2rem; }

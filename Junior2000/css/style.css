@@ -147,3 +147,15 @@ footer.site p{margin:.3rem 0}
 .vocab-list .w .example-zh{display:block;font-size:.8125rem;color:var(--muted)}
 .pop .example{margin:.35rem 0 0;font-size:.9rem}
 .pop .example-zh{margin:.15rem 0 .8rem;font-size:.85rem;color:var(--muted)}
+
+/* example-sentence read-aloud */
+.example-row{display:flex;align-items:flex-start;gap:.5rem}
+.example-row .example{flex:1;min-width:0}
+.btn-ex-speak{display:inline-flex;width:2.25rem;height:2.25rem;flex-shrink:0;align-items:center;justify-content:center;border:none;border-radius:999px;background:var(--soft);color:var(--accent-dark);cursor:pointer;padding:0;font-size:.95rem}
+.vocab-list button.vocab-main{padding-bottom:.25rem}
+.vocab-list .example-block{padding:0 1rem .75rem 3.25rem}
+.vocab-list .example-block .example{display:block;margin-top:.25rem;font-size:.875rem}
+.vocab-list .example-block .example-zh{display:block;font-size:.8125rem;color:var(--muted)}
+.vocab-list .btn-ex-speak{width:2.25rem;padding:0}
+.pop .example-row .example{margin:.35rem 0 0}
+.pop .btn-ex-speak{margin-top:.2rem}

@@ -108,6 +108,25 @@
     speakList([{ text: word, el: null }]);
   }
 
+  // Example sentences: strip bracketed notes and markup symbols before
+  // speaking; digits and normal punctuation are read as-is.
+  function cleanExampleText(text) {
+    return String(text || "")
+      .replace(/\([^)]*\)/g, " ")
+      .replace(/\[[^\]]*\]/g, " ")
+      .replace(/[\/\\|*_#~^<>{}]/g, " ")
+      .replace(/\s+([,.!?;:])/g, "$1")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // Read one example sentence aloud; speakList cancels current
+  // narration and stops follow-read first, like a single sentence.
+  function speakExample(text) {
+    var clean = cleanExampleText(text);
+    if (clean) speakList([{ text: clean, el: null }]);
+  }
+
   /* ---------------- vocabulary marks ---------------- */
   var TRIM_RE = /^[.,;:!?()\[\]{}"“”‘’—–\-…]+|[.,;:!?()\[\]{}"“”‘’—–\-…]+$/g;
   function cleanToken(t) {
@@ -188,13 +207,18 @@
       '<div><span class="pos">' + esc(mark.pos) + '</span>' +
       '<span class="gloss">' + esc(mark.gloss_zh) + "</span></div>" +
       '<p class="unit">' + formNote + "所屬單元：" + esc(mark.unit_id) + "</p>" +
-      (mark.example_en ? '<p class="example">' + esc(mark.example_en) + "</p>" : "") +
+      (mark.example_en ? '<div class="example-row"><p class="example">' + esc(mark.example_en) + "</p>" +
+        (SPEECH_OK ? '<button type="button" class="btn-ex-speak" id="pop-ex-speak" aria-label="朗讀例句">🔊</button>' : "") + "</div>" : "") +
       (mark.example_zh ? '<p class="example-zh">' + esc(mark.example_zh) + "</p>" : "") +
       '<button class="btn primary" id="pop-speak">🔊 唸這個單字</button></div>';
     root.querySelector(".pop-backdrop").addEventListener("click", closePopover);
     root.querySelector(".close").addEventListener("click", closePopover);
     root.querySelector("#pop-speak").addEventListener("click", function () {
       speakWord(mark.word);
+    });
+    var exSpeak = root.querySelector("#pop-ex-speak");
+    if (exSpeak) exSpeak.addEventListener("click", function (e) {
+      e.stopPropagation(); speakExample(mark.example_en);
     });
   }
 
@@ -317,7 +341,7 @@
       var usedCount = vocab.filter(function (v) { return v.used; }).length;
       body = '<section class="endbox"><h2>本篇單字表（共 ' + vocab.length +
         " 個，文中用到 " + usedCount + " 個）</h2>" +
-        '<p class="vocab-note">點一下聽發音並看例句</p>';
+        '<p class="vocab-note">點單字聽發音並看例句 · 點例句旁的喇叭聽例句</p>';
       story.unit_ids.forEach(function (unitId) {
         var entries = vocab.map(function (v, i) { return { v: v, i: i }; })
           .filter(function (x) { return x.v.unit_id === unitId; });
@@ -326,15 +350,19 @@
           ' 個）</h3><ul class="vocab-list">';
         entries.forEach(function (x) {
           var v = x.v;
-          body += '<li><button type="button" data-vocab="' + x.i +
+          body += '<li><button type="button" class="vocab-main" data-vocab="' + x.i +
             '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
             '<span class="n">' + v.n + '</span><span class="w">' +
             '<span class="word">' + esc(v.word) + '</span> <span class="pos">' + esc(v.pos) + "</span>" +
             (v.used ? "" : '<span class="unused">未用於本篇</span>') +
             '<span class="zh">' + esc(v.gloss_zh) + "</span>" +
-            (v.example_en ? '<span class="example">' + esc(v.example_en) + "</span>" : "") +
-            (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
-            "</span>🔊</button></li>";
+            "</span>🔊</button>" +
+            (v.example_en || v.example_zh ? '<div class="example-block">' +
+              (v.example_en ? '<div class="example-row"><span class="example">' + esc(v.example_en) + "</span>" +
+                (SPEECH_OK ? '<button type="button" class="btn-ex-speak" data-ex-i="' + x.i + '" aria-label="朗讀 ' + esc(v.word) + ' 的例句">🔊</button>' : "") + "</div>" : "") +
+              (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
+              "</div>" : "") +
+            "</li>";
         });
         body += "</ul></div>";
       });
@@ -454,6 +482,13 @@
         var zh = btn.closest(".sent").querySelector(".zh");
         zh.hidden = !zh.hidden;
         btn.setAttribute("aria-pressed", String(!zh.hidden));
+      });
+    });
+    document.querySelectorAll("[data-ex-i]").forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var v = story.vocabulary[+btn.getAttribute("data-ex-i")];
+        if (v) speakExample(v.example_en);
       });
     });
     document.querySelectorAll("[data-vocab]").forEach(function (el) {

@@ -155,6 +155,36 @@
     window.speechSynthesis.speak(utter);
   }
 
+  // Example sentences: strip bracketed notes and markup symbols before
+  // speaking; digits and normal punctuation are read as-is.
+  function cleanExampleText(text) {
+    return String(text || "")
+      .replace(/\([^)]*\)/g, " ")
+      .replace(/\[[^\]]*\]/g, " ")
+      .replace(/[\/\\|*_#~^<>{}]/g, " ")
+      .replace(/\s+([,.!?;:])/g, "$1")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // Read one example sentence aloud. Replaces any current narration
+  // (stops story read-aloud / follow-read first), like speakWord.
+  function speakExample(text) {
+    if (!SPEECH_OK) return;
+    var clean = cleanExampleText(text);
+    if (!clean) return;
+    if (window.AutoRead) AutoRead.speechStoppedManual();
+    speechSession += 1;
+    window.speechSynthesis.cancel();
+    speakingIdx = null; playingAll = false; refreshSpeechUI();
+    var utter = new SpeechSynthesisUtterance(clean);
+    utter.lang = "en-US";
+    utter.rate = isSlow() ? 0.75 : 1;
+    var voice = pickVoice();
+    if (voice) utter.voice = voice;
+    window.speechSynthesis.speak(utter);
+  }
+
   /* ---------------- progress (localStorage) ---------------- */
 
   var PROGRESS_KEY = "ivocab-l2-progress-v1";
@@ -407,7 +437,8 @@
       '<div class="info"><p class="word">' + esc(vocab.word) +
       ' <span class="pos">' + esc(vocab.pos) + "</span></p>" +
       '<p class="zh">' + esc(vocab.zh) + "</p>" +
-      (vocab.example_en ? '<p class="example">' + esc(vocab.example_en) + "</p>" : "") +
+      (vocab.example_en ? '<div class="example-row"><p class="example">' + esc(vocab.example_en) + "</p>" +
+        (SPEECH_OK ? '<button type="button" class="btn-ex-speak" id="pop-ex-speak" aria-label="朗讀例句">' + ICON_VOL + "</button>" : "") + "</div>" : "") +
       (vocab.example_zh ? '<p class="example-zh">' + esc(vocab.example_zh) + "</p>" : "") +
       "</div>" +
       (SPEECH_OK ? '<button type="button" class="round play" id="pop-speak" aria-label="播放 ' + esc(vocab.word) + ' 的發音">' + ICON_VOL + "</button>" : "") +
@@ -415,6 +446,10 @@
       "</div></div>";
     var speak = document.getElementById("pop-speak");
     if (speak) speak.addEventListener("click", function () { speakWord(vocab.word); });
+    var exSpeak = document.getElementById("pop-ex-speak");
+    if (exSpeak) exSpeak.addEventListener("click", function (e) {
+      e.stopPropagation(); speakExample(vocab.example_en);
+    });
     document.getElementById("pop-close").addEventListener("click", closePopover);
   }
   function closePopover() { popoverRoot.innerHTML = ""; }
@@ -473,16 +508,20 @@
         '<p class="hint">點句子可以聽單句朗讀 · 點有底線的生詞看中文意思，右上角數字對應生詞表編號</p></article>';
     } else if (slide === LAST) {
       var items = story.vocabulary.map(function (v) {
-        return '<li><button type="button" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
+        return '<li><button type="button" class="vocab-main" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
           '<span class="n">' + v.n + '</span><span class="w">' +
           '<span class="word">' + esc(v.word) + '</span> <span class="pos">' + esc(v.pos) + "</span>" +
           '<span class="zh">' + esc(v.zh) + "</span>" +
-          (v.example_en ? '<span class="example">' + esc(v.example_en) + "</span>" : "") +
-          (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
-          "</span>" + ICON_VOL + "</button></li>";
+          "</span>" + ICON_VOL + "</button>" +
+          (v.example_en || v.example_zh ? '<div class="example-block">' +
+            (v.example_en ? '<div class="example-row"><span class="example">' + esc(v.example_en) + "</span>" +
+              (SPEECH_OK ? '<button type="button" class="btn-ex-speak" data-ex-n="' + v.n + '" aria-label="朗讀 ' + esc(v.word) + ' 的例句">' + ICON_VOL + "</button>" : "") + "</div>" : "") +
+            (v.example_zh ? '<span class="example-zh">' + esc(v.example_zh) + "</span>" : "") +
+            "</div>" : "") +
+          "</li>";
       }).join("");
       body = '<section aria-label="本課生詞"><h2 style="font-family:var(--font-story);font-size:1.5rem;margin:0">本課生詞</h2>' +
-        '<p style="margin:.25rem 0 0;font-size:.875rem;color:var(--dim)">Unit ' + story.unit + " · 共 " + story.vocabulary.length + " 個生詞 · 點一下聽發音</p>" +
+        '<p style="margin:.25rem 0 0;font-size:.875rem;color:var(--dim)">Unit ' + story.unit + " · 共 " + story.vocabulary.length + " 個生詞 · 點單字聽發音 · 點例句旁的喇叭聽例句</p>" +
         '<ul class="vocab-list">' + items + "</ul>" +
         '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
@@ -564,6 +603,13 @@
       if (speakEl && page) {
         var idx = Number(speakEl.getAttribute("data-speak"));
         speakList([page.sentences[idx].en], idx, false);
+        return;
+      }
+      var exBtn = e.target.closest("[data-ex-n]");
+      if (exBtn) {
+        e.stopPropagation();
+        var exEntry = current.vocabByN[exBtn.getAttribute("data-ex-n")];
+        if (exEntry) speakExample(exEntry.example_en);
         return;
       }
       var vocabItem = e.target.closest("[data-vocab-word]");
