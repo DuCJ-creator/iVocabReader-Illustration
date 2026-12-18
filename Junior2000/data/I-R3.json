@@ -1526,7 +1526,7 @@
    "word": "desert",
    "pos": "v.",
    "unit_id": "I-U14",
-   "gloss_zh": "遺棄;",
+   "gloss_zh": "遺棄",
    "example_en": "He decided to desert the army.",
    "example_zh": "他決定背叛軍隊。",
    "n": 10
@@ -2373,7 +2373,7 @@
    "n": 10,
    "word": "desert",
    "pos": "v.",
-   "gloss_zh": "遺棄;",
+   "gloss_zh": "遺棄",
    "example_en": "He decided to desert the army.",
    "example_zh": "他決定背叛軍隊。",
    "used": true

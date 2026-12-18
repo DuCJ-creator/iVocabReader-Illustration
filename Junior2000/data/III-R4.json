@@ -494,7 +494,7 @@
    "word": "general",
    "pos": "adj.",
    "unit_id": "III-U20",
-   "gloss_zh": "一般的;",
+   "gloss_zh": "一般的",
    "example_en": "She has a general understanding of the topic.",
    "example_zh": "她對這個話題有一個大概的理解。",
    "n": 1
@@ -2359,7 +2359,7 @@
    "n": 1,
    "word": "general",
    "pos": "adj.",
-   "gloss_zh": "一般的;",
+   "gloss_zh": "一般的",
    "example_en": "She has a general understanding of the topic.",
    "example_zh": "她對這個話題有一個大概的理解。",
    "used": true

@@ -280,7 +280,7 @@
    "word": "board",
    "pos": "v.",
    "unit_id": "IV-U1",
-   "gloss_zh": "上(交通工具);",
+   "gloss_zh": "上(交通工具)",
    "example_en": "We need to board the plane now.",
    "example_zh": "我們現在需要登上飛機。",
    "n": 6
@@ -1369,7 +1369,7 @@
    "n": 6,
    "word": "board",
    "pos": "v.",
-   "gloss_zh": "上(交通工具);",
+   "gloss_zh": "上(交通工具)",
    "example_en": "We need to board the plane now.",
    "example_zh": "我們現在需要登上飛機。",
    "used": true
