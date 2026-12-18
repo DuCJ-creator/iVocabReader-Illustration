@@ -95,7 +95,7 @@
      },
      {
       "en": "My parents took turns driving the van, and my brother and I watched our favorite TV show online — a crime story about a murder suspect escaping and being harbored by his unknowing grandma.",
-      "zh": "爸媽輪流開廂型車，我和弟弟則在線上看我們最喜歡的電視節目——一個關於謀殺案嫌疑犯逃跑、被不知情的奶奶收留的犯罪故事。"
+      "zh": "爸媽輪流開廂型車，我和弟弟則線上上看我們最喜歡的電視節目——一個關於謀殺案嫌疑犯逃跑、被不知情的奶奶收留的犯罪故事。"
      },
      {
       "en": "It was a popular show and had even been exported to many countries.",
@@ -347,7 +347,7 @@
     "n": 7,
     "word": "harbor",
     "pos": "v.",
-    "zh": "庇護；藏匿（美式拼寫）",
+    "zh": "庇護；藏匿（美式拼字）",
     "example_en": "Police believe someone must be harboring the killer.",
     "example_zh": "警察相信一定有人窩藏了罪犯。",
     "marks": [
@@ -366,7 +366,7 @@
     "pos": "v.",
     "zh": "對……施加壓力；迫使",
     "example_en": "The coach will pressure the team to perform their best in the upcoming game.",
-    "example_zh": "教練將向球隊施加壓力，要求他們在接下來的比賽中發揮出最佳水平。",
+    "example_zh": "教練將向球隊施加壓力，要求他們在接下來的比賽中發揮出最佳水準。",
     "marks": [
      {
       "form": "pressured",
@@ -381,7 +381,7 @@
     "n": 9,
     "word": "recognize",
     "pos": "v.",
-    "zh": "識別；認識；承認（美式拼寫）",
+    "zh": "識別；認識；承認（美式拼字）",
     "example_en": "He recognized his old friend from across the room.",
     "example_zh": "他從房間的另一頭認出了他的老朋友。",
     "marks": [
@@ -432,9 +432,9 @@
     "n": 12,
     "word": "cheese",
     "pos": "n.",
-    "zh": "起司；乳酪",
+    "zh": "起司；起司",
     "example_en": "They enjoyed a variety of cheese at the tasting event.",
-    "example_zh": "他們在品嚐會上享用了各種乳酪。",
+    "example_zh": "他們在品嚐會上享用了各種起司。",
     "marks": [
      {
       "form": "cheese",
@@ -602,7 +602,7 @@
     "n": 22,
     "word": "minor",
     "pos": "n.",
-    "zh": "未成年者；副科",
+    "zh": "未成年者；輔系",
     "example_en": "The teenager is considered a minor and is not yet of legal age.",
     "example_zh": "這名少年被視為未成年人，尚未達到法定年齡。",
     "marks": [
@@ -619,7 +619,7 @@
     "n": 23,
     "word": "nickname",
     "pos": "n.",
-    "zh": "綽號；渾名",
+    "zh": "綽號",
     "example_en": "His nickname among friends was “Ace.”",
     "example_zh": "他在朋友間的綽號是「王牌」。",
     "marks": [
@@ -636,7 +636,7 @@
     "n": 24,
     "word": "profit",
     "pos": "n.",
-    "zh": "利潤；盈利；收益",
+    "zh": "利潤；獲利；收益",
     "example_en": "The company reported a significant profit for the quarter.",
     "example_zh": "該公司公布本季獲利可觀。",
     "marks": [

@@ -73,7 +73,7 @@
      },
      {
       "en": "She decided it was time for a change and planned a canoeing trip, where it was probable that she would reconnect with nature and escape the gossip of city life.",
-      "zh": "她決定是時候改變了，並計劃了一趟獨木舟之旅，在那裡她很可能重新與大自然連結，逃離城市生活的流言蜚語。"
+      "zh": "她決定是時候改變了，並計畫了一趟獨木舟之旅，在那裡她很可能重新與大自然連結，逃離城市生活的流言蜚語。"
      }
     ]
    },
@@ -111,7 +111,7 @@
      },
      {
       "en": "Downstream, Lily found a spot along the riverbank and decided to take a break by dipping her bare feet in the water and napping for a short while under the shade of a tree.",
-      "zh": "在下游，莉莉在河岸邊找到一個地方，決定休息一下，把赤腳浸在水裡，在樹蔭下小睡一會兒。"
+      "zh": "在下游，莉莉在河岸邊找到一個地方，決定休息一下，把赤腳浸在水裡，在樹蔭下小睡一下。"
      },
      {
       "en": "The calm surroundings were a welcome change, and she felt all her concerns shrink.",
@@ -198,7 +198,7 @@
     "pos": "adj.",
     "zh": "很可能發生的",
     "example_en": "It is probable that it will rain later today.",
-    "example_zh": "今天晚些時候很可能會下雨。",
+    "example_zh": "今天稍晚很可能會下雨。",
     "marks": [
      {
       "form": "probable",
@@ -283,7 +283,7 @@
     "pos": "v.",
     "zh": "打盹；小睡",
     "example_en": "After a long day, I decided to nap on the couch for a while.",
-    "example_zh": "經過漫長的一天，我決定在沙發上小睡一會兒。",
+    "example_zh": "經過漫長的一天，我決定在沙發上小睡一下。",
     "marks": [
      {
       "form": "napping",
@@ -334,7 +334,7 @@
     "pos": "v.",
     "zh": "削去；剝；去（皮；殼等）",
     "example_en": "She carefully peeled the skin off the orange.",
-    "example_zh": "她小心翼翼地剝下橙子的皮。",
+    "example_zh": "她小心翼翼地剝下柳橙的皮。",
     "marks": [
      {
       "form": "peel",
@@ -470,7 +470,7 @@
     "pos": "n.",
     "zh": "（交通工具的）票價；車（船）費",
     "example_en": "The bus fare to the city center was affordable.",
-    "example_zh": "去市中心的巴士票價很實惠。",
+    "example_zh": "去市中心的公車票價很實惠。",
     "marks": [
      {
       "form": "fare",
@@ -604,7 +604,7 @@
     "n": 26,
     "word": "shave",
     "pos": "n.",
-    "zh": "刮鬍子；修面",
+    "zh": "刮鬍子",
     "example_en": "He needs a shave after working all night.",
     "example_zh": "值了一整夜班後，他需要刮鬍子。",
     "marks": [

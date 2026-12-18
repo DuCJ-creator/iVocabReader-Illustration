@@ -159,7 +159,7 @@
     "sentences": [
      {
       "en": "After making sure my sister was comfortable, I decided to take a break and have a sip of hot chocolate in the café by myself.",
-      "zh": "確認妹妹舒適安頓後，我決定休息一下，獨自在咖啡館喝一口熱巧克力。"
+      "zh": "確認妹妹舒適安頓後，我決定休息一下，獨自在咖啡廳喝一口熱巧克力。"
      },
      {
       "en": "All the cutlery was brass, which, in sharp comparison with the modern technology of the ski resort, looked outdated.",
@@ -363,7 +363,7 @@
     "n": 9,
     "word": "hush",
     "pos": "v.",
-    "zh": "使沈默；使安靜",
+    "zh": "使沉默；使安靜",
     "example_en": "“Hush,” she whispered, trying to calm the crying baby.",
     "example_zh": "「噓，」她低聲說，試圖讓哭鬧的嬰兒安靜下來。",
     "marks": [
@@ -550,7 +550,7 @@
     "n": 20,
     "word": "jewelry",
     "pos": "n.",
-    "zh": "（總稱）珠寶；首飾（美式拼寫）",
+    "zh": "（總稱）珠寶；首飾（美式拼字）",
     "example_en": "She wore exquisite jewelry to the gala event.",
     "example_zh": "她佩戴精美的珠寶出席晚會。",
     "marks": [
