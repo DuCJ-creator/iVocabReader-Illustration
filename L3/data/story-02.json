@@ -145,7 +145,7 @@
      },
      {
       "en": "With sweat dripping from her face and loud cheers from the crowd, Sarah managed to tow Mark, point by point, to the edge of defeat, and she won the match.",
-      "zh": "汗水從她臉上滴落，群眾大聲歡呼，莎拉一步步將馬克拖向敗北的邊緣，贏得了比賽。"
+      "zh": "汗水從她臉上滴落，民眾大聲歡呼，莎拉一步步將馬克拖向敗北的邊緣，贏得了比賽。"
      }
     ]
    },
@@ -340,7 +340,7 @@
     "pos": "v.",
     "zh": "滴下",
     "example_en": "The faucet in the kitchen started to drip, so I called a plumber to fix it.",
-    "example_zh": "廚房的水龍頭開始滴水了，所以我找了水管工來修。",
+    "example_zh": "廚房的水龍頭開始滴水了，所以我找了水電工來修。",
     "marks": [
      {
       "form": "dripping",
@@ -508,9 +508,9 @@
     "n": 18,
     "word": "badminton",
     "pos": "n.",
-    "zh": "羽毛球",
+    "zh": "羽球",
     "example_en": "They enjoyed playing badminton in the park.",
-    "example_zh": "他們喜歡在公園裡打羽毛球。",
+    "example_zh": "他們喜歡在公園裡打羽球。",
     "marks": [
      {
       "form": "badminton",

@@ -357,9 +357,9 @@
     "n": 10,
     "word": "scoop",
     "pos": "v.",
-    "zh": "用勺舀；挖空；挖出",
+    "zh": "用湯匙舀；挖空；挖出",
     "example_en": "She scooped some ice cream into the bowls.",
-    "example_zh": "她用勺子把冰淇淋盛到碗裡。",
+    "example_zh": "她用湯匙把冰淇淋盛到碗裡。",
     "marks": [
      {
       "form": "scooped",
@@ -476,7 +476,7 @@
     "n": 17,
     "word": "cheek",
     "pos": "n.",
-    "zh": "臉頰；腮幫子",
+    "zh": "臉頰",
     "example_en": "She blushed and felt her cheeks turn red.",
     "example_zh": "她臉紅了，感覺自己的臉頰變紅了。",
     "marks": [

@@ -203,7 +203,7 @@
     "pos": "adj.",
     "zh": "古典的",
     "example_en": "Classical music is known for its timeless beauty and complexity.",
-    "example_zh": "古典音樂以其永恆的美麗和復雜性而聞名。",
+    "example_zh": "古典音樂以其永恆的美麗和複雜性而聞名。",
     "marks": [
      {
       "form": "classical",
@@ -218,9 +218,9 @@
     "n": 2,
     "word": "crisp",
     "pos": "adj.",
-    "zh": "脆的；酥脆的；嶄新挺括的（紙張或布料）",
+    "zh": "脆的；酥脆的；嶄新筆挺的（紙張或布料）",
     "example_en": "She wore a crisp white shirt.",
-    "example_zh": "她穿著一件嶄新挺括的白襯衫。",
+    "example_zh": "她穿著一件嶄新筆挺的白襯衫。",
     "marks": [
      {
       "form": "crisp",
@@ -390,7 +390,7 @@
     "pos": "n.",
     "zh": "訂婚；諾言；僱用；交戰",
     "example_en": "They announced their engagement at a family gathering.",
-    "example_zh": "他們在一次家庭聚會上宣佈訂婚。",
+    "example_zh": "他們在一次家庭聚會上宣布訂婚。",
     "marks": [
      {
       "form": "engagement",

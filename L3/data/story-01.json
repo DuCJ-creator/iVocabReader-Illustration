@@ -217,7 +217,7 @@
     "n": 1,
     "word": "fond",
     "pos": "adj.",
-    "zh": "喜歡的；愛好的",
+    "zh": "喜歡的；興趣的",
     "example_en": "She has been fond of playing the piano since childhood.",
     "example_zh": "她從小就喜歡彈鋼琴。",
     "marks": [
@@ -506,9 +506,9 @@
     "n": 18,
     "word": "client",
     "pos": "n.",
-    "zh": "顧客；客戶",
+    "zh": "顧客；顧客",
     "example_en": "The company valued its clients and provided excellent service.",
-    "example_zh": "公司重視客戶並提供優質的服務。",
+    "example_zh": "公司重視顧客並提供優質的服務。",
     "marks": [
      {
       "form": "clients",
@@ -625,9 +625,9 @@
     "n": 25,
     "word": "freeze",
     "pos": "n.",
-    "zh": "結冰；凍結（物價、工資等）",
+    "zh": "結冰；凍結（物價、薪水等）",
     "example_en": "A five-year price freeze is due to end next month for customers of the gas company.",
-    "example_zh": "天然氣公司客戶的五年價格凍結將於下個月結束。",
+    "example_zh": "天然氣公司顧客的五年價格凍結將於下個月結束。",
     "marks": [
      {
       "form": "freeze",

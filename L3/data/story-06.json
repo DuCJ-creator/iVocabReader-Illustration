@@ -86,7 +86,7 @@
     "sentences": [
      {
       "en": "This small town relied on the export of handicrafts to pay the workers' wages, making the cooperation and unity of all the residents vital.",
-      "zh": "這個小鎮靠出口手工藝品來支付工人的工資，因此所有居民的合作與團結至關重要。"
+      "zh": "這個小鎮靠出口手工藝品來支付工人的薪水，因此所有居民的合作與團結至關重要。"
      },
      {
       "en": "However, there was one suspect individual who was accused of showing no concern for others.",
@@ -265,7 +265,7 @@
     "pos": "adj.",
     "zh": "國內的；家用的；家庭的",
     "example_en": "Domestic chores such as cleaning and cooking are part of everyday life.",
-    "example_zh": "清潔和做飯等家務是日常生活的一部分。",
+    "example_zh": "清潔和做飯等家事是日常生活的一部分。",
     "marks": [
      {
       "form": "domestic",
@@ -807,9 +807,9 @@
     "n": 35,
     "word": "wage",
     "pos": "n.",
-    "zh": "工資；代價；報償",
+    "zh": "薪水；代價；報償",
     "example_en": "He worked hard and earned a fair wage for his efforts.",
-    "example_zh": "他努力工作，並為他的努力贏得了公平的工資。",
+    "example_zh": "他努力工作，並為他的努力贏得了公平的薪水。",
     "marks": [
      {
       "form": "wages",

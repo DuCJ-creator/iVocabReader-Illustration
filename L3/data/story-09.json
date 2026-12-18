@@ -112,7 +112,7 @@
      },
      {
       "en": "Nearby, some children were playing with seaweed cast up by the waves, and some were building sandcastles with scoops, their laughter adding to the cheerful atmosphere.",
-      "zh": "附近，有些孩子玩著被海浪沖上岸的海藻，有些用勺子堆沙堡，他們的笑聲為歡樂的氣氛增添了色彩。"
+      "zh": "附近，有些孩子玩著被海浪沖上岸的海藻，有些用小鏟子堆沙堡，他們的笑聲為歡樂的氣氛增添了色彩。"
      },
      {
       "en": "A lifeguard sat on his high chair beside an old microphone that was rusting, keeping a watchful eye on the swimmers.",
@@ -125,7 +125,7 @@
     "sentences": [
      {
       "en": "We played some beach sports for fun and some friendly competition.",
-      "zh": "我們玩了一些海灘運動，享受樂趣與友好的競賽。"
+      "zh": "我們玩了一些海灘運動，享受樂趣與友善的競賽。"
      },
      {
       "en": "Tony even made a quick dodge to avoid a volleyball that came flying at him.",
@@ -557,9 +557,9 @@
     "n": 22,
     "word": "scoop",
     "pos": "n.",
-    "zh": "勺子；冰淇淋勺",
+    "zh": "湯匙；冰淇淋挖勺",
     "example_en": "She used a scoop to serve ice cream into the bowls.",
-    "example_zh": "她用勺子把冰淇淋盛到碗裡。",
+    "example_zh": "她用湯匙把冰淇淋盛到碗裡。",
     "marks": [
      {
       "form": "scoops",
