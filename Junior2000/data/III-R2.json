@@ -375,7 +375,7 @@
    "gloss_zh": "小學",
    "example_en": "She teaches English at an elementary school.",
    "example_zh": "她在一所小學教英語。",
-   "n": 22
+   "n": 23
   },
   {
    "para": 1,
@@ -466,7 +466,7 @@
    "gloss_zh": "英文",
    "example_en": "She's fluent in English and Spanish.",
    "example_zh": "她能流利地說英語和西班牙語。",
-   "n": 23
+   "n": 24
   },
   {
    "para": 1,
@@ -609,7 +609,7 @@
    "gloss_zh": "字典",
    "example_en": "She looked up the word in the dictionary.",
    "example_zh": "她在字典裡查詞。",
-   "n": 19
+   "n": 20
   },
   {
    "para": 2,
@@ -635,7 +635,7 @@
    "gloss_zh": "橡皮擦",
    "example_en": "She used the eraser to correct her mistake.",
    "example_zh": "她用橡皮擦改正了她的錯誤。",
-   "n": 24
+   "n": 25
   },
   {
    "para": 2,
@@ -1181,7 +1181,7 @@
    "gloss_zh": "討論",
    "example_en": "They had a discussion about the book.",
    "example_zh": "他們就這本書進行了一次討論。",
-   "n": 20
+   "n": 21
   },
   {
    "para": 6,
@@ -1246,7 +1246,7 @@
    "gloss_zh": "考試",
    "example_en": "She's nervous about the math exam tomorrow.",
    "example_zh": "她對明天的數學考試感到緊張。",
-   "n": 25
+   "n": 26
   },
   {
    "para": 6,
@@ -1272,7 +1272,7 @@
    "gloss_zh": "教育",
    "example_en": "She's passionate about education reform.",
    "example_zh": "她對教育改革充滿熱情。",
-   "n": 21
+   "n": 22
   },
   {
    "para": 6,
@@ -1311,7 +1311,7 @@
    "gloss_zh": "日記",
    "example_en": "She wrote about her day in her diary.",
    "example_zh": "她在日記裡寫了一天的事情。",
-   "n": 18
+   "n": 19
   },
   {
    "para": 7,
@@ -1428,7 +1428,7 @@
    "gloss_zh": "度;學位",
    "example_en": "He earned a bachelor's degree in economics.",
    "example_zh": "他獲得了經濟學學士學位。",
-   "n": 26
+   "n": 18
   },
   {
    "para": 8,
@@ -2144,6 +2144,16 @@
   {
    "unit_id": "III-U9",
    "n": 18,
+   "word": "degree",
+   "pos": "n.",
+   "gloss_zh": "度;學位",
+   "example_en": "He earned a bachelor's degree in economics.",
+   "example_zh": "他獲得了經濟學學士學位。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U9",
+   "n": 19,
    "word": "diary",
    "pos": "n.",
    "gloss_zh": "日記",
@@ -2153,7 +2163,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 19,
+   "n": 20,
    "word": "dictionary",
    "pos": "n.",
    "gloss_zh": "字典",
@@ -2163,7 +2173,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 20,
+   "n": 21,
    "word": "discussion",
    "pos": "n.",
    "gloss_zh": "討論",
@@ -2173,7 +2183,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 21,
+   "n": 22,
    "word": "education",
    "pos": "n.",
    "gloss_zh": "教育",
@@ -2183,7 +2193,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 22,
+   "n": 23,
    "word": "elementary school",
    "pos": "n.",
    "gloss_zh": "小學",
@@ -2193,7 +2203,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 23,
+   "n": 24,
    "word": "English",
    "pos": "n.",
    "gloss_zh": "英文",
@@ -2203,7 +2213,7 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 24,
+   "n": 25,
    "word": "eraser",
    "pos": "n.",
    "gloss_zh": "橡皮擦",
@@ -2213,22 +2223,12 @@
   },
   {
    "unit_id": "III-U9",
-   "n": 25,
+   "n": 26,
    "word": "exam",
    "pos": "n.",
    "gloss_zh": "考試",
    "example_en": "She's nervous about the math exam tomorrow.",
    "example_zh": "她對明天的數學考試感到緊張。",
-   "used": true
-  },
-  {
-   "unit_id": "III-U9",
-   "n": 26,
-   "word": "degree",
-   "pos": "n.",
-   "gloss_zh": "度;學位",
-   "example_en": "He earned a bachelor's degree in economics.",
-   "example_zh": "他獲得了經濟學學士學位。",
    "used": true
   },
   {

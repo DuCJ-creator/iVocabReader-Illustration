@@ -338,7 +338,7 @@
    "gloss_zh": "一個",
    "example_en": "He bought a book.",
    "example_zh": "他買了一本書。",
-   "n": 2
+   "n": 1
   },
   {
    "para": 0,
@@ -351,7 +351,7 @@
    "gloss_zh": "和;及",
    "example_en": "She likes tea and coffee.",
    "example_zh": "她喜歡喝茶和咖啡。",
-   "n": 23
+   "n": 22
   },
   {
    "para": 0,
@@ -377,7 +377,7 @@
    "gloss_zh": "雖然",
    "example_en": "Although it rained, we had a great time.",
    "example_zh": "雖然下雨了，但我們玩得很開心。",
-   "n": 19
+   "n": 18
   },
   {
    "para": 0,
@@ -429,7 +429,7 @@
    "gloss_zh": "也",
    "example_en": "She is also attending the meeting.",
    "example_zh": "她也參加了會議。",
-   "n": 18
+   "n": 17
   },
   {
    "para": 0,
@@ -455,7 +455,7 @@
    "gloss_zh": "事實上",
    "example_en": "She didn't actually see him leave.",
    "example_zh": "她實際上沒有看到他離開。",
-   "n": 9
+   "n": 8
   },
   {
    "para": 0,
@@ -468,7 +468,7 @@
    "gloss_zh": "幾乎;差不多",
    "example_en": "We're almost there.",
    "example_zh": "我們快到了。",
-   "n": 14
+   "n": 13
   },
   {
    "para": 0,
@@ -481,7 +481,7 @@
    "gloss_zh": "大量;許多",
    "example_en": "She reads a lot every day.",
    "example_zh": "她每天讀很多書。",
-   "n": 5
+   "n": 4
   },
   {
    "para": 0,
@@ -520,7 +520,7 @@
    "gloss_zh": "少量;一點",
    "example_en": "I am a little tired today.",
    "example_zh": "我今天有一點累。",
-   "n": 4
+   "n": 3
   },
   {
    "para": 0,
@@ -546,7 +546,7 @@
    "gloss_zh": "關於",
    "example_en": "Let's talk about the plan.",
    "example_zh": "我們來談談計劃。",
-   "n": 6
+   "n": 5
   },
   {
    "para": 1,
@@ -572,7 +572,7 @@
    "gloss_zh": "沿著",
    "example_en": "They walked along the river.",
    "example_zh": "他們沿著河走。",
-   "n": 15
+   "n": 14
   },
   {
    "para": 1,
@@ -611,7 +611,7 @@
    "gloss_zh": "反對",
    "example_en": "Are you against the plan?",
    "example_zh": "你反對這個計畫嗎？",
-   "n": 12
+   "n": 11
   },
   {
    "para": 1,
@@ -676,7 +676,7 @@
    "gloss_zh": "在…的上面",
    "example_en": "The sun is above the horizon.",
    "example_zh": "太陽在地平線上方。",
-   "n": 7
+   "n": 6
   },
   {
    "para": 1,
@@ -715,7 +715,7 @@
    "gloss_zh": "在…的對面",
    "example_en": "The bank is across the street.",
    "example_zh": "銀行在街道的對面。",
-   "n": 8
+   "n": 7
   },
   {
    "para": 1,
@@ -819,7 +819,7 @@
    "gloss_zh": "在...之中",
    "example_en": "He found his keys among the papers.",
    "example_zh": "他在文件中找到了他的鑰匙。",
-   "n": 22
+   "n": 21
   },
   {
    "para": 1,
@@ -1040,7 +1040,7 @@
    "gloss_zh": "總是",
    "example_en": "She always arrives on time.",
    "example_zh": "她總是準時到達。",
-   "n": 21
+   "n": 20
   },
   {
    "para": 2,
@@ -1313,7 +1313,7 @@
    "gloss_zh": "在…以後(之後)",
    "example_en": "We went for a walk after dinner.",
    "example_zh": "我們在晚餐後去散步。",
-   "n": 10
+   "n": 9
   },
   {
    "para": 3,
@@ -1326,7 +1326,7 @@
    "gloss_zh": "再(一次)",
    "example_en": "Can you say that again, please?",
    "example_zh": "請你再說一次好嗎？",
-   "n": 11
+   "n": 10
   },
   {
    "para": 4,
@@ -1378,7 +1378,7 @@
    "gloss_zh": "在…地點（時間）",
    "example_en": "They met at the park.",
    "example_zh": "他們在公園裡見面。",
-   "n": 30
+   "n": 29
   },
   {
    "para": 4,
@@ -1391,7 +1391,7 @@
    "gloss_zh": "任何事情",
    "example_en": "Did you find anything interesting in the book?",
    "example_zh": "你在書裡找到了什麼有趣的東西嗎？",
-   "n": 26
+   "n": 25
   },
   {
    "para": 4,
@@ -1404,7 +1404,7 @@
    "gloss_zh": "任何人",
    "example_en": "Is anyone home?",
    "example_zh": "有人在家嗎？",
-   "n": 25
+   "n": 24
   },
   {
    "para": 4,
@@ -1417,7 +1417,7 @@
    "gloss_zh": "任何地方",
    "example_en": "I can't find my keys anywhere.",
    "example_zh": "我找不到我的鑰匙了。",
-   "n": 27
+   "n": 26
   },
   {
    "para": 4,
@@ -1456,7 +1456,7 @@
    "gloss_zh": "像…一樣",
    "example_en": "He is as tall as his brother.",
    "example_zh": "他和他哥哥一樣高。",
-   "n": 29
+   "n": 28
   },
   {
    "para": 5,
@@ -1508,7 +1508,7 @@
    "gloss_zh": "大聲地",
    "example_en": "He read the book aloud.",
    "example_zh": "他大聲讀書。",
-   "n": 16
+   "n": 15
   },
   {
    "para": 6,
@@ -1547,7 +1547,7 @@
    "gloss_zh": "在…附近",
    "example_en": "He looked around the room.",
    "example_zh": "他四處看了看房間。",
-   "n": 28
+   "n": 27
   },
   {
    "para": 7,
@@ -1599,7 +1599,7 @@
    "gloss_zh": "一些;幾個",
    "example_en": "She has a few friends.",
    "example_zh": "她有一些朋友。",
-   "n": 3
+   "n": 2
   },
   {
    "para": 7,
@@ -1625,7 +1625,7 @@
    "gloss_zh": "任何一個",
    "example_en": "Do you have any questions?",
    "example_zh": "你有什麼問題嗎？",
-   "n": 24
+   "n": 23
   },
   {
    "para": 7,
@@ -1638,7 +1638,7 @@
    "gloss_zh": "離開",
    "example_en": "She walked away from the argument.",
    "example_zh": "她從爭論中走開了。",
-   "n": 1
+   "n": 30
   },
   {
    "para": 7,
@@ -1703,7 +1703,7 @@
    "gloss_zh": "全部;合計",
    "example_en": "Altogether, it was a successful event.",
    "example_zh": "總的來說，這是一次成功的活動。",
-   "n": 20
+   "n": 19
   },
   {
    "para": 7,
@@ -1716,7 +1716,7 @@
    "gloss_zh": "已經",
    "example_en": "He has already finished his homework.",
    "example_zh": "他已經完成了他的作業。",
-   "n": 17
+   "n": 16
   },
   {
    "para": 7,
@@ -1729,7 +1729,7 @@
    "gloss_zh": "向前",
    "example_en": "Let's plan ahead for the trip.",
    "example_zh": "讓我們提前計劃這次旅行。",
-   "n": 13
+   "n": 12
   },
   {
    "para": 7,
@@ -2369,16 +2369,6 @@
   {
    "unit_id": "II-U19",
    "n": 1,
-   "word": "away",
-   "pos": "adv.",
-   "gloss_zh": "離開",
-   "example_en": "She walked away from the argument.",
-   "example_zh": "她從爭論中走開了。",
-   "used": true
-  },
-  {
-   "unit_id": "II-U19",
-   "n": 2,
    "word": "a / an",
    "pos": "determ.",
    "gloss_zh": "一個",
@@ -2388,7 +2378,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 3,
+   "n": 2,
    "word": "a few",
    "pos": "adj.",
    "gloss_zh": "一些;幾個",
@@ -2398,7 +2388,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 4,
+   "n": 3,
    "word": "a little",
    "pos": "adv.",
    "gloss_zh": "少量;一點",
@@ -2408,7 +2398,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 5,
+   "n": 4,
    "word": "a lot",
    "pos": "adv.",
    "gloss_zh": "大量;許多",
@@ -2418,7 +2408,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 6,
+   "n": 5,
    "word": "about",
    "pos": "prep.",
    "gloss_zh": "關於",
@@ -2428,7 +2418,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 7,
+   "n": 6,
    "word": "above",
    "pos": "prep.",
    "gloss_zh": "在…的上面",
@@ -2438,7 +2428,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 8,
+   "n": 7,
    "word": "across",
    "pos": "prep.",
    "gloss_zh": "在…的對面",
@@ -2448,7 +2438,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 9,
+   "n": 8,
    "word": "actually",
    "pos": "adv.",
    "gloss_zh": "事實上",
@@ -2458,7 +2448,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 10,
+   "n": 9,
    "word": "after",
    "pos": "prep.",
    "gloss_zh": "在…以後(之後)",
@@ -2468,7 +2458,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 11,
+   "n": 10,
    "word": "again",
    "pos": "adv.",
    "gloss_zh": "再(一次)",
@@ -2478,7 +2468,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 12,
+   "n": 11,
    "word": "against",
    "pos": "prep.",
    "gloss_zh": "反對",
@@ -2488,7 +2478,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 13,
+   "n": 12,
    "word": "ahead",
    "pos": "adv.",
    "gloss_zh": "向前",
@@ -2498,7 +2488,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 14,
+   "n": 13,
    "word": "almost",
    "pos": "adv.",
    "gloss_zh": "幾乎;差不多",
@@ -2508,7 +2498,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 15,
+   "n": 14,
    "word": "along",
    "pos": "prep.",
    "gloss_zh": "沿著",
@@ -2518,7 +2508,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 16,
+   "n": 15,
    "word": "aloud",
    "pos": "adv.",
    "gloss_zh": "大聲地",
@@ -2528,7 +2518,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 17,
+   "n": 16,
    "word": "already",
    "pos": "adv.",
    "gloss_zh": "已經",
@@ -2538,7 +2528,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 18,
+   "n": 17,
    "word": "also",
    "pos": "adv.",
    "gloss_zh": "也",
@@ -2548,7 +2538,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 19,
+   "n": 18,
    "word": "although",
    "pos": "conj.",
    "gloss_zh": "雖然",
@@ -2558,7 +2548,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 20,
+   "n": 19,
    "word": "altogether",
    "pos": "adv.",
    "gloss_zh": "全部;合計",
@@ -2568,7 +2558,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 21,
+   "n": 20,
    "word": "always",
    "pos": "adv.",
    "gloss_zh": "總是",
@@ -2578,7 +2568,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 22,
+   "n": 21,
    "word": "among",
    "pos": "prep.",
    "gloss_zh": "在...之中",
@@ -2588,7 +2578,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 23,
+   "n": 22,
    "word": "and",
    "pos": "conj.",
    "gloss_zh": "和;及",
@@ -2598,7 +2588,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 24,
+   "n": 23,
    "word": "any",
    "pos": "adj.",
    "gloss_zh": "任何一個",
@@ -2608,7 +2598,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 25,
+   "n": 24,
    "word": "anyone",
    "pos": "pron.",
    "gloss_zh": "任何人",
@@ -2618,7 +2608,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 26,
+   "n": 25,
    "word": "anything",
    "pos": "n.",
    "gloss_zh": "任何事情",
@@ -2628,7 +2618,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 27,
+   "n": 26,
    "word": "anywhere",
    "pos": "adv.",
    "gloss_zh": "任何地方",
@@ -2638,7 +2628,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 28,
+   "n": 27,
    "word": "around",
    "pos": "prep.",
    "gloss_zh": "在…附近",
@@ -2648,7 +2638,7 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 29,
+   "n": 28,
    "word": "as",
    "pos": "adv.",
    "gloss_zh": "像…一樣",
@@ -2658,12 +2648,22 @@
   },
   {
    "unit_id": "II-U19",
-   "n": 30,
+   "n": 29,
    "word": "at",
    "pos": "prep.",
    "gloss_zh": "在…地點（時間）",
    "example_en": "They met at the park.",
    "example_zh": "他們在公園裡見面。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U19",
+   "n": 30,
+   "word": "away",
+   "pos": "adv.",
+   "gloss_zh": "離開",
+   "example_en": "She walked away from the argument.",
+   "example_zh": "她從爭論中走開了。",
    "used": true
   },
   {
