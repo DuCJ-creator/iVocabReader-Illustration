@@ -104,7 +104,7 @@
     "sentences": [
      {
       "en": "On race day, Sarah stood on the balcony of her home and looked down at the colorful streets.",
-      "zh": "比賽當天，Sarah 站在家裡的陽臺上，俯瞰色彩繽紛的街道。"
+      "zh": "比賽當天，Sarah 站在家裡的陽台上，俯瞰色彩繽紛的街道。"
      },
      {
       "en": "The smell of fresh popcorn and cotton candy filled the air, and she felt a surge of excitement.",
@@ -275,7 +275,7 @@
     "word": "grade",
     "zh": "將…分等級；將…分類",
     "example_en": "I spent five hours grading test papers.",
-    "example_zh": "我花了五個小時改考試卷。"
+    "example_zh": "我花了五個小時改考卷。"
    },
    {
     "marks": [
@@ -290,7 +290,7 @@
     "n": 5,
     "pos": "v.",
     "word": "ink",
-    "zh": "用墨水寫；簽署；簽訂(合同等)",
+    "zh": "用墨水寫；簽署；簽訂(合約等)",
     "example_en": "They inked the date for the lecture.",
     "example_zh": "他們敲定了講座的時間。"
    },
@@ -326,7 +326,7 @@
     "word": "strike",
     "zh": "打擊；(鐘)敲響；碰撞",
     "example_en": "The ship struck a rock and sank.",
-    "example_zh": "船撞到了礁石，然後沈沒了。"
+    "example_zh": "船撞到了礁石，然後沉沒了。"
    },
    {
     "marks": [
@@ -343,7 +343,7 @@
     "word": "term",
     "zh": "把…稱為",
     "example_en": "“Seize the day” is termed “carpe diem” in Latin.",
-    "example_zh": "「抓住每一天」在拉丁語中被稱為「carpe diem」。"
+    "example_zh": "「抓住每一天」在拉丁文中被稱為「carpe diem」。"
    },
    {
     "marks": [
@@ -392,9 +392,9 @@
     "n": 11,
     "pos": "n.",
     "word": "balcony",
-    "zh": "陽臺",
+    "zh": "陽台",
     "example_en": "They stood on the balcony to enjoy the view of the city.",
-    "example_zh": "他們站在陽臺上欣賞城市的景色。"
+    "example_zh": "他們站在陽台上欣賞城市的景色。"
    },
    {
     "marks": [
@@ -426,7 +426,7 @@
     "n": 13,
     "pos": "n.",
     "word": "closet",
-    "zh": "壁櫥；衣櫥",
+    "zh": "衣櫥；衣櫥",
     "example_en": "She organized her clothes in the closet.",
     "example_zh": "她在衣櫥裡整理衣服。"
    },
@@ -630,7 +630,7 @@
     "n": 25,
     "pos": "n.",
     "word": "range",
-    "zh": "範圍；等級；多爐爐灶",
+    "zh": "範圍；等級；多爐爐子",
     "example_en": "The archer hit the target within a range of 50 meters.",
     "example_zh": "射手射中了50米範圍內的目標。"
    },
@@ -647,7 +647,7 @@
     "n": 26,
     "pos": "n.",
     "word": "relation",
-    "zh": "關係；聯繫；關聯",
+    "zh": "關係；聯絡；關聯",
     "example_en": "They had a close relation as siblings.",
     "example_zh": "他們親如兄妹。"
    },
@@ -681,7 +681,7 @@
     "n": 28,
     "pos": "n.",
     "word": "speaker",
-    "zh": "演講者；揚聲器",
+    "zh": "演講者；喇叭",
     "example_en": "The speaker delivered an inspiring speech to the audience.",
     "example_zh": "演講者向聽眾發表了鼓舞人心的演講。"
    },

@@ -66,7 +66,7 @@
     "sentences": [
      {
       "en": "In a small county, there lived a guy named Jake.",
-      "zh": "在一個小縣城裡，住著一個名叫 Jake 的傢伙。"
+      "zh": "在一個小小鎮裡，住著一個名叫 Jake 的傢伙。"
      },
      {
       "en": "He had a strong desire for adventure and new experiences.",
@@ -95,7 +95,7 @@
      },
      {
       "en": "He opened the refrigerator and took out a dumpling for a snack.",
-      "zh": "他打開電冰箱，拿出一顆餃子當點心。"
+      "zh": "他打開電冰箱，拿出一顆水餃當點心。"
      },
      {
       "en": "Then he made up his mind: he would try working as a gardener.",
@@ -162,7 +162,7 @@
      },
      {
       "en": "In his new post, Jake used his brain to come up with creative ideas for each gathering.",
-      "zh": "在新的崗位上，Jake 動腦筋為每場聚會想出有創意的點子。"
+      "zh": "在新的職位上，Jake 動腦筋為每場聚會想出有創意的點子。"
      },
      {
       "en": "Online reviews soon praised the events, and more people came each time.",
@@ -338,7 +338,7 @@
     "word": "rainy",
     "zh": "下雨的；多雨的",
     "example_en": "It was a rainy day, so they stayed indoors and watched movies.",
-    "example_zh": "那是一個下雨天，所以他們呆在室內看電影。"
+    "example_zh": "那是一個下雨天，所以他們待在室內看電影。"
    },
    {
     "marks": [
@@ -389,7 +389,7 @@
     "word": "delay",
     "zh": "延緩；使延期",
     "example_en": "The train was delayed due to technical issues.",
-    "example_zh": "由於技術問題，火車晚點了。"
+    "example_zh": "由於技術問題，火車誤點了。"
    },
    {
     "marks": [
@@ -508,7 +508,7 @@
     "word": "county",
     "zh": "郡； 縣",
     "example_en": "They lived in a small county town with friendly neighbors.",
-    "example_zh": "他們住在一個縣城裡，鄰居很友好。"
+    "example_zh": "他們住在一個小鎮裡，鄰居很友善。"
    },
    {
     "marks": [
@@ -540,9 +540,9 @@
     "n": 19,
     "pos": "n.",
     "word": "dumpling",
-    "zh": "餃子",
+    "zh": "水餃",
     "example_en": "They made delicious dumplings for dinner.",
-    "example_zh": "晚餐他們做了美味的餃子。"
+    "example_zh": "晚餐他們做了美味的水餃。"
    },
    {
     "marks": [
@@ -559,7 +559,7 @@
     "word": "elevator",
     "zh": "電梯；升降機",
     "example_en": "They took the elevator to the top floor of the building.",
-    "example_zh": "他們乘電梯來到大樓的頂層。"
+    "example_zh": "他們搭電梯來到大樓的頂層。"
    },
    {
     "marks": [
@@ -659,7 +659,7 @@
     "n": 26,
     "pos": "n.",
     "word": "post",
-    "zh": "郵件；柱；樁；崗位；站；交易所",
+    "zh": "郵件；柱；樁；職位；站；交易所",
     "example_en": "My parcel got lost in the post.",
     "example_zh": "我的包裹寄丟了。"
    },

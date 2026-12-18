@@ -128,7 +128,7 @@
      },
      {
       "en": "My friend wrote about a dragon who traveled by subway, learning kindness from people wherever he went.",
-      "zh": "我的朋友寫了一條龍搭地鐵旅行的故事，牠無論走到哪裡，都從人們身上學到善良。"
+      "zh": "我的朋友寫了一條龍搭捷運旅行的故事，牠無論走到哪裡，都從人們身上學到善良。"
      },
      {
       "en": "Another person wrote a story in which a small ladybird becomes a city hero, and the teacher praised both stories as powerful metaphors.",
@@ -287,7 +287,7 @@
     "word": "advance",
     "zh": "推進；提升；貸（款）",
     "example_en": "With careful planning and preparation, they were able to advance their project.",
-    "example_zh": "透過周密的計劃和準備，他們能夠推進他們的專案。"
+    "example_zh": "透過周密的計畫和準備，他們能夠推進他們的專案。"
    },
    {
     "marks": [
@@ -302,7 +302,7 @@
     "n": 5,
     "pos": "v.",
     "word": "babysit",
-    "zh": "當臨時保姆",
+    "zh": "當臨時保母",
     "example_en": "She offered to babysit her neighbor's children for the evening.",
     "example_zh": "她提出晚上要照看鄰居的孩子。"
    },
@@ -355,7 +355,7 @@
     "word": "encourage",
     "zh": "鼓勵；助長",
     "example_en": "My parents have always encouraged me in my choice of career.",
-    "example_zh": "我的父母一直在我的擇業方面給我鼓勵。"
+    "example_zh": "我的父母一直在我的職涯選擇方面給我鼓勵。"
    },
    {
     "marks": [
@@ -406,7 +406,7 @@
     "word": "rock",
     "zh": "搖動",
     "example_en": "The musician rocked the stage with an energetic and captivating performance.",
-    "example_zh": "這位音樂家以充滿活力和迷人的表演震撼了舞臺。"
+    "example_zh": "這位音樂家以充滿活力和迷人的表演震撼了舞台。"
    },
    {
     "marks": [
@@ -421,7 +421,7 @@
     "n": 12,
     "pos": "v.",
     "word": "silence",
-    "zh": "使沈默；使啞口無言；使安靜",
+    "zh": "使沉默；使啞口無言；使安靜",
     "example_en": "The teacher silenced the class by raising her hand.",
     "example_zh": "老師舉手讓全班安靜下來。"
    },
@@ -525,7 +525,7 @@
     "word": "company",
     "zh": "公司",
     "example_en": "He worked for a reputable company known for its high-quality products.",
-    "example_zh": "他曾在一家以高質量產品著稱的知名公司工作。"
+    "example_zh": "他曾在一家以高品質產品著稱的知名公司工作。"
    },
    {
     "marks": [
@@ -693,9 +693,9 @@
     "n": 28,
     "pos": "n.",
     "word": "subway",
-    "zh": "地鐵",
+    "zh": "捷運",
     "example_en": "They traveled by subway to avoid traffic and reach their destination faster.",
-    "example_zh": "他們乘坐地鐵出行是為了避開交通擁堵並更快地到達目的地。"
+    "example_zh": "他們搭捷運出行是為了避開交通壅塞並更快地到達目的地。"
    },
    {
     "marks": [
@@ -729,7 +729,7 @@
     "word": "suit",
     "zh": "一套衣服；訴訟",
     "example_en": "He wore a tailored suit for the important business meeting.",
-    "example_zh": "他為重要的商務會議穿了一套量身定做的西裝。"
+    "example_zh": "他為重要的商務會議穿了一套量身訂做的西裝。"
    }
   ]
  }

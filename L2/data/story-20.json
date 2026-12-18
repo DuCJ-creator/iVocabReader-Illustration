@@ -112,15 +112,15 @@
     "sentences": [
      {
       "en": "As she prepared, her babysitter, who had just brought some water to the boil in a kettle to make pasta for lunch, noticed her excitement.",
-      "zh": "她準備時，保姆注意到她的興奮；保姆剛把水壺裡的水燒到沸騰，準備煮午餐的義大利麵。"
+      "zh": "她準備時，保母注意到她的興奮；保母剛把水壺裡的水燒到沸騰，準備煮午餐的義大利麵。"
      },
      {
       "en": "“What's going on?” she asked, and Mia explained the situation and suggested handing out her sketches to customers at the local market.",
-      "zh": "保姆問：「發生什麼事了？」Mia 解釋了情況，並提議把她的草圖發給當地市場的顧客。"
+      "zh": "保母問：「發生什麼事了？」Mia 解釋了情況，並提議把她的草圖發給當地市場的顧客。"
      },
      {
       "en": "Mia's babysitter agreed and added, “Lunch will have to wait. We need everyone's support to increase the whale's chances of survival.”",
-      "zh": "保姆同意了，並補充：「午餐得等一等。我們需要大家的支持，增加鯨魚活下去的機會。」"
+      "zh": "保母同意了，並補充：「午餐得等一等。我們需要大家的支持，增加鯨魚活下去的機會。」"
      },
      {
       "en": "“We should also call the local TV station with the exact information about the whale,” she said.",
@@ -141,7 +141,7 @@
      },
      {
       "en": "Mia and her babysitter snacked on some bread quickly and joined the volunteers, setting out in a truck filled with supplies.",
-      "zh": "Mia 和保姆快速吃了些麵包當點心，加入志工行列，搭乘裝滿物資的卡車出發。"
+      "zh": "Mia 和保母快速吃了些麵包當點心，加入志工行列，搭乘裝滿物資的卡車出發。"
      },
      {
       "en": "As they arrived at the beach, they saw the flash of sunlight reflecting off the ocean waves.",
@@ -391,7 +391,7 @@
     "n": 10,
     "pos": "v.",
     "word": "snack",
-    "zh": "吃快餐；吃點心",
+    "zh": "吃速食；吃點心",
     "example_en": "It's healthier to snack on fruit rather than chocolate.",
     "example_zh": "吃零食來講，吃水果比巧克力更健康。"
    },
@@ -442,7 +442,7 @@
     "n": 13,
     "pos": "n.",
     "word": "affair",
-    "zh": "事件；風流韻事；喜慶活動",
+    "zh": "事件；風流韻事；慶典活動",
     "example_en": "The scandalous affair caused a lot of controversy.",
     "example_zh": "這件醜聞引起了很多爭議。"
    },
@@ -459,9 +459,9 @@
     "n": 14,
     "pos": "n.",
     "word": "babysitter",
-    "zh": "保姆",
+    "zh": "保母",
     "example_en": "They hired a babysitter to take care of their children.",
-    "example_zh": "他們僱了一個保姆來照顧他們的孩子。"
+    "example_zh": "他們雇了一個保母來照顧他們的孩子。"
    },
    {
     "marks": [

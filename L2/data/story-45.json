@@ -70,7 +70,7 @@
      },
      {
       "en": "Students came from many communities around the world, and over a million people watched the forum online.",
-      "zh": "學生來自世界各地的許多社區，還有超過一百萬人在線上觀看這場論壇。"
+      "zh": "學生來自世界各地的許多社區，還有超過一百萬人線上上觀看這場論壇。"
      },
      {
       "en": "Each team represented a region and showcased its values on stage through music, food, and performance.",
@@ -78,7 +78,7 @@
      },
      {
       "en": "The forum was governed by the student council and the Parent Teacher Association.",
-      "zh": "論壇由學生會與家長教師協會管理。"
+      "zh": "論壇由學生會與家長會管理。"
      }
     ]
    },
@@ -112,7 +112,7 @@
     "sentences": [
      {
       "en": "Each team had to log its progress and post updates online.",
-      "zh": "每個團隊都必須記錄進度，並在線上發表最新消息。"
+      "zh": "每個團隊都必須記錄進度，並線上上發表最新消息。"
      },
      {
       "en": "A jury of educators and artists used those records to section the teams into groups for the final performance rounds.",
@@ -415,7 +415,7 @@
     "word": "post",
     "zh": "郵寄；發表",
     "example_en": "She posted a message on social media to share her thoughts.",
-    "example_zh": "她在社交媒體上寫了一篇帖子來分享她的想法。"
+    "example_zh": "她在社群媒體上寫了一篇貼文來分享她的想法。"
    },
    {
     "marks": [
@@ -687,7 +687,7 @@
     "word": "million",
     "zh": "百萬",
     "example_en": "He earned over a million after winning the lottery.",
-    "example_zh": "中了彩票後，他成了百萬富翁。"
+    "example_zh": "中了彩券後，他成了百萬富翁。"
    },
    {
     "marks": [
@@ -738,7 +738,7 @@
     "word": "stage",
     "zh": "舞台；（進展的）階段",
     "example_en": "The actors performed on stage in front of a live audience.",
-    "example_zh": "演員們在現場觀眾面前登臺表演。"
+    "example_zh": "演員們在現場觀眾面前登台表演。"
    },
    {
     "marks": [

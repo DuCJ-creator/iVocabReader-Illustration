@@ -70,7 +70,7 @@
      },
      {
       "en": "Ever since he was a child in kindergarten, he had dreamed of becoming an inventor.",
-      "zh": "從幼稚園還是個孩子時起，他就夢想成為發明家。"
+      "zh": "從幼兒園還是個孩子時起，他就夢想成為發明家。"
      },
      {
       "en": "But in his small town, most citizens saw his ideas as childish fantasies rather than real innovations.",
@@ -125,7 +125,7 @@
     "sentences": [
      {
       "en": "The next morning, Noah showered quickly, grabbed his machine, and hurried out with Mia.",
-      "zh": "第二天早上，Noah 快速洗了淋浴，抓起機器，和 Mia 匆匆出門。"
+      "zh": "第二天早上，Noah 快速沖了澡，抓起機器，和 Mia 匆匆出門。"
      },
      {
       "en": "Rain was falling as they passed the animal park, where zebras stood behind a fence.",
@@ -133,7 +133,7 @@
      },
      {
       "en": "Suddenly, a truck braked hard on the wet road, and Noah slipped.",
-      "zh": "突然，一輛卡車在濕滑的路上猛踩煞車，Noah 滑了一跤。"
+      "zh": "突然，一輛卡車在濕滑的路上猛踩煞車，Noah 滑倒。"
      },
      {
       "en": "The machine in his hands was nearly broken.",
@@ -270,7 +270,7 @@
     "word": "movable",
     "zh": "可動的",
     "example_en": "The furniture in the room was movable, allowing for easy rearrangement.",
-    "example_zh": "房間裡的傢俱是可移動的，便於重新佈置。"
+    "example_zh": "房間裡的家具是可移動的，便於重新布置。"
    },
    {
     "marks": [
@@ -338,7 +338,7 @@
     "word": "discuss",
     "zh": "討論",
     "example_en": "They sat down to discuss the details of the upcoming project.",
-    "example_zh": "他們坐下來討論即將開展的專案的細節。"
+    "example_zh": "他們坐下來討論即將展開的專案的細節。"
    },
    {
     "marks": [
@@ -404,7 +404,7 @@
     "n": 11,
     "pos": "v.",
     "word": "shower",
-    "zh": "傾注；洗淋浴",
+    "zh": "傾注；沖澡",
     "example_en": "She showered refreshingly to cool off after a long day.",
     "example_zh": "經過漫長的一天後，她洗了個清爽的淋浴來降溫。"
    },
@@ -440,7 +440,7 @@
     "word": "nearly",
     "zh": "幾乎；親密地",
     "example_en": "She nearly missed her flight due to heavy traffic.",
-    "example_zh": "由於交通擁堵，她差點錯過航班。"
+    "example_zh": "由於交通壅塞，她差點錯過航班。"
    },
    {
     "marks": [
@@ -474,7 +474,7 @@
     "word": "bean",
     "zh": "豆莢；豆子",
     "example_en": "He cooked a delicious meal using beans as the main ingredient.",
-    "example_zh": "他用豆子作為主要原料做了一頓美味的飯菜。"
+    "example_zh": "他用豆子作為主要原料做了一頓美味的餐點。"
    },
    {
     "marks": [
@@ -574,7 +574,7 @@
     "n": 21,
     "pos": "n.",
     "word": "kindergarten",
-    "zh": "幼稚園",
+    "zh": "幼兒園",
     "example_en": "He enjoyed his time in kindergarten, playing and learning with other children.",
     "example_zh": "他很享受在幼兒園的時光，和其他孩子一起玩耍和學習。"
    },
@@ -591,7 +591,7 @@
     "n": 22,
     "pos": "n.",
     "word": "link",
-    "zh": "環節；聯繫；連結",
+    "zh": "環節；聯絡；連結",
     "example_en": "The website provides a link to additional resources for further information.",
     "example_zh": "該網站提供了指向其他資源的連結以獲取更多資訊。"
    },

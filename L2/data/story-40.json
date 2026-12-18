@@ -116,7 +116,7 @@
      },
      {
       "en": "Still, there were hard days. He missed his favorite, the little coffee shop back home where everyone knew his name.",
-      "zh": "不過，日子也有難熬的時候。他想念自己最喜愛的那家小咖啡館——在家鄉，每個人都認識他。"
+      "zh": "不過，日子也有難熬的時候。他想念自己最喜愛的那家小咖啡廳——在家鄉，每個人都認識他。"
      },
      {
       "en": "He would often complain about the squat toilet, and about the insects, too.",
@@ -261,7 +261,7 @@
     "word": "blind",
     "zh": "瞎的；看不見的",
     "example_en": "The blind man navigated the room with the help of his walking cane.",
-    "example_zh": "盲人拄著柺杖在房間裡走來走去。"
+    "example_zh": "盲人拄著拐杖在房間裡走來走去。"
    },
    {
     "marks": [
@@ -295,7 +295,7 @@
     "word": "daily",
     "zh": "每日的",
     "example_en": "They followed their daily routine of exercise and meditation.",
-    "example_zh": "他們遵循日常鍛煉和冥想。"
+    "example_zh": "他們遵循日常鍛鍊和冥想。"
    },
    {
     "marks": [
@@ -346,7 +346,7 @@
     "word": "complain",
     "zh": "抱怨",
     "example_en": "She liked to complain about small inconveniences, but overall she was content.",
-    "example_zh": "她喜歡抱怨一些小的不便，但總的來說她很滿意。"
+    "example_zh": "她喜歡抱怨一些小的不便，但整體來說她很滿意。"
    },
    {
     "marks": [
@@ -395,7 +395,7 @@
     "n": 10,
     "pos": "v.",
     "word": "mine",
-    "zh": "開礦；佈雷；破壞",
+    "zh": "開礦；布雷；破壞",
     "example_en": "The workers were tasked to mine for coal in the deep underground tunnels.",
     "example_zh": "工人們的任務是在地下深處的隧道中開採煤炭。"
    },
@@ -412,7 +412,7 @@
     "n": 11,
     "pos": "v.",
     "word": "pepper",
-    "zh": "加胡椒粉於；使佈滿",
+    "zh": "加胡椒粉於；使布滿",
     "example_en": "She decided to pepper her pasta with a generous amount of freshly ground black pepper.",
     "example_zh": "她決定在她的義大利麵上撒上大量現磨的黑胡椒粉。"
    },
@@ -448,7 +448,7 @@
     "word": "satisfy",
     "zh": "使滿意",
     "example_en": "The delicious meal satisfied their hunger and cravings.",
-    "example_zh": "美味的飯菜滿足了他們的飢餓和渴望。"
+    "example_zh": "美味的餐點滿足了他們的飢餓和渴望。"
    },
    {
     "marks": [
@@ -650,7 +650,7 @@
     "n": 25,
     "pos": "n.",
     "word": "favorite",
-    "zh": "特別喜愛的人（或物）（美式拼寫）",
+    "zh": "特別喜愛的人（或物）（美式拼字）",
     "example_en": "This song is a particular favorite of mine.",
     "example_zh": "我尤其喜愛這首歌。"
    },
@@ -788,7 +788,7 @@
     "word": "niece",
     "zh": "姪女；外甥女",
     "example_en": "He proudly introduced his niece to his friends.",
-    "example_zh": "他自豪地把他的侄女介紹給他的朋友們。"
+    "example_zh": "他自豪地把他的姪女介紹給他的朋友們。"
    },
    {
     "marks": [
@@ -890,7 +890,7 @@
     "word": "sink",
     "zh": "洗物槽；水槽",
     "example_en": "The dirty dishes were washed in the sink.",
-    "example_zh": "臟盤子在水槽裡洗了。"
+    "example_zh": "髒盤子在水槽裡洗了。"
    },
    {
     "marks": [
@@ -907,7 +907,7 @@
     "word": "subject",
     "zh": "主題；學科",
     "example_en": "The subject of their discussion was the upcoming project.",
-    "example_zh": "他們討論的主題是即將開展的專案。"
+    "example_zh": "他們討論的主題是即將展開的專案。"
    },
    {
     "marks": [
@@ -924,7 +924,7 @@
     "word": "toe",
     "zh": "腳趾",
     "example_en": "He accidentally stubbed his toe on the furniture.",
-    "example_zh": "他不小心把腳趾絆到了傢俱上。"
+    "example_zh": "他不小心把腳趾絆到了家具上。"
    },
    {
     "marks": [

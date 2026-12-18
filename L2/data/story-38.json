@@ -70,7 +70,7 @@
      },
      {
       "en": "Our bus broke down near a tunnel, stopping the forward movement of the bus.",
-      "zh": "我們的巴士在隧道附近拋錨了，巴士向前的行進因此停了下來。"
+      "zh": "我們的公車在隧道附近拋錨了，公車向前的行進因此停了下來。"
      },
      {
       "en": "We started walking toward the nearest help center, passing wide plains below the mountains.",
@@ -78,7 +78,7 @@
      },
      {
       "en": "Some students felt hunger creep in, and a few started to complain.",
-      "zh": "有些學生開始感到饑餓，幾個人抱怨了起來。"
+      "zh": "有些學生開始感到飢餓，幾個人抱怨了起來。"
      }
     ]
    },
@@ -95,7 +95,7 @@
      },
      {
       "en": "We took wet napkins and passed them around to help students cool down in the heat.",
-      "zh": "我們拿出濕餐巾傳給大家，幫助同學在炎熱中降溫。"
+      "zh": "我們拿出濕紙巾傳給大家，幫助同學在炎熱中降溫。"
      }
     ]
    },
@@ -108,7 +108,7 @@
      },
      {
       "en": "Our bus driver had gone for help; he had not deserted us.",
-      "zh": "我們的巴士司機已經去求援了；他並沒有遺棄我們。"
+      "zh": "我們的公車司機已經去求援了；他並沒有遺棄我們。"
      },
      {
       "en": "It was not dangerous, but it meant we had to stay the night.",
@@ -154,7 +154,7 @@
      },
      {
       "en": "Not everything went smoothly: some students tried to play card games but ended up arguing, which bothered those who were trying to rest.",
-      "zh": "事情並非一切順利：有些學生想玩紙牌遊戲，結果吵了起來，煩擾了想休息的人。"
+      "zh": "事情並非一切順利：有些學生想玩撲克牌遊戲，結果吵了起來，煩擾了想休息的人。"
      },
      {
       "en": "Still, most of us managed to stay united, and we talked about how animals in the wild also live in separate groups but often work together to succeed.",
@@ -398,7 +398,7 @@
     "word": "fail",
     "zh": "失敗；不及格",
     "example_en": "Despite their efforts, they couldn't help but feel like they were bound to fail.",
-    "example_zh": "儘管他們付出了努力，但他們還是忍不住覺得自己註定要失敗。"
+    "example_zh": "儘管他們付出了努力，但他們還是忍不住覺得自己注定要失敗。"
    },
    {
     "marks": [
@@ -568,7 +568,7 @@
     "word": "fireman",
     "zh": "消防隊員",
     "example_en": "The fireman bravely entered the burning building to rescue those trapped inside.",
-    "example_zh": "消防員勇敢地進入燃燒的建築物，營救被困在裡面的人。"
+    "example_zh": "消防隊員勇敢地進入燃燒的建築物，營救被困在裡面的人。"
    },
    {
     "marks": [
@@ -583,7 +583,7 @@
     "n": 22,
     "pos": "n.",
     "word": "hunger",
-    "zh": "饑餓",
+    "zh": "飢餓",
     "example_en": "After a long day, hunger struck and they eagerly sat down for a meal.",
     "example_zh": "漫長的一天過後，飢餓襲來，他們迫不及待地坐下來吃飯。"
    },

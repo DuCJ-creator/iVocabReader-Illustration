@@ -70,7 +70,7 @@
      },
      {
       "en": "His friendly nature and the lively melody played by a flute band made the bakery a gathering place.",
-      "zh": "他友善的性格，以及長笛樂隊演奏的活潑旋律，使麵包店成為人們聚集的地方。"
+      "zh": "他友善的性格，以及長笛樂團演奏的活潑旋律，使麵包店成為人們聚集的地方。"
      },
      {
       "en": "There, people exchanged stories and laughter.",
@@ -104,11 +104,11 @@
     "sentences": [
      {
       "en": "Determined to learn more, Elias visited his grandmother's house, where the scent of fresh toast and tomato paste filled the air.",
-      "zh": "Elias 決心了解更多，便去拜訪祖母家，那裡瀰漫著新鮮烤麵包片和番茄醬的香氣。"
+      "zh": "Elias 決心了解更多，便去拜訪祖母家，那裡瀰漫著新鮮烤吐司和番茄醬的香氣。"
      },
      {
       "en": "She searched through an old box and pulled out a faded film reel.",
-      "zh": "她翻找一個舊箱子，拿出一卷褪色的膠捲。"
+      "zh": "她翻找一個舊箱子，拿出一卷褪色的底片。"
      },
      {
       "en": "“Your great-grandfather recorded a festival where they honored this very coin,” she said.",
@@ -155,7 +155,7 @@
     "sentences": [
      {
       "en": "He enlisted the help of local soldiers to set up decorations.",
-      "zh": "他請當地士兵幫忙佈置裝飾。"
+      "zh": "他請當地士兵幫忙布置裝飾。"
      },
      {
       "en": "He borrowed a fridge from the bakery to store different sorts of traditional dishes.",
@@ -250,7 +250,7 @@
     "word": "friendly",
     "zh": "友善的",
     "example_en": "They have a friendly relationship with their neighbors.",
-    "example_zh": "他們與鄰居有著友好的關係。"
+    "example_zh": "他們與鄰居有著友善的關係。"
    },
    {
     "marks": [
@@ -352,7 +352,7 @@
     "word": "flat",
     "zh": "平直地；正好；斷然地",
     "example_en": "You need to relax; lie flat and breathe deeply.",
-    "example_zh": "你需要放鬆。躺平，深呼吸。"
+    "example_zh": "你需要放鬆。躺下，深呼吸。"
    },
    {
     "marks": [
@@ -401,7 +401,7 @@
     "n": 12,
     "pos": "n.",
     "word": "film",
-    "zh": "膠捲；影片",
+    "zh": "底片；影片",
     "example_en": "They watched a film at the movie theater.",
     "example_zh": "他們在電影院看了一部電影。"
    },
@@ -488,7 +488,7 @@
     "word": "paste",
     "zh": "漿糊",
     "example_en": "She used paste to stick the paper to the wall.",
-    "example_zh": "她用漿糊把紙粘在牆上。"
+    "example_zh": "她用漿糊把紙黏在牆上。"
    },
    {
     "marks": [
@@ -607,7 +607,7 @@
     "word": "sort",
     "zh": "類型；種類",
     "example_en": "I like all sorts of music.",
-    "example_zh": "我喜歡各種型別的音樂。"
+    "example_zh": "我喜歡各種類型的音樂。"
    },
    {
     "marks": [
@@ -656,7 +656,7 @@
     "n": 27,
     "pos": "n.",
     "word": "toast",
-    "zh": "烤麵包片",
+    "zh": "烤吐司",
     "example_en": "I usually have French toast for breakfast.",
     "example_zh": "我早餐通常吃法式吐司。"
    },
@@ -692,7 +692,7 @@
     "word": "value",
     "zh": "價值",
     "example_en": "They appraised the value of the antique furniture.",
-    "example_zh": "他們估價了古董傢俱的價值。"
+    "example_zh": "他們估價了古董家具的價值。"
    }
   ]
  }

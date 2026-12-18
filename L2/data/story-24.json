@@ -66,7 +66,7 @@
     "sentences": [
      {
       "en": "In a small town stood a wonderful café called “The Golden Rabbit”.",
-      "zh": "一座小鎮上有一間很棒的咖啡館，名叫「金兔子」。"
+      "zh": "一座小鎮上有一間很棒的咖啡廳，名叫「金兔子」。"
      },
      {
       "en": "It was known for delicious meals, loaves of freshly baked bread, and a beautiful view in spring.",
@@ -116,7 +116,7 @@
      },
      {
       "en": "The painter agreed and suggested meeting in the café's basement, beside the old cookers in the kitchen corner.",
-      "zh": "畫家同意了，並建議在咖啡館的地下室聚會，就在廚房角落的舊炊具旁。"
+      "zh": "畫家同意了，並建議在咖啡廳的地下室聚會，就在廚房角落的舊廚具旁。"
      },
      {
       "en": "They would paint, draw, and finally glue their works together into one large collage.",
@@ -183,7 +183,7 @@
      },
      {
       "en": "The new club left the café with full hearts and plans to meet again.",
-      "zh": "這個新社團帶著滿滿的心離開咖啡館，並計畫再次聚會。"
+      "zh": "這個新社團帶著滿滿的心離開咖啡廳，並計畫再次聚會。"
      }
     ]
    },
@@ -326,7 +326,7 @@
     "word": "glue",
     "zh": "黏住；緊附",
     "example_en": "He glued the pieces of paper together.",
-    "example_zh": "他用膠水把紙片粘在一起。"
+    "example_zh": "他用膠水把紙片黏在一起。"
    },
    {
     "marks": [
@@ -392,9 +392,9 @@
     "n": 11,
     "pos": "n.",
     "word": "café",
-    "zh": "咖啡館",
+    "zh": "咖啡廳",
     "example_en": "They met at the café for a cup of coffee and a chat.",
-    "example_zh": "他們在咖啡館見面喝咖啡聊天。"
+    "example_zh": "他們在咖啡廳見面喝咖啡聊天。"
    },
    {
     "marks": [
@@ -409,9 +409,9 @@
     "n": 12,
     "pos": "n.",
     "word": "cooker",
-    "zh": "炊具",
+    "zh": "廚具",
     "example_en": "She used the cooker to prepare a delicious meal.",
-    "example_zh": "她用炊具準備了一頓可口的飯菜。"
+    "example_zh": "她用廚具準備了一頓可口的餐點。"
    },
    {
     "marks": [
@@ -426,9 +426,9 @@
     "n": 13,
     "pos": "n.",
     "word": "copy",
-    "zh": "拷貝；副本",
+    "zh": "副本；副本",
     "example_en": "He made a copy of the document for his records.",
-    "example_zh": "他復印了一份檔案作為記錄。"
+    "example_zh": "他影印了一份檔案作為記錄。"
    },
    {
     "marks": [
@@ -494,7 +494,7 @@
     "n": 17,
     "pos": "n.",
     "word": "painter",
-    "zh": "油漆匠；畫家",
+    "zh": "油漆工；畫家",
     "example_en": "The painter created a beautiful artwork on the canvas.",
     "example_zh": "畫家在畫布上創作了一幅美麗的藝術品。"
    },

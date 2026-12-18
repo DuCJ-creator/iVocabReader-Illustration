@@ -162,7 +162,7 @@
     "sentences": [
      {
       "en": "After some discussion, Sarah gathered her courage and approached Mr. Baker.",
-      "zh": "討論了一會兒後，Sarah 鼓起勇氣走向 Baker 先生。"
+      "zh": "討論了一下後，Sarah 鼓起勇氣走向 Baker 先生。"
      },
      {
       "en": "He was rubbing his knee joint, tired from standing all day, but he listened with a warm smile.",
@@ -563,7 +563,7 @@
     "word": "data",
     "zh": "資料",
     "example_en": "The data showed a clear trend in customer preferences.",
-    "example_zh": "資料顯示了客戶偏好的明顯趨勢。"
+    "example_zh": "資料顯示了顧客偏好的明顯趨勢。"
    },
    {
     "marks": [

@@ -74,7 +74,7 @@
      },
      {
       "en": "When we arrived, the guide told us to walk straight to the check-in desk, where we each received a badge and a paper listing the tasks we had to complete.",
-      "zh": "我們抵達時，導覽員要我們徑直走向報到處，在那裡我們每人領到一張識別證和一張列出待完成任務的紙。"
+      "zh": "我們抵達時，導覽員要我們直接走向報到處，在那裡我們每人領到一張識別證和一張列出待完成任務的紙。"
      },
      {
       "en": "Student guides in matching shirts — the color was uniform, a soft blue — showed us to the booths, and the whole event felt very formal, with clear instructions and polite language.",
@@ -91,7 +91,7 @@
      },
      {
       "en": "I tried being a waiter, while my friend was a cleaner.",
-      "zh": "我試著當男服務生，我的朋友則當清潔工。"
+      "zh": "我試著當男服務生，我的朋友則當清潔人員。"
      },
      {
       "en": "We had to serve tomato and cabbage sandwiches and wipe imaginary tables, and it was harder than it looked!",
@@ -133,7 +133,7 @@
      },
      {
       "en": "A worker explained that the parrot learned words by mimicking what it heard; if it learned three new words a day, we could multiply 3 by 365 to estimate how many words it might learn in a year.",
-      "zh": "一位工作人員解釋，鸚鵡靠模仿聽到的聲音學會說話；如果牠一天學三個新詞，我們可以把 3 乘以 365，估算牠一年可能學會多少詞。"
+      "zh": "一位工作人員解釋，鸚鵡靠模仿聽到的聲音學會說話；如果牠一天學三個新單字，我們可以把 3 乘以 365，估算牠一年可能學會多少單字。"
      },
      {
       "en": "We wanted to test the limits of what the parrot could do — could we train it to ask, “Where is the restroom?”",
@@ -179,7 +179,7 @@
      },
      {
       "en": "To uniform the signs at every booth, the organizers had given each station the same size and color, so visitors could find their way easily.",
-      "zh": "為了使每個攤位的標誌一律化，主辦單位讓每一站都使用相同的大小和顏色，方便訪客找到方向。"
+      "zh": "為了使每個攤位的標誌一致化，主辦單位讓每一站都使用相同的大小和顏色，方便訪客找到方向。"
      }
     ]
    },
@@ -245,7 +245,7 @@
     "word": "formal",
     "zh": "正式的",
     "example_en": "The company has a formal dress code requiring employees to wear a uniform.",
-    "example_zh": "公司有正式的著裝要求，要求員工穿制服。"
+    "example_zh": "公司有正式的服裝規定，要求員工穿制服。"
    },
    {
     "marks": [
@@ -398,7 +398,7 @@
     "word": "nest",
     "zh": "築巢；巢居；伏窩",
     "example_en": "The birds diligently nest in the trees, constructing a comfortable home for their eggs.",
-    "example_zh": "鳥兒勤奮地在樹上築巢，為它們的卵建造一個舒適的家。"
+    "example_zh": "鳥勤奮地在樹上築巢，為它們的卵建造一個舒適的家。"
    },
    {
     "marks": [
@@ -483,7 +483,7 @@
     "word": "test",
     "zh": "試驗；測驗",
     "example_en": "The teacher will test the students' knowledge with a comprehensive exam at the end of the semester.",
-    "example_zh": "學期末，老師將透過綜合考試來檢驗學生的知識水平。"
+    "example_zh": "學期末，老師將透過綜合考試來檢驗學生的知識水準。"
    },
    {
     "marks": [
@@ -498,7 +498,7 @@
     "n": 16,
     "pos": "v.",
     "word": "uniform",
-    "zh": "使成一樣；使一律化",
+    "zh": "使成一樣；使一致化",
     "example_en": "The team decided to uniform their players with matching jerseys for a more cohesive look.",
     "example_zh": "球隊決定為他們的球員穿上相配的球衣，讓他們看起來更有凝聚力。"
    },
@@ -532,7 +532,7 @@
     "n": 18,
     "pos": "adv.",
     "word": "straight",
-    "zh": "直；徑直",
+    "zh": "直；直接",
     "example_en": "I was so tired that I went straight to bed.",
     "example_zh": "我累死了，直接上床睡覺。"
    },
@@ -600,9 +600,9 @@
     "n": 22,
     "pos": "n.",
     "word": "cleaner",
-    "zh": "清潔工；乾洗店；吸塵器；清潔劑",
+    "zh": "清潔人員；乾洗店；吸塵器；清潔劑",
     "example_en": "The cleaner came and tidied up the room, making it spotless.",
-    "example_zh": "清潔工來了，把房間收拾得一塵不染。"
+    "example_zh": "清潔人員來了，把房間收拾得一塵不染。"
    },
    {
     "marks": [
@@ -772,7 +772,7 @@
     "word": "task",
     "zh": "任務；工作",
     "example_en": "The teacher assigned a challenging task to the students.",
-    "example_zh": "老師給學生佈置了一項具有挑戰性的任務。"
+    "example_zh": "老師給學生布置了一項具有挑戰性的任務。"
    },
    {
     "marks": [
@@ -806,7 +806,7 @@
     "word": "tomato",
     "zh": "番茄",
     "example_en": "She picked a ripe tomato from the garden.",
-    "example_zh": "她從花園裡摘了一個成熟的西紅柿。"
+    "example_zh": "她從花園裡摘了一個成熟的番茄。"
    },
    {
     "marks": [
@@ -840,7 +840,7 @@
     "word": "waiter",
     "zh": "男服務生",
     "example_en": "The waiter brought the menu and took their orders.",
-    "example_zh": "服務員拿來選單，替他們點菜。"
+    "example_zh": "服務生拿來選單，替他們點菜。"
    }
   ]
  }

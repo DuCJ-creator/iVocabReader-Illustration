@@ -182,7 +182,7 @@
      },
      {
       "en": "Working together, firefighters and residents brought the flames under control and won a hard victory over the fire.",
-      "zh": "消防員和居民齊心協力控制住火勢，艱難地贏得了對抗火災的勝利。"
+      "zh": "消防隊員和居民齊心協力控制住火勢，艱難地贏得了對抗火災的勝利。"
      }
     ]
    },
@@ -293,7 +293,7 @@
     "n": 4,
     "pos": "v.",
     "word": "link",
-    "zh": "聯繫；連結",
+    "zh": "聯絡；連結",
     "example_en": "All his devices are linked.",
     "example_zh": "他的所有裝置都連在一起。"
    },
@@ -327,7 +327,7 @@
     "n": 6,
     "pos": "v.",
     "word": "realize",
-    "zh": "認知；實現（美式拼寫）",
+    "zh": "認知；實現（美式拼字）",
     "example_en": "It took her a while to realize the impact of her words.",
     "example_zh": "她花了一些時間才意識到她的話語所帶來的影響。"
    },
@@ -480,7 +480,7 @@
     "n": 15,
     "pos": "n.",
     "word": "humor",
-    "zh": "幽默（美式拼寫）",
+    "zh": "幽默（美式拼字）",
     "example_en": "His witty humor always brought a smile to people's faces.",
     "example_zh": "他機智的幽默總是能帶給人們笑容。"
    },
@@ -618,7 +618,7 @@
     "word": "ruler",
     "zh": "尺；統治者",
     "example_en": "The ruler helped her draw a straight line on the paper.",
-    "example_zh": "她用尺子在紙上畫了一條直線。"
+    "example_zh": "她用尺在紙上畫了一條直線。"
    },
    {
     "marks": [
@@ -652,7 +652,7 @@
     "word": "steam",
     "zh": "蒸氣",
     "example_en": "The hot tea created a cloud of steam.",
-    "example_zh": "熱茶產生了一團蒸汽。"
+    "example_zh": "熱茶產生了一團蒸氣。"
    },
    {
     "marks": [

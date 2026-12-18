@@ -427,7 +427,7 @@ window.IVOCAB_CATALOG = [
   "unit": 48,
   "code": "L2U48",
   "titleEn": "Barbecue and Beyond",
-  "titleZh": "燒烤之外",
+  "titleZh": "烤肉之外",
   "pageCount": 7,
   "vocabCount": 28,
   "available": true
@@ -436,7 +436,7 @@ window.IVOCAB_CATALOG = [
   "unit": 49,
   "code": "L2U49",
   "titleEn": "The Tower of Hobbies: A Global Youth Exchange",
-  "titleZh": "愛好之塔：全球青少年交流",
+  "titleZh": "興趣之塔：全球青少年交流",
   "pageCount": 7,
   "vocabCount": 31,
   "available": true

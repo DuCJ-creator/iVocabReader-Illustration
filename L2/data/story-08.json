@@ -87,7 +87,7 @@
      },
      {
       "en": "There, families and friends barbecue together and spend a day of fun and food.",
-      "zh": "在那裡，家人和朋友一起燒烤，度過充滿樂趣與美食的一天。"
+      "zh": "在那裡，家人和朋友一起烤肉，度過充滿樂趣與美食的一天。"
      },
      {
       "en": "The aroma of grilled peanuts and all kinds of meat fills the air, tempting everyone to taste the delicious treats.",
@@ -254,7 +254,7 @@
     "word": "nearby",
     "zh": "附近的",
     "example_en": "We can grab a cup of coffee in the nearby cafe.",
-    "example_zh": "我們可以去附近的那家咖啡館喝杯咖啡。"
+    "example_zh": "我們可以去附近的那家咖啡廳喝杯咖啡。"
    },
    {
     "marks": [
@@ -269,9 +269,9 @@
     "n": 5,
     "pos": "v.",
     "word": "barbecue",
-    "zh": "在烤架上烤；燒烤（=BBQ）",
+    "zh": "在烤架上烤；烤肉（=BBQ）",
     "example_en": "We decided to barbecue some burgers and sausages for dinner.",
-    "example_zh": "我們決定燒烤一些漢堡和香腸作為晚餐。"
+    "example_zh": "我們決定烤肉一些漢堡和香腸作為晚餐。"
    },
    {
     "marks": [
@@ -422,7 +422,7 @@
     "n": 14,
     "pos": "n.",
     "word": "guava",
-    "zh": "番石榴",
+    "zh": "芭樂",
     "example_en": "The ripe guava was sweet and juicy, a delightful tropical fruit.",
     "example_zh": "成熟的芭樂又甜又多汁，是一種美味的熱帶水果。"
    },
@@ -473,7 +473,7 @@
     "n": 17,
     "pos": "n.",
     "word": "peanut",
-    "zh": "花生；花生果；花生米",
+    "zh": "花生；花生果；花生仁",
     "example_en": "He enjoyed snacking on salted peanuts during movie nights.",
     "example_zh": "他喜歡在看電影時吃鹹味花生。"
    },

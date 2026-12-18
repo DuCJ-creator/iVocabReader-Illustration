@@ -300,9 +300,9 @@
     "n": 3,
     "pos": "adj.",
     "word": "favorite",
-    "zh": "最喜愛的 （美式拼寫）",
+    "zh": "最喜愛的 （美式拼字）",
     "example_en": "Chocolate chip cookies are my all-time favorite treat.",
-    "example_zh": "巧克力曲奇是我一直以來最喜歡的款待。"
+    "example_zh": "巧克力餅乾是我一直以來最喜歡的款待。"
    },
    {
     "marks": [
@@ -538,7 +538,7 @@
     "n": 17,
     "pos": "v.",
     "word": "project",
-    "zh": "計劃；企劃；突出； 投射； 預測",
+    "zh": "計畫；企劃；突出； 投射； 預測",
     "example_en": "He projects himself as a man with self-confidence.",
     "example_zh": "他展現出自信的神態。"
    },
@@ -657,9 +657,9 @@
     "n": 24,
     "pos": "n.",
     "word": "cash",
-    "zh": "現款",
+    "zh": "現金",
     "example_en": "He needed cash to pay for his expenses.",
-    "example_zh": "他需要現金來支付他的開支。"
+    "example_zh": "他需要現金來支付他的支出。"
    },
    {
     "marks": [
@@ -759,7 +759,7 @@
     "n": 30,
     "pos": "n.",
     "word": "meter",
-    "zh": "公尺；計量器 （美式拼寫）",
+    "zh": "公尺；計量器 （美式拼字）",
     "example_en": "The meter showed the amount of electricity consumed.",
     "example_zh": "電表顯示消耗的電量。"
    },
@@ -795,7 +795,7 @@
     "word": "plus",
     "zh": "正號； 優勢",
     "example_en": "There were a lot of pluses in the students' performance this semester.",
-    "example_zh": "學生這個學期的表現可圈可點。"
+    "example_zh": "學生這個學期的表現值得肯定。"
    },
    {
     "marks": [
@@ -810,7 +810,7 @@
     "n": 33,
     "pos": "n.",
     "word": "pump",
-    "zh": "唧筒；打氣機；抽水機",
+    "zh": "打氣筒；打氣機；抽水機",
     "example_en": "They used a pump to inflate the balloons for the party.",
     "example_zh": "他們用打氣筒給聚會的氣球充氣。"
    },
@@ -880,7 +880,7 @@
     "word": "travel",
     "zh": "旅行",
     "example_en": "He's been in the travel industry for about 30 years.",
-    "example_zh": "他在旅行業從業30年了。"
+    "example_zh": "他在旅行業任職30年了。"
    },
    {
     "marks": [

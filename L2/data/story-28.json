@@ -116,7 +116,7 @@
     "sentences": [
      {
       "en": "One evening, after a long shift at the clinic, Luca spotted a small, newly opened bakery near the metro station.",
-      "zh": "一天傍晚，診所的長班結束後，Luca 看見地鐵站附近有一間新開的小麵包店。"
+      "zh": "一天傍晚，診所的長班結束後，Luca 看見捷運站附近有一間新開的小麵包店。"
      },
      {
       "en": "The aroma of warm bread and pastries pulled him inside.",
@@ -170,7 +170,7 @@
      },
      {
       "en": "Luca, however, arrived with something simple — a doughnut with a surprise filling.",
-      "zh": "然而，Luca 帶來的卻很簡單——一個藏著驚喜餡料的油炸圈餅。"
+      "zh": "然而，Luca 帶來的卻很簡單——一個藏著驚喜餡料的甜甜圈。"
      },
      {
       "en": "When the judges took a bite, they were shocked.",
@@ -380,7 +380,7 @@
     "word": "title",
     "zh": "加標題於；授頭銜於",
     "example_en": "He was titled “Employee of the Month“ for his outstanding performance.",
-    "example_zh": "由於出色的表現，他獲得了「月度最佳員工」的稱號。"
+    "example_zh": "由於出色的表現，他獲得了「當月最佳員工」的稱號。"
    },
    {
     "marks": [
@@ -397,7 +397,7 @@
     "word": "rather",
     "zh": "寧可；頗為",
     "example_en": "She would rather stay home and read a book than go out.",
-    "example_zh": "她寧願呆在家裡看書，也不願出去。"
+    "example_zh": "她寧願待在家裡看書，也不願出去。"
    },
    {
     "marks": [
@@ -431,7 +431,7 @@
     "word": "bedroom",
     "zh": "臥房",
     "example_en": "She decorated her bedroom with colorful curtains and cozy furniture.",
-    "example_zh": "她用五顏六色的窗簾和舒適的傢俱裝飾她的臥室。"
+    "example_zh": "她用五顏六色的窗簾和舒適的家具裝飾她的臥室。"
    },
    {
     "marks": [
@@ -497,7 +497,7 @@
     "n": 16,
     "pos": "n.",
     "word": "doughnut",
-    "zh": "油炸圈餅",
+    "zh": "甜甜圈",
     "example_en": "He treated himself to a delicious doughnut for breakfast.",
     "example_zh": "他早餐吃了一個美味的甜甜圈。"
    },
@@ -565,9 +565,9 @@
     "n": 20,
     "pos": "n.",
     "word": "metro",
-    "zh": "地下鐵道",
+    "zh": "捷運",
     "example_en": "They took the metro to commute to work in the city.",
-    "example_zh": "他們乘坐地鐵上下班。"
+    "example_zh": "他們搭捷運上下班。"
    },
    {
     "marks": [

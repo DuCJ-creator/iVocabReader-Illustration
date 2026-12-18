@@ -183,7 +183,7 @@
     "sentences": [
      {
       "en": "Liam wondered if the village would trust him again.",
-      "zh": "Liam 納悶，村子是否還會再信任他。"
+      "zh": "Liam 疑惑，村子是否還會再信任他。"
      },
      {
       "en": "But his honesty had earned everyone's respect, and the settlement slept peacefully again.",
@@ -300,7 +300,7 @@
     "word": "fault",
     "zh": "挑……的毛病；責備；產生斷層",
     "example_en": "She faulted herself for not double-checking the document before submitting it.",
-    "example_zh": "她責備自己在提交檔案之前沒有仔細檢查檔案。"
+    "example_zh": "她責備自己在繳交檔案之前沒有仔細檢查檔案。"
    },
    {
     "marks": [
@@ -334,7 +334,7 @@
     "word": "occur",
     "zh": "發生；出現",
     "example_en": "The accident occurred at the intersection of two busy streets.",
-    "example_zh": "事故發生在兩條繁忙街道的交匯處。"
+    "example_zh": "事故發生在兩條繁忙街道的交會處。"
    },
    {
     "marks": [
@@ -349,7 +349,7 @@
     "n": 9,
     "pos": "v.",
     "word": "wonder",
-    "zh": "納悶；想知道",
+    "zh": "疑惑；想知道",
     "example_en": "I wonder what the future holds for us.",
     "example_zh": "我想知道我們的未來會怎樣。"
    },
@@ -623,7 +623,7 @@
     "word": "tube",
     "zh": "管子",
     "example_en": "He bought a tube of toothpaste.",
-    "example_zh": "他買了一管牙膏。"
+    "example_zh": "他買了一條牙膏。"
    }
   ]
  }

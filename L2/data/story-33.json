@@ -83,7 +83,7 @@
     "sentences": [
      {
       "en": "Before the event, we met at a cozy cafeteria for brunch.",
-      "zh": "活動之前，我們在一間溫馨的自助餐館見面吃早午餐。"
+      "zh": "活動之前，我們在一間溫馨的自助餐廳見面吃早午餐。"
      },
      {
       "en": "My uncle showed us a photograph of a hunter watching a leopard from far away in the jungle.",
@@ -150,11 +150,11 @@
      },
      {
       "en": "He mentioned an increase in complaints recently and promised to improve safety standards.",
-      "zh": "他提到最近投訴有所增加，並承諾改善安全標準。"
+      "zh": "他提到最近客訴有所增加，並承諾改善安全標準。"
      },
      {
       "en": "Thankfully, my cousin felt better after resting for a while.",
-      "zh": "幸好，表弟休息一會兒後感覺好多了。"
+      "zh": "幸好，表弟休息一下後感覺好多了。"
      }
     ]
    },
@@ -331,7 +331,7 @@
     "word": "brunch",
     "zh": "早午餐",
     "example_en": "They met for brunch at their favorite cafe.",
-    "example_zh": "他們在他們最喜歡的咖啡館見面吃早午餐。"
+    "example_zh": "他們在他們最喜歡的咖啡廳見面吃早午餐。"
    },
    {
     "marks": [
@@ -363,7 +363,7 @@
     "n": 10,
     "pos": "n.",
     "word": "cafeteria",
-    "zh": "自助餐館",
+    "zh": "自助餐廳",
     "example_en": "The students gathered in the school cafeteria for lunch.",
     "example_zh": "學生們聚集在學校食堂吃午飯。"
    },
@@ -482,9 +482,9 @@
     "n": 17,
     "pos": "n.",
     "word": "Mandarin",
-    "zh": "華語；普通話",
+    "zh": "華語；國語",
     "example_en": "She studied Mandarin to improve her language skills.",
-    "example_zh": "她學習普通話以提高她的語言技能。"
+    "example_zh": "她學習國語以提高她的語言技能。"
    },
    {
     "marks": [
@@ -569,7 +569,7 @@
     "word": "reply",
     "zh": "答覆",
     "example_en": "He sent a quick reply to her message.",
-    "example_zh": "他快速回復了她的資訊。"
+    "example_zh": "他快速回覆了她的資訊。"
    },
    {
     "marks": [

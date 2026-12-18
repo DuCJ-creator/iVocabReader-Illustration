@@ -195,7 +195,7 @@
      },
      {
       "en": "Altogether, they had created a warm and supportive place to learn.",
-      "zh": "總的來說，他們創造了一個溫暖又互相支持的學習空間。"
+      "zh": "整體來說，他們創造了一個溫暖又互相支持的學習空間。"
      },
      {
       "en": "Looking back, Lily realized that the quantity of her worries had grown much smaller.",
@@ -354,7 +354,7 @@
     "word": "circle",
     "zh": "畫圓圈；圈出；盤旋；流傳",
     "example_en": "The teacher circled all his spelling mistakes.",
-    "example_zh": "老師圈出了他所有的拼寫錯誤。"
+    "example_zh": "老師圈出了他所有的拼字錯誤。"
    },
    {
     "marks": [
@@ -454,7 +454,7 @@
     "n": 13,
     "pos": "adv.",
     "word": "altogether",
-    "zh": "完全地；總共；總的來說",
+    "zh": "完全地；總共；整體來說",
     "example_en": "Altogether, there were ten people attending the meeting.",
     "example_zh": "總計，會議有十個人參加。"
    },
@@ -675,7 +675,7 @@
     "n": 26,
     "pos": "n.",
     "word": "principal",
-    "zh": "（中小學）校長",
+    "zh": "（國中小）校長",
     "example_en": "The principal addressed the students during the assembly.",
     "example_zh": "校長在集會上對學生們發表了演講。"
    },

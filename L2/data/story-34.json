@@ -87,7 +87,7 @@
      },
      {
       "en": "We had to collect objects like a flashlight, a carrot, and a purse, each representing a different value: safety, health, and money.",
-      "zh": "我們必須收集手電筒、胡蘿蔔和錢包等物品，每一樣都代表不同的價值：安全、健康和金錢。"
+      "zh": "我們必須收集手電筒、紅蘿蔔和錢包等物品，每一樣都代表不同的價值：安全、健康和金錢。"
      },
      {
       "en": "Before choosing, we asked further questions about what each object could really do for a person in trouble.",
@@ -163,7 +163,7 @@
      },
      {
       "en": "I pretended to give a carrot to a child while explaining healthy choices.",
-      "zh": "我假裝把一根胡蘿蔔給一個孩子，同時說明健康的選擇。"
+      "zh": "我假裝把一根紅蘿蔔給一個孩子，同時說明健康的選擇。"
      },
      {
       "en": "Another team acted out a debate using chess pieces to show strategy in leadership, earning them the title of “Most Creative Team.”",
@@ -305,7 +305,7 @@
     "word": "collect",
     "zh": "收集",
     "example_en": "She started to collect stamps as a hobby.",
-    "example_zh": "她開始把收集郵票作為一種愛好。"
+    "example_zh": "她開始把收集郵票作為一種興趣。"
    },
    {
     "marks": [
@@ -439,9 +439,9 @@
     "n": 14,
     "pos": "n.",
     "word": "carrot",
-    "zh": "胡蘿蔔",
+    "zh": "紅蘿蔔",
     "example_en": "She enjoyed eating fresh carrots from the garden.",
-    "example_zh": "她喜歡吃花園裡新鮮的胡蘿蔔。"
+    "example_zh": "她喜歡吃花園裡新鮮的紅蘿蔔。"
    },
    {
     "marks": [
@@ -458,7 +458,7 @@
     "word": "chess",
     "zh": "西洋棋",
     "example_en": "They spent their free time playing chess.",
-    "example_zh": "他們在空閒時間下棋。"
+    "example_zh": "他們在空檔時間下棋。"
    },
    {
     "marks": [
@@ -526,7 +526,7 @@
     "word": "pink",
     "zh": "粉紅色",
     "example_en": "She wore a pretty pink dress to the party.",
-    "example_zh": "她穿著一件漂亮的粉紅色連衣裙參加聚會。"
+    "example_zh": "她穿著一件漂亮的粉紅色洋裝參加聚會。"
    },
    {
     "marks": [

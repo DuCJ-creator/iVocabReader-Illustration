@@ -191,7 +191,7 @@
      },
      {
       "en": "We trained volunteers and tested what they had learned: ten passes and only one fail!",
-      "zh": "我們培訓志工並測驗他們學到的東西：十個人及格，只有一個不及格！"
+      "zh": "我們訓練志工並測驗他們學到的東西：十個人及格，只有一個不及格！"
      }
     ]
    },
@@ -406,7 +406,7 @@
     "word": "form",
     "zh": "形成；組成",
     "example_en": "The students formed a study group to collaborate and help each other prepare for the exam.",
-    "example_zh": "學生們組成了一個學習小組，相互協作，互相幫助準備考試。"
+    "example_zh": "學生們組成了一個學習小組，相互協作，互相幫助準準備考試試。"
    },
    {
     "marks": [
@@ -627,7 +627,7 @@
     "word": "fail",
     "zh": "不及格",
     "example_en": "I got three passes and one fail.",
-    "example_zh": "我考試三門及格，一門不及格。"
+    "example_zh": "我考試三科及格，一門不及格。"
    },
    {
     "marks": [
@@ -661,7 +661,7 @@
     "word": "library",
     "zh": "圖書館",
     "example_en": "He borrowed books from the library to expand his knowledge.",
-    "example_zh": "他從圖書館借書來擴充套件他的知識。"
+    "example_zh": "他從圖書館借書來擴充他的知識。"
    },
    {
     "marks": [

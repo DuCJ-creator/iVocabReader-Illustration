@@ -162,7 +162,7 @@
      },
      {
       "en": "During the break, some boys began to pump water into a barrel for their village marketplace scene.",
-      "zh": "休息時間，幾個男孩開始把水泵進木桶，為他們的鄉村市集場景做準備。"
+      "zh": "休息時間，幾個男孩開始把水打進木桶，為他們的鄉村市集場景做準備。"
      },
      {
       "en": "Before resetting the backdrop, the students picked up brooms to sweep the stage floor.",
@@ -404,9 +404,9 @@
     "n": 12,
     "pos": "v.",
     "word": "pump",
-    "zh": "跳動；用泵輸送",
+    "zh": "跳動；用幫浦輸送",
     "example_en": "The mechanic needs to pump air into the bicycle tire before going for a ride.",
-    "example_zh": "機械師需要在騎行前將空氣泵入腳踏車輪胎。"
+    "example_zh": "機械師需要在騎乘前將空氣打入腳踏車輪胎。"
    },
    {
     "marks": [
@@ -559,7 +559,7 @@
     "word": "hanger",
     "zh": "衣架",
     "example_en": "She hung her clothes on the hanger in the closet.",
-    "example_zh": "她把衣服掛在壁櫥的衣架上。"
+    "example_zh": "她把衣服掛在衣櫥的衣架上。"
    },
    {
     "marks": [
@@ -608,9 +608,9 @@
     "n": 24,
     "pos": "n.",
     "word": "spelling",
-    "zh": "拼字；拼寫；拼法",
+    "zh": "拼字；拼字；拼法",
     "example_en": "She checked her spelling before submitting the essay.",
-    "example_zh": "她在提交論文之前檢查了拼寫。"
+    "example_zh": "她在繳交論文之前檢查了拼字。"
    },
    {
     "marks": [

@@ -91,7 +91,7 @@
     "sentences": [
      {
       "en": "One team organized a craft zone where we used crayons, beads, and ribbons to make keychains.",
-      "zh": "一組人辦了一個手工區，我們用蠟筆、珠子和緞帶做鑰匙圈。"
+      "zh": "一組人辦了一個手作區，我們用蠟筆、珠子和緞帶做鑰匙圈。"
      },
      {
       "en": "I joined a group that chose to design pillowcases with drawings and friendly messages.",
@@ -149,7 +149,7 @@
      },
      {
       "en": "“No more pain, no more bother,” she declared, holding a paper microphone made from a rolled-up alphabet poster.",
-      "zh": "「不再有痛苦，不再有煩惱，」她宣布道，手裡拿著一支用捲起的字母海報做的紙麥克風。"
+      "zh": "「不再有痛苦，不再有煩惱，」她宣布道，手裡拿著一支用捲起的英文字母海報做的紙麥克風。"
      },
      {
       "en": "We clapped for her hopeful message.",
@@ -187,7 +187,7 @@
      },
      {
       "en": "I sat next to a shy girl who shared her hobby of collecting diamonds.",
-      "zh": "我坐在一位害羞的女孩旁邊，她分享了她收集鑽石的愛好。"
+      "zh": "我坐在一位害羞的女孩旁邊，她分享了她收集鑽石的興趣。"
      },
      {
       "en": "They were not real diamonds, but sparkly stickers shaped like them.",
@@ -216,7 +216,7 @@
      },
      {
       "en": "By the end of the week, I realized this camp was not just about hobbies; it was about sharing what makes each of us unique.",
-      "zh": "到了這一週結束時，我明白這個營隊不只是關於愛好；它關乎分享讓我們每個人獨一無二的東西。"
+      "zh": "到了這一週結束時，我明白這個營隊不只是關於興趣；它關乎分享讓我們每個人獨一無二的東西。"
      },
      {
       "en": "Whether through a drawing, a song, or another form of storytelling, we had built bridges between cultures.",
@@ -234,7 +234,7 @@
    }
   ],
   "title_en": "The Tower of Hobbies: A Global Youth Exchange",
-  "title_zh": "愛好之塔：全球青少年交流",
+  "title_zh": "興趣之塔：全球青少年交流",
   "unit": 49,
   "vocabulary": [
    {
@@ -422,7 +422,7 @@
     "word": "stick",
     "zh": "黏貼；刺；釘住；堅持",
     "example_en": "He used glue to stick the pieces of the puzzle together.",
-    "example_zh": "他用膠水把拼圖的各個部分粘在一起。"
+    "example_zh": "他用膠水把拼圖的各個部分黏在一起。"
    },
    {
     "marks": [
@@ -626,7 +626,7 @@
     "word": "guitar",
     "zh": "吉他",
     "example_en": "He played the guitar as his favorite hobby.",
-    "example_zh": "他彈吉他是他最喜歡的愛好。"
+    "example_zh": "他彈吉他是他最喜歡的興趣。"
    },
    {
     "marks": [
@@ -641,9 +641,9 @@
     "n": 24,
     "pos": "n.",
     "word": "hobby",
-    "zh": "嗜好；愛好",
+    "zh": "嗜好；興趣",
     "example_en": "Her hobbies include swimming and dancing.",
-    "example_zh": "她的愛好包括游泳和跳舞。"
+    "example_zh": "她的興趣包括游泳和跳舞。"
    },
    {
     "marks": [
@@ -677,7 +677,7 @@
     "word": "panda",
     "zh": "貓熊",
     "example_en": "The panda lazily chewed on bamboo shoots.",
-    "example_zh": "熊貓懶洋洋地嚼著竹筍。"
+    "example_zh": "貓熊懶洋洋地嚼著竹筍。"
    },
    {
     "marks": [
@@ -694,7 +694,7 @@
     "word": "pineapple",
     "zh": "鳳梨",
     "example_en": "They enjoyed a tropical fruit salad with fresh pineapple.",
-    "example_zh": "他們享用了帶有新鮮菠蘿的熱帶水果沙拉。"
+    "example_zh": "他們享用了帶有新鮮鳳梨的熱帶水果沙拉。"
    },
    {
     "marks": [

@@ -83,7 +83,7 @@
     "sentences": [
      {
       "en": "He began by rolling out a straw mat and placing several items on it: a small plush koala, a cluster of grapes, a bottle of honey, and a crumpled piece of garbage.",
-      "zh": "他先鋪開一張草蓆，在上面放了幾樣東西：一隻小小的無尾熊玩偶、一串葡萄、一瓶蜂蜜，還有一團皺巴巴的垃圾。"
+      "zh": "他先鋪開一張草席，在上面放了幾樣東西：一隻小小的無尾熊玩偶、一串葡萄、一瓶蜂蜜，還有一團皺巴巴的垃圾。"
      },
      {
       "en": "“Each of these tells a story,” he said, “about nature, danger, and choice.”",
@@ -462,7 +462,7 @@
     "word": "koala",
     "zh": "澳洲產無尾熊",
     "example_en": "The koala climbed up the tree and settled on a branch.",
-    "example_zh": "考拉爬上樹，停在樹枝上。"
+    "example_zh": "無尾熊爬上樹，停在樹枝上。"
    },
    {
     "marks": [
@@ -477,7 +477,7 @@
     "n": 17,
     "pos": "n.",
     "word": "mat",
-    "zh": "蓆子；墊子",
+    "zh": "席子；墊子",
     "example_en": "He sat on the mat while practicing yoga.",
     "example_zh": "他坐在墊子上練習瑜伽。"
    },
@@ -496,7 +496,7 @@
     "word": "textbook",
     "zh": "教科書",
     "example_en": "She opened her textbook and began studying for the exam.",
-    "example_zh": "她開啟課本，開始備考。"
+    "example_zh": "她開啟課本，開始準備考試。"
    }
   ]
  }

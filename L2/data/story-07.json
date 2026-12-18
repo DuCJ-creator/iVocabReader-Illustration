@@ -74,7 +74,7 @@
      },
      {
       "en": "At the local drugstore, a pharmacist kindly helps her patients, while coffee lovers gather at the cozy cafes nearby.",
-      "zh": "在當地的藥房裡，藥師親切地幫助病人；附近溫馨的咖啡館裡，則聚集著喜歡咖啡的人。"
+      "zh": "在當地的藥局裡，藥師親切地幫助病人；附近溫馨的咖啡廳裡，則聚集著喜歡咖啡的人。"
      },
      {
       "en": "There is a constant mix of people and stories, and together they make the whole town come alive.",
@@ -419,7 +419,7 @@
     "word": "airline",
     "zh": "航空公司",
     "example_en": "The airline announced a new route to a popular tourist destination.",
-    "example_zh": "航空公司宣佈開設一條通往熱門旅遊目的地的新航線。"
+    "example_zh": "航空公司宣布開設一條通往熱門旅遊目的地的新航線。"
    },
    {
     "marks": [
@@ -451,7 +451,7 @@
     "n": 14,
     "pos": "n.",
     "word": "drugstore",
-    "zh": "（常兼售雜貨的）藥房",
+    "zh": "（常兼售雜貨的）藥局",
     "example_en": "She bought some toiletries from the drugstore on her way home.",
     "example_zh": "她在回家的路上從藥妝店買了一些盥洗用品。"
    },
@@ -521,7 +521,7 @@
     "word": "jam",
     "zh": "果醬；擁塞",
     "example_en": "She spread jam on her toast for breakfast.",
-    "example_zh": "她在麵包片上塗抹果醬作為早餐。"
+    "example_zh": "她在吐司片上塗抹果醬作為早餐。"
    },
    {
     "marks": [
@@ -640,7 +640,7 @@
     "word": "motion",
     "zh": "移動",
     "example_en": "The slow motion replay showed the athlete's incredible skill.",
-    "example_zh": "慢動作回放展示了運動員令人難以置信的技巧。"
+    "example_zh": "慢動作重播展示了運動員令人難以置信的技巧。"
    },
    {
     "marks": [

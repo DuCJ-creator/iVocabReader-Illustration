@@ -73,7 +73,7 @@
      },
      {
       "en": "It was a time for social bonding and a break from everyday life.",
-      "zh": "這是聯繫感情、暫別日常生活的時光。"
+      "zh": "這是聯絡感情、暫別日常生活的時光。"
      }
     ]
    },
@@ -270,7 +270,7 @@
     "word": "fit",
     "zh": "適合的；恰當的；相稱的；健康的",
     "example_en": "She worked out regularly to stay fit and maintain her health.",
-    "example_zh": "她定期鍛煉以保持健康。"
+    "example_zh": "她定期鍛鍊以保持健康。"
    },
    {
     "marks": [
@@ -355,7 +355,7 @@
     "word": "social",
     "zh": "社會的；交際的",
     "example_en": "She was a social butterfly, always surrounded by friends and acquaintances.",
-    "example_zh": "她是一位交際花，總是被朋友和熟人包圍。"
+    "example_zh": "她是一位社交高手，總是被朋友和熟人包圍。"
    },
    {
     "marks": [
@@ -372,7 +372,7 @@
     "word": "thirsty",
     "zh": "口渴的",
     "example_en": "After the intense workout, they were all feeling thirsty and reached for their water bottles.",
-    "example_zh": "經過激烈的鍛煉後，他們都感到口渴，紛紛伸手去拿水瓶。"
+    "example_zh": "經過激烈的鍛鍊後，他們都感到口渴，紛紛伸手去拿水瓶。"
    },
    {
     "marks": [
@@ -406,7 +406,7 @@
     "word": "branch",
     "zh": "出枝；分支；分岔",
     "example_en": "The car accident happened where the road branched.",
-    "example_zh": "車禍就發生在岔道處。"
+    "example_zh": "車禍就發生在岔路處。"
    },
    {
     "marks": [
@@ -457,7 +457,7 @@
     "word": "lend",
     "zh": "出借",
     "example_en": "Can you lend me some money until I get my paycheck?",
-    "example_zh": "在我拿到工資之前你能藉給我一些錢嗎？"
+    "example_zh": "在我拿到薪水之前你能藉給我一些錢嗎？"
    },
    {
     "marks": [
@@ -542,7 +542,7 @@
     "word": "cheap",
     "zh": "便宜地；卑鄙地",
     "example_en": "I bought this dress cheap from an internet auction site.",
-    "example_zh": "我從網上拍賣網站便宜地買了這件衣服。"
+    "example_zh": "我從網路拍賣網站便宜地買了這件衣服。"
    },
    {
     "marks": [
@@ -695,7 +695,7 @@
     "word": "mass",
     "zh": "團；塊",
     "example_en": "Dark masses of clouds gathered in the sky.",
-    "example_zh": "天空中烏雲密佈。"
+    "example_zh": "天空中烏雲密布。"
    },
    {
     "marks": [
@@ -778,7 +778,7 @@
     "n": 34,
     "pos": "n.",
     "word": "regular",
-    "zh": "正規兵；老客戶；長工；普通尺寸",
+    "zh": "正規兵；老顧客；長工；普通尺寸",
     "example_en": "As one of our regulars, he can get discounts.",
     "example_zh": "作為我們的常客之一，他可以獲得折扣。"
    },

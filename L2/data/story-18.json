@@ -262,7 +262,7 @@
     "word": "attend",
     "zh": "出席",
     "example_en": "She planned to attend the conference to learn new insights.",
-    "example_zh": "她計劃參加會議以學習新見解。"
+    "example_zh": "她計畫參加會議以學習新見解。"
    },
    {
     "marks": [
@@ -279,7 +279,7 @@
     "word": "confirm",
     "zh": "確認",
     "example_en": "Please confirm your attendance by replying to the email.",
-    "example_zh": "請透過回復電子郵件確認您的出席。"
+    "example_zh": "請透過回覆電子郵件確認您的出席。"
    },
    {
     "marks": [
@@ -551,7 +551,7 @@
     "word": "firewoman",
     "zh": "女消防隊員",
     "example_en": "The firewoman bravely rushed into the burning building to save lives.",
-    "example_zh": "女消防員勇敢地衝進失火的大樓救人。"
+    "example_zh": "女消防隊員勇敢地衝進失火的大樓救人。"
    },
    {
     "marks": [
@@ -602,7 +602,7 @@
     "word": "hotel",
     "zh": "旅館",
     "example_en": "They booked a room at a luxurious hotel for their vacation.",
-    "example_zh": "他們在一家豪華酒店訂了房間度假。"
+    "example_zh": "他們在一家豪華飯店訂了房間度假。"
    },
    {
     "marks": [
@@ -670,7 +670,7 @@
     "word": "motorcycle",
     "zh": "機車",
     "example_en": "He rode his motorcycle through the busy city streets.",
-    "example_zh": "他騎著摩托車穿過繁忙的城市街道。"
+    "example_zh": "他騎著機車穿過繁忙的城市街道。"
    },
    {
     "marks": [
@@ -806,7 +806,7 @@
     "word": "traffic",
     "zh": "交通",
     "example_en": "The traffic on the road was congested during rush hour.",
-    "example_zh": "上下班高峰期路上的交通很擁堵。"
+    "example_zh": "上下班尖峰時段路上的交通很壅塞。"
    },
    {
     "marks": [
@@ -823,7 +823,7 @@
     "word": "winner",
     "zh": "贏家",
     "example_en": "She was declared the winner of the singing competition.",
-    "example_zh": "她被宣佈為歌唱比賽的獲勝者。"
+    "example_zh": "她被宣布為歌唱比賽的獲勝者。"
    }
   ]
  }

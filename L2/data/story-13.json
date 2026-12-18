@@ -162,15 +162,15 @@
     "sentences": [
      {
       "en": "Just as everyone was getting into the festivities, a spider scuttled across the main platform.",
-      "zh": "就在大家正投入慶祝活動時，一隻蜘蛛匆匆爬過主平臺。"
+      "zh": "就在大家正投入慶祝活動時，一隻蜘蛛匆匆爬過主平台。"
      },
      {
       "en": "The clown stepped back, slipped, and sat down with a surprised look.",
-      "zh": "小丑往後退了一步，滑了一跤，一臉驚訝地坐了下來。"
+      "zh": "小丑往後退了一步，滑倒，一臉驚訝地坐了下來。"
      },
      {
       "en": "For a moment the crowd held its breath, but then the clown laughed and waved to show he was fine.",
-      "zh": "人群屏息了一會兒，接著小丑笑了起來，揮手表示自己沒事。"
+      "zh": "人群屏息了一下，接著小丑笑了起來，揮手表示自己沒事。"
      },
      {
       "en": "Despite the commotion, the fair continued without a hitch.",
@@ -431,7 +431,7 @@
     "word": "cartoon",
     "zh": "卡通",
     "example_en": "He enjoys watching animated cartoon shows.",
-    "example_zh": "他喜歡看動畫片。"
+    "example_zh": "他喜歡看卡通。"
    },
    {
     "marks": [
@@ -482,7 +482,7 @@
     "word": "dictionary",
     "zh": "字典",
     "example_en": "He looked up a word in the dictionary to find its meaning.",
-    "example_zh": "他在字典裡查了一個詞，想知道它的意思。"
+    "example_zh": "他在字典裡查了一個單字，想知道它的意思。"
    },
    {
     "marks": [
@@ -584,7 +584,7 @@
     "word": "glue",
     "zh": "膠；膠水",
     "example_en": "Use glue to stick the pieces of the puzzle together.",
-    "example_zh": "使用膠水將拼圖的各個部分粘在一起。"
+    "example_zh": "使用膠水將拼圖的各個部分黏在一起。"
    },
    {
     "marks": [
@@ -652,7 +652,7 @@
     "word": "overpass",
     "zh": "天橋",
     "example_en": "They walked across the overpass to cross the busy highway.",
-    "example_zh": "他們穿過立交橋，穿過繁忙的高速公路。"
+    "example_zh": "他們穿過高架橋，穿過繁忙的高速公路。"
    },
    {
     "marks": [
@@ -669,7 +669,7 @@
     "word": "phrase",
     "zh": "片語",
     "example_en": "The phrase “break a leg“ is commonly used to wish someone good luck. “break a leg”",
-    "example_zh": "這個短語通常用於祝某人好運。"
+    "example_zh": "這個片語通常用於祝某人好運。"
    },
    {
     "marks": [
@@ -684,9 +684,9 @@
     "n": 27,
     "pos": "n.",
     "word": "platform",
-    "zh": "月臺；平臺",
+    "zh": "月台；平台",
     "example_en": "They waited on the train platform for their ride to arrive.",
-    "example_zh": "他們在火車月臺上等待他們的旅程到達。"
+    "example_zh": "他們在火車月台上等待他們的旅程到達。"
    },
    {
     "marks": [
@@ -718,7 +718,7 @@
     "n": 29,
     "pos": "n.",
     "word": "slip",
-    "zh": "滑跤；疏漏；紙條",
+    "zh": "滑倒；疏漏；紙條",
     "example_en": "I wrote his number down on a slip of paper.",
     "example_zh": "我在一張紙條上寫下他的號碼。"
    },

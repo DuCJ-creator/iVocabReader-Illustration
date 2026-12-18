@@ -572,7 +572,7 @@
     "word": "cross",
     "zh": "十字架； 叉字型記號",
     "example_en": "Put a cross if the answer is wrong.",
-    "example_zh": "如果答案錯誤，請劃叉。"
+    "example_zh": "如果答案錯誤，請打叉。"
    },
    {
     "marks": [
@@ -589,7 +589,7 @@
     "word": "dryer",
     "zh": "烘衣機",
     "example_en": "She put her wet clothes in the dryer to dry them.",
-    "example_zh": "她把濕衣服放在烘乾機裡烘乾。"
+    "example_zh": "她把濕衣服放在烘衣機裡烘乾。"
    },
    {
     "marks": [
@@ -606,7 +606,7 @@
     "word": "extra",
     "zh": "額外的人或錢；號外",
     "example_en": "There are no hidden extras in the restaurant.",
-    "example_zh": "這家飯店沒有額外的隱形消費。"
+    "example_zh": "這家飯店沒有額外的隱藏消費。"
    },
    {
     "marks": [
@@ -623,7 +623,7 @@
     "word": "function",
     "zh": "功能",
     "example_en": "The computer program had a specific function.",
-    "example_zh": "計算機程式具有特定的功能。"
+    "example_zh": "電腦程式具有特定的功能。"
    },
    {
     "marks": [
@@ -638,7 +638,7 @@
     "n": 25,
     "pos": "n.",
     "word": "garage",
-    "zh": "車庫；汽修廠",
+    "zh": "車庫；汽車修理廠",
     "example_en": "They parked their car in the garage.",
     "example_zh": "他們把車停在車庫裡。"
    },
@@ -742,7 +742,7 @@
     "word": "standard",
     "zh": "標準",
     "example_en": "The company followed industry standards in their operations.",
-    "example_zh": "該公司在其運營中遵循行業標準做法。"
+    "example_zh": "該公司在其營運中遵循行業標準做法。"
    }
   ]
  }

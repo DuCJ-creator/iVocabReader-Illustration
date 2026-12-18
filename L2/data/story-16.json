@@ -158,7 +158,7 @@
     "sentences": [
      {
       "en": "They worked beside the slide in the schoolyard, where younger children played after class.",
-      "zh": "他們在校園滑梯旁工作，那裡是低年級孩子放學後玩耍的地方。"
+      "zh": "他們在校園溜滑梯旁工作，那裡是低年級孩子放學後玩耍的地方。"
      },
      {
       "en": "As they continued their project, they created a presentation with square slides that highlighted their findings.",
@@ -389,7 +389,7 @@
     "word": "wild",
     "zh": "狂暴地；無控制地；胡亂地",
     "example_en": "He danced wild on the stage.",
-    "example_zh": "他在舞臺上狂舞。"
+    "example_zh": "他在舞台上狂舞。"
    },
    {
     "marks": [
@@ -506,9 +506,9 @@
     "n": 18,
     "pos": "n.",
     "word": "slide",
-    "zh": "滑梯；土崩",
+    "zh": "溜滑梯；土崩",
     "example_en": "The children had fun going down the slide in the playground.",
-    "example_zh": "孩子們在操場上滑滑梯玩得很開心。"
+    "example_zh": "孩子們在操場上溜溜滑梯玩得很開心。"
    },
    {
     "marks": [
@@ -542,7 +542,7 @@
     "word": "uniform",
     "zh": "制服",
     "example_en": "The students wore uniforms to school.",
-    "example_zh": "學生們穿著校服上學。"
+    "example_zh": "學生們穿著制服上學。"
    },
    {
     "marks": [
