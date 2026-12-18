@@ -252,7 +252,7 @@
     "n": 7,
     "word": "color",
     "pos": "n.",
-    "zh": "顏色（美式拼寫）",
+    "zh": "顏色（美式拼字）",
     "marks": [
      {
       "page": 1,
@@ -439,7 +439,7 @@
     "n": 18,
     "word": "grey",
     "pos": "n. adj.",
-    "zh": "灰色（的）；暗淡的光線（英式拼寫）",
+    "zh": "灰色（的）；暗淡的光線（英式拼字）",
     "marks": [
      {
       "page": 1,
@@ -620,7 +620,7 @@
      }
     ],
     "example_en": "The teacher pointed at the spelling mistake for the student to correct.",
-    "example_zh": "老師指著拼寫錯誤讓學生改正。"
+    "example_zh": "老師指著拼字錯誤讓學生改正。"
    },
    {
     "n": 29,
@@ -677,7 +677,7 @@
     "n": 32,
     "word": "ship",
     "pos": "v.",
-    "zh": "用船運；郵寄；解雇；上船；乘船",
+    "zh": "用船運；郵寄；解雇；上船；搭船",
     "marks": [
      {
       "page": 3,
@@ -705,7 +705,7 @@
      }
     ],
     "example_en": "I need a spoon to eat my soup.",
-    "example_zh": "我需要一把勺子來喝湯。"
+    "example_zh": "我需要一支湯匙來喝湯。"
    },
    {
     "n": 34,

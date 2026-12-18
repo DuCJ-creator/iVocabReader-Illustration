@@ -52,7 +52,7 @@
     "sentences": [
      {
       "en": "As we followed the winding trails, we saw birds flying through the trees and heard their cheerful songs.",
-      "zh": "我們沿著蜿蜒的小徑前進，看見鳥兒在樹林間飛翔，也聽見牠們歡快的歌聲。"
+      "zh": "我們沿著蜿蜒的小徑前進，看見鳥在樹林間飛翔，也聽見牠們歡快的歌聲。"
      },
      {
       "en": "Soon we found a small, hidden pond with crystal-clear water, where fish were swimming near the surface.",
@@ -106,7 +106,7 @@
      },
      {
       "en": "Jake admitted that he liked school and wanted to teach English and travel the world.",
-      "zh": "傑克坦承他喜歡學校，想教英語，也想環遊世界。"
+      "zh": "傑克坦承他喜歡學校，想教英文，也想環遊世界。"
      }
     ]
    },
@@ -144,7 +144,7 @@
      }
     ],
     "example_en": "A bird was singing outside my window this morning.",
-    "example_zh": "一隻鳥兒今天早上在我窗外唱歌。"
+    "example_zh": "一隻鳥今天早上在我窗外唱歌。"
    },
    {
     "n": 2,
@@ -671,7 +671,7 @@
      }
     ],
     "example_en": "I love to swim in the ocean.",
-    "example_zh": "我喜歡在海裡遊泳。"
+    "example_zh": "我喜歡在海裡游泳。"
    },
    {
     "n": 33,

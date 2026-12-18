@@ -56,7 +56,7 @@
      },
      {
       "en": "After a while, she found the perfect spot for lunch, unpacked her picnic basket, and took out a sandwich, a small salad, and a fork.",
-      "zh": "過了一會兒，她找到一個完美的午餐地點，打開野餐籃，拿出三明治、一小份沙拉和一支叉子。"
+      "zh": "過了一下，她找到一個完美的午餐地點，打開野餐籃，拿出三明治、一小份沙拉和一支叉子。"
      },
      {
       "en": "While she ate, she thought about her past adventures, especially the time she first climbed the nearby mountain.",
@@ -154,7 +154,7 @@
     "n": 2,
     "word": "camera",
     "pos": "n.",
-    "zh": "照相機",
+    "zh": "相機",
     "marks": [
      {
       "page": 1,
@@ -307,7 +307,7 @@
     "n": 11,
     "word": "love",
     "pos": "v.",
-    "zh": "愛好；喜歡",
+    "zh": "興趣；喜歡",
     "marks": [
      {
       "page": 1,
@@ -488,7 +488,7 @@
      }
     ],
     "example_en": "The ducks swim in the pond every day.",
-    "example_zh": "鴨子每天在池塘裡遊泳。"
+    "example_zh": "鴨子每天在池塘裡游泳。"
    },
    {
     "n": 22,

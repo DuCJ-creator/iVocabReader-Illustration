@@ -90,7 +90,7 @@
      },
      {
       "en": "After a while, it began to get dark.",
-      "zh": "過了一會兒，天開始變暗了。"
+      "zh": "過了一下，天開始變暗了。"
      },
      {
       "en": "John took his granddaughter to a restaurant for dinner.",
@@ -601,7 +601,7 @@
     "n": 29,
     "word": "while",
     "pos": "n.",
-    "zh": "一會兒",
+    "zh": "一下",
     "marks": [
      {
       "page": 5,
@@ -612,7 +612,7 @@
      }
     ],
     "example_en": "They chatted for a while.",
-    "example_zh": "他們聊了一會兒。"
+    "example_zh": "他們聊了一下。"
    }
   ]
  }

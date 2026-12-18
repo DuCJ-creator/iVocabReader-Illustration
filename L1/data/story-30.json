@@ -60,7 +60,7 @@
      },
      {
       "en": "It was important to build the kite well so that it could soar high in the sky, like a kind of bird blown along by the wind.",
-      "zh": "把風箏做好很重要，這樣它才能像一種被風吹著飛翔的鳥兒一樣，在天空中高高翱翔。"
+      "zh": "把風箏做好很重要，這樣它才能像一種被風吹著飛翔的鳥一樣，在天空中高高翱翔。"
      }
     ]
    },
@@ -498,7 +498,7 @@
     "n": 20,
     "word": "map",
     "pos": "v.",
-    "zh": "繪製…的地圖；詳細計劃",
+    "zh": "繪製…的地圖；詳細計畫",
     "marks": [
      {
       "page": 3,
@@ -526,7 +526,7 @@
      }
     ],
     "example_en": "The mud was so thick that it got stuck in their shoes.",
-    "example_zh": "泥濘得粘在他們的鞋子上了。"
+    "example_zh": "泥濘得黏在他們的鞋子上了。"
    },
    {
     "n": 22,
@@ -543,7 +543,7 @@
      }
     ],
     "example_en": "The nation celebrated its independence with fireworks and parades.",
-    "example_zh": "國家用煙花和遊行來慶祝獨立。"
+    "example_zh": "國家用煙火和遊行來慶祝獨立。"
    },
    {
     "n": 23,
@@ -747,7 +747,7 @@
      }
     ],
     "example_en": "Her sister was an artist and loved to paint in her free time.",
-    "example_zh": "她的姐姐是一位藝術家，喜歡在空閒時間繪畫。"
+    "example_zh": "她的姐姐是一位藝術家，喜歡在空檔時間繪畫。"
    },
    {
     "n": 35,
@@ -832,7 +832,7 @@
      }
     ],
     "example_en": "The treasure was hidden under the rock, under the bridge, and under the tree.",
-    "example_zh": "寶藏被藏在巖石下面，橋下，樹下。"
+    "example_zh": "寶藏被藏在岩石下面，橋下，樹下。"
    },
    {
     "n": 40,

@@ -10,7 +10,7 @@
     "sentences": [
      {
       "en": "Jack was a young boy who loved playing dozens of games with other kids in his free time.",
-      "zh": "傑克是個年輕男孩，喜歡在空閒時間和其他孩子一起玩幾十種遊戲。"
+      "zh": "傑克是個年輕男孩，喜歡在空檔時間和其他孩子一起玩幾十種遊戲。"
      },
      {
       "en": "Whether they were catching fish, kicking a ball, or playing hide-and-seek, Jack and his friends always enjoyed the cool of the shade, even on a hot summer day.",
@@ -56,7 +56,7 @@
      },
      {
       "en": "Animals had always been one of Jack's likes.",
-      "zh": "動物一直都是傑克的愛好之一。"
+      "zh": "動物一直都是傑克的興趣之一。"
      },
      {
       "en": "For example, he had even kept a mouse as a pet for nineteen months, until it died.",
@@ -102,7 +102,7 @@
      },
      {
       "en": "Then he painted Buddy's name on the door, spelling it carefully letter by letter.",
-      "zh": "然後，他在狗屋的門上漆上巴迪的名字，仔細地一個字母一個字母拼寫出來。"
+      "zh": "然後，他在狗屋的門上漆上巴迪的名字，仔細地一個字母一個字母拼字出來。"
      },
      {
       "en": "It seemed Jack already thought of Buddy as his own son.",
@@ -148,7 +148,7 @@
      }
     ],
     "example_en": "The bridge spanned the river, connecting the two sides of town.",
-    "example_zh": "橋梁跨越河流，連接著城鎮的兩側。"
+    "example_zh": "橋樑跨越河流，連接著城鎮的兩側。"
    },
    {
     "n": 2,
@@ -318,7 +318,7 @@
      }
     ],
     "example_en": "The sky is blue today, but it might rain later.",
-    "example_zh": "今天天空是藍色的，但晚些時候可能會下雨。"
+    "example_zh": "今天天空是藍色的，但稍晚可能會下雨。"
    },
    {
     "n": 12,
@@ -352,13 +352,13 @@
      }
     ],
     "example_en": "The CEO will lead the meeting later today. CEO",
-    "example_zh": "將在今天晚些時候主持會議。"
+    "example_zh": "將在今天稍晚主持會議。"
    },
    {
     "n": 14,
     "word": "like",
     "pos": "n.",
-    "zh": "愛好",
+    "zh": "興趣",
     "marks": [
      {
       "page": 3,
@@ -573,7 +573,7 @@
      }
     ],
     "example_en": "Can you spell your name for me, please?",
-    "example_zh": "你能為我拼寫你的名字嗎？"
+    "example_zh": "你能為我拼字你的名字嗎？"
    },
    {
     "n": 27,

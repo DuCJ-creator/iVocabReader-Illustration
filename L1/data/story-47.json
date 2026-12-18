@@ -235,7 +235,7 @@
     "n": 5,
     "word": "center",
     "pos": "v.",
-    "zh": "集中；居中（美式拼寫）",
+    "zh": "集中；居中（美式拼字）",
     "marks": [
      {
       "page": 4,
@@ -280,7 +280,7 @@
      }
     ],
     "example_en": "I'm taking a French course online.",
-    "example_zh": "我正在線上上法語課程。"
+    "example_zh": "我正線上上上法語課程。"
    },
    {
     "n": 8,
@@ -450,7 +450,7 @@
      }
     ],
     "example_en": "Can you pour me a glass of orange juice, please?",
-    "example_zh": "你能幫我倒一杯柳橙汁嗎？"
+    "example_zh": "你能幫我倒一杯柳柳橙汁嗎？"
    },
    {
     "n": 18,
@@ -637,7 +637,7 @@
      }
     ],
     "example_en": "We need to make a plan before we start.",
-    "example_zh": "我們需要制定計劃才能開始。"
+    "example_zh": "我們需要制定計畫才能開始。"
    },
    {
     "n": 29,

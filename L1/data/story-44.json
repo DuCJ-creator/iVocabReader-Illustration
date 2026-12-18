@@ -73,7 +73,7 @@
     "sentences": [
      {
       "en": "After a while, Emma came back holding a starfish, about five inches across, that she had found in the shallow water.",
-      "zh": "過了一會兒，艾瑪拿著一隻她在淺水裡找到的海星回來了，海星大約有五英吋寬。"
+      "zh": "過了一下，艾瑪拿著一隻她在淺水裡找到的海星回來了，海星大約有五英吋寬。"
      },
      {
       "en": "Laura shared some facts about starfish with her.",
@@ -165,7 +165,7 @@
      }
     ],
     "example_en": "We spent the day at the beach swimming and sunbathing.",
-    "example_zh": "我們在海灘度過了一天，遊泳和曬太陽。"
+    "example_zh": "我們在海灘度過了一天，游泳和曬太陽。"
    },
    {
     "n": 3,
@@ -301,7 +301,7 @@
      }
     ],
     "example_en": "The book is six inches thick and very heavy.",
-    "example_zh": "這本書厚度有六英寸，非常沉重。"
+    "example_zh": "這本書厚度有六英吋，非常沉重。"
    },
    {
     "n": 11,
