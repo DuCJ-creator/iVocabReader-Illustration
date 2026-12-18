@@ -545,7 +545,7 @@
    "unit_id": "II-U19",
    "gloss_zh": "關於",
    "example_en": "Let's talk about the plan.",
-   "example_zh": "我們來談談計劃。",
+   "example_zh": "我們來談談計畫。",
    "n": 5
   },
   {
@@ -597,7 +597,7 @@
    "unit_id": "II-U18",
    "gloss_zh": "波浪",
    "example_en": "The waves crashed against the rocks with tremendous force.",
-   "example_zh": "波浪猛烈地撞擊著巖石。",
+   "example_zh": "波浪猛烈地撞擊著岩石。",
    "n": 10
   },
   {
@@ -621,9 +621,9 @@
    "word": "rock",
    "pos": "n.",
    "unit_id": "II-U16",
-   "gloss_zh": "巖石",
+   "gloss_zh": "岩石",
    "example_en": "We climbed to the top of the rock to get a better view.",
-   "example_zh": "我們爬到巖石頂上，以便觀賞更好的景色。",
+   "example_zh": "我們爬到岩石頂上，以便觀賞更好的景色。",
    "n": 20
   },
   {
@@ -701,7 +701,7 @@
    "unit_id": "II-U17",
    "gloss_zh": "海",
    "example_en": "We spent the day swimming and snorkeling in the sea.",
-   "example_zh": "我們整天在海裡遊泳和浮潛。",
+   "example_zh": "我們整天在海裡游泳和浮潛。",
    "n": 3
   },
   {
@@ -727,7 +727,7 @@
    "unit_id": "II-U18",
    "gloss_zh": "烏龜",
    "example_en": "The turtle sunned itself on a rock by the pond.",
-   "example_zh": "烏龜在池塘邊的一塊巖石上曬太陽。",
+   "example_zh": "烏龜在池塘邊的一塊岩石上曬太陽。",
    "n": 6
   },
   {
@@ -766,7 +766,7 @@
    "unit_id": "II-U20",
    "gloss_zh": "對;雙",
    "example_en": "They spent a couple of hours at the museum.",
-   "example_zh": "他們在博物館呆了幾個小時。",
+   "example_zh": "他們在博物館待了幾個小時。",
    "n": 13
   },
   {
@@ -792,7 +792,7 @@
    "unit_id": "II-U17",
    "gloss_zh": "石頭",
    "example_en": "We skipped stones across the surface of the lake.",
-   "example_zh": "我們在湖面上蹦石。",
+   "example_zh": "我們在湖面上打水漂。",
    "n": 17
   },
   {
@@ -922,7 +922,7 @@
    "unit_id": "II-U16",
    "gloss_zh": "池塘",
    "example_en": "There were ducks swimming in the pond.",
-   "example_zh": "池塘裡有鴨子在遊泳。",
+   "example_zh": "池塘裡有鴨子在游泳。",
    "n": 14
   },
   {
@@ -1026,7 +1026,7 @@
    "unit_id": "II-U16",
    "gloss_zh": "水池",
    "example_en": "Let's go for a swim in the pool to cool off.",
-   "example_zh": "讓我們去遊泳池遊泳，降溫一下。",
+   "example_zh": "讓我們去游泳池游泳，降溫一下。",
    "n": 15
   },
   {
@@ -1232,9 +1232,9 @@
    "word": "sink",
    "pos": "v.",
    "unit_id": "II-U17",
-   "gloss_zh": "下沈",
+   "gloss_zh": "下沉",
    "example_en": "The boat began to sink after hitting a rock.",
-   "example_zh": "船撞到巖石後開始下沉。",
+   "example_zh": "船撞到岩石後開始下沉。",
    "n": 10
   },
   {
@@ -1273,7 +1273,7 @@
    "unit_id": "II-U20",
    "gloss_zh": "甚至;連",
    "example_en": "She can't even swim.",
-   "example_zh": "她甚至不會遊泳。",
+   "example_zh": "她甚至不會游泳。",
    "n": 23
   },
   {
@@ -1663,7 +1663,7 @@
    "unit_id": "II-U20",
    "gloss_zh": "此外;除...之外",
    "example_en": "Besides, it's too late to change our plans now.",
-   "example_zh": "再說了，現在改變我們的計劃太晚了。",
+   "example_zh": "再說了，現在改變我們的計畫太晚了。",
    "n": 6
   },
   {
@@ -1702,7 +1702,7 @@
    "unit_id": "II-U19",
    "gloss_zh": "全部;合計",
    "example_en": "Altogether, it was a successful event.",
-   "example_zh": "總的來說，這是一次成功的活動。",
+   "example_zh": "整體來說，這是一次成功的活動。",
    "n": 19
   },
   {
@@ -1728,7 +1728,7 @@
    "unit_id": "II-U19",
    "gloss_zh": "向前",
    "example_en": "Let's plan ahead for the trip.",
-   "example_zh": "讓我們提前計劃這次旅行。",
+   "example_zh": "讓我們提前計畫這次旅行。",
    "n": 12
   },
   {
@@ -1773,7 +1773,7 @@
    "pos": "n.",
    "gloss_zh": "貓熊",
    "example_en": "Pandas are native to China and are a symbol of conservation.",
-   "example_zh": "大熊貓是中國的特有物種，也是保育的象徵。",
+   "example_zh": "貓熊是中國的特有物種，也是保育的象徵。",
    "used": false
   },
   {
@@ -1883,7 +1883,7 @@
    "pos": "n.",
    "gloss_zh": "池塘",
    "example_en": "There were ducks swimming in the pond.",
-   "example_zh": "池塘裡有鴨子在遊泳。",
+   "example_zh": "池塘裡有鴨子在游泳。",
    "used": true
   },
   {
@@ -1893,7 +1893,7 @@
    "pos": "n.",
    "gloss_zh": "水池",
    "example_en": "Let's go for a swim in the pool to cool off.",
-   "example_zh": "讓我們去遊泳池遊泳，降溫一下。",
+   "example_zh": "讓我們去游泳池游泳，降溫一下。",
    "used": true
   },
   {
@@ -1923,7 +1923,7 @@
    "pos": "n.",
    "gloss_zh": "老鼠",
    "example_en": "I saw a rat scurrying along the subway tracks.",
-   "example_zh": "我看到一隻老鼠在地鐵軌道上躥動。",
+   "example_zh": "我看到一隻老鼠在捷運軌道上躥動。",
    "used": false
   },
   {
@@ -1941,9 +1941,9 @@
    "n": 20,
    "word": "rock",
    "pos": "n.",
-   "gloss_zh": "巖石",
+   "gloss_zh": "岩石",
    "example_en": "We climbed to the top of the rock to get a better view.",
-   "example_zh": "我們爬到巖石頂上，以便觀賞更好的景色。",
+   "example_zh": "我們爬到岩石頂上，以便觀賞更好的景色。",
    "used": true
   },
   {
@@ -1993,7 +1993,7 @@
    "pos": "n.",
    "gloss_zh": "海",
    "example_en": "We spent the day swimming and snorkeling in the sea.",
-   "example_zh": "我們整天在海裡遊泳和浮潛。",
+   "example_zh": "我們整天在海裡游泳和浮潛。",
    "used": true
   },
   {
@@ -2061,9 +2061,9 @@
    "n": 10,
    "word": "sink",
    "pos": "v.",
-   "gloss_zh": "下沈",
+   "gloss_zh": "下沉",
    "example_en": "The boat began to sink after hitting a rock.",
-   "example_zh": "船撞到巖石後開始下沉。",
+   "example_zh": "船撞到岩石後開始下沉。",
    "used": true
   },
   {
@@ -2133,7 +2133,7 @@
    "pos": "n.",
    "gloss_zh": "石頭",
    "example_en": "We skipped stones across the surface of the lake.",
-   "example_zh": "我們在湖面上蹦石。",
+   "example_zh": "我們在湖面上打水漂。",
    "used": true
   },
   {
@@ -2233,7 +2233,7 @@
    "pos": "n.",
    "gloss_zh": "烏龜",
    "example_en": "The turtle sunned itself on a rock by the pond.",
-   "example_zh": "烏龜在池塘邊的一塊巖石上曬太陽。",
+   "example_zh": "烏龜在池塘邊的一塊岩石上曬太陽。",
    "used": true
   },
   {
@@ -2273,7 +2273,7 @@
    "pos": "n.",
    "gloss_zh": "波浪",
    "example_en": "The waves crashed against the rocks with tremendous force.",
-   "example_zh": "波浪猛烈地撞擊著巖石。",
+   "example_zh": "波浪猛烈地撞擊著岩石。",
    "used": true
   },
   {
@@ -2413,7 +2413,7 @@
    "pos": "prep.",
    "gloss_zh": "關於",
    "example_en": "Let's talk about the plan.",
-   "example_zh": "我們來談談計劃。",
+   "example_zh": "我們來談談計畫。",
    "used": true
   },
   {
@@ -2483,7 +2483,7 @@
    "pos": "adv.",
    "gloss_zh": "向前",
    "example_en": "Let's plan ahead for the trip.",
-   "example_zh": "讓我們提前計劃這次旅行。",
+   "example_zh": "讓我們提前計畫這次旅行。",
    "used": true
   },
   {
@@ -2553,7 +2553,7 @@
    "pos": "adv.",
    "gloss_zh": "全部;合計",
    "example_en": "Altogether, it was a successful event.",
-   "example_zh": "總的來說，這是一次成功的活動。",
+   "example_zh": "整體來說，這是一次成功的活動。",
    "used": true
   },
   {
@@ -2723,7 +2723,7 @@
    "pos": "adv./prep.",
    "gloss_zh": "此外;除...之外",
    "example_en": "Besides, it's too late to change our plans now.",
-   "example_zh": "再說了，現在改變我們的計劃太晚了。",
+   "example_zh": "再說了，現在改變我們的計畫太晚了。",
    "used": true
   },
   {
@@ -2793,7 +2793,7 @@
    "pos": "n.",
    "gloss_zh": "對;雙",
    "example_en": "They spent a couple of hours at the museum.",
-   "example_zh": "他們在博物館呆了幾個小時。",
+   "example_zh": "他們在博物館待了幾個小時。",
    "used": true
   },
   {
@@ -2893,7 +2893,7 @@
    "pos": "adv.",
    "gloss_zh": "甚至;連",
    "example_en": "She can't even swim.",
-   "example_zh": "她甚至不會遊泳。",
+   "example_zh": "她甚至不會游泳。",
    "used": true
   },
   {

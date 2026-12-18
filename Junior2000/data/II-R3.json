@@ -40,7 +40,7 @@
     },
     {
      "en": "The leaves rustle gently in the breeze, and you can hear the birds chirping above their nests.",
-     "zh": "樹葉在微風中輕輕沙沙作響，你可以聽見鳥兒在鳥巢上方鳴叫。"
+     "zh": "樹葉在微風中輕輕沙沙作響，你可以聽見鳥在鳥巢上方鳴叫。"
     },
     {
      "en": "A duck might quack as it waddles beside a lake, and a goose may swim nearby.",
@@ -116,7 +116,7 @@
     },
     {
      "en": "You might even buy a ticket for a boat ride on a river that winds through the forest toward the coast.",
-     "zh": "你甚至可以買一張票，乘船沿著穿過森林、流向海岸的河流遊覽。"
+     "zh": "你甚至可以買一張票，搭船沿著穿過森林、流向海岸的河流遊覽。"
     },
     {
      "en": "Along the way, you could see a frog hopping near the water's edge.",
@@ -460,7 +460,7 @@
    "unit_id": "II-U12",
    "gloss_zh": "鳥",
    "example_en": "I heard a bird singing outside my window this morning.",
-   "example_zh": "今天早上我聽到窗外有鳥兒在歌唱。",
+   "example_zh": "今天早上我聽到窗外有鳥在歌唱。",
    "n": 7
   },
   {
@@ -512,7 +512,7 @@
    "unit_id": "II-U15",
    "gloss_zh": "巢",
    "example_en": "The birds built a nest in the tree outside our window.",
-   "example_zh": "鳥兒在我們窗外的樹上築巢。",
+   "example_zh": "鳥在我們窗外的樹上築巢。",
    "n": 21
   },
   {
@@ -733,7 +733,7 @@
    "unit_id": "II-U12",
    "gloss_zh": "棉花",
    "example_en": "Cotton is a soft and breathable fabric.",
-   "example_zh": "棉花是一種柔軟透氣的面料。",
+   "example_zh": "棉花是一種柔軟透氣的布料。",
    "n": 15
   },
   {
@@ -759,7 +759,7 @@
    "unit_id": "II-U14",
    "gloss_zh": "火",
    "example_en": "The firefighters worked hard to extinguish the fire.",
-   "example_zh": "消防員們努力撲滅火災。",
+   "example_zh": "消防隊員們努力撲滅火災。",
    "n": 2
   },
   {
@@ -889,7 +889,7 @@
    "unit_id": "II-U15",
    "gloss_zh": "袋鼠",
    "example_en": "Kangaroos are native to Australia.",
-   "example_zh": "袋鼠是澳大利亞的特有動物。",
+   "example_zh": "袋鼠是澳洲的特有動物。",
    "n": 4
   },
   {
@@ -902,7 +902,7 @@
    "unit_id": "II-U15",
    "gloss_zh": "無尾熊",
    "example_en": "Koalas sleep for up to 18 hours a day.",
-   "example_zh": "考拉每天睡覺時間長達18個小時。",
+   "example_zh": "無尾熊每天睡覺時間長達18個小時。",
    "n": 6
   },
   {
@@ -1084,7 +1084,7 @@
    "unit_id": "II-U13",
    "gloss_zh": "海豚",
    "example_en": "We saw dolphins swimming alongside our boat.",
-   "example_zh": "我們看到海豚在我們的船旁遊泳。",
+   "example_zh": "我們看到海豚在我們的船旁游泳。",
    "n": 5
   },
   {
@@ -1147,7 +1147,7 @@
    "word": "cow",
    "pos": "n.",
    "unit_id": "II-U12",
-   "gloss_zh": "母牛;奶牛",
+   "gloss_zh": "母牛;乳牛",
    "example_en": "The cows were grazing peacefully in the field.",
    "example_zh": "牛在田裡平靜地吃草。",
    "n": 16
@@ -1344,7 +1344,7 @@
    "unit_id": "II-U11",
    "gloss_zh": "管子",
    "example_en": "The plumber fixed the broken pipe.",
-   "example_zh": "水管工修理了破裂的管道。",
+   "example_zh": "水電工修理了破裂的管道。",
    "n": 6
   },
   {
@@ -1357,7 +1357,7 @@
    "unit_id": "II-U11",
    "gloss_zh": "輪胎",
    "example_en": "The wheel of the bicycle was flat.",
-   "example_zh": "自行車的輪胎漏氣了。",
+   "example_zh": "腳踏車的輪胎漏氣了。",
    "n": 17
   },
   {
@@ -1445,7 +1445,7 @@
    "pos": "n.",
    "gloss_zh": "管子",
    "example_en": "The plumber fixed the broken pipe.",
-   "example_zh": "水管工修理了破裂的管道。",
+   "example_zh": "水電工修理了破裂的管道。",
    "used": true
   },
   {
@@ -1555,7 +1555,7 @@
    "pos": "n.",
    "gloss_zh": "輪胎",
    "example_en": "The wheel of the bicycle was flat.",
-   "example_zh": "自行車的輪胎漏氣了。",
+   "example_zh": "腳踏車的輪胎漏氣了。",
    "used": true
   },
   {
@@ -1625,7 +1625,7 @@
    "pos": "n.",
    "gloss_zh": "鳥",
    "example_en": "I heard a bird singing outside my window this morning.",
-   "example_zh": "今天早上我聽到窗外有鳥兒在歌唱。",
+   "example_zh": "今天早上我聽到窗外有鳥在歌唱。",
    "used": true
   },
   {
@@ -1705,7 +1705,7 @@
    "pos": "n.",
    "gloss_zh": "棉花",
    "example_en": "Cotton is a soft and breathable fabric.",
-   "example_zh": "棉花是一種柔軟透氣的面料。",
+   "example_zh": "棉花是一種柔軟透氣的布料。",
    "used": true
   },
   {
@@ -1713,7 +1713,7 @@
    "n": 16,
    "word": "cow",
    "pos": "n.",
-   "gloss_zh": "母牛;奶牛",
+   "gloss_zh": "母牛;乳牛",
    "example_en": "The cows were grazing peacefully in the field.",
    "example_zh": "牛在田裡平靜地吃草。",
    "used": true
@@ -1775,7 +1775,7 @@
    "pos": "n.",
    "gloss_zh": "海豚",
    "example_en": "We saw dolphins swimming alongside our boat.",
-   "example_zh": "我們看到海豚在我們的船旁遊泳。",
+   "example_zh": "我們看到海豚在我們的船旁游泳。",
    "used": true
   },
   {
@@ -1865,7 +1865,7 @@
    "pos": "n.",
    "gloss_zh": "火",
    "example_en": "The firefighters worked hard to extinguish the fire.",
-   "example_zh": "消防員們努力撲滅火災。",
+   "example_zh": "消防隊員們努力撲滅火災。",
    "used": true
   },
   {
@@ -2035,7 +2035,7 @@
    "pos": "n.",
    "gloss_zh": "袋鼠",
    "example_en": "Kangaroos are native to Australia.",
-   "example_zh": "袋鼠是澳大利亞的特有動物。",
+   "example_zh": "袋鼠是澳洲的特有動物。",
    "used": true
   },
   {
@@ -2055,7 +2055,7 @@
    "pos": "n.",
    "gloss_zh": "無尾熊",
    "example_en": "Koalas sleep for up to 18 hours a day.",
-   "example_zh": "考拉每天睡覺時間長達18個小時。",
+   "example_zh": "無尾熊每天睡覺時間長達18個小時。",
    "used": true
   },
   {
@@ -2205,7 +2205,7 @@
    "pos": "n.",
    "gloss_zh": "巢",
    "example_en": "The birds built a nest in the tree outside our window.",
-   "example_zh": "鳥兒在我們窗外的樹上築巢。",
+   "example_zh": "鳥在我們窗外的樹上築巢。",
    "used": true
   }
  ]

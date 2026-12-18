@@ -64,7 +64,7 @@
     },
     {
      "en": "After dinner, we may sit on the balcony and watch the sunset over the garden.",
-     "zh": "晚餐後，我們可以坐在陽臺上，欣賞花園上方的夕陽。"
+     "zh": "晚餐後，我們可以坐在陽台上，欣賞花園上方的夕陽。"
     }
    ]
   },
@@ -112,7 +112,7 @@
     },
     {
      "en": "Clothes hang in the closet, and small things are kept in a drawer of the dresser.",
-     "zh": "衣服掛在衣櫥裡，小東西則收在梳妝臺的抽屜裡。"
+     "zh": "衣服掛在衣櫥裡，小東西則收在梳妝台的抽屜裡。"
     },
     {
      "en": "In the morning, sunlight comes through the window, and we open the curtain to let in fresh air.",
@@ -240,11 +240,11 @@
     },
     {
      "en": "Wet clothes can go into a dryer, but they dry more naturally in fresh air on the balcony.",
-     "zh": "濕衣服可以放進烘乾機，但在陽臺的新鮮空氣中晾乾更自然。"
+     "zh": "濕衣服可以放進烘衣機，但在陽台的新鮮空氣中晾乾更自然。"
     },
     {
      "en": "Empty cans and bottles should be recycled, not left on the counter.",
-     "zh": "空罐頭和空瓶子應該回收，不應留在流理臺上。"
+     "zh": "空罐頭和空瓶子應該回收，不應留在流理台上。"
     },
     {
      "en": "The design of a room should help air and light move freely.",
@@ -360,7 +360,7 @@
    "unit_id": "III-U1",
    "gloss_zh": "冷氣機",
    "example_en": "The air conditioner keeps the room cool in summer.",
-   "example_zh": "空調在夏天保持房間涼爽。",
+   "example_zh": "冷氣在夏天保持房間涼爽。",
    "n": 1
   },
   {
@@ -425,7 +425,7 @@
    "unit_id": "III-U3",
    "gloss_zh": "電扇;歌迷;粉絲",
    "example_en": "They turned on the fan to cool down the room.",
-   "example_zh": "他們打開風扇降溫。",
+   "example_zh": "他們打開電風扇降溫。",
    "n": 2
   },
   {
@@ -529,7 +529,7 @@
    "unit_id": "III-U3",
    "gloss_zh": "瓦斯;氣體",
    "example_en": "They cooked dinner on a gas stove.",
-   "example_zh": "他們在煤氣爐上做了晚餐。",
+   "example_zh": "他們在瓦斯爐上做了晚餐。",
    "n": 10
   },
   {
@@ -542,7 +542,7 @@
    "unit_id": "III-U1",
    "gloss_zh": "陽台",
    "example_en": "They enjoy breakfast on the balcony.",
-   "example_zh": "他們喜歡在陽臺上吃早餐。",
+   "example_zh": "他們喜歡在陽台上吃早餐。",
    "n": 5
   },
   {
@@ -685,7 +685,7 @@
    "unit_id": "III-U3",
    "gloss_zh": "家事",
    "example_en": "She does the housework every Saturday morning.",
-   "example_zh": "她每個星期六早上做家務。",
+   "example_zh": "她每個星期六早上做家事。",
    "n": 17
   },
   {
@@ -867,7 +867,7 @@
    "unit_id": "III-U2",
    "gloss_zh": "梳妝台",
    "example_en": "She keeps her clothes in the dresser.",
-   "example_zh": "她把衣服放在梳妝臺上。",
+   "example_zh": "她把衣服放在梳妝台上。",
    "n": 15
   },
   {
@@ -891,7 +891,7 @@
    "word": "curtain",
    "pos": "n.",
    "unit_id": "III-U2",
-   "gloss_zh": "窗簾;(舞臺上的)幕",
+   "gloss_zh": "窗簾;(舞台上的)幕",
    "example_en": "She drew back the curtain to let in the sunlight.",
    "example_zh": "她拉開窗簾讓陽光進來。",
    "n": 9
@@ -932,7 +932,7 @@
    "unit_id": "III-U1",
    "gloss_zh": "地下室",
    "example_en": "The basement is used for storage.",
-   "example_zh": "地下室用作存儲。",
+   "example_zh": "地下室用作存放。",
    "n": 6
   },
   {
@@ -1088,7 +1088,7 @@
    "unit_id": "III-U4",
    "gloss_zh": "電梯",
    "example_en": "They took the lift to the tenth floor.",
-   "example_zh": "他們乘電梯到了十樓。",
+   "example_zh": "他們搭電梯到了十樓。",
    "n": 4
   },
   {
@@ -1114,7 +1114,7 @@
    "unit_id": "III-U1",
    "gloss_zh": "蓋(房子)",
    "example_en": "They plan to build a new house next year.",
-   "example_zh": "他們計劃明年建一座新房子。",
+   "example_zh": "他們計畫明年建一座新房子。",
    "n": 21
   },
   {
@@ -1385,9 +1385,9 @@
    "word": "dryer",
    "pos": "n.",
    "unit_id": "III-U2",
-   "gloss_zh": "烘乾機",
+   "gloss_zh": "烘衣機",
    "example_en": "She put her wet clothes in the dryer.",
-   "example_zh": "她把濕衣服放進了烘乾機。",
+   "example_zh": "她把濕衣服放進了烘衣機。",
    "n": 16
   },
   {
@@ -1426,7 +1426,7 @@
    "unit_id": "III-U2",
    "gloss_zh": "設計",
    "example_en": "She helped design the layout of the room.",
-   "example_zh": "她幫忙設計了房間的佈局。",
+   "example_zh": "她幫忙設計了房間的布局。",
    "n": 11
   },
   {
@@ -1452,7 +1452,7 @@
    "unit_id": "III-U5",
    "gloss_zh": "垃圾",
    "example_en": "He threw the trash into the bin.",
-   "example_zh": "他把垃圾扔進了垃圾箱。",
+   "example_zh": "他把垃圾扔進了垃圾桶。",
    "n": 15
   }
  ],
@@ -1464,7 +1464,7 @@
    "pos": "n.",
    "gloss_zh": "冷氣機",
    "example_en": "The air conditioner keeps the room cool in summer.",
-   "example_zh": "空調在夏天保持房間涼爽。",
+   "example_zh": "冷氣在夏天保持房間涼爽。",
    "used": true
   },
   {
@@ -1504,7 +1504,7 @@
    "pos": "n.",
    "gloss_zh": "陽台",
    "example_en": "They enjoy breakfast on the balcony.",
-   "example_zh": "他們喜歡在陽臺上吃早餐。",
+   "example_zh": "他們喜歡在陽台上吃早餐。",
    "used": true
   },
   {
@@ -1514,7 +1514,7 @@
    "pos": "n.",
    "gloss_zh": "地下室",
    "example_en": "The basement is used for storage.",
-   "example_zh": "地下室用作存儲。",
+   "example_zh": "地下室用作存放。",
    "used": true
   },
   {
@@ -1664,7 +1664,7 @@
    "pos": "v.",
    "gloss_zh": "蓋(房子)",
    "example_en": "They plan to build a new house next year.",
-   "example_zh": "他們計劃明年建一座新房子。",
+   "example_zh": "他們計畫明年建一座新房子。",
    "used": true
   },
   {
@@ -1762,7 +1762,7 @@
    "n": 9,
    "word": "curtain",
    "pos": "n.",
-   "gloss_zh": "窗簾;(舞臺上的)幕",
+   "gloss_zh": "窗簾;(舞台上的)幕",
    "example_en": "She drew back the curtain to let in the sunlight.",
    "example_zh": "她拉開窗簾讓陽光進來。",
    "used": true
@@ -1784,7 +1784,7 @@
    "pos": "v./n.",
    "gloss_zh": "設計",
    "example_en": "She helped design the layout of the room.",
-   "example_zh": "她幫忙設計了房間的佈局。",
+   "example_zh": "她幫忙設計了房間的布局。",
    "used": true
   },
   {
@@ -1824,7 +1824,7 @@
    "pos": "n.",
    "gloss_zh": "梳妝台",
    "example_en": "She keeps her clothes in the dresser.",
-   "example_zh": "她把衣服放在梳妝臺上。",
+   "example_zh": "她把衣服放在梳妝台上。",
    "used": true
   },
   {
@@ -1832,9 +1832,9 @@
    "n": 16,
    "word": "dryer",
    "pos": "n.",
-   "gloss_zh": "烘乾機",
+   "gloss_zh": "烘衣機",
    "example_en": "She put her wet clothes in the dryer.",
-   "example_zh": "她把濕衣服放進了烘乾機。",
+   "example_zh": "她把濕衣服放進了烘衣機。",
    "used": true
   },
   {
@@ -1854,7 +1854,7 @@
    "pos": "n.",
    "gloss_zh": "電扇;歌迷;粉絲",
    "example_en": "They turned on the fan to cool down the room.",
-   "example_zh": "他們打開風扇降溫。",
+   "example_zh": "他們打開電風扇降溫。",
    "used": true
   },
   {
@@ -1934,7 +1934,7 @@
    "pos": "n.",
    "gloss_zh": "瓦斯;氣體",
    "example_en": "They cooked dinner on a gas stove.",
-   "example_zh": "他們在煤氣爐上做了晚餐。",
+   "example_zh": "他們在瓦斯爐上做了晚餐。",
    "used": true
   },
   {
@@ -2004,7 +2004,7 @@
    "pos": "n.",
    "gloss_zh": "家事",
    "example_en": "She does the housework every Saturday morning.",
-   "example_zh": "她每個星期六早上做家務。",
+   "example_zh": "她每個星期六早上做家事。",
    "used": true
   },
   {
@@ -2044,7 +2044,7 @@
    "pos": "n.",
    "gloss_zh": "電梯",
    "example_en": "They took the lift to the tenth floor.",
-   "example_zh": "他們乘電梯到了十樓。",
+   "example_zh": "他們搭電梯到了十樓。",
    "used": true
   },
   {
@@ -2304,7 +2304,7 @@
    "pos": "n.",
    "gloss_zh": "垃圾",
    "example_en": "He threw the trash into the bin.",
-   "example_zh": "他把垃圾扔進了垃圾箱。",
+   "example_zh": "他把垃圾扔進了垃圾桶。",
    "used": true
   },
   {

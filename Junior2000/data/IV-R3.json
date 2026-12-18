@@ -852,7 +852,7 @@
    "unit_id": "IV-U12",
    "gloss_zh": "聰明的",
    "example_en": "She's a smart student who always gets top grades.",
-   "example_zh": "她是一個聰明的學生，總是獲得頂級成績。",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
    "n": 20
   },
   {
@@ -1112,7 +1112,7 @@
    "unit_id": "IV-U15",
    "gloss_zh": "保母",
    "example_en": "She hired a baby sitter.",
-   "example_zh": "她僱了一位保母。",
+   "example_zh": "她雇了一位保母。",
    "n": 5
   },
   {
@@ -1164,7 +1164,7 @@
    "unit_id": "IV-U12",
    "gloss_zh": "頑皮的",
    "example_en": "The naughty children played pranks on their teacher.",
-   "example_zh": "這些淘氣的孩子給老師搞惡作劇。",
+   "example_zh": "這些淘氣的孩子給老師捉弄。",
    "n": 8
   },
   {
@@ -1307,7 +1307,7 @@
    "unit_id": "IV-U11",
    "gloss_zh": "親切的",
    "example_en": "She's very friendly and easy to talk to.",
-   "example_zh": "她非常友好，很容易交談。",
+   "example_zh": "她非常友善，很容易交談。",
    "n": 19
   },
   {
@@ -1749,7 +1749,7 @@
    "unit_id": "IV-U11",
    "gloss_zh": "邪惡的",
    "example_en": "The villain's evil plan was foiled by the hero.",
-   "example_zh": "反派的邪惡計劃被英雄挫敗了。",
+   "example_zh": "反派的邪惡計畫被英雄挫敗了。",
    "n": 16
   },
   {
@@ -2223,7 +2223,7 @@
    "pos": "adj.",
    "gloss_zh": "邪惡的",
    "example_en": "The villain's evil plan was foiled by the hero.",
-   "example_zh": "反派的邪惡計劃被英雄挫敗了。",
+   "example_zh": "反派的邪惡計畫被英雄挫敗了。",
    "used": true
   },
   {
@@ -2253,7 +2253,7 @@
    "pos": "adj.",
    "gloss_zh": "親切的",
    "example_en": "She's very friendly and easy to talk to.",
-   "example_zh": "她非常友好，很容易交談。",
+   "example_zh": "她非常友善，很容易交談。",
    "used": true
   },
   {
@@ -2463,7 +2463,7 @@
    "pos": "adj.",
    "gloss_zh": "頑皮的",
    "example_en": "The naughty children played pranks on their teacher.",
-   "example_zh": "這些淘氣的孩子給老師搞惡作劇。",
+   "example_zh": "這些淘氣的孩子給老師捉弄。",
    "used": true
   },
   {
@@ -2583,7 +2583,7 @@
    "pos": "adj.",
    "gloss_zh": "聰明的",
    "example_en": "She's a smart student who always gets top grades.",
-   "example_zh": "她是一個聰明的學生，總是獲得頂級成績。",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
    "used": true
   },
   {
@@ -3273,7 +3273,7 @@
    "pos": "n.",
    "gloss_zh": "保母",
    "example_en": "She hired a baby sitter.",
-   "example_zh": "她僱了一位保母。",
+   "example_zh": "她雇了一位保母。",
    "used": true
   },
   {

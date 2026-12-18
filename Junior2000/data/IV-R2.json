@@ -92,7 +92,7 @@
     },
     {
      "en": "Clear signs show the position of each hall, from the entrance to the men’s room and the women’s room.",
-     "zh": "清楚的標誌標示著每個展廳的位置，從入口到男廁和女廁都有指示。"
+     "zh": "清楚的標誌標示著每個展覽廳的位置，從入口到男廁和女廁都有指示。"
     },
     {
      "en": "These experiences help us appreciate past generations while encouraging us to protect our future.",
@@ -116,7 +116,7 @@
     },
     {
      "en": "What better way to celebrate than with a birthday party in a beautiful place, with balloons, candles, and a card for the birthday child?",
-     "zh": "有什麼比在美麗的地方舉辦生日派對更好的慶祝方式呢？派對上有汽球、蠟燭，還有給壽星的卡片。"
+     "zh": "有什麼比在美麗的地方舉辦生日派對更好的慶祝方式呢？派對上有氣球、蠟燭，還有給壽星的卡片。"
     },
     {
      "en": "Friends bring a small gift, cheer when the candles are blown out, and bless the child with good wishes for the year ahead.",
@@ -164,7 +164,7 @@
    "sentences": [
     {
      "en": "The natural world changes with the calendar.",
-     "zh": "自然世界隨著曆法而變化。"
+     "zh": "自然世界隨著行事曆而變化。"
     },
     {
      "en": "Spring brings March, April, and May; summer follows with June, July, and August.",
@@ -315,7 +315,7 @@
    "unit_id": "IV-U7",
    "gloss_zh": "狀態;(美國的)州",
    "example_en": "He lives in the state of California.",
-   "example_zh": "他住在加利福尼亞州。",
+   "example_zh": "他住在加州。",
    "n": 6
   },
   {
@@ -419,7 +419,7 @@
    "unit_id": "IV-U6",
    "gloss_zh": "公共的",
    "example_en": "They traveled by public transportation.",
-   "example_zh": "他們乘坐公共運輸工具出行。",
+   "example_zh": "他們乘坐大眾運輸工具出行。",
    "n": 18
   },
   {
@@ -601,7 +601,7 @@
    "unit_id": "IV-U7",
    "gloss_zh": "停止",
    "example_en": "The bus stopped in front of the library.",
-   "example_zh": "公交車在圖書館前停了下來。",
+   "example_zh": "公車在圖書館前停了下來。",
    "n": 7
   },
   {
@@ -796,7 +796,7 @@
    "unit_id": "IV-U10",
    "gloss_zh": "派對",
    "example_en": "They're planning a birthday party for her.",
-   "example_zh": "他們正在為她計劃一個生日派對。",
+   "example_zh": "他們正在為她計畫一個生日派對。",
    "n": 4
   },
   {
@@ -807,7 +807,7 @@
    "word": "balloon",
    "pos": "n.",
    "unit_id": "IV-U8",
-   "gloss_zh": "汽球",
+   "gloss_zh": "氣球",
    "example_en": "The children played with balloons at the party.",
    "example_zh": "孩子們在派對上玩氣球。",
    "n": 8
@@ -965,7 +965,7 @@
    "unit_id": "IV-U9",
    "gloss_zh": "十一月",
    "example_en": "They're planning a trip for November.",
-   "example_zh": "他們正計劃十一月份去旅行。",
+   "example_zh": "他們正計畫十一月份去旅行。",
    "n": 27
   },
   {
@@ -1082,7 +1082,7 @@
    "unit_id": "IV-U6",
    "gloss_zh": "天橋",
    "example_en": "They crossed the overpass to reach the other side of the highway.",
-   "example_zh": "他們穿過立交橋到達高速公路的另一邊。",
+   "example_zh": "他們穿過高架橋到達高速公路的另一邊。",
    "n": 10
   },
   {
@@ -1186,7 +1186,7 @@
    "unit_id": "IV-U10",
    "gloss_zh": "夏天",
    "example_en": "They're planning a beach vacation for summer.",
-   "example_zh": "他們正計劃夏季去海灘度假。",
+   "example_zh": "他們正計畫夏季去海灘度假。",
    "n": 12
   },
   {
@@ -1212,7 +1212,7 @@
    "unit_id": "IV-U9",
    "gloss_zh": "七月",
    "example_en": "They're planning a beach trip for July.",
-   "example_zh": "他們正計劃七月份去海灘旅行。",
+   "example_zh": "他們正計畫七月份去海灘旅行。",
    "n": 15
   },
   {
@@ -1225,7 +1225,7 @@
    "unit_id": "IV-U8",
    "gloss_zh": "八月",
    "example_en": "They're planning a vacation for August.",
-   "example_zh": "他們正在計劃八月份去度假。",
+   "example_zh": "他們正在計畫八月份去度假。",
    "n": 6
   },
   {
@@ -1277,7 +1277,7 @@
    "unit_id": "IV-U10",
    "gloss_zh": "冬天",
    "example_en": "They're planning a ski trip for winter.",
-   "example_zh": "他們正計劃冬天去滑雪。",
+   "example_zh": "他們正計畫冬天去滑雪。",
    "n": 25
   },
   {
@@ -1290,7 +1290,7 @@
    "unit_id": "IV-U8",
    "gloss_zh": "十二月",
    "example_en": "They're planning a trip for December.",
-   "example_zh": "他們正計劃十二月份去旅行。",
+   "example_zh": "他們正計畫十二月份去旅行。",
    "n": 23
   },
   {
@@ -1446,7 +1446,7 @@
    "unit_id": "IV-U10",
    "gloss_zh": "星期",
    "example_en": "They plan their meals for the week on Sundays.",
-   "example_zh": "他們每週日計劃他們一周的食譜。",
+   "example_zh": "他們每週日計畫他們一週的食譜。",
    "n": 22
   },
   {
@@ -1886,7 +1886,7 @@
    "pos": "n.",
    "gloss_zh": "天橋",
    "example_en": "They crossed the overpass to reach the other side of the highway.",
-   "example_zh": "他們穿過立交橋到達高速公路的另一邊。",
+   "example_zh": "他們穿過高架橋到達高速公路的另一邊。",
    "used": true
   },
   {
@@ -1966,7 +1966,7 @@
    "pos": "adj.",
    "gloss_zh": "公共的",
    "example_en": "They traveled by public transportation.",
-   "example_zh": "他們乘坐公共運輸工具出行。",
+   "example_zh": "他們乘坐大眾運輸工具出行。",
    "used": true
   },
   {
@@ -2036,7 +2036,7 @@
    "pos": "n.",
    "gloss_zh": "狀態;(美國的)州",
    "example_en": "He lives in the state of California.",
-   "example_zh": "他住在加利福尼亞州。",
+   "example_zh": "他住在加州。",
    "used": true
   },
   {
@@ -2046,7 +2046,7 @@
    "pos": "v.",
    "gloss_zh": "停止",
    "example_en": "The bus stopped in front of the library.",
-   "example_zh": "公交車在圖書館前停了下來。",
+   "example_zh": "公車在圖書館前停了下來。",
    "used": true
   },
   {
@@ -2226,7 +2226,7 @@
    "pos": "n.",
    "gloss_zh": "八月",
    "example_en": "They're planning a vacation for August.",
-   "example_zh": "他們正在計劃八月份去度假。",
+   "example_zh": "他們正在計畫八月份去度假。",
    "used": true
   },
   {
@@ -2244,7 +2244,7 @@
    "n": 8,
    "word": "balloon",
    "pos": "n.",
-   "gloss_zh": "汽球",
+   "gloss_zh": "氣球",
    "example_en": "The children played with balloons at the party.",
    "example_zh": "孩子們在派對上玩氣球。",
    "used": true
@@ -2396,7 +2396,7 @@
    "pos": "n.",
    "gloss_zh": "十二月",
    "example_en": "They're planning a trip for December.",
-   "example_zh": "他們正計劃十二月份去旅行。",
+   "example_zh": "他們正計畫十二月份去旅行。",
    "used": true
   },
   {
@@ -2546,7 +2546,7 @@
    "pos": "n.",
    "gloss_zh": "七月",
    "example_en": "They're planning a beach trip for July.",
-   "example_zh": "他們正計劃七月份去海灘旅行。",
+   "example_zh": "他們正計畫七月份去海灘旅行。",
    "used": true
   },
   {
@@ -2666,7 +2666,7 @@
    "pos": "n.",
    "gloss_zh": "十一月",
    "example_en": "They're planning a trip for November.",
-   "example_zh": "他們正計劃十一月份去旅行。",
+   "example_zh": "他們正計畫十一月份去旅行。",
    "used": true
   },
   {
@@ -2716,7 +2716,7 @@
    "pos": "n.",
    "gloss_zh": "派對",
    "example_en": "They're planning a birthday party for her.",
-   "example_zh": "他們正在為她計劃一個生日派對。",
+   "example_zh": "他們正在為她計畫一個生日派對。",
    "used": true
   },
   {
@@ -2796,7 +2796,7 @@
    "pos": "n.",
    "gloss_zh": "夏天",
    "example_en": "They're planning a beach vacation for summer.",
-   "example_zh": "他們正計劃夏季去海灘度假。",
+   "example_zh": "他們正計畫夏季去海灘度假。",
    "used": true
   },
   {
@@ -2896,7 +2896,7 @@
    "pos": "n.",
    "gloss_zh": "星期",
    "example_en": "They plan their meals for the week on Sundays.",
-   "example_zh": "他們每週日計劃他們一周的食譜。",
+   "example_zh": "他們每週日計畫他們一週的食譜。",
    "used": true
   },
   {
@@ -2926,7 +2926,7 @@
    "pos": "n.",
    "gloss_zh": "冬天",
    "example_en": "They're planning a ski trip for winter.",
-   "example_zh": "他們正計劃冬天去滑雪。",
+   "example_zh": "他們正計畫冬天去滑雪。",
    "used": true
   },
   {

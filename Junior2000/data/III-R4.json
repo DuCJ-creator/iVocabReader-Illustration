@@ -60,7 +60,7 @@
     },
     {
      "en": "Triangles are also useful in bridges and roofs because they are strong and able to hold heavy loads.",
-     "zh": "三角形在橋梁和屋頂中也很有用，因為它們堅固，能承受沉重的負荷。"
+     "zh": "三角形在橋樑和屋頂中也很有用，因為它們堅固，能承受沉重的負荷。"
     },
     {
      "en": "A basic triangle can be found in a leaf, a mountain, and even a slice of melon.",
@@ -228,7 +228,7 @@
     },
     {
      "en": "It is not impossible to copy nature; engineers do it when they design bridges, boats, and planes.",
-     "zh": "模仿自然並非不可能；工程師設計橋梁、船隻和飛機時就是這樣做的。"
+     "zh": "模仿自然並非不可能；工程師設計橋樑、船隻和飛機時就是這樣做的。"
     },
     {
      "en": "A correct design saves time and materials, while a false idea may fail in the first test.",
@@ -808,7 +808,7 @@
    "unit_id": "III-U18",
    "gloss_zh": "中間的",
    "example_en": "The hotel is located in the central area.",
-   "example_zh": "這家酒店位於市中心地區。",
+   "example_zh": "這家飯店位於市中心地區。",
    "n": 2
   },
   {
@@ -1289,7 +1289,7 @@
    "unit_id": "III-U19",
    "gloss_zh": "早前的",
    "example_en": "He was the former CEO of the company.",
-   "example_zh": "他是這家公司的前任CEO。",
+   "example_zh": "他是這家公司的前執行長。",
    "n": 17
   },
   {
@@ -1971,7 +1971,7 @@
    "pos": "adj.",
    "gloss_zh": "中間的",
    "example_en": "The hotel is located in the central area.",
-   "example_zh": "這家酒店位於市中心地區。",
+   "example_zh": "這家飯店位於市中心地區。",
    "used": true
   },
   {
@@ -2311,7 +2311,7 @@
    "pos": "adj.",
    "gloss_zh": "早前的",
    "example_en": "He was the former CEO of the company.",
-   "example_zh": "他是這家公司的前任CEO。",
+   "example_zh": "他是這家公司的前執行長。",
    "used": true
   },
   {

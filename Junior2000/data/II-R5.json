@@ -882,7 +882,7 @@
    "word": "most",
    "pos": "adj.",
    "unit_id": "II-U22",
-   "gloss_zh": "大部份的",
+   "gloss_zh": "大部分的",
    "example_en": "Most people prefer tea over coffee.",
    "example_zh": "大多數人喜歡茶而不是咖啡。",
    "n": 5
@@ -1001,7 +1001,7 @@
    "unit_id": "II-U21",
    "gloss_zh": "假如;如果",
    "example_en": "If it rains, we'll stay indoors.",
-   "example_zh": "如果下雨，我們就會呆在室內。",
+   "example_zh": "如果下雨，我們就會待在室內。",
    "n": 17
   },
   {
@@ -1053,7 +1053,7 @@
    "unit_id": "II-U23",
    "gloss_zh": "有時候",
    "example_en": "Sometimes I like to stay home and relax.",
-   "example_zh": "有時候我喜歡呆在家裡放鬆。",
+   "example_zh": "有時候我喜歡待在家裡放鬆。",
    "n": 20
   },
   {
@@ -1443,7 +1443,7 @@
    "unit_id": "II-U21",
    "gloss_zh": "較晚",
    "example_en": "She'll call you later.",
-   "example_zh": "她過會兒會給你打電話。",
+   "example_zh": "她等一下會給你打電話。",
    "n": 24
   },
   {
@@ -2028,7 +2028,7 @@
    "unit_id": "II-U22",
    "gloss_zh": "可能;也許",
    "example_en": "Maybe he'll call later.",
-   "example_zh": "也許他過會兒會打電話。",
+   "example_zh": "也許他等一下會打電話。",
    "n": 3
   }
  ],
@@ -2200,7 +2200,7 @@
    "pos": "conj.",
    "gloss_zh": "假如;如果",
    "example_en": "If it rains, we'll stay indoors.",
-   "example_zh": "如果下雨，我們就會呆在室內。",
+   "example_zh": "如果下雨，我們就會待在室內。",
    "used": true
   },
   {
@@ -2270,7 +2270,7 @@
    "pos": "adv.",
    "gloss_zh": "較晚",
    "example_en": "She'll call you later.",
-   "example_zh": "她過會兒會給你打電話。",
+   "example_zh": "她等一下會給你打電話。",
    "used": true
   },
   {
@@ -2330,7 +2330,7 @@
    "pos": "adv.",
    "gloss_zh": "可能;也許",
    "example_en": "Maybe he'll call later.",
-   "example_zh": "也許他過會兒會打電話。",
+   "example_zh": "也許他等一下會打電話。",
    "used": true
   },
   {
@@ -2348,7 +2348,7 @@
    "n": 5,
    "word": "most",
    "pos": "adj.",
-   "gloss_zh": "大部份的",
+   "gloss_zh": "大部分的",
    "example_en": "Most people prefer tea over coffee.",
    "example_zh": "大多數人喜歡茶而不是咖啡。",
    "used": true
@@ -2810,7 +2810,7 @@
    "pos": "adv.",
    "gloss_zh": "有時候",
    "example_en": "Sometimes I like to stay home and relax.",
-   "example_zh": "有時候我喜歡呆在家裡放鬆。",
+   "example_zh": "有時候我喜歡待在家裡放鬆。",
    "used": true
   },
   {

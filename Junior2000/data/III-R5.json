@@ -228,7 +228,7 @@
     },
     {
      "en": "The last room shows the primary uses of gold in modern life, from phones to medicine.",
-     "zh": "最後一個展廳展示黃金在現代生活中的主要用途，從手機到醫療都有。"
+     "zh": "最後一個展覽廳展示黃金在現代生活中的主要用途，從手機到醫療都有。"
     },
     {
      "en": "A secondary display explains how gold is recycled from old devices.",
@@ -516,7 +516,7 @@
    "unit_id": "III-U23",
    "gloss_zh": "樸素的;原味的",
    "example_en": "She wore a plain white dress.",
-   "example_zh": "她穿了一條素白色的連衣裙。",
+   "example_zh": "她穿了一條素白色的洋裝。",
    "n": 6
   },
   {
@@ -581,7 +581,7 @@
    "unit_id": "III-U22",
    "gloss_zh": "最大限度(的)",
    "example_en": "The maximum speed limit is 70 mph.",
-   "example_zh": "最高速度限制是70英裡/小時。",
+   "example_zh": "最高速度限制是70英哩/小時。",
    "n": 6
   },
   {
@@ -594,7 +594,7 @@
    "unit_id": "III-U21",
    "gloss_zh": "一點點",
    "example_en": "She has very little free time.",
-   "example_zh": "她幾乎沒有空閒時間。",
+   "example_zh": "她幾乎沒有空檔時間。",
    "n": 9
   },
   {
@@ -867,7 +867,7 @@
    "unit_id": "III-U23",
    "gloss_zh": "定期的;一般的",
    "example_en": "He's a regular customer at the cafe.",
-   "example_zh": "他是咖啡館的常客。",
+   "example_zh": "他是咖啡廳的常客。",
    "n": 21
   },
   {
@@ -880,7 +880,7 @@
    "unit_id": "III-U21",
    "gloss_zh": "好運的",
    "example_en": "She felt lucky to win the lottery.",
-   "example_zh": "她感到幸運贏得了彩票。",
+   "example_zh": "她感到幸運贏得了彩券。",
    "n": 13
   },
   {
@@ -1062,7 +1062,7 @@
    "unit_id": "III-U25",
    "gloss_zh": "有用的;有益的",
    "example_en": "She found the information very useful.",
-   "example_zh": "她發現這些信息非常有用。",
+   "example_zh": "她發現這些資訊非常有用。",
    "n": 10
   },
   {
@@ -1517,7 +1517,7 @@
    "unit_id": "III-U21",
    "gloss_zh": "有可能的",
    "example_en": "It's likely to rain later today.",
-   "example_zh": "今天晚些時候可能會下雨。",
+   "example_zh": "今天稍晚可能會下雨。",
    "n": 8
   }
  ],
@@ -1599,7 +1599,7 @@
    "pos": "adj.",
    "gloss_zh": "有可能的",
    "example_en": "It's likely to rain later today.",
-   "example_zh": "今天晚些時候可能會下雨。",
+   "example_zh": "今天稍晚可能會下雨。",
    "used": true
   },
   {
@@ -1609,7 +1609,7 @@
    "pos": "adj.",
    "gloss_zh": "一點點",
    "example_en": "She has very little free time.",
-   "example_zh": "她幾乎沒有空閒時間。",
+   "example_zh": "她幾乎沒有空檔時間。",
    "used": true
   },
   {
@@ -1649,7 +1649,7 @@
    "pos": "adj.",
    "gloss_zh": "好運的",
    "example_en": "She felt lucky to win the lottery.",
-   "example_zh": "她感到幸運贏得了彩票。",
+   "example_zh": "她感到幸運贏得了彩券。",
    "used": true
   },
   {
@@ -1709,7 +1709,7 @@
    "pos": "n./adj.",
    "gloss_zh": "最大限度(的)",
    "example_en": "The maximum speed limit is 70 mph.",
-   "example_zh": "最高速度限制是70英裡/小時。",
+   "example_zh": "最高速度限制是70英哩/小時。",
    "used": true
   },
   {
@@ -1919,7 +1919,7 @@
    "pos": "adj.",
    "gloss_zh": "樸素的;原味的",
    "example_en": "She wore a plain white dress.",
-   "example_zh": "她穿了一條素白色的連衣裙。",
+   "example_zh": "她穿了一條素白色的洋裝。",
    "used": true
   },
   {
@@ -2069,7 +2069,7 @@
    "pos": "adj.",
    "gloss_zh": "定期的;一般的",
    "example_en": "He's a regular customer at the cafe.",
-   "example_zh": "他是咖啡館的常客。",
+   "example_zh": "他是咖啡廳的常客。",
    "used": true
   },
   {
@@ -2379,7 +2379,7 @@
    "pos": "adj.",
    "gloss_zh": "有用的;有益的",
    "example_en": "She found the information very useful.",
-   "example_zh": "她發現這些信息非常有用。",
+   "example_zh": "她發現這些資訊非常有用。",
    "used": true
   },
   {

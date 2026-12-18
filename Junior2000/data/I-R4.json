@@ -84,7 +84,7 @@
     },
     {
      "en": "At the forest gate, Mr. Johnson introduced Ms. Lee, a park ranger who would guide them.",
-     "zh": "在森林入口，強森先生介紹了李女士，一位將帶領他們的公園巡護員。"
+     "zh": "在森林入口，強森先生介紹了李女士，一位將帶領他們的公園巡邏員。"
     },
     {
      "en": "“Pardon me,” Tom said, “but what does this sign mean?”",
@@ -144,7 +144,7 @@
     },
     {
      "en": "“This tree can hide many small animals, and birds may lay their eggs inside, safe from the rain,” Ms. Lee said.",
-     "zh": "「這棵樹可以藏許多小動物，鳥兒也可能在裡面產卵，不受雨淋，」李女士說。"
+     "zh": "「這棵樹可以藏許多小動物，鳥也可能在裡面產卵，不受雨淋，」李女士說。"
     },
     {
      "en": "“It can also indicate the health of the forest, and healthy trees can help the whole ecosystem thrive.”",
@@ -196,7 +196,7 @@
     },
     {
      "en": "When they reached the stream, they were amazed: the water sparkled under the sunlight, and small fish could be seen swimming.",
-     "zh": "他們到達溪邊時驚呆了：水面在陽光下閃閃發亮，看得見小魚在游泳。"
+     "zh": "他們到達溪邊時驚待了：水面在陽光下閃閃發亮，看得見小魚在游泳。"
     },
     {
      "en": "“We should take a moment to observe the fish,” said Mia.",
@@ -434,7 +434,7 @@
    "unit_id": "I-U17",
    "gloss_zh": "改善",
    "example_en": "She wants to improve her English skills.",
-   "example_zh": "她想提高她的英語水平。",
+   "example_zh": "她想提高她的英文水準。",
    "n": 3
   },
   {
@@ -1058,7 +1058,7 @@
    "unit_id": "I-U20",
    "gloss_zh": "提供;供給",
    "example_en": "The hotel will provide towels for guests.",
-   "example_zh": "酒店會為客人提供毛巾。",
+   "example_zh": "飯店會為客人提供毛巾。",
    "n": 14
   },
   {
@@ -1474,7 +1474,7 @@
    "unit_id": "I-U20",
    "gloss_zh": "抽送; 打氣筒;抽水機",
    "example_en": "You need to pump up the bicycle tires.",
-   "example_zh": "你需要給自行車輪子打氣。",
+   "example_zh": "你需要給腳踏車輪子打氣。",
    "n": 16
   },
   {
@@ -1840,7 +1840,7 @@
    "pos": "v.",
    "gloss_zh": "改善",
    "example_en": "She wants to improve her English skills.",
-   "example_zh": "她想提高她的英語水平。",
+   "example_zh": "她想提高她的英文水準。",
    "used": true
   },
   {
@@ -2430,7 +2430,7 @@
    "pos": "v.",
    "gloss_zh": "提供;供給",
    "example_en": "The hotel will provide towels for guests.",
-   "example_zh": "酒店會為客人提供毛巾。",
+   "example_zh": "飯店會為客人提供毛巾。",
    "used": true
   },
   {
@@ -2450,7 +2450,7 @@
    "pos": "v./n.",
    "gloss_zh": "抽送; 打氣筒;抽水機",
    "example_en": "You need to pump up the bicycle tires.",
-   "example_zh": "你需要給自行車輪子打氣。",
+   "example_zh": "你需要給腳踏車輪子打氣。",
    "used": true
   },
   {

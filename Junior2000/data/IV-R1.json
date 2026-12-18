@@ -20,7 +20,7 @@
     },
     {
      "en": "Whether we are riding a bicycle to school or boarding an airplane for a flight abroad, transportation shapes our experiences.",
-     "zh": "無論是騎單車上學，還是登上飛機搭乘出國的航班，交通都形塑了我們的經驗。"
+     "zh": "無論是騎腳踏車上學，還是登上飛機搭乘出國的航班，交通都形塑了我們的經驗。"
     }
    ]
   },
@@ -72,7 +72,7 @@
    "sentences": [
     {
      "en": "In contrast, if you choose to ride a motorcycle or a scooter, the experience is different.",
-     "zh": "相對地，如果你選擇騎摩托車或機車，體驗就很不一樣。"
+     "zh": "相對地，如果你選擇騎機車，體驗就很不一樣。"
     },
     {
      "en": "These vehicles let you feel the wind on your face and move through traffic more easily.",
@@ -80,11 +80,11 @@
     },
     {
      "en": "In Taipei, many people park their vehicles in a parking lot and take the MRT; in other cities, a similar system may be called the subway or the metro.",
-     "zh": "在臺北，許多人把車停在停車場，改搭捷運；在其他城市，類似的系統可能稱為地鐵。"
+     "zh": "在臺北，許多人把車停在停車場，改搭捷運；在其他城市，類似的系統可能稱為捷運。"
     },
     {
      "en": "On the platform, people gather and wait for their train to arrive.",
-     "zh": "人們聚集在月臺上，等待火車到站。"
+     "zh": "人們聚集在月台上，等待火車到站。"
     },
     {
      "en": "If you are lucky, you may even find a seat.",
@@ -112,7 +112,7 @@
     },
     {
      "en": "Outside, the sound of a helicopter flying overhead reminds you of busy downtown life.",
-     "zh": "機場外，直昇機飛過頭頂的聲音，讓人想起市區忙碌的生活。"
+     "zh": "機場外，直升機飛過頭頂的聲音，讓人想起市區忙碌的生活。"
     },
     {
      "en": "After all, flying is one of the fastest ways to cover long distances.",
@@ -172,7 +172,7 @@
    "sentences": [
     {
      "en": "In addition to traditional transportation, new technologies such as electric scooters and bicycles offer eco-friendly options.",
-     "zh": "除了傳統交通工具，電動機車和電動單車等新科技也提供了環保的選擇。"
+     "zh": "除了傳統交通工具，電動機車和電動腳踏車等新科技也提供了環保的選擇。"
     },
     {
      "en": "You can easily park these outside a convenience store or a department store after your ride.",
@@ -180,7 +180,7 @@
     },
     {
      "en": "Many cities are also building dedicated bike lanes next to their sidewalks to ensure the safety of cyclists.",
-     "zh": "許多城市也在人行道旁設置專用自行車道，以確保騎士的安全。"
+     "zh": "許多城市也在人行道旁設置專用腳踏車道，以確保騎士的安全。"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "word": "bicycle",
    "pos": "n.",
    "unit_id": "IV-U1",
-   "gloss_zh": "單車",
+   "gloss_zh": "腳踏車",
    "example_en": "He rides his bicycle to work.",
    "example_zh": "他騎腳踏車上班。",
    "n": 5
@@ -386,7 +386,7 @@
    "unit_id": "IV-U1",
    "gloss_zh": "公車",
    "example_en": "She takes the bus to school.",
-   "example_zh": "她乘公共汽車上學。",
+   "example_zh": "她乘公車上學。",
    "n": 9
   },
   {
@@ -607,7 +607,7 @@
    "unit_id": "IV-U2",
    "gloss_zh": "騎",
    "example_en": "She likes to ride her bike in the park.",
-   "example_zh": "她喜歡在公園裡騎自行車。",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
    "n": 10
   },
   {
@@ -618,9 +618,9 @@
    "word": "motorcycle",
    "pos": "n.",
    "unit_id": "IV-U2",
-   "gloss_zh": "摩托車",
+   "gloss_zh": "機車",
    "example_en": "He rides his motorcycle to work.",
-   "example_zh": "他騎摩託車上班。",
+   "example_zh": "他騎機車上班。",
    "n": 2
   },
   {
@@ -633,7 +633,7 @@
    "unit_id": "IV-U3",
    "gloss_zh": "機車",
    "example_en": "He rides his scooter to work.",
-   "example_zh": "他騎滑板車上班。",
+   "example_zh": "他騎機車上班。",
    "n": 2
   },
   {
@@ -683,9 +683,9 @@
    "word": "subway",
    "pos": "n.",
    "unit_id": "IV-U3",
-   "gloss_zh": "地鐵;地下道",
+   "gloss_zh": "捷運;地下道",
    "example_en": "He takes the subway to work.",
-   "example_zh": "他搭地鐵上班。",
+   "example_zh": "他搭捷運上班。",
    "n": 9
   },
   {
@@ -696,9 +696,9 @@
    "word": "metro",
    "pos": "n.",
    "unit_id": "IV-U2",
-   "gloss_zh": "地鐵",
+   "gloss_zh": "捷運",
    "example_en": "She commutes by metro.",
-   "example_zh": "她搭乘地鐵上下班。",
+   "example_zh": "她搭乘捷運上下班。",
    "n": 1
   },
   {
@@ -711,7 +711,7 @@
    "unit_id": "IV-U2",
    "gloss_zh": "月台;平台",
    "example_en": "We're waiting on the platform.",
-   "example_zh": "我們在月臺等待。",
+   "example_zh": "我們在月台等待。",
    "n": 7
   },
   {
@@ -878,7 +878,7 @@
    "word": "helicopter",
    "pos": "n.",
    "unit_id": "IV-U1",
-   "gloss_zh": "直昇機",
+   "gloss_zh": "直升機",
    "example_en": "The helicopter landed nearby.",
    "example_zh": "直升機降落在附近。",
    "n": 14
@@ -906,7 +906,7 @@
    "unit_id": "IV-U5",
    "gloss_zh": "距離",
    "example_en": "The distance from here to the city center is 10 miles.",
-   "example_zh": "從這裡到市中心的距離是10英裡。",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
    "n": 3
   },
   {
@@ -919,7 +919,7 @@
    "unit_id": "IV-U5",
    "gloss_zh": "旅館;飯店",
    "example_en": "They stayed at a five-star hotel.",
-   "example_zh": "他們住在一家五星級酒店。",
+   "example_zh": "他們住在一家五星級飯店。",
    "n": 16
   },
   {
@@ -1023,7 +1023,7 @@
    "unit_id": "IV-U1",
    "gloss_zh": "小船",
    "example_en": "They went fishing on a boat.",
-   "example_zh": "他們乘船去釣魚。",
+   "example_zh": "他們搭船去釣魚。",
    "n": 8
   },
   {
@@ -1049,7 +1049,7 @@
    "unit_id": "IV-U3",
    "gloss_zh": "揚帆;航行",
    "example_en": "They plan to sail around the world.",
-   "example_zh": "他們計劃環遊世界。",
+   "example_zh": "他們計畫環遊世界。",
    "n": 1
   },
   {
@@ -1075,7 +1075,7 @@
    "unit_id": "IV-U4",
    "gloss_zh": "便利商店",
    "example_en": "He stopped by the convenience store to buy snacks.",
-   "example_zh": "他順便到便利店買了些零食。",
+   "example_zh": "他順便到便利商店買了些零食。",
    "n": 16
   },
   {
@@ -1088,7 +1088,7 @@
    "unit_id": "IV-U5",
    "gloss_zh": "百貨公司",
    "example_en": "She bought a dress at the department store.",
-   "example_zh": "她在百貨公司買了一件連衣裙。",
+   "example_zh": "她在百貨公司買了一件洋裝。",
    "n": 1
   },
   {
@@ -1192,7 +1192,7 @@
    "unit_id": "IV-U5",
    "gloss_zh": "藥妝店",
    "example_en": "She bought some medicine at the drugstore.",
-   "example_zh": "她在藥店買了些藥。",
+   "example_zh": "她在藥局買了些藥。",
    "n": 5
   },
   {
@@ -1257,7 +1257,7 @@
    "unit_id": "IV-U3",
    "gloss_zh": "地下道",
    "example_en": "We walked through the underpass.",
-   "example_zh": "我們走過地下通道。",
+   "example_zh": "我們走過地下道。",
    "n": 15
   },
   {
@@ -1283,7 +1283,7 @@
    "unit_id": "IV-U1",
    "gloss_zh": "救護車",
    "example_en": "Call an ambulance!",
-   "example_zh": "快打救護車！",
+   "example_zh": "快叫救護車！",
    "n": 4
   },
   {
@@ -1351,7 +1351,7 @@
    "pos": "n.",
    "gloss_zh": "救護車",
    "example_en": "Call an ambulance!",
-   "example_zh": "快打救護車！",
+   "example_zh": "快叫救護車！",
    "used": true
   },
   {
@@ -1359,7 +1359,7 @@
    "n": 5,
    "word": "bicycle",
    "pos": "n.",
-   "gloss_zh": "單車",
+   "gloss_zh": "腳踏車",
    "example_en": "He rides his bicycle to work.",
    "example_zh": "他騎腳踏車上班。",
    "used": true
@@ -1391,7 +1391,7 @@
    "pos": "n.",
    "gloss_zh": "小船",
    "example_en": "They went fishing on a boat.",
-   "example_zh": "他們乘船去釣魚。",
+   "example_zh": "他們搭船去釣魚。",
    "used": true
   },
   {
@@ -1401,7 +1401,7 @@
    "pos": "n.",
    "gloss_zh": "公車",
    "example_en": "She takes the bus to school.",
-   "example_zh": "她乘公共汽車上學。",
+   "example_zh": "她乘公車上學。",
    "used": true
   },
   {
@@ -1449,7 +1449,7 @@
    "n": 14,
    "word": "helicopter",
    "pos": "n.",
-   "gloss_zh": "直昇機",
+   "gloss_zh": "直升機",
    "example_en": "The helicopter landed nearby.",
    "example_zh": "直升機降落在附近。",
    "used": true
@@ -1469,9 +1469,9 @@
    "n": 1,
    "word": "metro",
    "pos": "n.",
-   "gloss_zh": "地鐵",
+   "gloss_zh": "捷運",
    "example_en": "She commutes by metro.",
-   "example_zh": "她搭乘地鐵上下班。",
+   "example_zh": "她搭乘捷運上下班。",
    "used": true
   },
   {
@@ -1479,9 +1479,9 @@
    "n": 2,
    "word": "motorcycle",
    "pos": "n.",
-   "gloss_zh": "摩托車",
+   "gloss_zh": "機車",
    "example_en": "He rides his motorcycle to work.",
-   "example_zh": "他騎摩託車上班。",
+   "example_zh": "他騎機車上班。",
    "used": true
   },
   {
@@ -1531,7 +1531,7 @@
    "pos": "n.",
    "gloss_zh": "月台;平台",
    "example_en": "We're waiting on the platform.",
-   "example_zh": "我們在月臺等待。",
+   "example_zh": "我們在月台等待。",
    "used": true
   },
   {
@@ -1561,7 +1561,7 @@
    "pos": "v.",
    "gloss_zh": "騎",
    "example_en": "She likes to ride her bike in the park.",
-   "example_zh": "她喜歡在公園裡騎自行車。",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
    "used": true
   },
   {
@@ -1601,7 +1601,7 @@
    "pos": "v.",
    "gloss_zh": "揚帆;航行",
    "example_en": "They plan to sail around the world.",
-   "example_zh": "他們計劃環遊世界。",
+   "example_zh": "他們計畫環遊世界。",
    "used": true
   },
   {
@@ -1611,7 +1611,7 @@
    "pos": "n.",
    "gloss_zh": "機車",
    "example_en": "He rides his scooter to work.",
-   "example_zh": "他騎滑板車上班。",
+   "example_zh": "他騎機車上班。",
    "used": true
   },
   {
@@ -1679,9 +1679,9 @@
    "n": 9,
    "word": "subway",
    "pos": "n.",
-   "gloss_zh": "地鐵;地下道",
+   "gloss_zh": "捷運;地下道",
    "example_en": "He takes the subway to work.",
-   "example_zh": "他搭地鐵上班。",
+   "example_zh": "他搭捷運上班。",
    "used": true
   },
   {
@@ -1741,7 +1741,7 @@
    "pos": "n.",
    "gloss_zh": "地下道",
    "example_en": "We walked through the underpass.",
-   "example_zh": "我們走過地下通道。",
+   "example_zh": "我們走過地下道。",
    "used": true
   },
   {
@@ -1911,7 +1911,7 @@
    "pos": "n.",
    "gloss_zh": "便利商店",
    "example_en": "He stopped by the convenience store to buy snacks.",
-   "example_zh": "他順便到便利店買了些零食。",
+   "example_zh": "他順便到便利商店買了些零食。",
    "used": true
   },
   {
@@ -1961,7 +1961,7 @@
    "pos": "n.",
    "gloss_zh": "百貨公司",
    "example_en": "She bought a dress at the department store.",
-   "example_zh": "她在百貨公司買了一件連衣裙。",
+   "example_zh": "她在百貨公司買了一件洋裝。",
    "used": true
   },
   {
@@ -1981,7 +1981,7 @@
    "pos": "n.",
    "gloss_zh": "距離",
    "example_en": "The distance from here to the city center is 10 miles.",
-   "example_zh": "從這裡到市中心的距離是10英裡。",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
    "used": true
   },
   {
@@ -2001,7 +2001,7 @@
    "pos": "n.",
    "gloss_zh": "藥妝店",
    "example_en": "She bought some medicine at the drugstore.",
-   "example_zh": "她在藥店買了些藥。",
+   "example_zh": "她在藥局買了些藥。",
    "used": true
   },
   {
@@ -2111,7 +2111,7 @@
    "pos": "n.",
    "gloss_zh": "旅館;飯店",
    "example_en": "They stayed at a five-star hotel.",
-   "example_zh": "他們住在一家五星級酒店。",
+   "example_zh": "他們住在一家五星級飯店。",
    "used": true
   },
   {

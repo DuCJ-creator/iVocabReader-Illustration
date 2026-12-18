@@ -52,7 +52,7 @@
     },
     {
      "en": "On the screen of a computer, a scientist keeps every file in order, from the first e-mail to the final report.",
-     "zh": "在電腦螢幕上，科學家把每個文件夾整理得井井有條，從第一封電子郵件到最終報告都不例外。"
+     "zh": "在電腦螢幕上，科學家把每個資料夾整理得井井有條，從第一封電子郵件到最終報告都不例外。"
     },
     {
      "en": "Even today, some journals still send important news by mail.",
@@ -144,7 +144,7 @@
     },
     {
      "en": "Even the baby of the family will one day grow into an adult, guided by parents and every elder at home; a housewife who runs the home is no less a worker than anyone else.",
-     "zh": "就連家裡的嬰孩有一天也會長大成人，在父母和家中每位長輩的引導下成長；操持家務的家庭主婦，和任何人一樣都是工作者。"
+     "zh": "就連家裡的嬰孩有一天也會長大成人，在父母和家中每位長輩的引導下成長；操持家事的家庭主婦，和任何人一樣都是工作者。"
     },
     {
      "en": "An elder sister can be a guide and a model for the younger ones.",
@@ -176,11 +176,11 @@
     },
     {
      "en": "For instance, a customer at a café might talk with the waitress about the latest scientific advances, linking everyday life to the broader world of science.",
-     "zh": "例如，咖啡館的顧客可能和女服務生談論最新的科學進展，把日常生活與更廣闊的科學世界連結起來。"
+     "zh": "例如，咖啡廳的顧客可能和女服務生談論最新的科學進展，把日常生活與更廣闊的科學世界連結起來。"
     },
     {
      "en": "At a night market, a vendor sells snacks, a singer performs for a crowd, and a magician makes a coin disappear.",
-     "zh": "在夜市裡，小販賣著小吃，歌手為群眾表演，魔術師讓一枚硬幣消失。"
+     "zh": "在夜市裡，小販賣著小吃，歌手為民眾表演，魔術師讓一枚硬幣消失。"
     },
     {
      "en": "A driver, a sailor, and a soldier all depend on science, and so do the police and every officer who keeps the streets safe.",
@@ -513,9 +513,9 @@
    "word": "file",
    "pos": "n.",
    "unit_id": "IV-U16",
-   "gloss_zh": "文件夾",
+   "gloss_zh": "資料夾",
    "example_en": "She put the papers in a blue file.",
-   "example_zh": "她把文件放進一個藍色文件夾裡。",
+   "example_zh": "她把文件放進一個藍色資料夾裡。",
    "n": 12
   },
   {
@@ -749,7 +749,7 @@
    "unit_id": "IV-U16",
    "gloss_zh": "僱用",
    "example_en": "They plan to employ new staff.",
-   "example_zh": "他們計劃僱用新的員工。",
+   "example_zh": "他們計畫僱用新的員工。",
    "n": 9
   },
   {
@@ -944,7 +944,7 @@
    "unit_id": "IV-U20",
    "gloss_zh": "表(堂)兄弟姊妹",
    "example_en": "My cousin lives in Australia.",
-   "example_zh": "我的表兄弟/表姊妹住在澳大利亞。",
+   "example_zh": "我的表兄弟/表姊妹住在澳洲。",
    "n": 11
   },
   {
@@ -1113,7 +1113,7 @@
    "unit_id": "IV-U19",
    "gloss_zh": "推銷員",
    "example_en": "He's a persuasive salesman.",
-   "example_zh": "他是一位口才流利的銷售員。",
+   "example_zh": "他是一位口才流利的業務員。",
    "n": 2
   },
   {
@@ -1126,7 +1126,7 @@
    "unit_id": "IV-U19",
    "gloss_zh": "服務生",
    "example_en": "He works as a waiter.",
-   "example_zh": "他是一位侍者。",
+   "example_zh": "他是一位服務生。",
    "n": 16
   },
   {
@@ -1152,7 +1152,7 @@
    "unit_id": "IV-U19",
    "gloss_zh": "女服務生",
    "example_en": "She's a friendly waitress.",
-   "example_zh": "她是一位友好的女侍者。",
+   "example_zh": "她是一位友善的女服務生。",
    "n": 17
   },
   {
@@ -1189,7 +1189,7 @@
    "word": "crowd",
    "pos": "n.",
    "unit_id": "IV-U20",
-   "gloss_zh": "群眾",
+   "gloss_zh": "民眾",
    "example_en": "There was a large crowd at the concert.",
    "example_zh": "音樂會上有很多人群。",
    "n": 12
@@ -1280,7 +1280,7 @@
    "word": "principal",
    "pos": "n.",
    "unit_id": "IV-U18",
-   "gloss_zh": "(中小學)校長",
+   "gloss_zh": "(國中小)校長",
    "example_en": "She's the principal of the school.",
    "example_zh": "她是學校的校長。",
    "n": 9
@@ -1373,7 +1373,7 @@
    "unit_id": "IV-U18",
    "gloss_zh": "總統;總裁",
    "example_en": "He's the president of the company.",
-   "example_zh": "他是公司的總統。",
+   "example_zh": "他是公司的總裁。",
    "n": 7
   },
   {
@@ -1399,7 +1399,7 @@
    "unit_id": "IV-U18",
    "gloss_zh": "放棄;離職",
    "example_en": "She decided to quit her job.",
-   "example_zh": "她決定退出工作。",
+   "example_zh": "她決定辭職。",
    "n": 14
   },
   {
@@ -1594,7 +1594,7 @@
    "unit_id": "IV-U17",
    "gloss_zh": "郵差=mailman",
    "example_en": "The mail carrier delivered the mail.",
-   "example_zh": "郵遞員送遞了郵件。",
+   "example_zh": "郵差送遞了郵件。",
    "n": 15
   }
  ],
@@ -1686,7 +1686,7 @@
    "pos": "v.",
    "gloss_zh": "僱用",
    "example_en": "They plan to employ new staff.",
-   "example_zh": "他們計劃僱用新的員工。",
+   "example_zh": "他們計畫僱用新的員工。",
    "used": true
   },
   {
@@ -1714,9 +1714,9 @@
    "n": 12,
    "word": "file",
    "pos": "n.",
-   "gloss_zh": "文件夾",
+   "gloss_zh": "資料夾",
    "example_en": "She put the papers in a blue file.",
-   "example_zh": "她把文件放進一個藍色文件夾裡。",
+   "example_zh": "她把文件放進一個藍色資料夾裡。",
    "used": true
   },
   {
@@ -1936,7 +1936,7 @@
    "pos": "n.",
    "gloss_zh": "郵差=mailman",
    "example_en": "The mail carrier delivered the mail.",
-   "example_zh": "郵遞員送遞了郵件。",
+   "example_zh": "郵差送遞了郵件。",
    "used": true
   },
   {
@@ -2096,7 +2096,7 @@
    "pos": "n.",
    "gloss_zh": "總統;總裁",
    "example_en": "He's the president of the company.",
-   "example_zh": "他是公司的總統。",
+   "example_zh": "他是公司的總裁。",
    "used": true
   },
   {
@@ -2114,7 +2114,7 @@
    "n": 9,
    "word": "principal",
    "pos": "n.",
-   "gloss_zh": "(中小學)校長",
+   "gloss_zh": "(國中小)校長",
    "example_en": "She's the principal of the school.",
    "example_zh": "她是學校的校長。",
    "used": true
@@ -2166,7 +2166,7 @@
    "pos": "v.",
    "gloss_zh": "放棄;離職",
    "example_en": "She decided to quit her job.",
-   "example_zh": "她決定退出工作。",
+   "example_zh": "她決定辭職。",
    "used": true
   },
   {
@@ -2206,7 +2206,7 @@
    "pos": "n.",
    "gloss_zh": "推銷員",
    "example_en": "He's a persuasive salesman.",
-   "example_zh": "他是一位口才流利的銷售員。",
+   "example_zh": "他是一位口才流利的業務員。",
    "used": true
   },
   {
@@ -2346,7 +2346,7 @@
    "pos": "n.",
    "gloss_zh": "服務生",
    "example_en": "He works as a waiter.",
-   "example_zh": "他是一位侍者。",
+   "example_zh": "他是一位服務生。",
    "used": true
   },
   {
@@ -2356,7 +2356,7 @@
    "pos": "n.",
    "gloss_zh": "女服務生",
    "example_en": "She's a friendly waitress.",
-   "example_zh": "她是一位友好的女侍者。",
+   "example_zh": "她是一位友善的女服務生。",
    "used": true
   },
   {
@@ -2496,7 +2496,7 @@
    "pos": "n.",
    "gloss_zh": "表(堂)兄弟姊妹",
    "example_en": "My cousin lives in Australia.",
-   "example_zh": "我的表兄弟/表姊妹住在澳大利亞。",
+   "example_zh": "我的表兄弟/表姊妹住在澳洲。",
    "used": true
   },
   {
@@ -2504,7 +2504,7 @@
    "n": 12,
    "word": "crowd",
    "pos": "n.",
-   "gloss_zh": "群眾",
+   "gloss_zh": "民眾",
    "example_en": "There was a large crowd at the concert.",
    "example_zh": "音樂會上有很多人群。",
    "used": true

@@ -20,7 +20,7 @@
     },
     {
      "en": "Imagine a bustling cafeteria where students gather to enjoy their lunch.",
-     "zh": "想像一間熱鬧的自助餐館，學生們聚在那裡享用午餐。"
+     "zh": "想像一間熱鬧的自助餐廳，學生們聚在那裡享用午餐。"
     },
     {
      "en": "The aroma of freshly cooked beef and the sweetness of ripe bananas fill the air.",
@@ -52,11 +52,11 @@
     },
     {
      "en": "On festive occasions, the cafeteria might serve a buffet with many kinds of food.",
-     "zh": "在節慶的時候，自助餐館可能會供應自助餐，有許多不同種類的食物。"
+     "zh": "在節慶的時候，自助餐廳可能會供應自助餐，有許多不同種類的食物。"
     },
     {
      "en": "There could be French fries, dumplings, and even cake for dessert.",
-     "zh": "可能會有薯條、餃子，甚至還有蛋糕當甜點。"
+     "zh": "可能會有薯條、水餃，甚至還有蛋糕當甜點。"
     }
    ]
   },
@@ -76,7 +76,7 @@
     },
     {
      "en": "The dining room can be a lively place, with laughter and chatter filling the space.",
-     "zh": "飯廳可以是個熱鬧的地方，充滿笑聲和談話聲。"
+     "zh": "餐廳可以是個熱鬧的地方，充滿笑聲和談話聲。"
     }
    ]
   },
@@ -128,7 +128,7 @@
     },
     {
      "en": "Before dinner, Mia clears her desk in the dining room and puts a napkin beside each plate.",
-     "zh": "晚餐前，米亞把飯廳裡書桌上的東西收好，並在每個盤子旁放一張餐巾紙。"
+     "zh": "晚餐前，米亞把餐廳裡書桌上的東西收好，並在每個盤子旁放一張餐巾。"
     },
     {
      "en": "Families gather to eat together and share stories about their day.",
@@ -160,7 +160,7 @@
     },
     {
      "en": "Imagine a table filled with warm buns, butter, fluffy eggs, and savory cheese.",
-     "zh": "想像桌上擺滿溫熱的小圓麵包、奶油、鬆軟的蛋和鹹香的乳酪。"
+     "zh": "想像桌上擺滿溫熱的小圓麵包、奶油、鬆軟的蛋和鹹香的起司。"
     },
     {
      "en": "You could also have a bowl of cereal or a plate of fruit.",
@@ -208,7 +208,7 @@
    "sentences": [
     {
      "en": "Next time you sit at the dining room table, think about where all the food came from.",
-     "zh": "下次你坐在飯廳的餐桌旁時，想想桌上所有食物的來歷。"
+     "zh": "下次你坐在餐廳的餐桌旁時，想想桌上所有食物的來歷。"
     },
     {
      "en": "From the oven to the freezer, each ingredient has its own journey.",
@@ -243,7 +243,7 @@
    "word": "cafeteria",
    "pos": "n.",
    "unit_id": "II-U2",
-   "gloss_zh": "自助餐館",
+   "gloss_zh": "自助餐廳",
    "example_en": "We had lunch in the school cafeteria.",
    "example_zh": "我們在學校的自助餐廳吃午餐。",
    "n": 2
@@ -310,7 +310,7 @@
    "unit_id": "II-U5",
    "gloss_zh": "一餐;膳食",
    "example_en": "She cooked a delicious meal for her family.",
-   "example_zh": "她為她的家人做了一頓美味的飯菜。",
+   "example_zh": "她為她的家人做了一頓美味的餐點。",
    "n": 6
   },
   {
@@ -349,7 +349,7 @@
    "unit_id": "II-U5",
    "gloss_zh": "柳橙;橘色的",
    "example_en": "She peeled an orange for a snack.",
-   "example_zh": "她剝了一個橙子吃點心。",
+   "example_zh": "她剝了一個柳橙吃點心。",
    "n": 16
   },
   {
@@ -464,9 +464,9 @@
    "word": "dumpling",
    "pos": "n.",
    "unit_id": "II-U3",
-   "gloss_zh": "餃子",
+   "gloss_zh": "水餃",
    "example_en": "She made dumplings from scratch.",
-   "example_zh": "她從頭做了餃子。",
+   "example_zh": "她從頭做了水餃。",
    "n": 12
   },
   {
@@ -544,7 +544,7 @@
    "unit_id": "II-U4",
    "gloss_zh": "果汁",
    "example_en": "He prefers fresh orange juice for breakfast.",
-   "example_zh": "他早餐喜歡喝新鮮橙汁。",
+   "example_zh": "他早餐喜歡喝新鮮柳橙汁。",
    "n": 17
   },
   {
@@ -596,7 +596,7 @@
    "unit_id": "II-U2",
    "gloss_zh": "餅乾",
    "example_en": "She baked chocolate chip cookies.",
-   "example_zh": "她烤了巧克力曲奇餅乾。",
+   "example_zh": "她烤了巧克力餅乾。",
    "n": 13
   },
   {
@@ -646,7 +646,7 @@
    "word": "dining room",
    "pos": "n.",
    "unit_id": "II-U3",
-   "gloss_zh": "飯廳",
+   "gloss_zh": "餐廳",
    "example_en": "They sat in the dining room for dinner.",
    "example_zh": "他們在餐廳裡吃晚餐。",
    "n": 6
@@ -661,7 +661,7 @@
    "unit_id": "II-U2",
    "gloss_zh": "紅蘿蔔",
    "example_en": "Carrot is good for your eyes.",
-   "example_zh": "胡蘿蔔對眼睛有好處。",
+   "example_zh": "紅蘿蔔對眼睛有好處。",
    "n": 5
   },
   {
@@ -687,7 +687,7 @@
    "unit_id": "II-U2",
    "gloss_zh": "玉米",
    "example_en": "Do you want corn on the cob?",
-   "example_zh": "你要不要玉米棒子？",
+   "example_zh": "你要不要玉米？",
    "n": 14
   },
   {
@@ -739,7 +739,7 @@
    "unit_id": "II-U4",
    "gloss_zh": "芭樂",
    "example_en": "Guava is a tropical fruit.",
-   "example_zh": "番石榴是一種熱帶水果。",
+   "example_zh": "芭樂是一種熱帶水果。",
    "n": 11
   },
   {
@@ -752,7 +752,7 @@
    "unit_id": "II-U2",
    "gloss_zh": "廚師",
    "example_en": "The cook prepared a delicious meal.",
-   "example_zh": "廚師準備了一頓美味的飯菜。",
+   "example_zh": "廚師準備了一頓美味的餐點。",
    "n": 11
   },
   {
@@ -932,7 +932,7 @@
    "word": "napkin",
    "pos": "n.",
    "unit_id": "II-U5",
-   "gloss_zh": "餐巾紙",
+   "gloss_zh": "餐巾",
    "example_en": "He wiped his mouth with a napkin.",
    "example_zh": "他用餐巾擦了擦嘴。",
    "n": 11
@@ -973,7 +973,7 @@
    "unit_id": "II-U2",
    "gloss_zh": "高麗菜",
    "example_en": "Cabbage is a versatile vegetable.",
-   "example_zh": "甘藍是一種多用途的蔬菜。",
+   "example_zh": "高麗菜是一種多用途的蔬菜。",
    "n": 1
   },
   {
@@ -1064,7 +1064,7 @@
    "unit_id": "II-U5",
    "gloss_zh": "微波爐",
    "example_en": "She heated up the leftovers in the microwave.",
-   "example_zh": "她用微波爐加熱了剩菜剩飯。",
+   "example_zh": "她用微波爐加熱了剩菜。",
    "n": 9
   },
   {
@@ -1127,9 +1127,9 @@
    "word": "cheese",
    "pos": "n.",
    "unit_id": "II-U2",
-   "gloss_zh": "乳酪",
+   "gloss_zh": "起司",
    "example_en": "Would you like some cheese on your sandwich?",
-   "example_zh": "你的三明治要加點奶酪嗎？",
+   "example_zh": "你的三明治要加點起司嗎？",
    "n": 7
   },
   {
@@ -1205,9 +1205,9 @@
    "word": "freezer",
    "pos": "n.",
    "unit_id": "II-U4",
-   "gloss_zh": "冰箱;冷藏箱",
+   "gloss_zh": "冰箱;冷凍櫃",
    "example_en": "She stored the leftovers in the freezer.",
-   "example_zh": "她把剩菜剩飯放在冰箱裡。",
+   "example_zh": "她把剩菜放在冰箱裡。",
    "n": 6
   }
  ],
@@ -1349,7 +1349,7 @@
    "pos": "n.",
    "gloss_zh": "高麗菜",
    "example_en": "Cabbage is a versatile vegetable.",
-   "example_zh": "甘藍是一種多用途的蔬菜。",
+   "example_zh": "高麗菜是一種多用途的蔬菜。",
    "used": true
   },
   {
@@ -1357,7 +1357,7 @@
    "n": 2,
    "word": "cafeteria",
    "pos": "n.",
-   "gloss_zh": "自助餐館",
+   "gloss_zh": "自助餐廳",
    "example_en": "We had lunch in the school cafeteria.",
    "example_zh": "我們在學校的自助餐廳吃午餐。",
    "used": true
@@ -1389,7 +1389,7 @@
    "pos": "n.",
    "gloss_zh": "紅蘿蔔",
    "example_en": "Carrot is good for your eyes.",
-   "example_zh": "胡蘿蔔對眼睛有好處。",
+   "example_zh": "紅蘿蔔對眼睛有好處。",
    "used": true
   },
   {
@@ -1407,9 +1407,9 @@
    "n": 7,
    "word": "cheese",
    "pos": "n.",
-   "gloss_zh": "乳酪",
+   "gloss_zh": "起司",
    "example_en": "Would you like some cheese on your sandwich?",
-   "example_zh": "你的三明治要加點奶酪嗎？",
+   "example_zh": "你的三明治要加點起司嗎？",
    "used": true
   },
   {
@@ -1449,7 +1449,7 @@
    "pos": "n.",
    "gloss_zh": "廚師",
    "example_en": "The cook prepared a delicious meal.",
-   "example_zh": "廚師準備了一頓美味的飯菜。",
+   "example_zh": "廚師準備了一頓美味的餐點。",
    "used": true
   },
   {
@@ -1469,7 +1469,7 @@
    "pos": "n.",
    "gloss_zh": "餅乾",
    "example_en": "She baked chocolate chip cookies.",
-   "example_zh": "她烤了巧克力曲奇餅乾。",
+   "example_zh": "她烤了巧克力餅乾。",
    "used": true
   },
   {
@@ -1479,7 +1479,7 @@
    "pos": "n.",
    "gloss_zh": "玉米",
    "example_en": "Do you want corn on the cob?",
-   "example_zh": "你要不要玉米棒子？",
+   "example_zh": "你要不要玉米？",
    "used": true
   },
   {
@@ -1547,7 +1547,7 @@
    "n": 6,
    "word": "dining room",
    "pos": "n.",
-   "gloss_zh": "飯廳",
+   "gloss_zh": "餐廳",
    "example_en": "They sat in the dining room for dinner.",
    "example_zh": "他們在餐廳裡吃晚餐。",
    "used": true
@@ -1607,9 +1607,9 @@
    "n": 12,
    "word": "dumpling",
    "pos": "n.",
-   "gloss_zh": "餃子",
+   "gloss_zh": "水餃",
    "example_en": "She made dumplings from scratch.",
-   "example_zh": "她從頭做了餃子。",
+   "example_zh": "她從頭做了水餃。",
    "used": true
   },
   {
@@ -1667,9 +1667,9 @@
    "n": 6,
    "word": "freezer",
    "pos": "n.",
-   "gloss_zh": "冰箱;冷藏箱",
+   "gloss_zh": "冰箱;冷凍櫃",
    "example_en": "She stored the leftovers in the freezer.",
-   "example_zh": "她把剩菜剩飯放在冰箱裡。",
+   "example_zh": "她把剩菜放在冰箱裡。",
    "used": true
   },
   {
@@ -1719,7 +1719,7 @@
    "pos": "n.",
    "gloss_zh": "芭樂",
    "example_en": "Guava is a tropical fruit.",
-   "example_zh": "番石榴是一種熱帶水果。",
+   "example_zh": "芭樂是一種熱帶水果。",
    "used": true
   },
   {
@@ -1779,7 +1779,7 @@
    "pos": "n.",
    "gloss_zh": "果汁",
    "example_en": "He prefers fresh orange juice for breakfast.",
-   "example_zh": "他早餐喜歡喝新鮮橙汁。",
+   "example_zh": "他早餐喜歡喝新鮮柳橙汁。",
    "used": true
   },
   {
@@ -1859,7 +1859,7 @@
    "pos": "n.",
    "gloss_zh": "一餐;膳食",
    "example_en": "She cooked a delicious meal for her family.",
-   "example_zh": "她為她的家人做了一頓美味的飯菜。",
+   "example_zh": "她為她的家人做了一頓美味的餐點。",
    "used": true
   },
   {
@@ -1889,7 +1889,7 @@
    "pos": "n.",
    "gloss_zh": "微波爐",
    "example_en": "She heated up the leftovers in the microwave.",
-   "example_zh": "她用微波爐加熱了剩菜剩飯。",
+   "example_zh": "她用微波爐加熱了剩菜。",
    "used": true
   },
   {
@@ -1907,7 +1907,7 @@
    "n": 11,
    "word": "napkin",
    "pos": "n.",
-   "gloss_zh": "餐巾紙",
+   "gloss_zh": "餐巾",
    "example_en": "He wiped his mouth with a napkin.",
    "example_zh": "他用餐巾擦了擦嘴。",
    "used": true
@@ -1959,7 +1959,7 @@
    "pos": "n./adj.",
    "gloss_zh": "柳橙;橘色的",
    "example_en": "She peeled an orange for a snack.",
-   "example_zh": "她剝了一個橙子吃點心。",
+   "example_zh": "她剝了一個柳橙吃點心。",
    "used": true
   },
   {

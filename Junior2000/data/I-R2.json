@@ -60,7 +60,7 @@
     },
     {
      "en": "Farmers depend on it for crop production, and without it, hunger would soon follow.",
-     "zh": "農民靠水來生產作物；沒有水，饑餓很快就會來臨。"
+     "zh": "農民靠水來生產作物；沒有水，飢餓很快就會來臨。"
     },
     {
      "en": "When water reaches a river, it may also carry poison from the land, which is one reason why keeping our environment clean is of such importance.",
@@ -343,7 +343,7 @@
    "unit_id": "I-U7",
    "gloss_zh": "意思;意涵",
    "example_en": "What's the meaning of this symbol?",
-   "example_zh": "這個符號的含義是什麼？",
+   "example_zh": "這個符號的涵義是什麼？",
    "n": 5
   },
   {
@@ -460,7 +460,7 @@
    "unit_id": "I-U8",
    "gloss_zh": "格式;花樣",
    "example_en": "The dress had a floral pattern.",
-   "example_zh": "這件連衣裙上有花紋。",
+   "example_zh": "這件洋裝上有花紋。",
    "n": 2
   },
   {
@@ -473,7 +473,7 @@
    "unit_id": "I-U8",
    "gloss_zh": "賽跑",
    "example_en": "The race to space was a significant milestone.",
-   "example_zh": "太空競賽是一個重要的裡程碑。",
+   "example_zh": "太空競賽是一個重要的里程碑。",
    "n": 16
   },
   {
@@ -497,7 +497,7 @@
    "word": "hunger",
    "pos": "n.",
    "unit_id": "I-U6",
-   "gloss_zh": "饑餓",
+   "gloss_zh": "飢餓",
    "example_en": "She felt a pang of hunger.",
    "example_zh": "她感到一陣飢餓。",
    "n": 7
@@ -575,7 +575,7 @@
    "word": "part",
    "pos": "n.",
    "unit_id": "I-U8",
-   "gloss_zh": "一部份",
+   "gloss_zh": "一部分",
    "example_en": "He played a crucial part in the project.",
    "example_zh": "他在項目中發揮了關鍵作用。",
    "n": 1
@@ -746,7 +746,7 @@
    "unit_id": "I-U6",
    "gloss_zh": "姿勢;手勢",
    "example_en": "His gesture of goodwill was appreciated.",
-   "example_zh": "他的善意姿態受到了贊賞。",
+   "example_zh": "他的善意姿態受到了讚賞。",
    "n": 2
   },
   {
@@ -850,7 +850,7 @@
    "unit_id": "I-U9",
    "gloss_zh": "服務",
    "example_en": "The hotel offers excellent service to its guests.",
-   "example_zh": "這家酒店為客人提供優質的服務。",
+   "example_zh": "這家飯店為客人提供優質的服務。",
    "n": 6
   },
   {
@@ -1121,7 +1121,7 @@
    "word": "step",
    "pos": "n.",
    "unit_id": "I-U9",
-   "gloss_zh": "步;臺階",
+   "gloss_zh": "步;台階",
    "example_en": "Take one step at a time.",
    "example_zh": "一步一步地走。",
    "n": 17
@@ -1292,7 +1292,7 @@
    "unit_id": "I-U8",
    "gloss_zh": "獎賞;獎品",
    "example_en": "She won first prize in the competition.",
-   "example_zh": "她在比賽中獲得了一等獎。",
+   "example_zh": "她在比賽中獲得了第一名。",
    "n": 10
   },
   {
@@ -1305,7 +1305,7 @@
    "unit_id": "I-U10",
    "gloss_zh": "標題;頭銜",
    "example_en": "She holds the title of CEO.",
-   "example_zh": "她擁有首席執行官的頭銜。",
+   "example_zh": "她擁有執行長的頭銜。",
    "n": 4
   },
   {
@@ -1444,7 +1444,7 @@
    "pos": "n.",
    "gloss_zh": "姿勢;手勢",
    "example_en": "His gesture of goodwill was appreciated.",
-   "example_zh": "他的善意姿態受到了贊賞。",
+   "example_zh": "他的善意姿態受到了讚賞。",
    "used": true
   },
   {
@@ -1492,7 +1492,7 @@
    "n": 7,
    "word": "hunger",
    "pos": "n.",
-   "gloss_zh": "饑餓",
+   "gloss_zh": "飢餓",
    "example_en": "She felt a pang of hunger.",
    "example_zh": "她感到一陣飢餓。",
    "used": true
@@ -1654,7 +1654,7 @@
    "pos": "n.",
    "gloss_zh": "意思;意涵",
    "example_en": "What's the meaning of this symbol?",
-   "example_zh": "這個符號的含義是什麼？",
+   "example_zh": "這個符號的涵義是什麼？",
    "used": true
   },
   {
@@ -1752,7 +1752,7 @@
    "n": 1,
    "word": "part",
    "pos": "n.",
-   "gloss_zh": "一部份",
+   "gloss_zh": "一部分",
    "example_en": "He played a crucial part in the project.",
    "example_zh": "他在項目中發揮了關鍵作用。",
    "used": true
@@ -1764,7 +1764,7 @@
    "pos": "n.",
    "gloss_zh": "格式;花樣",
    "example_en": "The dress had a floral pattern.",
-   "example_zh": "這件連衣裙上有花紋。",
+   "example_zh": "這件洋裝上有花紋。",
    "used": true
   },
   {
@@ -1844,7 +1844,7 @@
    "pos": "n.",
    "gloss_zh": "獎賞;獎品",
    "example_en": "She won first prize in the competition.",
-   "example_zh": "她在比賽中獲得了一等獎。",
+   "example_zh": "她在比賽中獲得了第一名。",
    "used": true
   },
   {
@@ -1904,7 +1904,7 @@
    "pos": "n.",
    "gloss_zh": "賽跑",
    "example_en": "The race to space was a significant milestone.",
-   "example_zh": "太空競賽是一個重要的裡程碑。",
+   "example_zh": "太空競賽是一個重要的里程碑。",
    "used": true
   },
   {
@@ -2024,7 +2024,7 @@
    "pos": "n.",
    "gloss_zh": "服務",
    "example_en": "The hotel offers excellent service to its guests.",
-   "example_zh": "這家酒店為客人提供優質的服務。",
+   "example_zh": "這家飯店為客人提供優質的服務。",
    "used": true
   },
   {
@@ -2132,7 +2132,7 @@
    "n": 17,
    "word": "step",
    "pos": "n.",
-   "gloss_zh": "步;臺階",
+   "gloss_zh": "步;台階",
    "example_en": "Take one step at a time.",
    "example_zh": "一步一步地走。",
    "used": true
@@ -2144,7 +2144,7 @@
    "pos": "n.",
    "gloss_zh": "攻擊;罷工",
    "example_en": "The workers went on strike for better pay.",
-   "example_zh": "工人為了更好的工資而罷工。",
+   "example_zh": "工人為了更好的薪水而罷工。",
    "used": false
   },
   {
@@ -2214,7 +2214,7 @@
    "pos": "n.",
    "gloss_zh": "標題;頭銜",
    "example_en": "She holds the title of CEO.",
-   "example_zh": "她擁有首席執行官的頭銜。",
+   "example_zh": "她擁有執行長的頭銜。",
    "used": true
   },
   {

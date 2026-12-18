@@ -36,7 +36,7 @@
     },
     {
      "en": "When they read a novel, they may underline new vocabulary and learn how to pronounce each word.",
-     "zh": "閱讀小說時，他們可能會在生詞下方畫線，並學習每個字的發音。"
+     "zh": "閱讀小說時，他們可能會在生字下方畫線，並學習每個字的發音。"
     },
     {
      "en": "Every word and sentence has a pattern, just as every number does.",
@@ -368,7 +368,7 @@
    "unit_id": "III-U12",
    "gloss_zh": "寫",
    "example_en": "She likes to write stories in her free time.",
-   "example_zh": "她喜歡在空閒時間寫故事。",
+   "example_zh": "她喜歡在空檔時間寫故事。",
    "n": 21
   },
   {
@@ -472,7 +472,7 @@
    "unit_id": "III-U12",
    "gloss_zh": "字彙",
    "example_en": "She's building her vocabulary by reading.",
-   "example_zh": "她通過閱讀來擴充她的詞彙。",
+   "example_zh": "她通過閱讀來擴充她的字彙。",
    "n": 18
   },
   {
@@ -498,7 +498,7 @@
    "unit_id": "III-U12",
    "gloss_zh": "字",
    "example_en": "She learned a new word today.",
-   "example_zh": "今天她學到了一個新單詞。",
+   "example_zh": "今天她學到了一個新單字。",
    "n": 19
   },
   {
@@ -511,7 +511,7 @@
    "unit_id": "III-U12",
    "gloss_zh": "句子",
    "example_en": "She wrote a complex sentence.",
-   "example_zh": "她寫了一個復雜的句子。",
+   "example_zh": "她寫了一個複雜的句子。",
    "n": 6
   },
   {
@@ -823,7 +823,7 @@
    "unit_id": "III-U12",
    "gloss_zh": "作業簿",
    "example_en": "She completed the exercises in her workbook.",
-   "example_zh": "她完成了她練習冊中的練習。",
+   "example_zh": "她完成了她練習本中的練習。",
    "n": 20
   },
   {
@@ -953,7 +953,7 @@
    "unit_id": "III-U14",
    "gloss_zh": "高度",
    "example_en": "The height of the mountain is over 2000 meters.",
-   "example_zh": "這座山的高度超過2000米。",
+   "example_zh": "這座山的高度超過2000公尺。",
    "n": 11
   },
   {
@@ -979,7 +979,7 @@
    "unit_id": "III-U15",
    "gloss_zh": "公尺;計量器",
    "example_en": "The garden hose is ten meters long.",
-   "example_zh": "這個花園水管有十米長。",
+   "example_zh": "這個花園水管有十公尺。",
    "n": 4
   },
   {
@@ -1018,7 +1018,7 @@
    "unit_id": "III-U14",
    "gloss_zh": "英吋",
    "example_en": "The TV screen measures 32 inches diagonally.",
-   "example_zh": "電視屏幕對角線長32英寸。",
+   "example_zh": "電視螢幕對角線長32英吋。",
    "n": 13
   },
   {
@@ -1057,7 +1057,7 @@
    "unit_id": "III-U15",
    "gloss_zh": "公升",
    "example_en": "She drank a liter of water after her workout.",
-   "example_zh": "她在運動後喝了一升水。",
+   "example_zh": "她在運動後喝了一公升。",
    "n": 2
   },
   {
@@ -1083,7 +1083,7 @@
    "unit_id": "III-U14",
    "gloss_zh": "公克",
    "example_en": "This packet of flour weighs 500 grams.",
-   "example_zh": "這包麵粉重500克。",
+   "example_zh": "這包麵粉重500公克。",
    "n": 9
   },
   {
@@ -1096,7 +1096,7 @@
    "unit_id": "III-U14",
    "gloss_zh": "公里",
    "example_en": "The distance between the two cities is 100 kilometers.",
-   "example_zh": "這兩個城市之間的距離是100公裡。",
+   "example_zh": "這兩個城市之間的距離是100公里。",
    "n": 15
   },
   {
@@ -1109,7 +1109,7 @@
    "unit_id": "III-U15",
    "gloss_zh": "英哩",
    "example_en": "The distance from here to the airport is five miles.",
-   "example_zh": "從這裡到機場的距離是五英裡。",
+   "example_zh": "從這裡到機場的距離是五英哩。",
    "n": 5
   },
   {
@@ -1460,7 +1460,7 @@
    "pos": "n.",
    "gloss_zh": "句子",
    "example_en": "She wrote a complex sentence.",
-   "example_zh": "她寫了一個復雜的句子。",
+   "example_zh": "她寫了一個複雜的句子。",
    "used": true
   },
   {
@@ -1580,7 +1580,7 @@
    "pos": "n.",
    "gloss_zh": "字彙",
    "example_en": "She's building her vocabulary by reading.",
-   "example_zh": "她通過閱讀來擴充她的詞彙。",
+   "example_zh": "她通過閱讀來擴充她的字彙。",
    "used": true
   },
   {
@@ -1590,7 +1590,7 @@
    "pos": "n.",
    "gloss_zh": "字",
    "example_en": "She learned a new word today.",
-   "example_zh": "今天她學到了一個新單詞。",
+   "example_zh": "今天她學到了一個新單字。",
    "used": true
   },
   {
@@ -1600,7 +1600,7 @@
    "pos": "n.",
    "gloss_zh": "作業簿",
    "example_en": "She completed the exercises in her workbook.",
-   "example_zh": "她完成了她練習冊中的練習。",
+   "example_zh": "她完成了她練習本中的練習。",
    "used": true
   },
   {
@@ -1610,7 +1610,7 @@
    "pos": "v.",
    "gloss_zh": "寫",
    "example_en": "She likes to write stories in her free time.",
-   "example_zh": "她喜歡在空閒時間寫故事。",
+   "example_zh": "她喜歡在空檔時間寫故事。",
    "used": true
   },
   {
@@ -1830,7 +1830,7 @@
    "pos": "n.",
    "gloss_zh": "公克",
    "example_en": "This packet of flour weighs 500 grams.",
-   "example_zh": "這包麵粉重500克。",
+   "example_zh": "這包麵粉重500公克。",
    "used": true
   },
   {
@@ -1850,7 +1850,7 @@
    "pos": "n.",
    "gloss_zh": "高度",
    "example_en": "The height of the mountain is over 2000 meters.",
-   "example_zh": "這座山的高度超過2000米。",
+   "example_zh": "這座山的高度超過2000公尺。",
    "used": true
   },
   {
@@ -1870,7 +1870,7 @@
    "pos": "n.",
    "gloss_zh": "英吋",
    "example_en": "The TV screen measures 32 inches diagonally.",
-   "example_zh": "電視屏幕對角線長32英寸。",
+   "example_zh": "電視螢幕對角線長32英吋。",
    "used": true
   },
   {
@@ -1890,7 +1890,7 @@
    "pos": "n.",
    "gloss_zh": "公里",
    "example_en": "The distance between the two cities is 100 kilometers.",
-   "example_zh": "這兩個城市之間的距離是100公裡。",
+   "example_zh": "這兩個城市之間的距離是100公里。",
    "used": true
   },
   {
@@ -1910,7 +1910,7 @@
    "pos": "n.",
    "gloss_zh": "公升",
    "example_en": "She drank a liter of water after her workout.",
-   "example_zh": "她在運動後喝了一升水。",
+   "example_zh": "她在運動後喝了一公升。",
    "used": true
   },
   {
@@ -1930,7 +1930,7 @@
    "pos": "n.",
    "gloss_zh": "公尺;計量器",
    "example_en": "The garden hose is ten meters long.",
-   "example_zh": "這個花園水管有十米長。",
+   "example_zh": "這個花園水管有十公尺。",
    "used": true
   },
   {
@@ -1940,7 +1940,7 @@
    "pos": "n.",
    "gloss_zh": "英哩",
    "example_en": "The distance from here to the airport is five miles.",
-   "example_zh": "從這裡到機場的距離是五英裡。",
+   "example_zh": "從這裡到機場的距離是五英哩。",
    "used": true
   },
   {

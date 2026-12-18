@@ -56,7 +56,7 @@
    "sentences": [
     {
      "en": "As she stepped out of her house, she noticed the bright yellow sun shining through the green leaves, and she could hear birds singing happily from the branches above.",
-     "zh": "她走出家門時，看見明亮的黃色陽光穿過綠色的葉子，也聽見鳥兒在上方的樹枝間快樂地歌唱。"
+     "zh": "她走出家門時，看見明亮的黃色陽光穿過綠色的葉子，也聽見鳥在上方的樹枝間快樂地歌唱。"
     },
     {
      "en": "Maria’s mom came to the door in a pretty pink blouse and brown pants, wearing a silver necklace and a simple ring.",
@@ -476,7 +476,7 @@
    "unit_id": "I-U1",
    "gloss_zh": "洋裝",
    "example_en": "She wore a beautiful dress to the party.",
-   "example_zh": "她穿了一條漂亮的連衣裙去參加派對。",
+   "example_zh": "她穿了一條漂亮的洋裝去參加派對。",
    "n": 16
   },
   {
@@ -502,7 +502,7 @@
    "unit_id": "I-U3",
    "gloss_zh": "制服",
    "example_en": "He wore a school uniform every day.",
-   "example_zh": "他每天穿著校服。",
+   "example_zh": "他每天穿著制服。",
    "n": 19
   },
   {
@@ -866,7 +866,7 @@
    "unit_id": "I-U2",
    "gloss_zh": "粉紅色的",
    "example_en": "She painted her room pink.",
-   "example_zh": "她把房間粉刷成粉色。",
+   "example_zh": "她把房間粉刷成粉紅色。",
    "n": 16
   },
   {
@@ -1048,7 +1048,7 @@
    "unit_id": "I-U3",
    "gloss_zh": "白色的",
    "example_en": "She wore a white dress to the party.",
-   "example_zh": "她穿了一條白色的連衣裙去參加派對。",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
    "n": 24
   },
   {
@@ -1087,7 +1087,7 @@
    "unit_id": "I-U1",
    "gloss_zh": "黑色的",
    "example_en": "She wore a black dress to the party.",
-   "example_zh": "她穿了一件黑色的連衣裙去參加派對。",
+   "example_zh": "她穿了一件黑色的洋裝去參加派對。",
    "n": 5
   },
   {
@@ -1113,7 +1113,7 @@
    "unit_id": "I-U2",
    "gloss_zh": "紫色的",
    "example_en": "She wore a purple dress to the party.",
-   "example_zh": "她穿了一條紫色的連衣裙去參加派對。",
+   "example_zh": "她穿了一條紫色的洋裝去參加派對。",
    "n": 19
   },
   {
@@ -1360,7 +1360,7 @@
    "unit_id": "I-U5",
    "gloss_zh": "錯誤;差錯",
    "example_en": "We apologize for the error in your bill.",
-   "example_zh": "我們為您的賬單中的錯誤道歉。",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
    "n": 11
   },
   {
@@ -1438,7 +1438,7 @@
    "unit_id": "I-U5",
    "gloss_zh": "精力;能量",
    "example_en": "Renewable energy sources are becoming more popular.",
-   "example_zh": "可再生能源變得越來越受歡迎。",
+   "example_zh": "再生能源變得越來越受歡迎。",
    "n": 9
   },
   {
@@ -1685,7 +1685,7 @@
    "pos": "adj.",
    "gloss_zh": "黑色的",
    "example_en": "She wore a black dress to the party.",
-   "example_zh": "她穿了一件黑色的連衣裙去參加派對。",
+   "example_zh": "她穿了一件黑色的洋裝去參加派對。",
    "used": true
   },
   {
@@ -1795,7 +1795,7 @@
    "pos": "n.",
    "gloss_zh": "洋裝",
    "example_en": "She wore a beautiful dress to the party.",
-   "example_zh": "她穿了一條漂亮的連衣裙去參加派對。",
+   "example_zh": "她穿了一條漂亮的洋裝去參加派對。",
    "used": true
   },
   {
@@ -1995,7 +1995,7 @@
    "pos": "adj.",
    "gloss_zh": "粉紅色的",
    "example_en": "She painted her room pink.",
-   "example_zh": "她把房間粉刷成粉色。",
+   "example_zh": "她把房間粉刷成粉紅色。",
    "used": true
   },
   {
@@ -2025,7 +2025,7 @@
    "pos": "adj.",
    "gloss_zh": "紫色的",
    "example_en": "She wore a purple dress to the party.",
-   "example_zh": "她穿了一條紫色的連衣裙去參加派對。",
+   "example_zh": "她穿了一條紫色的洋裝去參加派對。",
    "used": true
   },
   {
@@ -2245,7 +2245,7 @@
    "pos": "n.",
    "gloss_zh": "制服",
    "example_en": "He wore a school uniform every day.",
-   "example_zh": "他每天穿著校服。",
+   "example_zh": "他每天穿著制服。",
    "used": true
   },
   {
@@ -2295,7 +2295,7 @@
    "pos": "adj.",
    "gloss_zh": "白色的",
    "example_en": "She wore a white dress to the party.",
-   "example_zh": "她穿了一條白色的連衣裙去參加派對。",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
    "used": true
   },
   {
@@ -2615,7 +2615,7 @@
    "pos": "n.",
    "gloss_zh": "精力;能量",
    "example_en": "Renewable energy sources are becoming more popular.",
-   "example_zh": "可再生能源變得越來越受歡迎。",
+   "example_zh": "再生能源變得越來越受歡迎。",
    "used": true
   },
   {
@@ -2635,7 +2635,7 @@
    "pos": "n.",
    "gloss_zh": "錯誤;差錯",
    "example_en": "We apologize for the error in your bill.",
-   "example_zh": "我們為您的賬單中的錯誤道歉。",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
    "used": true
   },
   {

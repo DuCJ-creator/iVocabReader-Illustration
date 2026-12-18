@@ -36,7 +36,7 @@
    "sentences": [
     {
      "en": "In kindergarten, children learn the alphabet and ask simple questions about animals and plants.",
-     "zh": "在幼稚園裡，孩子們學習字母，並提出關於動物和植物的簡單問題。"
+     "zh": "在幼兒園裡，孩子們學習字母，並提出關於動物和植物的簡單問題。"
     },
     {
      "en": "At elementary school, they read their first science book and draw pictures of what they see.",
@@ -52,7 +52,7 @@
     },
     {
      "en": "Every language gives us words for describing the natural world.",
-     "zh": "每一種語言都提供我們描述自然世界的詞彙。"
+     "zh": "每一種語言都提供我們描述自然世界的字彙。"
     }
    ]
   },
@@ -140,7 +140,7 @@
     },
     {
      "en": "Small coins and cents matter too: a packet of seeds may cost only fifty cents.",
-     "zh": "小硬幣和分幣也很重要：一包種子可能只要五十分。"
+     "zh": "小硬幣和分也很重要：一包種子可能只要五十分。"
     },
     {
      "en": "In Britain, the same packet might cost less than one pound.",
@@ -152,7 +152,7 @@
    "sentences": [
     {
      "en": "A shop may charge a fee for delivery, and the school must check the bill before it pays.",
-     "zh": "店家可能會收取送貨費用，學校在付款前必須核對帳單。"
+     "zh": "店家可能會收取運費，學校在付款前必須核對帳單。"
     },
     {
      "en": "There may also be a small charge for renting special equipment.",
@@ -164,7 +164,7 @@
     },
     {
      "en": "If they sell plants or handmade products at a school fair, the income can help pay for the next project.",
-     "zh": "如果他們在學校園遊會販售植物或手工製品，這筆收入可以幫助支付下一個專題的費用。"
+     "zh": "如果他們在學校園遊會販售植物或手作產品，這筆收入可以幫助支付下一個專題的費用。"
     },
     {
      "en": "In this way, they learn to spend money carefully.",
@@ -333,9 +333,9 @@
    "word": "kindergarten",
    "pos": "n.",
    "unit_id": "III-U10",
-   "gloss_zh": "幼稚園",
+   "gloss_zh": "幼兒園",
    "example_en": "She's excited to start kindergarten next year.",
-   "example_zh": "她很興奮明年要上幼稚園。",
+   "example_zh": "她很興奮明年要上幼兒園。",
    "n": 8
   },
   {
@@ -361,7 +361,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "字母",
    "example_en": "She's learning the alphabet in kindergarten.",
-   "example_zh": "她在幼稚園學習字母。",
+   "example_zh": "她在幼兒園學習字母。",
    "n": 1
   },
   {
@@ -374,7 +374,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "小學",
    "example_en": "She teaches English at an elementary school.",
-   "example_zh": "她在一所小學教英語。",
+   "example_zh": "她在一所小學教英文。",
    "n": 23
   },
   {
@@ -465,7 +465,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "英文",
    "example_en": "She's fluent in English and Spanish.",
-   "example_zh": "她能流利地說英語和西班牙語。",
+   "example_zh": "她能流利地說英文和西班牙文。",
    "n": 24
   },
   {
@@ -595,7 +595,7 @@
    "unit_id": "III-U10",
    "gloss_zh": "麥克筆",
    "example_en": "She used a marker to highlight the important parts.",
-   "example_zh": "她用標記筆標出了重要的部分。",
+   "example_zh": "她用麥克筆標出了重要的部分。",
    "n": 13
   },
   {
@@ -608,7 +608,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "字典",
    "example_en": "She looked up the word in the dictionary.",
-   "example_zh": "她在字典裡查詞。",
+   "example_zh": "她在字典裡查單字。",
    "n": 20
   },
   {
@@ -712,7 +712,7 @@
    "unit_id": "III-U7",
    "gloss_zh": "現場的;直播的",
    "example_en": "They watched a live concert online.",
-   "example_zh": "他們在線觀看了一場現場音樂會。",
+   "example_zh": "他們線上觀看了一場現場音樂會。",
    "n": 12
   },
   {
@@ -829,7 +829,7 @@
    "unit_id": "III-U8",
    "gloss_zh": "出售;賣出",
    "example_en": "They sell clothes online.",
-   "example_zh": "他們在網上銷售衣服。",
+   "example_zh": "他們在線上販售衣服。",
    "n": 10
   },
   {
@@ -881,7 +881,7 @@
    "unit_id": "III-U8",
    "gloss_zh": "影像;影片",
    "example_en": "They watched a video of their vacation.",
-   "example_zh": "他們看了他們度假的錄像。",
+   "example_zh": "他們看了他們度假的錄影。",
    "n": 14
   },
   {
@@ -907,7 +907,7 @@
    "unit_id": "III-U7",
    "gloss_zh": "錢",
    "example_en": "She won a lot of money in the lottery.",
-   "example_zh": "她在彩票中贏了很多錢。",
+   "example_zh": "她在彩券中贏了很多錢。",
    "n": 14
   },
   {
@@ -985,7 +985,7 @@
    "unit_id": "III-U8",
    "gloss_zh": "支付;付帳",
    "example_en": "He paid for the groceries with his credit card.",
-   "example_zh": "他用信用卡支付了食品買賬。",
+   "example_zh": "他用信用卡支付了食物的帳。",
    "n": 1
   },
   {
@@ -1011,7 +1011,7 @@
    "unit_id": "III-U6",
    "gloss_zh": "信用卡",
    "example_en": "She paid for the groceries with her credit card.",
-   "example_zh": "她用信用卡支付了食品買賬。",
+   "example_zh": "她用信用卡支付了食物的帳。",
    "n": 18
   },
   {
@@ -1128,7 +1128,7 @@
    "unit_id": "III-U8",
    "gloss_zh": "出租;租金",
    "example_en": "They decided to rent a house instead of buying one.",
-   "example_zh": "他們決定租房而不是買房。",
+   "example_zh": "他們決定租屋而不是買房。",
    "n": 8
   },
   {
@@ -1167,7 +1167,7 @@
    "unit_id": "III-U8",
    "gloss_zh": "花(錢、時間)",
    "example_en": "He spends a lot of money on gadgets.",
-   "example_zh": "他在小玩意上花了很多錢。",
+   "example_zh": "他在小東西上花了很多錢。",
    "n": 12
   },
   {
@@ -1193,7 +1193,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "對話",
    "example_en": "They had a conversation about their plans.",
-   "example_zh": "他們就他們的計劃進行了一次對話。",
+   "example_zh": "他們就他們的計畫進行了一次對話。",
    "n": 16
   },
   {
@@ -1232,7 +1232,7 @@
    "unit_id": "III-U10",
    "gloss_zh": "功課",
    "example_en": "She stayed up late doing her homework.",
-   "example_zh": "她熬夜做家庭作業。",
+   "example_zh": "她熬夜做功課。",
    "n": 5
   },
   {
@@ -1297,7 +1297,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "俱樂部;社團",
    "example_en": "She joined the drama club at school.",
-   "example_zh": "她加入了學校的話劇社。",
+   "example_zh": "她加入了學校的戲劇社。",
    "n": 14
   },
   {
@@ -1349,7 +1349,7 @@
    "unit_id": "III-U7",
    "gloss_zh": "結婚",
    "example_en": "They plan to marry next spring.",
-   "example_zh": "他們計劃明年春天結婚。",
+   "example_zh": "他們計畫明年春天結婚。",
    "n": 13
   },
   {
@@ -1414,7 +1414,7 @@
    "unit_id": "III-U9",
    "gloss_zh": "學院;大學",
    "example_en": "He's studying computer science in college.",
-   "example_zh": "他在大學主修計算機科學。",
+   "example_zh": "他在大學主修資訊科學。",
    "n": 15
   },
   {
@@ -1648,7 +1648,7 @@
    "pos": "n.",
    "gloss_zh": "信用卡",
    "example_en": "She paid for the groceries with her credit card.",
-   "example_zh": "她用信用卡支付了食品買賬。",
+   "example_zh": "她用信用卡支付了食物的帳。",
    "used": true
   },
   {
@@ -1788,7 +1788,7 @@
    "pos": "adj.",
    "gloss_zh": "現場的;直播的",
    "example_en": "They watched a live concert online.",
-   "example_zh": "他們在線觀看了一場現場音樂會。",
+   "example_zh": "他們線上觀看了一場現場音樂會。",
    "used": true
   },
   {
@@ -1798,7 +1798,7 @@
    "pos": "v.",
    "gloss_zh": "結婚",
    "example_en": "They plan to marry next spring.",
-   "example_zh": "他們計劃明年春天結婚。",
+   "example_zh": "他們計畫明年春天結婚。",
    "used": true
   },
   {
@@ -1808,7 +1808,7 @@
    "pos": "n.",
    "gloss_zh": "錢",
    "example_en": "She won a lot of money in the lottery.",
-   "example_zh": "她在彩票中贏了很多錢。",
+   "example_zh": "她在彩券中贏了很多錢。",
    "used": true
   },
   {
@@ -1828,7 +1828,7 @@
    "pos": "v.",
    "gloss_zh": "支付;付帳",
    "example_en": "He paid for the groceries with his credit card.",
-   "example_zh": "他用信用卡支付了食品買賬。",
+   "example_zh": "他用信用卡支付了食物的帳。",
    "used": true
   },
   {
@@ -1898,7 +1898,7 @@
    "pos": "v./n.",
    "gloss_zh": "出租;租金",
    "example_en": "They decided to rent a house instead of buying one.",
-   "example_zh": "他們決定租房而不是買房。",
+   "example_zh": "他們決定租屋而不是買房。",
    "used": true
   },
   {
@@ -1918,7 +1918,7 @@
    "pos": "v.",
    "gloss_zh": "出售;賣出",
    "example_en": "They sell clothes online.",
-   "example_zh": "他們在網上銷售衣服。",
+   "example_zh": "他們在線上販售衣服。",
    "used": true
   },
   {
@@ -1938,7 +1938,7 @@
    "pos": "v.",
    "gloss_zh": "花(錢、時間)",
    "example_en": "He spends a lot of money on gadgets.",
-   "example_zh": "他在小玩意上花了很多錢。",
+   "example_zh": "他在小東西上花了很多錢。",
    "used": true
   },
   {
@@ -1958,7 +1958,7 @@
    "pos": "n.",
    "gloss_zh": "影像;影片",
    "example_en": "They watched a video of their vacation.",
-   "example_zh": "他們看了他們度假的錄像。",
+   "example_zh": "他們看了他們度假的錄影。",
    "used": true
   },
   {
@@ -1978,7 +1978,7 @@
    "pos": "n.",
    "gloss_zh": "字母",
    "example_en": "She's learning the alphabet in kindergarten.",
-   "example_zh": "她在幼稚園學習字母。",
+   "example_zh": "她在幼兒園學習字母。",
    "used": true
   },
   {
@@ -2108,7 +2108,7 @@
    "pos": "n.",
    "gloss_zh": "俱樂部;社團",
    "example_en": "She joined the drama club at school.",
-   "example_zh": "她加入了學校的話劇社。",
+   "example_zh": "她加入了學校的戲劇社。",
    "used": true
   },
   {
@@ -2118,7 +2118,7 @@
    "pos": "n.",
    "gloss_zh": "學院;大學",
    "example_en": "He's studying computer science in college.",
-   "example_zh": "他在大學主修計算機科學。",
+   "example_zh": "他在大學主修資訊科學。",
    "used": true
   },
   {
@@ -2128,7 +2128,7 @@
    "pos": "n.",
    "gloss_zh": "對話",
    "example_en": "They had a conversation about their plans.",
-   "example_zh": "他們就他們的計劃進行了一次對話。",
+   "example_zh": "他們就他們的計畫進行了一次對話。",
    "used": true
   },
   {
@@ -2168,7 +2168,7 @@
    "pos": "n.",
    "gloss_zh": "字典",
    "example_en": "She looked up the word in the dictionary.",
-   "example_zh": "她在字典裡查詞。",
+   "example_zh": "她在字典裡查單字。",
    "used": true
   },
   {
@@ -2198,7 +2198,7 @@
    "pos": "n.",
    "gloss_zh": "小學",
    "example_en": "She teaches English at an elementary school.",
-   "example_zh": "她在一所小學教英語。",
+   "example_zh": "她在一所小學教英文。",
    "used": true
   },
   {
@@ -2208,7 +2208,7 @@
    "pos": "n.",
    "gloss_zh": "英文",
    "example_en": "She's fluent in English and Spanish.",
-   "example_zh": "她能流利地說英語和西班牙語。",
+   "example_zh": "她能流利地說英文和西班牙文。",
    "used": true
   },
   {
@@ -2278,7 +2278,7 @@
    "pos": "n.",
    "gloss_zh": "功課",
    "example_en": "She stayed up late doing her homework.",
-   "example_zh": "她熬夜做家庭作業。",
+   "example_zh": "她熬夜做功課。",
    "used": true
   },
   {
@@ -2306,9 +2306,9 @@
    "n": 8,
    "word": "kindergarten",
    "pos": "n.",
-   "gloss_zh": "幼稚園",
+   "gloss_zh": "幼兒園",
    "example_en": "She's excited to start kindergarten next year.",
-   "example_zh": "她很興奮明年要上幼稚園。",
+   "example_zh": "她很興奮明年要上幼兒園。",
    "used": true
   },
   {
@@ -2358,7 +2358,7 @@
    "pos": "n.",
    "gloss_zh": "麥克筆",
    "example_en": "She used a marker to highlight the important parts.",
-   "example_zh": "她用標記筆標出了重要的部分。",
+   "example_zh": "她用麥克筆標出了重要的部分。",
    "used": true
   },
   {

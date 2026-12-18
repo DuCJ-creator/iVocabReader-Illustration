@@ -132,7 +132,7 @@
     },
     {
      "en": "When we solve the problems surrounding waste, we can spell out a plan for a brighter future for our planet.",
-     "zh": "當我們解決圍繞廢棄物的問題時，就能清楚勾勒出地球更光明未來的計劃。"
+     "zh": "當我們解決圍繞廢棄物的問題時，就能清楚勾勒出地球更光明未來的計畫。"
     },
     {
      "en": "We can spot opportunities to recycle in almost every room.",
@@ -160,7 +160,7 @@
     },
     {
      "en": "Teachers suggested new places for bins, and parents supported the plan.",
-     "zh": "老師建議放置回收桶的新地點，家長也支持這個計劃。"
+     "zh": "老師建議放置回收桶的新地點，家長也支持這個計畫。"
     },
     {
      "en": "Volunteers visited a recycling center to trace the journey of a plastic bottle.",
@@ -200,7 +200,7 @@
     },
     {
      "en": "At last month’s park festival, children played badminton and basketball, while older students organized baseball and soccer games.",
-     "zh": "在上個月的公園節慶中，孩子們打羽毛球和籃球，年紀較大的學生則組織了棒球和足球比賽。"
+     "zh": "在上個月的公園節慶中，孩子們打羽球和籃球，年紀較大的學生則組織了棒球和足球比賽。"
     },
     {
      "en": "Others played volleyball or tennis, and a frisbee flew over the lawn as a ball rolled toward the trees.",
@@ -224,7 +224,7 @@
     },
     {
      "en": "Younger children loved the seesaw, the slide, and the swing near the trees, while a few teenagers skated along the path in their roller skates.",
-     "zh": "年幼的孩子喜歡樹木附近的蹺蹺板、滑梯和鞦韆，幾個青少年則穿著輪式溜冰鞋沿著小徑滑行。"
+     "zh": "年幼的孩子喜歡樹木附近的蹺蹺板、溜滑梯和鞦韆，幾個青少年則穿著輪式溜冰鞋沿著小徑滑行。"
     },
     {
      "en": "Families could watch all of this from benches in the shade.",
@@ -384,7 +384,7 @@
    "unit_id": "I-U21",
    "gloss_zh": "回收",
    "example_en": "It's important to recycle plastic bottles.",
-   "example_zh": "回收塑料瓶很重要。",
+   "example_zh": "回收塑膠瓶很重要。",
    "n": 7
   },
   {
@@ -397,7 +397,7 @@
    "unit_id": "I-U23",
    "gloss_zh": "拿取",
    "example_en": "Can you take a message for me?",
-   "example_zh": "你能幫我捎個口信嗎？",
+   "example_zh": "你能幫我帶個話嗎？",
    "n": 1
   },
   {
@@ -618,7 +618,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "創造",
    "example_en": "He loves to create art in his free time.",
-   "example_zh": "他喜歡在空閒時間創作藝術品。",
+   "example_zh": "他喜歡在空檔時間創作藝術品。",
    "n": 12
   },
   {
@@ -657,7 +657,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "喜愛;享受;欣賞",
    "example_en": "I enjoy reading books in my free time.",
-   "example_zh": "我喜歡在空閒時間讀書。",
+   "example_zh": "我喜歡在空檔時間讀書。",
    "n": 17
   },
   {
@@ -735,7 +735,7 @@
    "unit_id": "I-U21",
    "gloss_zh": "催促;衝",
    "example_en": "I rushed to catch the bus.",
-   "example_zh": "我匆忙去趕公共汽車。",
+   "example_zh": "我匆忙去趕公車。",
    "n": 22
   },
   {
@@ -774,7 +774,7 @@
    "unit_id": "I-U22",
    "gloss_zh": "發送;寄出",
    "example_en": "Can you send me an email with the details?",
-   "example_zh": "你能給我發一封帶有詳細信息的電子郵件嗎？",
+   "example_zh": "你能給我發一封帶有詳細資訊的電子郵件嗎？",
    "n": 7
   },
   {
@@ -954,9 +954,9 @@
    "word": "spell",
    "pos": "v.",
    "unit_id": "I-U22",
-   "gloss_zh": "拼寫",
+   "gloss_zh": "拼字",
    "example_en": "Can you spell your name for me?",
-   "example_zh": "你能給我拼寫你的名字嗎？",
+   "example_zh": "你能給我拼字你的名字嗎？",
    "n": 20
   },
   {
@@ -1138,7 +1138,7 @@
    "unit_id": "I-U23",
    "gloss_zh": "上傳",
    "example_en": "Can you upload these files to the server?",
-   "example_zh": "你能把這些文件上傳到服務器嗎？",
+   "example_zh": "你能把這些文件上傳到伺服器嗎？",
    "n": 16
   },
   {
@@ -1266,9 +1266,9 @@
    "word": "badminton",
    "pos": "n.",
    "unit_id": "I-U24",
-   "gloss_zh": "羽毛球",
+   "gloss_zh": "羽球",
    "example_en": "Let's play badminton this afternoon.",
-   "example_zh": "今天下午我們來打羽毛球吧。",
+   "example_zh": "今天下午我們來打羽球吧。",
    "n": 2
   },
   {
@@ -1396,7 +1396,7 @@
    "word": "table tennis",
    "pos": "n.",
    "unit_id": "I-U25",
-   "gloss_zh": "乒乓球",
+   "gloss_zh": "桌球",
    "example_en": "They play table tennis in the garage.",
    "example_zh": "他們在車庫裡打桌球。",
    "n": 21
@@ -1513,9 +1513,9 @@
    "word": "slide",
    "pos": "n.",
    "unit_id": "I-U25",
-   "gloss_zh": "滑梯",
+   "gloss_zh": "溜滑梯",
    "example_en": "The children went down the slide at the park.",
-   "example_zh": "孩子們在公園裡滑溜滑梯。",
+   "example_zh": "孩子們在公園裡滑溜溜滑梯。",
    "n": 12
   },
   {
@@ -1580,7 +1580,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "收集",
    "example_en": "She collects stamps as a hobby.",
-   "example_zh": "她收集郵票作為業餘愛好。",
+   "example_zh": "她收集郵票作為興趣。",
    "n": 11
   },
   {
@@ -1630,9 +1630,9 @@
    "word": "band",
    "pos": "n.",
    "unit_id": "I-U24",
-   "gloss_zh": "樂隊;樂團",
+   "gloss_zh": "樂團;樂團",
    "example_en": "My favorite band is playing tonight.",
-   "example_zh": "我最喜歡的樂隊今晚要演出。",
+   "example_zh": "我最喜歡的樂團今晚要演出。",
    "n": 4
   },
   {
@@ -1697,7 +1697,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "長笛",
    "example_en": "She plays the flute in the school band.",
-   "example_zh": "她在學校樂隊中吹笛子。",
+   "example_zh": "她在學校樂團中吹笛子。",
    "n": 19
   },
   {
@@ -1723,7 +1723,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "鼓",
    "example_en": "He plays the drum in a band.",
-   "example_zh": "他在一個樂隊中打鼓。",
+   "example_zh": "他在一個樂團中打鼓。",
    "n": 16
   },
   {
@@ -1762,7 +1762,7 @@
    "unit_id": "I-U25",
    "gloss_zh": "小喇叭",
    "example_en": "He plays the trumpet in the school band.",
-   "example_zh": "他在學校樂隊中吹號。",
+   "example_zh": "他在學校樂團中吹號。",
    "n": 26
   },
   {
@@ -1866,7 +1866,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "嗜好",
    "example_en": "Photography is her hobby.",
-   "example_zh": "攝影是她的業餘愛好。",
+   "example_zh": "攝影是她的興趣。",
    "n": 27
   },
   {
@@ -1944,7 +1944,7 @@
    "unit_id": "I-U24",
    "gloss_zh": "露營",
    "example_en": "We plan to camp by the lake this summer.",
-   "example_zh": "我們計劃今年夏天在湖邊露營。",
+   "example_zh": "我們計畫今年夏天在湖邊露營。",
    "n": 8
   },
   {
@@ -1957,7 +1957,7 @@
    "unit_id": "I-U25",
    "gloss_zh": "假期",
    "example_en": "They are planning a vacation to Hawaii.",
-   "example_zh": "他們計劃去夏威夷度假。",
+   "example_zh": "他們計畫去夏威夷度假。",
    "n": 27
   },
   {
@@ -2035,7 +2035,7 @@
    "unit_id": "I-U23",
    "gloss_zh": "教",
    "example_en": "She taught me how to ride a bike.",
-   "example_zh": "她教我如何騎自行車。",
+   "example_zh": "她教我如何騎腳踏車。",
    "n": 2
   },
   {
@@ -2276,7 +2276,7 @@
    "pos": "v.",
    "gloss_zh": "回收",
    "example_en": "It's important to recycle plastic bottles.",
-   "example_zh": "回收塑料瓶很重要。",
+   "example_zh": "回收塑膠瓶很重要。",
    "used": true
   },
   {
@@ -2426,7 +2426,7 @@
    "pos": "v.",
    "gloss_zh": "催促;衝",
    "example_en": "I rushed to catch the bus.",
-   "example_zh": "我匆忙去趕公共汽車。",
+   "example_zh": "我匆忙去趕公車。",
    "used": true
   },
   {
@@ -2496,7 +2496,7 @@
    "pos": "v.",
    "gloss_zh": "發送;寄出",
    "example_en": "Can you send me an email with the details?",
-   "example_zh": "你能給我發一封帶有詳細信息的電子郵件嗎？",
+   "example_zh": "你能給我發一封帶有詳細資訊的電子郵件嗎？",
    "used": true
   },
   {
@@ -2624,9 +2624,9 @@
    "n": 20,
    "word": "spell",
    "pos": "v.",
-   "gloss_zh": "拼寫",
+   "gloss_zh": "拼字",
    "example_en": "Can you spell your name for me?",
-   "example_zh": "你能給我拼寫你的名字嗎？",
+   "example_zh": "你能給我拼字你的名字嗎？",
    "used": true
   },
   {
@@ -2766,7 +2766,7 @@
    "pos": "v.",
    "gloss_zh": "拿取",
    "example_en": "Can you take a message for me?",
-   "example_zh": "你能幫我捎個口信嗎？",
+   "example_zh": "你能幫我帶個話嗎？",
    "used": true
   },
   {
@@ -2776,7 +2776,7 @@
    "pos": "v.",
    "gloss_zh": "教",
    "example_en": "She taught me how to ride a bike.",
-   "example_zh": "她教我如何騎自行車。",
+   "example_zh": "她教我如何騎腳踏車。",
    "used": true
   },
   {
@@ -2916,7 +2916,7 @@
    "pos": "v.",
    "gloss_zh": "上傳",
    "example_en": "Can you upload these files to the server?",
-   "example_zh": "你能把這些文件上傳到服務器嗎？",
+   "example_zh": "你能把這些文件上傳到伺服器嗎？",
    "used": true
   },
   {
@@ -3064,9 +3064,9 @@
    "n": 2,
    "word": "badminton",
    "pos": "n.",
-   "gloss_zh": "羽毛球",
+   "gloss_zh": "羽球",
    "example_en": "Let's play badminton this afternoon.",
-   "example_zh": "今天下午我們來打羽毛球吧。",
+   "example_zh": "今天下午我們來打羽球吧。",
    "used": true
   },
   {
@@ -3084,9 +3084,9 @@
    "n": 4,
    "word": "band",
    "pos": "n.",
-   "gloss_zh": "樂隊;樂團",
+   "gloss_zh": "樂團;樂團",
    "example_en": "My favorite band is playing tonight.",
-   "example_zh": "我最喜歡的樂隊今晚要演出。",
+   "example_zh": "我最喜歡的樂團今晚要演出。",
    "used": true
   },
   {
@@ -3126,7 +3126,7 @@
    "pos": "v.",
    "gloss_zh": "露營",
    "example_en": "We plan to camp by the lake this summer.",
-   "example_zh": "我們計劃今年夏天在湖邊露營。",
+   "example_zh": "我們計畫今年夏天在湖邊露營。",
    "used": true
   },
   {
@@ -3156,7 +3156,7 @@
    "pos": "v.",
    "gloss_zh": "收集",
    "example_en": "She collects stamps as a hobby.",
-   "example_zh": "她收集郵票作為業餘愛好。",
+   "example_zh": "她收集郵票作為興趣。",
    "used": true
   },
   {
@@ -3166,7 +3166,7 @@
    "pos": "v.",
    "gloss_zh": "創造",
    "example_en": "He loves to create art in his free time.",
-   "example_zh": "他喜歡在空閒時間創作藝術品。",
+   "example_zh": "他喜歡在空檔時間創作藝術品。",
    "used": true
   },
   {
@@ -3206,7 +3206,7 @@
    "pos": "n.",
    "gloss_zh": "鼓",
    "example_en": "He plays the drum in a band.",
-   "example_zh": "他在一個樂隊中打鼓。",
+   "example_zh": "他在一個樂團中打鼓。",
    "used": true
   },
   {
@@ -3216,7 +3216,7 @@
    "pos": "v.",
    "gloss_zh": "喜愛;享受;欣賞",
    "example_en": "I enjoy reading books in my free time.",
-   "example_zh": "我喜歡在空閒時間讀書。",
+   "example_zh": "我喜歡在空檔時間讀書。",
    "used": true
   },
   {
@@ -3236,7 +3236,7 @@
    "pos": "n.",
    "gloss_zh": "長笛",
    "example_en": "She plays the flute in the school band.",
-   "example_zh": "她在學校樂隊中吹笛子。",
+   "example_zh": "她在學校樂團中吹笛子。",
    "used": true
   },
   {
@@ -3316,7 +3316,7 @@
    "pos": "n.",
    "gloss_zh": "嗜好",
    "example_en": "Photography is her hobby.",
-   "example_zh": "攝影是她的業餘愛好。",
+   "example_zh": "攝影是她的興趣。",
    "used": true
   },
   {
@@ -3514,9 +3514,9 @@
    "n": 12,
    "word": "slide",
    "pos": "n.",
-   "gloss_zh": "滑梯",
+   "gloss_zh": "溜滑梯",
    "example_en": "The children went down the slide at the park.",
-   "example_zh": "孩子們在公園裡滑溜滑梯。",
+   "example_zh": "孩子們在公園裡滑溜溜滑梯。",
    "used": true
   },
   {
@@ -3604,7 +3604,7 @@
    "n": 21,
    "word": "table tennis",
    "pos": "n.",
-   "gloss_zh": "乒乓球",
+   "gloss_zh": "桌球",
    "example_en": "They play table tennis in the garage.",
    "example_zh": "他們在車庫裡打桌球。",
    "used": true
@@ -3656,7 +3656,7 @@
    "pos": "n.",
    "gloss_zh": "小喇叭",
    "example_en": "He plays the trumpet in the school band.",
-   "example_zh": "他在學校樂隊中吹號。",
+   "example_zh": "他在學校樂團中吹號。",
    "used": true
   },
   {
@@ -3666,7 +3666,7 @@
    "pos": "n.",
    "gloss_zh": "假期",
    "example_en": "They are planning a vacation to Hawaii.",
-   "example_zh": "他們計劃去夏威夷度假。",
+   "example_zh": "他們計畫去夏威夷度假。",
    "used": true
   },
   {

@@ -76,7 +76,7 @@
     },
     {
      "en": "A grandmother may teach her grandson to cook vegetables, and an uncle may take his nephew and niece hiking; every relative can share a healthy habit.",
-     "zh": "祖母可能教孫子煮蔬菜，叔叔可能帶侄子和侄女去健行；每位親戚都能分享一個健康習慣。"
+     "zh": "祖母可能教孫子煮蔬菜，叔叔可能帶姪子和姪女去健行；每位親戚都能分享一個健康習慣。"
     }
    ]
   },
@@ -132,7 +132,7 @@
     },
     {
      "en": "The flu can make a strong person ill for a week; a patient with a serious disease may even need an operation, and everyone hopes for a cure.",
-     "zh": "流行性感冒能讓強壯的人病上一週；重病病人甚至可能需要手術，每個人都盼望痊癒。"
+     "zh": "流行感冒能讓強壯的人病上一週；重病病人甚至可能需要手術，每個人都盼望痊癒。"
     },
     {
      "en": "In such a battle, no patient is a loser; every day of courage is a victory.",
@@ -228,7 +228,7 @@
    "sentences": [
     {
      "en": "Health can sometimes be a challenge, especially for those who are over-weight.",
-     "zh": "健康有時是個挑戰，對於超重的人尤其如此。"
+     "zh": "健康有時是個挑戰，對於體重過重的人尤其如此。"
     },
     {
      "en": "A gentleman might find it hard to climb stairs without getting out of breath.",
@@ -443,7 +443,7 @@
    "unit_id": "IV-U22",
    "gloss_zh": "青少年",
    "example_en": "Many teenagers spend hours on social media.",
-   "example_zh": "許多青少年花費了許多時間在社交媒體上。",
+   "example_zh": "許多青少年花費了許多時間在社群媒體上。",
    "n": 23
   },
   {
@@ -508,7 +508,7 @@
    "unit_id": "IV-U21",
    "gloss_zh": "英雄",
    "example_en": "The firefighter was hailed as a hero.",
-   "example_zh": "消防員被譽為英雄。",
+   "example_zh": "消防隊員被譽為英雄。",
    "n": 14
   },
   {
@@ -521,7 +521,7 @@
    "unit_id": "IV-U23",
    "gloss_zh": "健康的",
    "example_en": "She leads a healthy lifestyle with regular exercise.",
-   "example_zh": "她過著健康的生活方式，定期鍛煉。",
+   "example_zh": "她過著健康的生活方式，定期鍛鍊。",
    "n": 31
   },
   {
@@ -753,9 +753,9 @@
    "word": "nephew",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "侄子;外甥",
+   "gloss_zh": "姪子;外甥",
    "example_en": "His nephew looks just like him.",
-   "example_zh": "他的侄子長得和他一樣。",
+   "example_zh": "他的姪子長得和他一樣。",
    "n": 3
   },
   {
@@ -766,9 +766,9 @@
    "word": "niece",
    "pos": "n.",
    "unit_id": "IV-U22",
-   "gloss_zh": "侄女;外甥女",
+   "gloss_zh": "姪女;外甥女",
    "example_en": "His niece wants to become a doctor.",
-   "example_zh": "他的侄女想成為一名醫生。",
+   "example_zh": "他的姪女想成為一名醫生。",
    "n": 4
   },
   {
@@ -807,7 +807,7 @@
    "unit_id": "IV-U25",
    "gloss_zh": "使受傷/傷口",
    "example_en": "He cleaned the wound and put a bandage on it.",
-   "example_zh": "他清理了傷口並貼上了創可貼。",
+   "example_zh": "他清理了傷口並貼上了OK繃。",
    "n": 19
   },
   {
@@ -924,7 +924,7 @@
    "unit_id": "IV-U23",
    "gloss_zh": "癌症",
    "example_en": "She's undergoing treatment for breast cancer.",
-   "example_zh": "她正在接受乳腺癌治療。",
+   "example_zh": "她正在接受乳癌治療。",
    "n": 9
   },
   {
@@ -1026,7 +1026,7 @@
    "word": "flu",
    "pos": "n.",
    "unit_id": "IV-U23",
-   "gloss_zh": "流行性感冒",
+   "gloss_zh": "流行感冒",
    "example_en": "He caught the flu and had to stay in bed for a week.",
    "example_zh": "他感染了流感，不得不臥床一個星期。",
    "n": 23
@@ -1106,7 +1106,7 @@
    "unit_id": "IV-U22",
    "gloss_zh": "鄰居",
    "example_en": "Our neighbors are having a barbecue.",
-   "example_zh": "我們的鄰居正在舉行燒烤。",
+   "example_zh": "我們的鄰居正在舉行烤肉。",
    "n": 2
   },
   {
@@ -1119,7 +1119,7 @@
    "unit_id": "IV-U21",
    "gloss_zh": "當地居民",
    "example_en": "The locals are friendly to tourists.",
-   "example_zh": "當地人對遊客很友好。",
+   "example_zh": "當地人對遊客很友善。",
    "n": 24
   },
   {
@@ -1403,7 +1403,7 @@
    "word": "voice",
    "pos": "n.",
    "unit_id": "IV-U25",
-   "gloss_zh": "聲音;嗓子",
+   "gloss_zh": "聲音;喉嚨",
    "example_en": "She recognized his voice on the phone.",
    "example_zh": "她在電話中認出了他的聲音。",
    "n": 15
@@ -1535,7 +1535,7 @@
    "unit_id": "IV-U23",
    "gloss_zh": "理髮",
    "example_en": "He needed a haircut because his hair was getting too long.",
-   "example_zh": "他需要理髮，因為頭發變得太長了。",
+   "example_zh": "他需要理髮，因為頭髮變得太長了。",
    "n": 26
   },
   {
@@ -1639,7 +1639,7 @@
    "unit_id": "IV-U25",
    "gloss_zh": "拇指",
    "example_en": "She sucked her thumb when she was nervous.",
-   "example_zh": "她緊張時吮吸她的拇指。",
+   "example_zh": "她緊張時吸吮她的拇指。",
    "n": 7
   },
   {
@@ -1769,7 +1769,7 @@
    "unit_id": "IV-U24",
    "gloss_zh": "超(過)重的",
    "example_en": "He's been struggling with being over-weight for years.",
-   "example_zh": "多年來，他一直在與超重做鬥爭。",
+   "example_zh": "多年來，他一直在與體重過重做鬥爭。",
    "n": 13
   },
   {
@@ -1808,7 +1808,7 @@
    "unit_id": "IV-U25",
    "gloss_zh": "瘦的",
    "example_en": "She's thin as a rail and struggles to gain weight.",
-   "example_zh": "她瘦得跟條兒一樣，努力增重。",
+   "example_zh": "她瘦得像竹竿，努力增重。",
    "n": 5
   },
   {
@@ -1821,7 +1821,7 @@
    "unit_id": "IV-U24",
    "gloss_zh": "纖細的;苗條的",
    "example_en": "He's been working out to stay slim and fit.",
-   "example_zh": "他一直在鍛煉保持苗條和健康。",
+   "example_zh": "他一直在鍛鍊保持苗條和健康。",
    "n": 26
   },
   {
@@ -1847,7 +1847,7 @@
    "unit_id": "IV-U23",
    "gloss_zh": "圓胖的",
    "example_en": "The chubby baby giggled as he played with his toys.",
-   "example_zh": "肉呼呼的嬰兒在玩玩具時咯咯地笑。",
+   "example_zh": "圓滾滾的嬰兒在玩玩具時咯咯地笑。",
    "n": 11
   },
   {
@@ -1990,7 +1990,7 @@
    "unit_id": "IV-U24",
    "gloss_zh": "疼痛的",
    "example_en": "She had a sore throat and couldn't speak.",
-   "example_zh": "她嗓子疼，說不出話來。",
+   "example_zh": "她喉嚨痛，說不出話來。",
    "n": 28
   },
   {
@@ -2042,7 +2042,7 @@
    "unit_id": "IV-U25",
    "gloss_zh": "牙痛",
    "example_en": "She had a terrible toothache and needed painkillers.",
-   "example_zh": "她牙疼得厲害，需要止痛藥。",
+   "example_zh": "她牙痛得厲害，需要止痛藥。",
    "n": 12
   },
   {
@@ -2107,7 +2107,7 @@
    "unit_id": "IV-U21",
    "gloss_zh": "夫人;太太",
    "example_en": "Mrs. Johnson is a teacher at the school.",
-   "example_zh": "約翰遜女士是這所學校的老師。",
+   "example_zh": "約翰遜太太是這所學校的老師。",
    "n": 34
   },
   {
@@ -2261,7 +2261,7 @@
    "word": "guy",
    "pos": "n.",
    "unit_id": "IV-U21",
-   "gloss_zh": "傢夥;人(口語)",
+   "gloss_zh": "傢伙;人(口語)",
    "example_en": "He's a nice guy once you get to know him.",
    "example_zh": "一旦你了解他，他是一個很好的人。",
    "n": 13
@@ -2471,7 +2471,7 @@
    "n": 13,
    "word": "guy",
    "pos": "n.",
-   "gloss_zh": "傢夥;人(口語)",
+   "gloss_zh": "傢伙;人(口語)",
    "example_en": "He's a nice guy once you get to know him.",
    "example_zh": "一旦你了解他，他是一個很好的人。",
    "used": true
@@ -2483,7 +2483,7 @@
    "pos": "n.",
    "gloss_zh": "英雄",
    "example_en": "The firefighter was hailed as a hero.",
-   "example_zh": "消防員被譽為英雄。",
+   "example_zh": "消防隊員被譽為英雄。",
    "used": true
   },
   {
@@ -2583,7 +2583,7 @@
    "pos": "n.",
    "gloss_zh": "當地居民",
    "example_en": "The locals are friendly to tourists.",
-   "example_zh": "當地人對遊客很友好。",
+   "example_zh": "當地人對遊客很友善。",
    "used": true
   },
   {
@@ -2683,7 +2683,7 @@
    "pos": "n.",
    "gloss_zh": "夫人;太太",
    "example_en": "Mrs. Johnson is a teacher at the school.",
-   "example_zh": "約翰遜女士是這所學校的老師。",
+   "example_zh": "約翰遜太太是這所學校的老師。",
    "used": true
   },
   {
@@ -2713,7 +2713,7 @@
    "pos": "n.",
    "gloss_zh": "鄰居",
    "example_en": "Our neighbors are having a barbecue.",
-   "example_zh": "我們的鄰居正在舉行燒烤。",
+   "example_zh": "我們的鄰居正在舉行烤肉。",
    "used": true
   },
   {
@@ -2721,9 +2721,9 @@
    "n": 3,
    "word": "nephew",
    "pos": "n.",
-   "gloss_zh": "侄子;外甥",
+   "gloss_zh": "姪子;外甥",
    "example_en": "His nephew looks just like him.",
-   "example_zh": "他的侄子長得和他一樣。",
+   "example_zh": "他的姪子長得和他一樣。",
    "used": true
   },
   {
@@ -2731,9 +2731,9 @@
    "n": 4,
    "word": "niece",
    "pos": "n.",
-   "gloss_zh": "侄女;外甥女",
+   "gloss_zh": "姪女;外甥女",
    "example_en": "His niece wants to become a doctor.",
-   "example_zh": "他的侄女想成為一名醫生。",
+   "example_zh": "他的姪女想成為一名醫生。",
    "used": true
   },
   {
@@ -2923,7 +2923,7 @@
    "pos": "n.",
    "gloss_zh": "青少年",
    "example_en": "Many teenagers spend hours on social media.",
-   "example_zh": "許多青少年花費了許多時間在社交媒體上。",
+   "example_zh": "許多青少年花費了許多時間在社群媒體上。",
    "used": true
   },
   {
@@ -3073,7 +3073,7 @@
    "pos": "n.",
    "gloss_zh": "癌症",
    "example_en": "She's undergoing treatment for breast cancer.",
-   "example_zh": "她正在接受乳腺癌治療。",
+   "example_zh": "她正在接受乳癌治療。",
    "used": true
   },
   {
@@ -3093,7 +3093,7 @@
    "pos": "adj.",
    "gloss_zh": "圓胖的",
    "example_en": "The chubby baby giggled as he played with his toys.",
-   "example_zh": "肉呼呼的嬰兒在玩玩具時咯咯地笑。",
+   "example_zh": "圓滾滾的嬰兒在玩玩具時咯咯地笑。",
    "used": true
   },
   {
@@ -3211,7 +3211,7 @@
    "n": 23,
    "word": "flu",
    "pos": "n.",
-   "gloss_zh": "流行性感冒",
+   "gloss_zh": "流行感冒",
    "example_en": "He caught the flu and had to stay in bed for a week.",
    "example_zh": "他感染了流感，不得不臥床一個星期。",
    "used": true
@@ -3243,7 +3243,7 @@
    "pos": "n.",
    "gloss_zh": "理髮",
    "example_en": "He needed a haircut because his hair was getting too long.",
-   "example_zh": "他需要理髮，因為頭發變得太長了。",
+   "example_zh": "他需要理髮，因為頭髮變得太長了。",
    "used": true
   },
   {
@@ -3293,7 +3293,7 @@
    "pos": "adj.",
    "gloss_zh": "健康的",
    "example_en": "She leads a healthy lifestyle with regular exercise.",
-   "example_zh": "她過著健康的生活方式，定期鍛煉。",
+   "example_zh": "她過著健康的生活方式，定期鍛鍊。",
    "used": true
   },
   {
@@ -3473,7 +3473,7 @@
    "pos": "adj.",
    "gloss_zh": "超(過)重的",
    "example_en": "He's been struggling with being over-weight for years.",
-   "example_zh": "多年來，他一直在與超重做鬥爭。",
+   "example_zh": "多年來，他一直在與體重過重做鬥爭。",
    "used": true
   },
   {
@@ -3603,7 +3603,7 @@
    "pos": "adj.",
    "gloss_zh": "纖細的;苗條的",
    "example_en": "He's been working out to stay slim and fit.",
-   "example_zh": "他一直在鍛煉保持苗條和健康。",
+   "example_zh": "他一直在鍛鍊保持苗條和健康。",
    "used": true
   },
   {
@@ -3623,7 +3623,7 @@
    "pos": "adj.",
    "gloss_zh": "疼痛的",
    "example_en": "She had a sore throat and couldn't speak.",
-   "example_zh": "她嗓子疼，說不出話來。",
+   "example_zh": "她喉嚨痛，說不出話來。",
    "used": true
   },
   {
@@ -3733,7 +3733,7 @@
    "pos": "adj.",
    "gloss_zh": "瘦的",
    "example_en": "She's thin as a rail and struggles to gain weight.",
-   "example_zh": "她瘦得跟條兒一樣，努力增重。",
+   "example_zh": "她瘦得像竹竿，努力增重。",
    "used": true
   },
   {
@@ -3753,7 +3753,7 @@
    "pos": "n.",
    "gloss_zh": "拇指",
    "example_en": "She sucked her thumb when she was nervous.",
-   "example_zh": "她緊張時吮吸她的拇指。",
+   "example_zh": "她緊張時吸吮她的拇指。",
    "used": true
   },
   {
@@ -3803,7 +3803,7 @@
    "pos": "n.",
    "gloss_zh": "牙痛",
    "example_en": "She had a terrible toothache and needed painkillers.",
-   "example_zh": "她牙疼得厲害，需要止痛藥。",
+   "example_zh": "她牙痛得厲害，需要止痛藥。",
    "used": true
   },
   {
@@ -3831,7 +3831,7 @@
    "n": 15,
    "word": "voice",
    "pos": "n.",
-   "gloss_zh": "聲音;嗓子",
+   "gloss_zh": "聲音;喉嚨",
    "example_en": "She recognized his voice on the phone.",
    "example_zh": "她在電話中認出了他的聲音。",
    "used": true
@@ -3873,7 +3873,7 @@
    "pos": "v./n.",
    "gloss_zh": "使受傷/傷口",
    "example_en": "He cleaned the wound and put a bandage on it.",
-   "example_zh": "他清理了傷口並貼上了創可貼。",
+   "example_zh": "他清理了傷口並貼上了OK繃。",
    "used": true
   },
   {

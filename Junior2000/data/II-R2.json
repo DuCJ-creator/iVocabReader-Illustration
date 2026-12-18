@@ -36,7 +36,7 @@
    "sentences": [
     {
      "en": "Imagine preparing a meal with a pot of soup on the stove.",
-     "zh": "想像你正在準備一餐，爐灶上有一鍋湯。"
+     "zh": "想像你正在準備一餐，爐子上有一鍋湯。"
     },
     {
      "en": "You might add some pork or tofu for protein, along with potatoes, carrots, and a bowl of rice on the side.",
@@ -176,7 +176,7 @@
     },
     {
      "en": "Use a wok for stir-frying vegetables, or a teapot for brewing herbal tea.",
-     "zh": "用炒菜鍋炒蔬菜，或用茶壺泡花草茶。"
+     "zh": "用炒鍋炒蔬菜，或用茶壺泡花草茶。"
     },
     {
      "en": "A small saucer of soy sauce is handy for dipping vegetables.",
@@ -208,7 +208,7 @@
     },
     {
      "en": "Later, the family might spread a mat on the grass, share fruit from a net bag of oranges, and watch a small flag flutter above their picnic blanket.",
-     "zh": "之後，一家人可能會在草地上鋪一張草蓆，分享一網袋橘子裡的水果，看著野餐墊上方一面小旗子飄動。"
+     "zh": "之後，一家人可能會在草地上鋪一張草席，分享一網袋橘子裡的水果，看著野餐墊上方一面小旗子飄動。"
     },
     {
      "en": "When evening comes, a lantern or a flashlight can light the way home.",
@@ -363,9 +363,9 @@
    "word": "stove",
    "pos": "n.",
    "unit_id": "II-U7",
-   "gloss_zh": "爐灶",
+   "gloss_zh": "爐子",
    "example_en": "She cooked dinner on the gas stove.",
-   "example_zh": "她在煤氣爐上煮晚餐。",
+   "example_zh": "她在瓦斯爐上煮晚餐。",
    "n": 16
   },
   {
@@ -430,7 +430,7 @@
    "unit_id": "II-U7",
    "gloss_zh": "蒸;蒸氣",
    "example_en": "The pot began to steam on the stove.",
-   "example_zh": "鍋裡開始冒蒸汽了。",
+   "example_zh": "鍋裡開始冒蒸氣了。",
    "n": 15
   },
   {
@@ -560,7 +560,7 @@
    "unit_id": "II-U6",
    "gloss_zh": "披薩",
    "example_en": "She ordered a large pizza for the party.",
-   "example_zh": "她為派對點了一個大比薩。",
+   "example_zh": "她為派對點了一個大披薩。",
    "n": 9
   },
   {
@@ -612,7 +612,7 @@
    "unit_id": "II-U7",
    "gloss_zh": "糖",
    "example_en": "She added a spoonful of sugar to her tea.",
-   "example_zh": "她在茶裡加了一勺糖。",
+   "example_zh": "她在茶裡加了一匙糖。",
    "n": 19
   },
   {
@@ -636,7 +636,7 @@
    "word": "toast",
    "pos": "n.",
    "unit_id": "II-U8",
-   "gloss_zh": "吐司麵包",
+   "gloss_zh": "吐司",
    "example_en": "She made toast for breakfast.",
    "example_zh": "她做了烤麵包當早餐。",
    "n": 7
@@ -885,7 +885,7 @@
    "unit_id": "II-U8",
    "gloss_zh": "小費;尖端;秘訣",
    "example_en": "He left a generous tip for the waiter.",
-   "example_zh": "他給了侍者一筆慷慨的小費。",
+   "example_zh": "他給了服務生一筆慷慨的小費。",
    "n": 6
   },
   {
@@ -1000,9 +1000,9 @@
    "word": "wok",
    "pos": "n.",
    "unit_id": "II-U8",
-   "gloss_zh": "(帶把的中國)炒菜鍋",
+   "gloss_zh": "(帶把的中國)炒鍋",
    "example_en": "She stir-fried vegetables in the wok.",
-   "example_zh": "她在炒菜鍋裡炒蔬菜。",
+   "example_zh": "她在炒鍋裡炒蔬菜。",
    "n": 13
   },
   {
@@ -1093,7 +1093,7 @@
    "unit_id": "II-U9",
    "gloss_zh": "相簿;專輯",
    "example_en": "She keeps her photos in an album.",
-   "example_zh": "她把照片放在相冊裡。",
+   "example_zh": "她把照片放在相簿裡。",
    "n": 1
   },
   {
@@ -1117,7 +1117,7 @@
    "word": "mat",
    "pos": "n.",
    "unit_id": "II-U10",
-   "gloss_zh": "草蓆",
+   "gloss_zh": "草席",
    "example_en": "Please wipe your feet on the mat.",
    "example_zh": "請在地墊上擦擦你的腳。",
    "n": 8
@@ -1289,7 +1289,7 @@
    "pos": "n.",
    "gloss_zh": "披薩",
    "example_en": "She ordered a large pizza for the party.",
-   "example_zh": "她為派對點了一個大比薩。",
+   "example_zh": "她為派對點了一個大披薩。",
    "used": true
   },
   {
@@ -1529,7 +1529,7 @@
    "pos": "v./n.",
    "gloss_zh": "蒸;蒸氣",
    "example_en": "The pot began to steam on the stove.",
-   "example_zh": "鍋裡開始冒蒸汽了。",
+   "example_zh": "鍋裡開始冒蒸氣了。",
    "used": true
   },
   {
@@ -1537,9 +1537,9 @@
    "n": 16,
    "word": "stove",
    "pos": "n.",
-   "gloss_zh": "爐灶",
+   "gloss_zh": "爐子",
    "example_en": "She cooked dinner on the gas stove.",
-   "example_zh": "她在煤氣爐上煮晚餐。",
+   "example_zh": "她在瓦斯爐上煮晚餐。",
    "used": true
   },
   {
@@ -1569,7 +1569,7 @@
    "pos": "n.",
    "gloss_zh": "糖",
    "example_en": "She added a spoonful of sugar to her tea.",
-   "example_zh": "她在茶裡加了一勺糖。",
+   "example_zh": "她在茶裡加了一匙糖。",
    "used": true
   },
   {
@@ -1649,7 +1649,7 @@
    "pos": "n.",
    "gloss_zh": "小費;尖端;秘訣",
    "example_en": "He left a generous tip for the waiter.",
-   "example_zh": "他給了侍者一筆慷慨的小費。",
+   "example_zh": "他給了服務生一筆慷慨的小費。",
    "used": true
   },
   {
@@ -1657,7 +1657,7 @@
    "n": 7,
    "word": "toast",
    "pos": "n.",
-   "gloss_zh": "吐司麵包",
+   "gloss_zh": "吐司",
    "example_en": "She made toast for breakfast.",
    "example_zh": "她做了烤麵包當早餐。",
    "used": true
@@ -1717,9 +1717,9 @@
    "n": 13,
    "word": "wok",
    "pos": "n.",
-   "gloss_zh": "(帶把的中國)炒菜鍋",
+   "gloss_zh": "(帶把的中國)炒鍋",
    "example_en": "She stir-fried vegetables in the wok.",
-   "example_zh": "她在炒菜鍋裡炒蔬菜。",
+   "example_zh": "她在炒鍋裡炒蔬菜。",
    "used": true
   },
   {
@@ -1739,7 +1739,7 @@
    "pos": "n.",
    "gloss_zh": "相簿;專輯",
    "example_en": "She keeps her photos in an album.",
-   "example_zh": "她把照片放在相冊裡。",
+   "example_zh": "她把照片放在相簿裡。",
    "used": true
   },
   {
@@ -1937,7 +1937,7 @@
    "n": 8,
    "word": "mat",
    "pos": "n.",
-   "gloss_zh": "草蓆",
+   "gloss_zh": "草席",
    "example_en": "Please wipe your feet on the mat.",
    "example_zh": "請在地墊上擦擦你的腳。",
    "used": true
