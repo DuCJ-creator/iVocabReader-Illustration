@@ -6,7 +6,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "Grandpa's Old Yard",
   "titleZh": "爺爺的舊庭院",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 29
  },
  {
   "unit": 2,
@@ -14,7 +14,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Saturday Promise",
   "titleZh": "星期六的約定",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 28
  },
  {
   "unit": 3,
@@ -22,7 +22,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Yellow Kite",
   "titleZh": "黃色風箏",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 30
  },
  {
   "unit": 4,
@@ -30,7 +30,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Fall Day on the Mountain Farm",
   "titleZh": "秋日山上農場",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 29
  },
  {
   "unit": 5,
@@ -70,7 +70,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Restaurant Across the River",
   "titleZh": "河對岸的餐廳",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 29
  },
  {
   "unit": 10,
@@ -102,7 +102,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Hen at the End of the Lane",
   "titleZh": "巷子盡頭的母雞",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 30
  },
  {
   "unit": 14,
@@ -110,7 +110,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "Grandfather's Lake in May",
   "titleZh": "五月的爺爺的湖",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 28
  },
  {
   "unit": 15,
@@ -118,7 +118,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Engineer and the Lamp",
   "titleZh": "工程師與燈",
   "pageCount": 6,
-  "vocabCount": 31
+  "vocabCount": 30
  },
  {
   "unit": 16,
@@ -126,7 +126,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Museum Planet",
   "titleZh": "博物館的星球",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 17,
@@ -134,7 +134,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "Soup for the Visitor",
   "titleZh": "給訪客的湯",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 18,
@@ -150,7 +150,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Band Goes South",
   "titleZh": "樂團南下之旅",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 27
  },
  {
   "unit": 20,
@@ -158,7 +158,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Singer by the River",
   "titleZh": "河邊的歌手",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 28
  },
  {
   "unit": 21,
@@ -166,7 +166,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Play by the Old River",
   "titleZh": "老河邊的一齣戲",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 28
  },
  {
   "unit": 22,
@@ -174,7 +174,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Last Can on the Shelf",
   "titleZh": "架子上最後一個罐子",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 23,
@@ -190,7 +190,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Quiet Agreement",
   "titleZh": "一個安靜的約定",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 27
  },
  {
   "unit": 25,
@@ -198,7 +198,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Festival Judge",
   "titleZh": "慶典裡的法官",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 26,
@@ -214,7 +214,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Holiday at the Airport",
   "titleZh": "機場的假日",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 28,
@@ -222,7 +222,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Rabbit in the Middle",
   "titleZh": "中間的兔子",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 28
  },
  {
   "unit": 29,
@@ -230,7 +230,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Thousand Small Lights",
   "titleZh": "一千盞小燈",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 30,
@@ -238,7 +238,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Wise Old Square",
   "titleZh": "智慧的老廣場",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 31,
@@ -246,7 +246,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Boat Before the Storm",
   "titleZh": "暴風雨前的小船",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 32,
@@ -254,7 +254,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The River Camp",
   "titleZh": "河邊的露營",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 26
  },
  {
   "unit": 33,
@@ -262,7 +262,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The School Fair Dance",
   "titleZh": "學校園遊會的舞會",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 28
  },
  {
   "unit": 34,
@@ -270,7 +270,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Old Mine Town",
   "titleZh": "舊礦山小鎮",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 28
  },
  {
   "unit": 35,
@@ -278,7 +278,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Rainbow Pool Day",
   "titleZh": "彩虹泳池日",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 36,
@@ -286,7 +286,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Rainy Market Morning",
   "titleZh": "下雨的市場早晨",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 27
  },
  {
   "unit": 37,
@@ -294,7 +294,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "A Raise and a Rainy Taxi",
   "titleZh": "加薪與雨天的計程車",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 38,
@@ -310,7 +310,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Lake Hotel Drum",
   "titleZh": "湖邊旅館的鼓聲",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 27
  },
  {
   "unit": 40,
@@ -326,7 +326,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Bee Garden",
   "titleZh": "蜜蜂花園",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 42,
@@ -374,7 +374,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Pottery Shop on the Common",
   "titleZh": "公共草地邊的陶藝店",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 48,
@@ -390,7 +390,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "Morning at the Temple Town",
   "titleZh": "廟宇小鎮的早晨",
   "pageCount": 6,
-  "vocabCount": 30
+  "vocabCount": 29
  },
  {
   "unit": 50,
