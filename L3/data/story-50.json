@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,26 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 50,
   "code": "L3U50",
+  "title_en": "The Yearly Festival at the Harbor",
+  "title_zh": "海港年度慶典",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In the picturesque town of Oakridge, preparations were underway for the annual Festival of Champions. ",
-      "zh": "在風景如畫的橡樹嶺鎮，一年一度的冠軍慶典正在籌備中。"
+      "en": "Jia-Hao and his classmates met in the school cafeteria to plan Keelung's yearly harbor festival.",
+      "zh": "家豪和同學在學校自助餐廳開會，籌劃基隆的年度海港慶典。"
      },
      {
-      "en": "The festival was based on the town's current theory of unity and resilience. ",
-      "zh": "這個節慶以該鎮當前關於團結與韌性的理念為基礎。"
+      "en": "Ms. Lin asked them not to assume that last year's plan would work again without changes.",
+      "zh": "林老師請他們不要假定去年的計畫不加改變就能再次奏效。"
      },
      {
-      "en": "Each year the festival promised to be merry and filled with joy and celebration. ",
-      "zh": "每年的節慶都充滿歡樂、喜悅與慶祝氣氛。"
+      "en": "The familiar smell of braised pork rice drifted from the kitchen as they worked.",
+      "zh": "他們工作時，廚房飄來熟悉的滷肉飯香味。"
      },
      {
-      "en": "This year's festivities aimed to advertise the town's rich cultural heritage and persuade visitors to experience the unique charm of Oakridge.",
-      "zh": "今年的慶祝活動旨在宣傳該鎮豐富的文化遺產，並說服訪客親身體驗橡樹嶺的獨特魅力。"
+      "en": "Jia-Hao volunteered to edit the festival program and check every name twice.",
+      "zh": "家豪自願編輯慶典節目單，並把每個名字檢查兩遍。"
      }
     ]
    },
@@ -85,16 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "Even months before the event, the townspeople held biweekly meetings to smooth out the rough details of the upcoming festival. ",
-      "zh": "早在活動前幾個月，鎮民就每兩週開一次會，敲定慶典的粗略細節。"
+      "en": "In the school lobby, students stopped classmates to poll them about their favorite festival foods.",
+      "zh": "在學校大廳，學生攔下同學，調查他們最喜歡的慶典食物。"
      },
      {
-      "en": "During these meetings, all the minor details were meticulously inspected. ",
-      "zh": "在這些會議中，所有細微的細節都被仔細檢查。"
+      "en": "Jia-Hao began to hum the festival song while he counted the answers.",
+      "zh": "家豪一邊計算答案，一邊哼起慶典的歌曲。"
      },
      {
-      "en": "On the day of the festival, the grounds were bustling with activity.",
-      "zh": "慶典當天，場地裡熱鬧非凡。"
+      "en": "Through the glass doors, they could see the old tower that guarded the entrance to the harbor.",
+      "zh": "透過玻璃門，他們能看見守護海港入口的老塔。"
+     },
+     {
+      "en": "The results would help them rank the food stalls and give the best spots to local families.",
+      "zh": "調查結果將幫助他們為食物攤排名，並把最好的位置留給在地家庭。"
      }
     ]
    },
@@ -102,12 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "The streets were so busy that a cart got caught in traffic and was being closely trailed by a large group of people. ",
-      "zh": "街道非常擁擠，一輛推車陷在車陣中，身後緊跟著一大群人。"
+      "en": "The festival would include a history exhibit with a model missile from the old naval base.",
+      "zh": "慶典將包括一場歷史展覽，展出來自舊海軍基地的飛彈模型。"
      },
      {
-      "en": "Unfortunately, the cart's large wheels flung a lot of ash into the air from the dusty ground, making passers-by cough; one man gave a sudden choke.",
-      "zh": "不幸的是，推車的大輪子從塵土飛揚的地面揚起大量灰塵，讓路人咳嗽起來；一名男子突然嗆到了。"
+      "en": "Beside it, a greenhouse corner imitated a jungle with ferns and orchids from the mountains.",
+      "zh": "展覽旁邊，溫室的一角用來自山區的蕨類和蘭花模仿熱帶叢林。"
+     },
+     {
+      "en": "The corridor was dim in the early morning, so Jia-Hao switched on the lamps one by one.",
+      "zh": "清晨走廊光線昏暗，於是家豪一盞一盞打開燈。"
+     },
+     {
+      "en": "A baby in a stroller tried to crawl toward the bright orchids while her mother laughed.",
+      "zh": "嬰兒車裡的寶寶試著爬向鮮豔的蘭花，她的媽媽笑了起來。"
      }
     ]
    },
@@ -115,20 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "The cleaners responded to the situation quickly and soon dealt with it. ",
-      "zh": "清潔人員迅速應對，很快就處理好了。"
+      "en": "On festival morning, students worked together to scrub the harbor stage until it shone.",
+      "zh": "慶典當天早上，學生們一起用力擦洗海港舞台，直到它閃閃發亮。"
      },
      {
-      "en": "Inside, workers were setting up shiny decorations and giving instructions to ensure that all structures for the high-ropes event were stable. ",
-      "zh": "室內，工作人員正在布置閃亮的裝飾品，並下達指示，確保高空繩索活動的所有結構都穩固。"
+      "en": "Jia-Hao wore a navy vest over his white shirt so visitors could recognize the staff.",
+      "zh": "家豪在白襯衫外穿了一件深藍色背心，讓訪客能認出工作人員。"
      },
      {
-      "en": "Everything was safe and secure. ",
-      "zh": "一切都安全無虞。"
+      "en": "A grandmother sold sticky rice cakes that pulled into long strings when bitten.",
+      "zh": "一位阿嬤賣著黏黏的米糕，咬下去會拉出長長的絲。"
      },
      {
-      "en": "The hourly announcements kept everyone informed about the schedule of events, which included parades, concerts, and various competitions.",
-      "zh": "每小時的廣播讓大家隨時掌握活動行程，其中包括遊行、音樂會和各種比賽。"
+      "en": "She cut a slice of her bitter melon cake for Jia-Hao to taste.",
+      "zh": "她切了一片苦瓜糕給家豪品嚐。"
      }
     ]
    },
@@ -136,20 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "One of the highlights of the festival was the grand display of porcelain, showcasing the town's history and craftsmanship. ",
-      "zh": "節慶的亮點之一是盛大的瓷器展，展現該鎮的歷史與工藝。"
+      "en": "The cake tasted bitter at first, then sweet, and Jia-Hao asked for the recipe.",
+      "zh": "那塊糕一開始嚐起來苦苦的，後來變甜，家豪向阿嬤要了食譜。"
      },
      {
-      "en": "Delicate saucers and other porcelain pieces were arranged on tables made of oak, glistening in the sunlight. ",
-      "zh": "精緻的碟子和其他瓷器擺在橡木桌上，在陽光下閃閃發亮。"
+      "en": "When the dragon boats launched, the crowd began to roar with excitement.",
+      "zh": "龍舟下水時，人群開始興奮地吼叫。"
      },
      {
-      "en": "These pieces were a testament to the town's artistic legacy, attracting large groups of admirers to troop through the exhibit. ",
-      "zh": "這些作品是該鎮藝術遺產的見證，吸引大批欣賞者成群結隊參觀展覽。"
+      "en": "The swift boats cut through the harbor water, drums beating in perfect time.",
+      "zh": "快速的龍舟劃破海港的水面，鼓聲節奏完美一致。"
      },
      {
-      "en": "They all wanted to click their cameras and capture the moment, and to see the pieces in the flesh.",
-      "zh": "他們都想按下相機快門，捕捉這一刻，並親眼看看這些作品。"
+      "en": "Ms. Lin gave Jia-Hao a proud pat on the back when the first race ended safely.",
+      "zh": "第一場比賽安全結束時，林老師驕傲地輕拍家豪的背。"
      }
     ]
    },
@@ -157,605 +172,474 @@
     "page": 6,
     "sentences": [
      {
-      "en": "In a corner of the festival, a group of children watched eagerly as eggs began to hatch in a specially prepared enclosure for chicks. ",
-      "zh": "在節慶的一個角落，一群孩子熱切地看著蛋在專為小雞準備的圍欄裡開始孵化。"
+      "en": "Local businesses agreed to fund next year's festival after seeing the happy crowds.",
+      "zh": "在地商家看到快樂的人潮後，同意贊助明年的慶典。"
      },
      {
-      "en": "Special heat lamps needed to stay switched on to keep the baby birds warm. ",
-      "zh": "特殊的保溫燈必須保持開啟，讓小鳥保持溫暖。"
+      "en": "In the evening exhibit, students helped clothe the mannequins in traditional fishing costumes.",
+      "zh": "晚間展覽時，學生幫忙為人體模特兒穿上傳統漁民服裝。"
      },
      {
-      "en": "This activity, part of an educational exhibit, aimed to teach the children about the life cycle of birds. ",
-      "zh": "這項活動是教育展覽的一部分，旨在教導孩子們鳥類的生命週期。"
+      "en": "Lanterns lit the harbor, and every ship seemed to wear a necklace of gold.",
+      "zh": "燈籠照亮海港，每艘船彷彿都戴著一條金項鍊。"
      },
      {
-      "en": "The sight of new life emerging from the eggs was a heartwarming reminder of nature's wonders.",
-      "zh": "看到新生命從蛋裡誕生，是大自然奇蹟的溫馨提醒。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "Meanwhile, on the main stage, the town's champion storyteller recounted tales of bravery and sorrow from Oakridge's past. ",
-      "zh": "與此同時，在主舞台上，該鎮的冠軍說書人講述橡樹嶺過去勇敢與悲傷的故事。"
-     },
-     {
-      "en": "His words painted vivid pictures in the minds of the listeners, each story a blend of history and legend. ",
-      "zh": "他的話語在聽眾腦海中描繪出生動的畫面，每個故事都是歷史與傳說的融合。"
-     },
-     {
-      "en": "The audience was moved by his powerful definition of heroism and resilience, traits that defined the spirit of Oakridge.",
-      "zh": "觀眾被他對英雄氣概與韌性的有力詮釋所感動，這些特質定義了橡樹嶺的精神。"
-     }
-    ]
-   },
-   {
-    "page": 8,
-    "sentences": [
-     {
-      "en": "Another part of the festival was an exhibit on the town's agricultural achievements. ",
-      "zh": "節慶的另一部分是該鎮農業成就的展覽。"
-     },
-     {
-      "en": "Among the displays was a giant pumpkin weighing several kilograms, a symbol of the town's fertile land and hardworking farmers. ",
-      "zh": "展品中有一顆重達好幾公斤的巨型南瓜，象徵這片土地的肥沃與農民的勤奮。"
-     },
-     {
-      "en": "The exhibit also featured a demonstration on how to condition soil for optimal crop growth, providing valuable tips for aspiring gardeners.",
-      "zh": "展覽還示範如何調理土壤，以達到最佳的作物生長效果，為有抱負的園丁提供寶貴的建議。"
-     }
-    ]
-   },
-   {
-    "page": 9,
-    "sentences": [
-     {
-      "en": "As the sun set, the festival grounds were lit up with thousands of twinkling lights, creating a magical atmosphere. ",
-      "zh": "夕陽西下時，慶典場地被成千上萬閃爍的燈光照亮，營造出魔幻的氛圍。"
-     },
-     {
-      "en": "This year's champions in various competitions were announced and awarded trophies, their achievements celebrated with loud cheers and applause. ",
-      "zh": "今年各項比賽的冠軍被宣布並頒發獎盃，他們的成就受到熱烈的歡呼與掌聲慶祝。"
-     },
-     {
-      "en": "The town's mayor delivered a heartfelt speech, thanking everyone for their participation and support.",
-      "zh": "鎮長發表了一場真摯的演說，感謝大家的參與與支持。"
-     }
-    ]
-   },
-   {
-    "page": 10,
-    "sentences": [
-     {
-      "en": "Throughout the evening, the scent of delicious food occasioned a rush to the food stalls, where festival-goers who had been starving all afternoon bought and enjoyed many local snacks. ",
-      "zh": "整個晚上，美味食物的香氣引發人們湧向美食攤位，餓了一整個下午的慶典參加者在那裡買了並享用了許多當地小吃。"
-     },
-     {
-      "en": "People gathered around the stalls, sharing laughter and stories as they enjoyed their meals. ",
-      "zh": "人們聚集在攤位周圍，分享笑聲與故事，同時享用美食。"
-     },
-     {
-      "en": "The festival not only celebrated the town's history and achievements but also strengthened the bonds of community and friendship.",
-      "zh": "這個節慶不僅慶祝了該鎮的歷史與成就，也加強了社區與友誼的連結。"
+      "en": "Jia-Hao knew the festival belonged to the whole city, and that was its greatest strength.",
+      "zh": "家豪知道，這場慶典屬於整座城市，而那正是它最大的力量。"
      }
     ]
    }
   ],
-  "title_en": "The Merry Festival of Champions",
-  "title_zh": "歡樂的冠軍慶典",
-  "unit": 50,
   "vocabulary": [
    {
     "n": 1,
-    "word": "current",
-    "pos": "adj.",
-    "zh": "現行的",
-    "example_en": "The current situation requires immediate attention.",
-    "example_zh": "目前的情況需要立即引起注意。",
+    "word": "assume",
+    "pos": "v.",
+    "zh": "假定",
     "marks": [
      {
-      "form": "current",
-      "occurrence": 1,
       "page": 1,
       "sentence": 1,
-      "token": 7
+      "token": 6,
+      "form": "assume",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "Let's assume that the plan will be successful.",
+    "example_zh": "讓我們假設該計畫會成功。"
    },
    {
     "n": 2,
-    "word": "hourly",
+    "word": "bitter",
     "pos": "adj.",
-    "zh": "以鐘點計算的",
-    "example_en": "She is paid on an hourly basis for her work.",
-    "example_zh": "她的工作按小時計酬。",
+    "zh": "苦的；嚴酷的",
     "marks": [
      {
-      "form": "hourly",
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "bitter",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 3,
-      "token": 1
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The medicine had a bitter taste, but it helped with the cough.",
+    "example_zh": "這藥有苦味，但對止咳有幫助。"
    },
    {
     "n": 3,
-    "word": "merry",
-    "pos": "adj.",
-    "zh": "愉快的；興高采烈的",
-    "example_en": "They sang merry songs and spread joy during the festive season.",
-    "example_zh": "他們唱著歡快的歌曲，在佳節期間傳播歡樂。",
+    "word": "cafeteria",
+    "pos": "n.",
+    "zh": "自助餐廳",
     "marks": [
      {
-      "form": "merry",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 2,
-      "token": 7
+      "sentence": 0,
+      "token": 9,
+      "form": "cafeteria",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The students gathered in the school cafeteria for lunch.",
+    "example_zh": "學生們聚集在學校食堂吃午飯。"
    },
    {
     "n": 4,
-    "word": "minor",
-    "pos": "adj.",
-    "zh": "較小的；較次要的",
-    "example_en": "He just underwent a minor surgery.",
-    "example_zh": "他剛做了一個小手術。",
+    "word": "clothe",
+    "pos": "v.",
+    "zh": "給……穿衣；為……提供衣服",
     "marks": [
      {
-      "form": "minor",
-      "occurrence": 1,
-      "page": 2,
+      "page": 6,
       "sentence": 1,
-      "token": 5
+      "token": 6,
+      "form": "clothe",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She decided to clothe herself in a stunning black dress for the party.",
+    "example_zh": "她決定穿上一件迷人的黑色洋裝參加派對。"
    },
    {
     "n": 5,
-    "word": "shiny",
-    "pos": "adj.",
-    "zh": "晴朗的；有光澤的",
-    "example_en": "Her shiny dress caught everyone's attention at the party.",
-    "example_zh": "她閃亮的裙子在聚會上引起了所有人的注意。",
+    "word": "crawl",
+    "pos": "v.",
+    "zh": "爬行；蠕動",
     "marks": [
      {
-      "form": "shiny",
+      "page": 3,
+      "sentence": 3,
+      "token": 7,
+      "form": "crawl",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 5
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The baby started to crawl and explore the room.",
+    "example_zh": "嬰兒開始爬行並探索房間。"
    },
    {
     "n": 6,
-    "word": "stable",
+    "word": "dim",
     "pos": "adj.",
-    "zh": "穩定的；牢固的",
-    "example_en": "The stable structure stood strong against the strong winds.",
-    "example_zh": "穩定的結構在強風中屹立不倒。",
+    "zh": "微暗的；暗淡的",
     "marks": [
      {
-      "form": "stable",
+      "page": 3,
+      "sentence": 2,
+      "token": 3,
+      "form": "dim",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 20
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The dim lighting in the room created a cozy atmosphere.",
+    "example_zh": "房間裡昏暗的燈光營造出溫馨的氛圍。"
    },
    {
     "n": 7,
-    "word": "advertise",
+    "word": "edit",
     "pos": "v.",
-    "zh": "為……做廣告；公布",
-    "example_en": "They decided to advertise their new product on television.",
-    "example_zh": "他們決定在電視上為他們的新產品做廣告。",
+    "zh": "編輯；校訂",
     "marks": [
      {
-      "form": "advertise",
-      "occurrence": 1,
       "page": 1,
       "sentence": 3,
-      "token": 5
+      "token": 4,
+      "form": "edit",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She had to edit her essay to improve its clarity and structure.",
+    "example_zh": "她不得不編輯她的文章以提高其清晰度和結構。"
    },
    {
     "n": 8,
-    "word": "click",
-    "pos": "v.",
-    "zh": "發出卡嗒（或喀嚓）聲；點選",
-    "example_en": "He clicked on the link to open the website.",
-    "example_zh": "他點選連結開啟網站。",
+    "word": "familiar",
+    "pos": "adj.",
+    "zh": "熟悉的；常見的",
     "marks": [
      {
-      "form": "click",
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "familiar",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 3,
-      "token": 4
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The house had a familiar smell that reminded me of my childhood.",
+    "example_zh": "房子裡有一股熟悉的氣味，讓我想起了我的童年。"
    },
    {
     "n": 9,
-    "word": "condition",
+    "word": "fund",
     "pos": "v.",
-    "zh": "決定；為...的條件",
-    "example_en": "The rats had been conditioned to ring a bell when they wanted food.",
-    "example_zh": "老鼠已被訓練成想要食物時就按響鈴。",
+    "zh": "提供（事業；活動等的）資金",
     "marks": [
      {
-      "form": "condition",
+      "page": 6,
+      "sentence": 0,
+      "token": 4,
+      "form": "fund",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 2,
-      "token": 9
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "They decided to fund the project with their own money.",
+    "example_zh": "他們決定用自己的錢資助這個專案。"
    },
    {
     "n": 10,
-    "word": "hatch",
-    "pos": "v.",
-    "zh": "孵出",
-    "example_en": "The bird sat on its nest, waiting for the eggs to hatch.",
-    "example_zh": "小鳥坐在窩裡，等待雞蛋孵化。",
+    "word": "harbor",
+    "pos": "n.",
+    "zh": "港灣；海港（美式拼字）",
     "marks": [
      {
-      "form": "hatch",
+      "page": 2,
+      "sentence": 2,
+      "token": 16,
+      "form": "harbor",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 0,
-      "token": 16
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The harbor was filled with boats and ships from around the world.",
+    "example_zh": "港口停滿了來自世界各地的船隻。"
    },
    {
     "n": 11,
-    "word": "inspect",
+    "word": "hum",
     "pos": "v.",
-    "zh": "檢查；審查",
-    "example_en": "The teacher walked around inspecting their homework.",
-    "example_zh": "老師巡視著他們的作業。",
+    "zh": "哼曲子",
     "marks": [
      {
-      "form": "inspected",
-      "occurrence": 1,
       "page": 2,
       "sentence": 1,
-      "token": 9
+      "token": 4,
+      "form": "hum",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He hummed a catchy tune as he worked.",
+    "example_zh": "他邊工作邊哼著朗朗上口的曲子。"
    },
    {
     "n": 12,
-    "word": "occasion",
-    "pos": "v.",
-    "zh": "引起；惹起",
-    "example_en": "The flight delay was occasioned by the need for a further security check.",
-    "example_zh": "航班延誤是由於需要進一步安全檢查造成的。",
+    "word": "jungle",
+    "pos": "n.",
+    "zh": "（熱帶）叢林；密林",
     "marks": [
      {
-      "form": "occasioned",
+      "page": 3,
+      "sentence": 1,
+      "token": 7,
+      "form": "jungle",
       "occurrence": 1,
-      "page": 10,
-      "sentence": 0,
-      "token": 8
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The explorers ventured deep into the jungle.",
+    "example_zh": "探險家們冒險深入叢林。"
    },
    {
     "n": 13,
-    "word": "persuade",
-    "pos": "v.",
-    "zh": "說服；勸服",
-    "example_en": "She tried to persuade her parents to let her go on the trip.",
-    "example_zh": "她試圖說服她的父母讓她去旅行。",
+    "word": "lobby",
+    "pos": "n.",
+    "zh": "大廳；門廊",
     "marks": [
      {
-      "form": "persuade",
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "lobby",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 12
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They waited in the hotel lobby for their friends to arrive.",
+    "example_zh": "他們在飯店大廳等朋友到來。"
    },
    {
     "n": 14,
-    "word": "respond",
-    "pos": "v.",
-    "zh": "作答；回答",
-    "example_en": "He promptly responded to the email within an hour.",
-    "example_zh": "他在一小時內迅速回覆了郵件。",
+    "word": "missile",
+    "pos": "n.",
+    "zh": "飛彈",
     "marks": [
      {
-      "form": "responded",
-      "occurrence": 1,
-      "page": 4,
+      "page": 3,
       "sentence": 0,
-      "token": 2
+      "token": 10,
+      "form": "missile",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The missile was launched into the sky with precision.",
+    "example_zh": "飛彈被精確地發射到天空。"
    },
    {
     "n": 15,
-    "word": "smooth",
-    "pos": "v.",
-    "zh": "使光滑/平坦",
-    "example_en": "These negotiations are intended to smooth the path to a peace treaty.",
-    "example_zh": "這些談判旨在為和平條約鋪平道路。",
+    "word": "pat",
+    "pos": "n.",
+    "zh": "輕拍",
     "marks": [
      {
-      "form": "smooth",
+      "page": 5,
+      "sentence": 3,
+      "token": 7,
+      "form": "pat",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 11
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She gave him a friendly pat on the back.",
+    "example_zh": "她友善地拍了拍他的背。"
    },
    {
     "n": 16,
-    "word": "starve",
+    "word": "poll",
     "pos": "v.",
-    "zh": "餓死；餓壞了；渴望",
-    "example_en": "They starved for days in the wilderness without any food.",
-    "example_zh": "他們在曠野裡餓了好幾天，沒有任何食物。",
+    "zh": "對……進行民意測驗",
     "marks": [
      {
-      "form": "starving",
-      "occurrence": 1,
-      "page": 10,
+      "page": 2,
       "sentence": 0,
-      "token": 20
+      "token": 8,
+      "form": "poll",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The research team decided to poll the participants to gather their opinions on the proposed changes.",
+    "example_zh": "研究團隊決定對參與者做民意調查，了解他們對提議變更的看法。"
    },
    {
     "n": 17,
-    "word": "switch",
+    "word": "rank",
     "pos": "v.",
-    "zh": "使轉換；為……轉接（電話）",
-    "example_en": "He switched off the lights before leaving the room.",
-    "example_zh": "離開房間前，他關掉了燈。",
+    "zh": "把…分等；把…評級",
     "marks": [
      {
-      "form": "switched",
+      "page": 2,
+      "sentence": 3,
+      "token": 5,
+      "form": "rank",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 1,
-      "token": 6
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The tasks have been ranked in order of difficulty.",
+    "example_zh": "這些任務已按難度順序排列。"
    },
    {
     "n": 18,
-    "word": "trail",
+    "word": "roar",
     "pos": "v.",
-    "zh": "拖；曳",
-    "example_en": "The bride's dress trailed behind her.",
-    "example_zh": "新娘的禮服拖在身後。",
+    "zh": "吼叫；大聲叫喊；狂笑",
     "marks": [
      {
-      "form": "trailed",
+      "page": 5,
+      "sentence": 1,
+      "token": 9,
+      "form": "roar",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 16
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The lion roared loudly to assert its dominance in the wild.",
+    "example_zh": "獅子大聲咆哮，以表明它在野外的統治地位。"
    },
    {
     "n": 19,
-    "word": "troop",
+    "word": "scrub",
     "pos": "v.",
-    "zh": "群集；集合",
-    "example_en": "After lunch we all trooped down to the beach.",
-    "example_zh": "午飯後，我們全都成群結隊地來到海灘。",
+    "zh": "用力擦洗；揉",
     "marks": [
      {
-      "form": "troop",
+      "page": 4,
+      "sentence": 0,
+      "token": 7,
+      "form": "scrub",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 2,
-      "token": 16
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She scrubbed the floors until they were spotless.",
+    "example_zh": "她擦洗地板，直到它們一塵不染。"
    },
    {
     "n": 20,
-    "word": "ash",
+    "word": "slice",
     "pos": "n.",
-    "zh": "灰",
-    "example_en": "The volcano erupted and covered the surroundings with ash.",
-    "example_zh": "火山噴發，火山灰覆蓋了周圍。",
+    "zh": "薄片",
     "marks": [
      {
-      "form": "ash",
+      "page": 4,
+      "sentence": 3,
+      "token": 3,
+      "form": "slice",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She cut a slice of cake to share with her friends.",
+    "example_zh": "她切了一塊蛋糕和她的朋友們分享。"
    },
    {
     "n": 21,
-    "word": "champion",
-    "pos": "n.",
-    "zh": "優勝者；冠軍",
-    "example_en": "He emerged as the champion in the tennis tournament.",
-    "example_zh": "他成為網球錦標賽的冠軍。",
+    "word": "sticky",
+    "pos": "adj.",
+    "zh": "黏的；塗有黏膠物質的；泥濘的",
     "marks": [
      {
-      "form": "Champions",
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "sticky",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 14
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The candy was sticky and got stuck to his fingers.",
+    "example_zh": "糖果很黏，黏在了他的手指上。"
    },
    {
     "n": 22,
-    "word": "choke",
-    "pos": "n.",
-    "zh": "窒息；噎",
-    "example_en": "He had a sudden choke and struggled to catch his breath.",
-    "example_zh": "他突然噎住，艱難地喘口氣。",
+    "word": "swift",
+    "pos": "adj.",
+    "zh": "快速的；快捷的",
     "marks": [
      {
-      "form": "choke",
+      "page": 5,
+      "sentence": 2,
+      "token": 1,
+      "form": "swift",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 25
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "He moved with swift and agile movements.",
+    "example_zh": "他的動作快速而敏捷。"
    },
    {
     "n": 23,
-    "word": "definition",
+    "word": "tower",
     "pos": "n.",
-    "zh": "定義；釋義",
-    "example_en": "The dictionary provides the definition of unfamiliar words.",
-    "example_zh": "字典提供了生字的定義。",
+    "zh": "塔",
     "marks": [
      {
-      "form": "definition",
-      "occurrence": 1,
-      "page": 7,
+      "page": 2,
       "sentence": 2,
-      "token": 7
+      "token": 9,
+      "form": "tower",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The tall tower stood as a landmark in the city skyline.",
+    "example_zh": "這座高塔矗立在城市天際線上，成為地標。"
    },
    {
     "n": 24,
-    "word": "flesh",
+    "word": "vest",
     "pos": "n.",
-    "zh": "肉；肌肉",
-    "example_en": "The knife cut through the flesh of the fruit easily.",
-    "example_zh": "刀子輕而易舉地切開了果肉。",
+    "zh": "背心",
     "marks": [
      {
-      "form": "flesh",
+      "page": 4,
+      "sentence": 1,
+      "token": 5,
+      "form": "vest",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 3,
-      "token": 18
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He wore a vest to keep warm in the chilly weather.",
+    "example_zh": "他穿了一件背心以在寒冷的天氣裡保暖。"
    },
    {
     "n": 25,
-    "word": "kilogram",
-    "pos": "n.",
-    "zh": "公斤",
-    "example_en": "She weighed the object and found it to be one kilogram.",
-    "example_zh": "她稱了重物體，發現它是一公斤。",
+    "word": "yearly",
+    "pos": "adj.",
+    "zh": "每年的；按年的",
     "marks": [
      {
-      "form": "kilograms",
-      "occurrence": 1,
-      "page": 8,
-      "sentence": 1,
-      "token": 9
-     }
-    ]
-   },
-   {
-    "n": 26,
-    "word": "oak",
-    "pos": "n.",
-    "zh": "橡樹",
-    "example_en": "The table was made of sturdy oak.",
-    "example_zh": "這張桌子是用堅固的橡木製成的。",
-    "marks": [
-     {
-      "form": "oak",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 1,
-      "token": 12
-     }
-    ]
-   },
-   {
-    "n": 27,
-    "word": "porcelain",
-    "pos": "n.",
-    "zh": "瓷；（總稱）瓷器",
-    "example_en": "She placed the delicate cup, made of porcelain, on the saucer.",
-    "example_zh": "她將精緻的瓷杯放在茶托上。",
-    "marks": [
-     {
-      "form": "porcelain",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 0,
-      "token": 12
-     }
-    ]
-   },
-   {
-    "n": 28,
-    "word": "saucer",
-    "pos": "n.",
-    "zh": "淺碟；茶托",
-    "example_en": "She carefully placed the delicate teacup on the saucer.",
-    "example_zh": "她小心翼翼地將精緻的茶杯放在茶托上。",
-    "marks": [
-     {
-      "form": "saucers",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 1,
-      "token": 1
-     }
-    ]
-   },
-   {
-    "n": 29,
-    "word": "sorrow",
-    "pos": "n.",
-    "zh": "悲痛；悲哀；悲傷；憂傷",
-    "example_en": "He expressed his sorrow over the loss of a loved one.",
-    "example_zh": "他表達了對失去親人的悲痛。",
-    "marks": [
-     {
-      "form": "sorrow",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 0,
-      "token": 14
-     }
-    ]
-   },
-   {
-    "n": 30,
-    "word": "theory",
-    "pos": "n.",
-    "zh": "學說；論說",
-    "example_en": "They discussed the theory behind the scientific concept.",
-    "example_zh": "他們討論了科學概念背後的理論。",
-    "marks": [
-     {
-      "form": "theory",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 1,
-      "token": 8
+      "sentence": 0,
+      "token": 13,
+      "form": "yearly",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "She received a yearly bonus as part of her employment contract.",
+    "example_zh": "作為僱傭合約的一部分，她每年都會收到一筆獎金。"
    }
   ]
  }
