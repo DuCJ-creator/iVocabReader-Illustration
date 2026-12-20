@@ -105,7 +105,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Gathering at the Old House",
   "titleZh": "老屋裡的聚會",
   "pageCount": 6,
-  "vocabCount": 28,
+  "vocabCount": 27,
   "available": true
  },
  {
