@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,18 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 37,
   "code": "L3U37",
+  "title_en": "A Vote and a Garden",
+  "title_zh": "一次投票，一座菜園",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "The annual science fair at Riverside High drew students and families from all around the county to celebrate science together.",
-      "zh": "河畔高中一年一度的科學展覽會吸引了全郡各地的學生和家庭，一起來慶祝科學。"
+      "en": "For the student council election, Hsuan-Yu believed democracy began with listening, not slogans.",
+      "zh": "為了學生會選舉，宣妤相信民主始於傾聽，而不是口號。"
      },
      {
-      "en": "This year, the theme was “Scientific Discoveries and Their Impact,” which exemplified the role education played in the cultural beliefs of the people of the county.",
-      "zh": "今年的主題是「科學發現及其影響」，展現了教育在該郡居民文化信念中所扮演的角色。"
+      "en": "Her class conducted a survey about lunch, club time, and the crowded bicycle shed.",
+      "zh": "她的班級進行了一項調查，內容關於午餐、社團時間和擁擠的腳踏車棚。"
+     },
+     {
+      "en": "The results showed the necessity of shade, drinking water, and a quiet place to rest.",
+      "zh": "結果顯示，遮蔭、飲水和安靜的休息場所都是必需的。"
+     },
+     {
+      "en": "Hsuan-Yu promised honesty about money, even when the truth made her plan less popular.",
+      "zh": "宣妤承諾在金錢上保持誠實，即使真相讓她的計畫較不受歡迎。"
      }
     ]
    },
@@ -77,8 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "The school’s governor, Mr. Thompson, opened the event with a speech through the loudspeaker, highlighting the importance of scientific innovation.",
-      "zh": "學校的校董湯普森先生透過擴音器致詞，為活動揭開序幕，強調科學創新的重要性。"
+      "en": "Her rival, a boy with an expressive face and a wide grin, promised a festival every month.",
+      "zh": "她的對手是個表情豐富、笑容燦爛的男孩，他承諾每個月辦一場節慶。"
+     },
+     {
+      "en": "Hsuan-Yu clenched her jaw, but she answered questions calmly and thanked him.",
+      "zh": "宣妤咬緊下顎，但她平靜地回答問題，並向他道謝。"
+     },
+     {
+      "en": "Some students feared a panic over exam pressure, so she proposed a quiet room where they could take a mental break.",
+      "zh": "有些學生害怕考試壓力引發恐慌，所以她提議設置一間安靜的教室，讓他們能放鬆心情休息一下。"
+     },
+     {
+      "en": "She did not pity anxious classmates; she asked what support would actually help them.",
+      "zh": "她不憐憫焦慮的同學；她問什麼樣的支持才能真正幫助他們。"
      }
     ]
    },
@@ -86,8 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "As the students wandered through the exhibits, they came across a greenhouse, where the biology club showcased its project on the impact of pollution on plant growth.",
-      "zh": "學生們在展覽間漫步時，來到一座溫室，生物社在那裡展示他們關於污染對植物生長影響的專題。"
+      "en": "Hsuan-Yu reserved the hall for a forum on Friday afternoon and invited every class.",
+      "zh": "宣妤預訂了星期五下午的禮堂舉辦論壇，並邀請每個班級參加。"
+     },
+     {
+      "en": "Volunteers staffed the doors, handed out programs, and kept the aisles clear.",
+      "zh": "志工在門口配備就位，發放節目表，並保持走道暢通。"
+     },
+     {
+      "en": "Hsuan-Yu sipped water, looked at the audience, and began without reading her notes.",
+      "zh": "宣妤啜了一口水，看著聽眾，不看筆記就開始演講。"
+     },
+     {
+      "en": "She said good fortune was not luck alone, but preparation meeting a fair chance.",
+      "zh": "她說，好運不只是運氣，而是準備遇上公平的機會。"
      }
     ]
    },
@@ -95,8 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "They demonstrated how polluting the environment can stunt plant development, using mushrooms as a representative example.",
-      "zh": "他們以蘑菇為代表性的例子，示範污染環境如何阻礙植物發育。"
+      "en": "After the forum, the gardening club found the path to its shed blocked by a fallen branch beside an old beam.",
+      "zh": "論壇結束後，園藝社發現通往工具間的小路被一根倒下的樹枝擋住，旁邊有一根舊橫樑。"
+     },
+     {
+      "en": "They chopped the branch into pieces and scattered seeds in the newly cleared soil.",
+      "zh": "他們把樹枝砍成小段，並把種子撒在剛清理好的土壤裡。"
+     },
+     {
+      "en": "Rows of lettuce were growing in the shade, with cotton nearby for a science project.",
+      "zh": "一排排萵苣在遮蔭處生長，附近種著為了科學專題而種的棉花。"
+     },
+     {
+      "en": "A broken bulb in the shed was replaced before anyone stored tools there.",
+      "zh": "在任何人把工具放進工具間之前，裡面損壞的電燈泡先被換掉了。"
      }
     ]
    },
@@ -104,12 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "The exhibit was not only informative but also served as valuable proof of how human actions affect nature.",
-      "zh": "這項展覽不僅資訊豐富，也為人類行為如何影響大自然提供了寶貴的證據。"
+      "en": "Rain filled a barrel, so students pumped water into buckets for the dry beds.",
+      "zh": "雨水注滿了桶子，學生便把水抽進水桶，澆灌乾燥的菜畦。"
      },
      {
-      "en": "At the hands of humans, Mother Nature has been figuratively punched in the face, and, treated like a neglected stepchild, she suffers while our criminal acts of pollution go unchecked and unaddressed.",
-      "zh": "在人類的手中，大自然母親彷彿被打了一拳，又像被忽視的繼子女一樣受到對待；當我們污染的罪行未受制止、也未被正視時，她正默默受苦。"
+      "en": "The schedule was tight, and when a younger student wept from exhaustion, everyone paused.",
+      "zh": "行程很緊湊，當一位年紀較小的學生累得哭了起來，大家都停了下來。"
+     },
+     {
+      "en": "Hsuan-Yu sat beside her, apart from the noisy group, until her breathing slowed.",
+      "zh": "宣妤坐在她身旁，遠離喧鬧的人群，直到她的呼吸慢下來。"
+     },
+     {
+      "en": "Near the school pond, she reminded younger students never to swim alone, so no child would drown.",
+      "zh": "在學校池塘邊，她提醒年紀較小的學生絕不要獨自游泳，以免有孩子溺水。"
      }
     ]
    },
@@ -117,592 +172,492 @@
     "page": 6,
     "sentences": [
      {
-      "en": "Meanwhile, in another section of the fair, a group of students presented their project on the physics of motion.",
-      "zh": "同時，在展覽會的另一個區域，一群學生發表了他們關於運動物理學的專題。"
+      "en": "On election day, each class voted in turn, and teachers counted ballots in public.",
+      "zh": "選舉日當天，每個班級輪流投票，老師公開計票。"
      },
      {
-      "en": "They used a series of experiments to demonstrate how energy is transferred and transformed.",
-      "zh": "他們用一系列實驗來示範能量如何傳遞與轉換。"
+      "en": "Hsuan-Yu lost by twelve votes, but her rival adopted her plan for shade and rest.",
+      "zh": "宣妤以十二票之差落選，但她的對手採用了她的遮蔭與休息計畫。"
      },
      {
-      "en": "One particularly exciting demonstration involved a small spring-loaded tablet that, when pushed, would snap shut and leap into the air.",
-      "zh": "其中一項特別令人興奮的示範，是一塊小型彈簧平板，被推動時會啪地合上並躍入空中。"
+      "en": "He thanked her and asked her to lead the garden project with him.",
+      "zh": "他向她道謝，並請她和他一起帶領菜園計畫。"
      },
      {
-      "en": "The audience was captivated by the clear and dynamic presentation.",
-      "zh": "觀眾被這場清楚而生動的發表深深吸引。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "In a corner booth, a young scientist displayed a queer collection of objects, including a drowsy kitten cuddled in a cozy blanket.",
-      "zh": "在一個角落的攤位裡，一位年輕科學家展示了一組奇特的收藏，其中包括一隻裹在舒適毯子裡、昏昏欲睡的小貓。"
-     },
-     {
-      "en": "This exhibit highlighted a passion for animal care and emphasized the importance of treating all creatures with kindness.",
-      "zh": "這項展覽凸顯了對動物照護的熱情，並強調以善意對待所有生物的重要性。"
-     }
-    ]
-   },
-   {
-    "page": 8,
-    "sentences": [
-     {
-      "en": "On the opposite side was the cafeteria, where volunteers were busy preparing snacks.",
-      "zh": "對面是餐廳，志工們正忙著準備點心。"
-     },
-     {
-      "en": "Cupboards were filled with goodies like raisin cookies and other treats such as juice or punch, all ordered from the nearby motel.",
-      "zh": "櫥櫃裡裝滿了葡萄乾餅乾之類的好吃的，以及果汁或賓治酒等其他點心，全部都是從附近的汽車旅館訂來的。"
-     },
-     {
-      "en": "Some volunteers were peeling fruit, some were shaving ice, and others were squeezing lemons.",
-      "zh": "有些志工在削水果，有些在刨冰，還有些在擠檸檬。"
-     },
-     {
-      "en": "Occasionally, someone spilled a drink, but the mood was light and cheerful in general.",
-      "zh": "偶爾有人打翻飲料，但整體氣氛輕鬆愉快。"
-     }
-    ]
-   },
-   {
-    "page": 9,
-    "sentences": [
-     {
-      "en": "As the day wound down, the students gathered for the awards ceremony.",
-      "zh": "當這一天接近尾聲，學生們聚集參加頒獎典禮。"
-     },
-     {
-      "en": "The governor took the stage again, this time to congratulate the winners.",
-      "zh": "校董再次登上舞台，這次是為了祝賀得獎者。"
-     },
-     {
-      "en": "He cradled the trophy in his hands and credited the students for their strength and creativity.",
-      "zh": "他雙手捧著獎盃，並肯定學生們的力量與創意。"
-     },
-     {
-      "en": "He also made an important point about how today’s scientific curiosity could lead to tomorrow’s innovations.",
-      "zh": "他也提出了一個重要的觀點：今天的科學好奇心，可能帶來明天的創新。"
+      "en": "She smiled, knowing a unique idea can change a school even when its author does not win.",
+      "zh": "她微笑著，知道一個獨特的想法即使提出者沒有獲勝，也能改變一所學校。"
      }
     ]
    }
   ],
-  "title_en": "A Day at the Science Fair",
-  "title_zh": "科學展覽會的一天",
-  "unit": 37,
   "vocabulary": [
    {
     "n": 1,
-    "word": "criminal",
-    "pos": "adj.",
-    "zh": "犯罪的；犯法的；刑事的",
-    "example_en": "No criminal behavior is acceptable.",
-    "example_zh": "任何犯罪行為都不能接受。",
+    "word": "apart",
+    "pos": "adv.",
+    "zh": "分開地；相間隔地",
     "marks": [
      {
-      "form": "criminal",
-      "occurrence": 1,
       "page": 5,
-      "sentence": 1,
-      "token": 24
+      "sentence": 2,
+      "token": 5,
+      "form": "apart",
+      "occurrence": 1,
+      "pos": "adv."
      }
-    ]
+    ],
+    "example_en": "The vase fell and broke apart into several pieces.",
+    "example_zh": "花瓶掉了下來，摔成了好幾塊。"
    },
    {
     "n": 2,
-    "word": "cultural",
-    "pos": "adj.",
-    "zh": "文化的；人文的",
-    "example_en": "The cultural traditions of the region were celebrated during the festival.",
-    "example_zh": "該地區的文化傳統在節日期間得到了慶祝。",
+    "word": "beam",
+    "pos": "n.",
+    "zh": "橫樑；光束",
     "marks": [
      {
-      "form": "cultural",
+      "page": 4,
+      "sentence": 0,
+      "token": 20,
+      "form": "beam",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 18
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The beam of light illuminated the dark room.",
+    "example_zh": "光柱照亮了漆黑的房間。"
    },
    {
     "n": 3,
-    "word": "drowsy",
-    "pos": "adj.",
-    "zh": "昏昏欲睡的",
-    "example_en": "She felt drowsy after staying up late the previous night.",
-    "example_zh": "昨晚熬夜後，她感到昏昏欲睡。",
+    "word": "bulb",
+    "pos": "n.",
+    "zh": "電燈泡",
     "marks": [
      {
-      "form": "drowsy",
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "bulb",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 0,
-      "token": 15
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The light bulb in the room flickered before finally going out.",
+    "example_zh": "房間裡的燈泡閃爍了一下，終於熄滅了。"
    },
    {
     "n": 4,
-    "word": "opposite",
-    "pos": "adj.",
-    "zh": "相反的；對立的",
-    "example_en": "Answers can be found on the opposite page.",
-    "example_zh": "答案可以在對頁找到。",
+    "word": "chop",
+    "pos": "v.",
+    "zh": "砍；劈；斬",
     "marks": [
      {
-      "form": "opposite",
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "chopped",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 0,
-      "token": 2
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He used a sharp knife to chop the vegetables.",
+    "example_zh": "他用一把鋒利的刀切蔬菜。"
    },
    {
     "n": 5,
-    "word": "queer",
-    "pos": "adj.",
-    "zh": "古怪的；頭暈眼花的",
-    "example_en": "He expressed his queer sense of style through his unique fashion choices.",
-    "example_zh": "他透過獨特的穿搭展現古怪的風格。",
+    "word": "cotton",
+    "pos": "n.",
+    "zh": "棉花",
     "marks": [
      {
-      "form": "queer",
+      "page": 4,
+      "sentence": 2,
+      "token": 9,
+      "form": "cotton",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 0,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The soft fabric of the shirt was made from 100% cotton.",
+    "example_zh": "襯衫的柔軟布料由100%棉製成。"
    },
    {
     "n": 6,
-    "word": "representative",
-    "pos": "adj.",
-    "zh": "代表性的；典型的",
-    "example_en": "Is a questionnaire answered by 500 people truly representative of the population as a whole?",
-    "example_zh": "由五百人回答的問卷，真的能代表全體人口嗎？",
+    "word": "democracy",
+    "pos": "n.",
+    "zh": "民主",
     "marks": [
      {
-      "form": "representative",
-      "occurrence": 1,
-      "page": 4,
+      "page": 1,
       "sentence": 0,
-      "token": 14
+      "token": 8,
+      "form": "democracy",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They valued democracy and the principles it stood for.",
+    "example_zh": "他們重視民主及其所代表的原則。"
    },
    {
     "n": 7,
-    "word": "scientific",
-    "pos": "adj.",
-    "zh": "科學的",
-    "example_en": "The scientific community conducted experiments to test their hypotheses.",
-    "example_zh": "科學界進行了實驗來檢驗他們的假設。",
+    "word": "drown",
+    "pos": "v.",
+    "zh": "淹沒；溺水",
     "marks": [
      {
-      "form": "Scientific",
+      "page": 5,
+      "sentence": 3,
+      "token": 16,
+      "form": "drown",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 5
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He fell into the river and nearly drowned before being rescued.",
+    "example_zh": "他掉進河裡，差點溺水，後來才被救起。"
    },
    {
     "n": 8,
-    "word": "valuable",
+    "word": "expressive",
     "pos": "adj.",
-    "zh": "有價值的",
-    "example_en": "The antique vase was valuable and sought after by collectors.",
-    "example_zh": "古董花瓶價值連城，深受收藏家追捧。",
+    "zh": "表達的；表情豐富的",
     "marks": [
      {
-      "form": "valuable",
-      "occurrence": 1,
-      "page": 5,
+      "page": 2,
       "sentence": 0,
-      "token": 10
+      "token": 6,
+      "form": "expressive",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "Her artwork was highly expressive, conveying a range of emotions.",
+    "example_zh": "她的作品極具表現力，傳達了一系列的情感。"
    },
    {
     "n": 9,
-    "word": "celebrate",
-    "pos": "v.",
-    "zh": "慶祝",
-    "example_en": "They gathered to celebrate their team's victory with cheers and applause.",
-    "example_zh": "他們齊聚一堂，用歡呼和掌聲慶祝自己球隊的勝利。",
+    "word": "fortune",
+    "pos": "n.",
+    "zh": "運氣；財產；財富；鉅款",
     "marks": [
      {
-      "form": "celebrate",
+      "page": 3,
+      "sentence": 3,
+      "token": 3,
+      "form": "fortune",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 17
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He considered himself lucky and believed in fortune.",
+    "example_zh": "他認為自己很幸運，相信運氣。"
    },
    {
     "n": 10,
-    "word": "cradle",
-    "pos": "v.",
-    "zh": "輕輕抱著",
-    "example_en": "The mother cradled her newborn baby in her arms.",
-    "example_zh": "母親將剛出生的嬰兒抱在懷裡。",
+    "word": "grin",
+    "pos": "n.",
+    "zh": "露齒的笑",
     "marks": [
      {
-      "form": "cradled",
+      "page": 2,
+      "sentence": 0,
+      "token": 11,
+      "form": "grin",
       "occurrence": 1,
-      "page": 9,
-      "sentence": 2,
-      "token": 1
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "His grin revealed his excitement and happiness.",
+    "example_zh": "他的笑容透露出他的興奮和幸福。"
    },
    {
     "n": 11,
-    "word": "credit",
-    "pos": "v.",
-    "zh": "把……記入貸方；把……歸功於",
-    "example_en": "I would like to credit my team for their hard work and dedication to this project.",
-    "example_zh": "我要把這份功勞歸於團隊，感謝他們的努力與付出。",
+    "word": "honesty",
+    "pos": "n.",
+    "zh": "誠實",
     "marks": [
      {
-      "form": "credited",
+      "page": 1,
+      "sentence": 3,
+      "token": 3,
+      "form": "honesty",
       "occurrence": 1,
-      "page": 9,
-      "sentence": 2,
-      "token": 8
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "Honesty is a virtue that should be valued.",
+    "example_zh": "誠實是一種美德，應該受到重視。"
    },
    {
     "n": 12,
-    "word": "leap",
-    "pos": "v.",
-    "zh": "跳；跳躍",
-    "example_en": "The athlete leaped over the hurdle with incredible agility.",
-    "example_zh": "這位運動員以令人難以置信的敏捷跳過了欄架。",
+    "word": "jaw",
+    "pos": "n.",
+    "zh": "頜；顎",
     "marks": [
      {
-      "form": "leap",
+      "page": 2,
+      "sentence": 1,
+      "token": 4,
+      "form": "jaw",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 16
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He clenched his jaw in frustration.",
+    "example_zh": "他沮喪地咬緊下巴。"
    },
    {
     "n": 13,
-    "word": "pollute",
-    "pos": "v.",
-    "zh": "污染",
-    "example_en": "Factories continue to pollute the environment.",
-    "example_zh": "工廠持續污染環境。",
+    "word": "lettuce",
+    "pos": "n.",
+    "zh": "萵苣；生菜",
     "marks": [
      {
-      "form": "polluting",
-      "occurrence": 1,
       "page": 4,
-      "sentence": 0,
-      "token": 3
+      "sentence": 2,
+      "token": 2,
+      "form": "lettuce",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He added fresh lettuce to his salad for a crisp texture.",
+    "example_zh": "他在沙拉中加入新鮮的萵苣，增添了酥脆的口感。"
    },
    {
     "n": 14,
-    "word": "punch",
-    "pos": "v.",
-    "zh": "用拳猛擊",
-    "example_en": "He punched the punching bag with all his strength to release his frustration.",
-    "example_zh": "他用盡全力擊打沙袋，以釋放他的挫敗感。",
+    "word": "mental",
+    "pos": "adj.",
+    "zh": "精神的；心理的",
     "marks": [
      {
-      "form": "punched",
+      "page": 2,
+      "sentence": 2,
+      "token": 19,
+      "form": "mental",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 1,
-      "token": 10
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "He had a sharp mental ability to solve complex problems.",
+    "example_zh": "他有敏銳的思考能力，能解決複雜的問題。"
    },
    {
     "n": 15,
-    "word": "shave",
-    "pos": "v.",
-    "zh": "刮（鬍子等）；修剪",
-    "example_en": "He used a sharp razor to shave his beard.",
-    "example_zh": "他用鋒利的剃刀刮鬍子。",
+    "word": "necessity",
+    "pos": "n.",
+    "zh": "必要條件；必需品",
     "marks": [
      {
-      "form": "shaving",
-      "occurrence": 1,
-      "page": 8,
+      "page": 1,
       "sentence": 2,
-      "token": 7
+      "token": 4,
+      "form": "necessity",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "Access to clean water is a necessity for human survival.",
+    "example_zh": "獲得乾淨的水是人類生存的必要條件。"
    },
    {
     "n": 16,
-    "word": "snap",
-    "pos": "v.",
-    "zh": "突然折斷；用快照拍攝",
-    "example_en": "The branch snapped under the weight of the snow.",
-    "example_zh": "樹枝在雪的重壓下折斷了。",
+    "word": "panic",
+    "pos": "n.",
+    "zh": "恐慌；驚慌",
     "marks": [
      {
-      "form": "snap",
-      "occurrence": 1,
-      "page": 6,
+      "page": 2,
       "sentence": 2,
-      "token": 13
+      "token": 4,
+      "form": "panic",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "Panic set in as they realized they were lost.",
+    "example_zh": "當他們意識到自己迷路時，恐慌開始了。"
    },
    {
     "n": 17,
-    "word": "spill",
+    "word": "pity",
     "pos": "v.",
-    "zh": "使溢出；使濺出；使散落",
-    "example_en": "Be careful not to spill your drink on the carpet.",
-    "example_zh": "小心不要把飲料灑在地毯上。",
+    "zh": "憐憫；同情",
     "marks": [
      {
-      "form": "spilled",
-      "occurrence": 1,
-      "page": 8,
+      "page": 2,
       "sentence": 3,
-      "token": 2
+      "token": 3,
+      "form": "pity",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "I couldn't help but pity the stray dog shivering in the cold rain.",
+    "example_zh": "我不禁憐憫這隻在冷雨中瑟瑟發抖的流浪狗。"
    },
    {
     "n": 18,
-    "word": "cupboard",
-    "pos": "n.",
-    "zh": "食櫥；碗櫃",
-    "example_en": "She stored her dishes and kitchen supplies in the cupboard.",
-    "example_zh": "她把碗碟和廚房用品放在櫥櫃裡。",
+    "word": "pump",
+    "pos": "v.",
+    "zh": "跳動；用幫浦輸送；打氣；抽送",
     "marks": [
      {
-      "form": "Cupboards",
+      "page": 5,
+      "sentence": 0,
+      "token": 6,
+      "form": "pumped",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 1,
-      "token": 0
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The mechanic needs to pump air into the bicycle tire before going for a ride.",
+    "example_zh": "技師需要在騎車前將空氣打入腳踏車輪胎。"
    },
    {
     "n": 19,
-    "word": "governor",
-    "pos": "n.",
-    "zh": "州長",
-    "example_en": "The governor addressed the crowd during the political rally.",
-    "example_zh": "州長在政治集會期間向人群發表講話。",
+    "word": "reserve",
+    "pos": "v.",
+    "zh": "儲備；儲存；保留",
     "marks": [
      {
-      "form": "governor",
-      "occurrence": 1,
-      "page": 2,
+      "page": 3,
       "sentence": 0,
-      "token": 2
+      "token": 2,
+      "form": "reserved",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "I would like to reserve a table for two at your restaurant for tonight.",
+    "example_zh": "我想在你們餐廳預訂今晚的兩人桌。"
    },
    {
     "n": 20,
-    "word": "greenhouse",
-    "pos": "n.",
-    "zh": "溫室；暖房",
-    "example_en": "The greenhouse provided an ideal environment for growing plants.",
-    "example_zh": "溫室為植物的生長提供了理想的環境。",
+    "word": "scatter",
+    "pos": "v.",
+    "zh": "使分散；使潰散",
     "marks": [
      {
-      "form": "greenhouse",
+      "page": 4,
+      "sentence": 1,
+      "token": 7,
+      "form": "scattered",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 11
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The wind caused the leaves to scatter across the yard.",
+    "example_zh": "風吹得樹葉散落在院子裡。"
    },
    {
     "n": 21,
-    "word": "loudspeaker",
-    "pos": "n.",
-    "zh": "喇叭；擴音器；喇叭",
-    "example_en": "The loudspeaker projected the sound across the entire stadium.",
-    "example_zh": "擴音器把聲音傳遍整個體育場。",
+    "word": "sip",
+    "pos": "v.",
+    "zh": "啜飲",
     "marks": [
      {
-      "form": "loudspeaker",
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "sipped",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 13
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She sat by the window and slowly sipped her hot tea, enjoying its warmth and flavor.",
+    "example_zh": "她坐在窗邊，慢慢地喝著熱茶，享受著它的溫暖和味道。"
    },
    {
     "n": 22,
-    "word": "mood",
-    "pos": "n.",
-    "zh": "心情；心境；情緒",
-    "example_en": "She was in a cheerful mood and greeted everyone with a smile.",
-    "example_zh": "她心情開朗，微笑著和大家打招呼。",
+    "word": "staff",
+    "pos": "v.",
+    "zh": "給…配備職員",
     "marks": [
      {
-      "form": "mood",
+      "page": 3,
+      "sentence": 1,
+      "token": 1,
+      "form": "staffed",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 3,
-      "token": 7
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The company plans to staff the new department with experienced professionals.",
+    "example_zh": "公司計畫為新部門配備經驗豐富的專業人員。"
    },
    {
     "n": 23,
-    "word": "motel",
+    "word": "survey",
     "pos": "n.",
-    "zh": "汽車旅館",
-    "example_en": "They stayed at a cozy motel during their road trip.",
-    "example_zh": "他們在公路旅行期間住在一家舒適的汽車旅館。",
+    "zh": "調查；調查報告",
     "marks": [
      {
-      "form": "motel",
-      "occurrence": 1,
-      "page": 8,
+      "page": 1,
       "sentence": 1,
-      "token": 21
+      "token": 4,
+      "form": "survey",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They conducted a survey to gather feedback from customers.",
+    "example_zh": "他們進行了一項調查，以收集顧客的意見。"
    },
    {
     "n": 24,
-    "word": "mushroom",
-    "pos": "n.",
-    "zh": "蘑菇",
-    "example_en": "They found a wild mushroom growing in the forest.",
-    "example_zh": "他們在森林裡發現了一種野生蘑菇。",
+    "word": "tight",
+    "pos": "adj.",
+    "zh": "緊的",
     "marks": [
      {
-      "form": "mushrooms",
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "tight",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 11
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The shirt was too tight, making it uncomfortable to wear.",
+    "example_zh": "襯衫太緊了，穿起來不舒服。"
    },
    {
     "n": 25,
-    "word": "passion",
-    "pos": "n.",
-    "zh": "熱情；激情；酷愛",
-    "example_en": "He pursued his passion for music and became a talented musician.",
-    "example_zh": "他追求自己對音樂的熱情，成為了一名才華橫溢的音樂家。",
+    "word": "unique",
+    "pos": "adj.",
+    "zh": "獨特的；獨一無二的",
     "marks": [
      {
-      "form": "passion",
+      "page": 6,
+      "sentence": 3,
+      "token": 4,
+      "form": "unique",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 1,
-      "token": 4
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "She is truly unique among the artists of her generation.",
+    "example_zh": "她在這一代藝術家中確實獨一無二。"
    },
    {
     "n": 26,
-    "word": "proof",
-    "pos": "n.",
-    "zh": "證據；物證；證明",
-    "example_en": "He presented proof to support his argument.",
-    "example_zh": "他提出證據支持自己的論點。",
+    "word": "weep",
+    "pos": "v.",
+    "zh": "哭泣；流淚",
     "marks": [
      {
-      "form": "proof",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 0,
-      "token": 11
-     }
-    ]
-   },
-   {
-    "n": 27,
-    "word": "raisin",
-    "pos": "n.",
-    "zh": "葡萄乾",
-    "example_en": "She enjoyed eating raisins as a healthy snack.",
-    "example_zh": "她喜歡吃葡萄乾作為一種健康的零食。",
-    "marks": [
-     {
-      "form": "raisin",
-      "occurrence": 1,
-      "page": 8,
-      "sentence": 1,
-      "token": 6
-     }
-    ]
-   },
-   {
-    "n": 28,
-    "word": "stepchild",
-    "pos": "n.",
-    "zh": "繼子（或繼女）",
-    "example_en": "He treated his stepchild as if they were his own.",
-    "example_zh": "他待繼子如親生孩子。",
-    "marks": [
-     {
-      "form": "stepchild",
-      "occurrence": 1,
       "page": 5,
       "sentence": 1,
-      "token": 19
-     }
-    ]
-   },
-   {
-    "n": 29,
-    "word": "strength",
-    "pos": "n.",
-    "zh": "力量；力氣",
-    "example_en": "Her physical strength allowed her to lift heavy objects.",
-    "example_zh": "她的體力使她能夠舉起重物。",
-    "marks": [
-     {
-      "form": "strength",
+      "token": 9,
+      "form": "wept",
       "occurrence": 1,
-      "page": 9,
-      "sentence": 2,
-      "token": 13
+      "pos": "v."
      }
-    ]
-   },
-   {
-    "n": 30,
-    "word": "tablet",
-    "pos": "n.",
-    "zh": "藥片；小片",
-    "example_en": "She took a tablet to relieve her headache.",
-    "example_zh": "她吃了一片藥片來緩解頭痛。",
-    "marks": [
-     {
-      "form": "tablet",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 8
-     }
-    ]
+    ],
+    "example_en": "Overwhelmed with emotion, she couldn't help but weep.",
+    "example_zh": "她情緒激動，忍不住哭了。"
    }
   ]
  }
