@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,22 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 23,
   "code": "L3U23",
+  "title_en": "The Festival Oven",
+  "title_zh": "校慶的磚窯",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In the bustling capital city lived a cheerful woman named Lily. ",
-      "zh": "在熙熙攘攘的首都城市裡，住著一位開朗的女子，名叫莉莉。"
+      "en": "Our school festival began with a concert in the courtyard, where the band played under strings of golden lights.",
+      "zh": "我們學校的校慶以中庭的一場音樂會揭開序幕，樂隊在串串金色燈光下演奏。"
      },
      {
-      "en": "She was capable of doing many things and always had a smile on her face. ",
-      "zh": "她能做許多事，臉上總是掛著笑容。"
+      "en": "My class had built an oven of brick to bake pizzas, and I was in charge of the fire.",
+      "zh": "我們班用磚塊砌了一座烤披薩的窯，而我負責顧火。"
      },
      {
-      "en": "Every morning, she would awaken early to start her day.",
-      "zh": "每天早晨，她會早早醒來，開始她的一天。"
+      "en": "A pigeon kept walking around our stall, hoping someone would drop a piece of crust.",
+      "zh": "一隻鴿子一直在我們攤位旁走來走去，希望有人掉下一塊餅皮。"
+     },
+     {
+      "en": "When the first pizza came out, its tender center steamed, and a line formed within minutes.",
+      "zh": "第一個披薩出爐時，柔軟的中心冒著熱氣，幾分鐘內就排起了隊。"
      }
     ]
    },
@@ -81,8 +88,24 @@
     "page": 2,
     "sentences": [
      {
-      "en": "At home, she was a housekeeper; meanwhile, out at the local market, she was a successful employer, having up to 12 employees at a time.",
-      "zh": "在家裡，她是管家；同時，在當地市場上，她是一位成功的雇主，最多同時雇用十二名員工。"
+      "en": "Grandpa, who still golfed every Sunday, arrived early to taste our cooking and tease me.",
+      "zh": "每個星期天仍打高爾夫球的爺爺提早到場，品嚐我們的手藝，還逗我玩。"
+     },
+     {
+      "en": "He had once worked for an airline and loved telling stories about airports around the world.",
+      "zh": "他曾在一家航空公司工作，喜歡講世界各地機場的故事。"
+     },
+     {
+      "en": "While we chatted, he noticed rust on the oven door and promised to help me clean it.",
+      "zh": "我們閒談時，他注意到窯門上的鐵鏽，答應幫我清理。"
+     },
+     {
+      "en": "He even showed me the bait he used for fishing, kept in a small tin in his pocket.",
+      "zh": "他甚至給我看他釣魚用的餌，那餌放在他口袋裡的一個小鐵盒中。"
+     },
+     {
+      "en": "\"A little care,\" he said, \"and it will serve your class for years.\"",
+      "zh": "「只要用心照顧，」他說，「這座窯就能為你們班服務好多年。」"
      }
     ]
    },
@@ -90,12 +113,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "The market, bordering the outer wall, was a lively place, full of life and vibrant colors. ",
-      "zh": "市場緊鄰外牆，是一個充滿活力與鮮豔色彩的熱鬧地方。"
+      "en": "In the afternoon, the drama club performed a mystery about a murder in an old mountain hotel.",
+      "zh": "下午，戲劇社演出了一齣懸疑劇，內容是一家山中老旅館裡的謀殺案。"
      },
      {
-      "en": "Lily owned a large stall where her employees sold coconuts and other fruits.",
-      "zh": "莉莉擁有一個大攤位，她的員工在那裡販售椰子和其他水果。"
+      "en": "The main character was an innocent cook who had to prove she had done nothing wrong.",
+      "zh": "主角是一位清白的廚師，她必須證明自己沒有做錯任何事。"
+     },
+     {
+      "en": "A detective climbed a ladder to reach a window, and the audience held its breath together.",
+      "zh": "一名偵探爬上梯子去夠一扇窗，觀眾們一起屏住了呼吸。"
+     },
+     {
+      "en": "I felt a flash of envy as I watched the actors, who looked so brave under the bright stage lights.",
+      "zh": "看著演員們，我感到一陣羨慕，他們在明亮的舞台燈光下顯得那麼勇敢。"
      }
     ]
    },
@@ -103,12 +134,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "After dipping her toe into the field of healthy and organic lifestyles, she became an expert in promoting healthy eating. ",
-      "zh": "在淺嚐健康與有機生活方式之後，她成為推廣健康飲食的專家。"
+      "en": "Behind the stage, Mei-Hua seemed to hesitate before telling me she had forgotten her lines.",
+      "zh": "在舞台後方，美華似乎猶豫了一下，才告訴我她忘了台詞。"
      },
      {
-      "en": "She wanted people to be able to enjoy fresh, original flavors that also had proper nutrition.",
-      "zh": "她希望人們能享用新鮮、原汁原味，又具有適當營養的食物。"
+      "en": "Out of spite, someone had hidden her script, but she refused to let that ruin the show.",
+      "zh": "有人出於惡意藏起了她的劇本，但她拒絕讓這件事毀了演出。"
+     },
+     {
+      "en": "We made a dash to the library, printed another copy, and returned just in time.",
+      "zh": "我們急奔到圖書館，印了另一份，及時趕了回來。"
+     },
+     {
+      "en": "She tugged my sleeve in thanks, then walked on stage as if nothing had happened.",
+      "zh": "她拉了拉我的袖子表示感謝，然後走上舞台，彷彿什麼事都沒發生。"
      }
     ]
    },
@@ -116,20 +155,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "She always made sure there were no fakes. ",
-      "zh": "她總是確保沒有假貨。"
+      "en": "After the play, a religious group from the neighborhood temple shared sweet soup with everyone.",
+      "zh": "戲演完後，附近廟宇的一個宗教團體把甜湯分享給大家。"
      },
      {
-      "en": "Her stall was stuffed full but always neatly arranged. ",
-      "zh": "她的攤位塞得滿滿的，卻總是排列整齊。"
+      "en": "Their leader explained the process of making it, from soaking beans to adding brown sugar.",
+      "zh": "他們的負責人說明製作的過程，從泡豆子到加入紅糖。"
      },
      {
-      "en": "Plus, she provided a general healthy-living outline which suggested a balanced diet and regular exercise. ",
-      "zh": "此外，她提供一份一般性的健康生活綱要，建議均衡飲食與規律運動。"
+      "en": "A veterinary student gave a dose of medicine to a stray cat hiding under our stall.",
+      "zh": "一位獸醫系學生給躲在我們攤位下的流浪貓餵了一劑藥。"
      },
      {
-      "en": "She also kept a stack of fresh-produce flyers, each with a sharp fold, to attract customers.",
-      "zh": "她還備有一疊新鮮農產品傳單，每張都有俐落的摺痕，用來吸引顧客。"
+      "en": "The cat had swallowed a strange substance near the trash bins, so we watched it carefully.",
+      "zh": "那隻貓在垃圾桶附近吞下了一種奇怪的物質，所以我們仔細觀察牠。"
      }
     ]
    },
@@ -137,617 +176,492 @@
     "page": 6,
     "sentences": [
      {
-      "en": "Lily’s capability and cheerfulness drew many customers. ",
-      "zh": "莉莉的能力與開朗吸引了許多顧客。"
+      "en": "At dusk, paper lanterns began to float above the courtyard on the evening air.",
+      "zh": "黃昏時，紙燈籠開始在晚風中飄浮於中庭上方。"
      },
      {
-      "en": "She was capable of dealing with all kinds of customer relationships. ",
-      "zh": "她能處理各種顧客關係。"
+      "en": "The school band marched past the stalls while students clapped in time with the drums.",
+      "zh": "學校樂隊列隊走過攤位，學生們隨著鼓聲拍手。"
      },
      {
-      "en": "Many odd customers would come by and try to tease her playfully. ",
-      "zh": "許多古怪的顧客會來逗弄她取樂。"
+      "en": "When I washed my cotton shirt after the water game, it began to shrink in the hot water.",
+      "zh": "玩完潑水遊戲後我洗棉質襯衫時，它在熱水裡開始縮水。"
      },
      {
-      "en": "She usually didn’t mind this, unless their actions got out of control. ",
-      "zh": "她通常不介意，除非他們的行為失控。"
-     },
-     {
-      "en": "Once, a man littered on the floor on purpose to see how Lily would react. ",
-      "zh": "有一次，一名男子故意在地上亂丟垃圾，想看莉莉如何反應。"
-     },
-     {
-      "en": "Lily didn’t say anything, but took photos of the man littering and faxed them to the city council.",
-      "zh": "莉莉什麼也沒說，而是拍下男子亂丟垃圾的照片，傳真給市議會。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "As the day went on, the market grew busier. ",
-      "zh": "隨著一天過去，市場越來越忙碌。"
-     },
-     {
-      "en": "Lily’s stall grew busier as customers mushroomed around it, and the demand grew hourly. ",
-      "zh": "顧客如雨後春筍般聚集在莉莉的攤位周圍，攤位越來越忙，需求每小時都在增加。"
-     },
-     {
-      "en": "She and her employees worked tirelessly to keep up with the demand. ",
-      "zh": "她和員工不知疲倦地工作，以應付需求。"
-     },
-     {
-      "en": "She tailored her sales pitch to each customer, making sure everyone felt special and appreciated. ",
-      "zh": "她為每位顧客量身打造銷售話術，確保每個人都感到特別且受重視。"
-     },
-     {
-      "en": "Her cheerful attitude never wavered, even when she felt tired.",
-      "zh": "即使感到疲倦，她開朗的態度也從未動搖。"
-     }
-    ]
-   },
-   {
-    "page": 8,
-    "sentences": [
-     {
-      "en": "When the market closed, she took the poles of her stand apart, packed them up, and returned home, tired but satisfied with her day’s work. ",
-      "zh": "市場關閉時，她拆開攤位的桿子，把它們收好，回到家，雖然疲倦，卻對一天的工作感到滿足。"
-     },
-     {
-      "en": "The best time of the day was finally here.",
-      "zh": "一天中最美好的時光終於來了。"
-     }
-    ]
-   },
-   {
-    "page": 9,
-    "sentences": [
-     {
-      "en": "She relaxed on the couch, feeling the paws of her cat on her lap, as she sipped a cool drink to quench her thirst. ",
-      "zh": "她在沙發上放鬆，感受貓的爪子放在她腿上，一邊啜飲冰涼的飲料解渴。"
-     },
-     {
-      "en": "The lights were dim, and she felt herself growing tired as she let out a deep sigh. ",
-      "zh": "燈光昏暗，她感到越來越疲倦，深深嘆了一口氣。"
-     },
-     {
-      "en": "Another great day at work was done.",
-      "zh": "又一個美好工作日結束了。"
+      "en": "Grandpa helped me wax the wooden counter until it shone, and we promised to return next year.",
+      "zh": "爺爺幫我為木櫃檯上蠟，直到它發亮，我們約好明年再來。"
      }
     ]
    }
   ],
-  "title_en": "Lily's Coconut Stall",
-  "title_zh": "莉莉的椰子攤",
-  "unit": 23,
   "vocabulary": [
    {
     "n": 1,
-    "word": "capable",
-    "pos": "adj.",
-    "zh": "有…的能力",
-    "example_en": "She is a capable leader who can handle challenging situations effectively.",
-    "example_zh": "她是一位能幹的領導者，能夠有效地處理具有挑戰性的情況。",
+    "word": "airline",
+    "pos": "n.",
+    "zh": "航空公司",
     "marks": [
      {
-      "form": "capable",
-      "occurrence": 1,
-      "page": 1,
+      "page": 2,
       "sentence": 1,
-      "token": 2
+      "token": 6,
+      "form": "airline",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The airline announced a new route to a popular tourist destination.",
+    "example_zh": "航空公司宣布開設一條通往熱門旅遊目的地的新航線。"
    },
    {
     "n": 2,
-    "word": "cheerful",
-    "pos": "adj.",
-    "zh": "開朗的；令人愉快的",
-    "example_en": "He always has a cheerful attitude and brings positive energy to the team.",
-    "example_zh": "他總是以開朗的態度為球隊帶來正能量。",
+    "word": "bait",
+    "pos": "n.",
+    "zh": "餌",
     "marks": [
      {
-      "form": "cheerful",
+      "page": 2,
+      "sentence": 3,
+      "token": 5,
+      "form": "bait",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 7
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The fish took the bait and got caught on the hook.",
+    "example_zh": "魚咬住了魚餌，被鉤住了。"
    },
    {
     "n": 3,
-    "word": "dim",
-    "pos": "adj.",
-    "zh": "微暗的；暗淡的",
-    "example_en": "The dim lighting in the room created a cozy atmosphere.",
-    "example_zh": "房間裡昏暗的燈光營造出溫馨的氛圍。",
+    "word": "brick",
+    "pos": "n.",
+    "zh": "磚塊",
     "marks": [
      {
-      "form": "dim",
-      "occurrence": 1,
-      "page": 9,
+      "page": 1,
       "sentence": 1,
-      "token": 3
+      "token": 7,
+      "form": "brick",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The house was made of red bricks.",
+    "example_zh": "房子是用紅磚砌成的。"
    },
    {
     "n": 4,
-    "word": "odd",
-    "pos": "adj.",
-    "zh": "奇特的；古怪的；單數的",
-    "example_en": "His behavior was odd and unpredictable.",
-    "example_zh": "他的行為古怪且不可預測。",
+    "word": "chat",
+    "pos": "v.",
+    "zh": "閒談；聊天",
     "marks": [
      {
-      "form": "odd",
-      "occurrence": 1,
-      "page": 6,
+      "page": 2,
       "sentence": 2,
-      "token": 1
+      "token": 2,
+      "form": "chatted",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "We can chat about our weekend plans over a cup of coffee.",
+    "example_zh": "我們可以一邊喝咖啡，一邊聊聊週末的計畫。"
    },
    {
     "n": 5,
-    "word": "original",
-    "pos": "adj.",
-    "zh": "最初的；本來的；原始的",
-    "example_en": "The artist's original artwork was exhibited in the gallery.",
-    "example_zh": "藝術家的原創作品在畫廊展出。",
+    "word": "concert",
+    "pos": "n.",
+    "zh": "音樂會；演奏會",
     "marks": [
      {
-      "form": "original",
+      "page": 1,
+      "sentence": 0,
+      "token": 6,
+      "form": "concert",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They attended a live concert by their favorite band.",
+    "example_zh": "他們參加了他們最喜歡的樂團的現場音樂會。"
    },
    {
     "n": 6,
-    "word": "awaken",
-    "pos": "v.",
-    "zh": "醒；覺醒；喚起",
-    "example_en": "The loud noise awakened me from my sleep.",
-    "example_zh": "巨響把我從睡夢中驚醒。",
+    "word": "dash",
+    "pos": "n.",
+    "zh": "急衝；奔跑；破折號",
     "marks": [
      {
-      "form": "awaken",
-      "occurrence": 1,
-      "page": 1,
+      "page": 4,
       "sentence": 2,
-      "token": 4
+      "token": 3,
+      "form": "dash",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He made a dash for the bus before it drove away.",
+    "example_zh": "他在公車開走之前衝向公車。"
    },
    {
     "n": 7,
-    "word": "border",
-    "pos": "v.",
-    "zh": "毗鄰；接界",
-    "example_en": "The park borders the river on its eastern side.",
-    "example_zh": "這座公園的東側與河流接界。",
+    "word": "dose",
+    "pos": "n.",
+    "zh": "（藥物等的）一劑；一服",
     "marks": [
      {
-      "form": "bordering",
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "dose",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 2
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He took a small dose of medicine to relieve the pain.",
+    "example_zh": "他服用了小劑量的藥來減輕疼痛。"
    },
    {
     "n": 8,
-    "word": "dip",
-    "pos": "v.",
-    "zh": "浸；泡",
-    "example_en": "She dipped her brush into the paint to start painting.",
-    "example_zh": "她把畫筆蘸到顏料裡開始作畫。",
+    "word": "envy",
+    "pos": "n.",
+    "zh": "妒忌；羨慕",
     "marks": [
      {
-      "form": "dipping",
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "envy",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 1
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "As she saw her friend's brand new car, a twinge of envy crept into her heart.",
+    "example_zh": "當她看到朋友的新車時，心中升起一絲嫉妒。"
    },
    {
     "n": 9,
-    "word": "fax",
+    "word": "float",
     "pos": "v.",
-    "zh": "傳真傳輸",
-    "example_en": "I will fax the documents to you as soon as possible.",
-    "example_zh": "我會盡快把文件傳真給你。",
+    "zh": "浮動；飄動；漂浮",
     "marks": [
      {
-      "form": "faxed",
-      "occurrence": 1,
       "page": 6,
-      "sentence": 5,
-      "token": 12
+      "sentence": 0,
+      "token": 6,
+      "form": "float",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The boat floated gently on the calm water.",
+    "example_zh": "小船輕輕地漂浮在平靜的水面上。"
    },
    {
     "n": 10,
-    "word": "litter",
+    "word": "golf",
     "pos": "v.",
-    "zh": "亂丟（雜物）",
-    "example_en": "It's important not to litter and keep the environment clean.",
-    "example_zh": "不要亂丟垃圾、保持環境清潔是很重要的。",
+    "zh": "打高爾夫球",
     "marks": [
      {
-      "form": "littered",
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "golfed",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 4,
-      "token": 3
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "They decided to golf at the nearby course for their weekend outing.",
+    "example_zh": "他們決定在附近的球場打高爾夫球以度過週末。"
    },
    {
     "n": 11,
-    "word": "mushroom",
+    "word": "hesitate",
     "pos": "v.",
-    "zh": "雨後春筍般地湧現",
-    "example_en": "New buildings have mushroomed across the city in recent years.",
-    "example_zh": "近年來，新大樓在這座城市裡如雨後春筍般湧現。",
+    "zh": "躊躇；猶豫",
     "marks": [
      {
-      "form": "mushroomed",
+      "page": 4,
+      "sentence": 0,
+      "token": 7,
+      "form": "hesitate",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 1,
-      "token": 6
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She hesitated before making a decision.",
+    "example_zh": "她猶豫了一下，才做出決定。"
    },
    {
     "n": 12,
-    "word": "promote",
-    "pos": "v.",
-    "zh": "推銷（商品等）",
-    "example_en": "The company launched a campaign to promote their new product.",
-    "example_zh": "公司發起了一項活動來推廣他們的新產品。",
+    "word": "innocent",
+    "pos": "adj.",
+    "zh": "無罪的；清白的；天真的",
     "marks": [
      {
-      "form": "promoting",
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "innocent",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 17
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "He was found innocent of the crime after a thorough investigation.",
+    "example_zh": "經過徹底調查後，他被判無罪。"
    },
    {
     "n": 13,
-    "word": "stuff",
-    "pos": "v.",
-    "zh": "裝；填；塞",
-    "example_en": "She stuffed her suitcase with clothes for the trip.",
-    "example_zh": "她把旅行用的衣服塞進了手提箱。",
+    "word": "ladder",
+    "pos": "n.",
+    "zh": "梯子",
     "marks": [
      {
-      "form": "stuffed",
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "ladder",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 1,
-      "token": 3
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He climbed up the ladder to reach the top shelf.",
+    "example_zh": "他爬上梯子到達最上面的架子。"
    },
    {
     "n": 14,
-    "word": "suggest",
+    "word": "march",
     "pos": "v.",
-    "zh": "建議",
-    "example_en": "He suggested going to a movie for the evening.",
-    "example_zh": "他建議晚上去看電影。",
+    "zh": "行軍；把（人）強行帶走；遊行示威",
     "marks": [
      {
-      "form": "suggested",
+      "page": 6,
+      "sentence": 1,
+      "token": 3,
+      "form": "marched",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 2,
-      "token": 8
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "They marched in the protest, advocating for their rights.",
+    "example_zh": "他們遊行示威，維護自己的權利。"
    },
    {
     "n": 15,
-    "word": "tailor",
-    "pos": "v.",
-    "zh": "做裁縫；專門訂製",
-    "example_en": "The dressmaker will tailor the wedding gown to fit the bride perfectly.",
-    "example_zh": "服裝設計師會為新娘量身打造完美合身的婚紗。",
+    "word": "murder",
+    "pos": "n.",
+    "zh": "謀殺；兇殺",
     "marks": [
      {
-      "form": "tailored",
+      "page": 3,
+      "sentence": 0,
+      "token": 11,
+      "form": "murder",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 3,
-      "token": 1
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The detective was investigating a murder.",
+    "example_zh": "偵探正在調查一起謀殺案。"
    },
    {
     "n": 16,
-    "word": "tease",
-    "pos": "v.n.",
-    "zh": "逗弄；取笑；向…強求",
-    "example_en": "He liked to tease his younger siblings playfully.",
-    "example_zh": "他喜歡開玩笑地逗弄弟弟妹妹。",
+    "word": "oven",
+    "pos": "n.",
+    "zh": "烤箱",
     "marks": [
      {
-      "form": "tease",
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "oven",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The bread was baked in the oven until it turned golden brown.",
+    "example_zh": "麵包在烤箱中烘烤，直到變成金黃色。"
    },
    {
     "n": 17,
-    "word": "apart",
-    "pos": "adv.",
-    "zh": "分開地；相間隔地",
-    "example_en": "The vase fell and broke apart into several pieces.",
-    "example_zh": "花瓶掉了下來，摔成了好幾塊。",
+    "word": "pigeon",
+    "pos": "n.",
+    "zh": "鴿子",
     "marks": [
      {
-      "form": "apart",
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "pigeon",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 0,
-      "token": 11
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "A pigeon perched on the ledge, observing the bustling city below.",
+    "example_zh": "一隻鴿子棲息在窗台上，觀察著熙熙攘攘的城市。"
    },
    {
     "n": 18,
-    "word": "hourly",
-    "pos": "adv.",
-    "zh": "頻繁地；每小時（一次）地",
-    "example_en": "Reapply sunscreen hourly and after swimming.",
-    "example_zh": "每小時以及游泳後，都要重新塗抹防曬乳。",
+    "word": "process",
+    "pos": "n.",
+    "zh": "過程；程序",
     "marks": [
      {
-      "form": "hourly",
-      "occurrence": 1,
-      "page": 7,
+      "page": 5,
       "sentence": 1,
-      "token": 13
+      "token": 4,
+      "form": "process",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The manufacturing process required precision and attention to detail.",
+    "example_zh": "製造過程需要精確和對細節的關注。"
    },
    {
     "n": 19,
-    "word": "meanwhile",
-    "pos": "adv.",
-    "zh": "其間；同時",
-    "example_en": "Meanwhile, they continued working on the project.",
-    "example_zh": "同時，他們繼續致力於該專案。",
+    "word": "religious",
+    "pos": "adj.",
+    "zh": "宗教的；虔誠的",
     "marks": [
      {
-      "form": "meanwhile",
-      "occurrence": 1,
-      "page": 2,
+      "page": 5,
       "sentence": 0,
-      "token": 6
+      "token": 4,
+      "form": "religious",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "Religious practices vary across different cultures and beliefs.",
+    "example_zh": "宗教習俗因不同的文化和信仰而異。"
    },
    {
     "n": 20,
-    "word": "unless",
-    "pos": "conj.",
-    "zh": "如果不；除非",
-    "example_en": "We won't succeed unless we work together.",
-    "example_zh": "除非我們共同努力，否則我們不會成功。",
+    "word": "rust",
+    "pos": "n.",
+    "zh": "鏽；鐵鏽",
     "marks": [
      {
-      "form": "unless",
+      "page": 2,
+      "sentence": 2,
+      "token": 5,
+      "form": "rust",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 3,
-      "token": 5
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The old bicycle is covered with rust.",
+    "example_zh": "那輛舊腳踏車生鏽了。"
    },
    {
     "n": 21,
-    "word": "capital",
-    "pos": "n.",
-    "zh": "首都；資本",
-    "example_en": "The capital is known for its historical landmarks and cultural heritage.",
-    "example_zh": "首都以其歷史地標和文化遺產而聞名。",
+    "word": "shrink",
+    "pos": "v.",
+    "zh": "縮短；皺縮",
     "marks": [
      {
-      "form": "capital",
+      "page": 6,
+      "sentence": 2,
+      "token": 13,
+      "form": "shrink",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 3
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The fabric will shrink if you wash it in hot water.",
+    "example_zh": "如果用熱水洗滌，布料會縮水。"
    },
    {
     "n": 22,
-    "word": "coconut",
+    "word": "spite",
     "pos": "n.",
-    "zh": "椰子；椰子肉",
-    "example_en": "She drank coconut water to quench her thirst.",
-    "example_zh": "她喝椰子水解渴。",
+    "zh": "惡意；心術不良",
     "marks": [
      {
-      "form": "coconuts",
-      "occurrence": 1,
-      "page": 3,
+      "page": 4,
       "sentence": 1,
-      "token": 9
+      "token": 2,
+      "form": "spite",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She acted out of spite and said hurtful things.",
+    "example_zh": "她出於惡意行事，說了傷人的話。"
    },
    {
     "n": 23,
-    "word": "couch",
+    "word": "substance",
     "pos": "n.",
-    "zh": "長沙發",
-    "example_en": "They relaxed on the couch after a long day at work.",
-    "example_zh": "經過漫長的一天工作後，他們在沙發上放鬆。",
+    "zh": "物質；主旨；要義",
     "marks": [
      {
-      "form": "couch",
+      "page": 5,
+      "sentence": 3,
+      "token": 6,
+      "form": "substance",
       "occurrence": 1,
-      "page": 9,
-      "sentence": 0,
-      "token": 4
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The substance was carefully analyzed in the laboratory.",
+    "example_zh": "該物質在實驗室進行了仔細分析。"
    },
    {
     "n": 24,
-    "word": "employer",
-    "pos": "n.",
-    "zh": "雇主；雇用者",
-    "example_en": "She found a new job with a better employer.",
-    "example_zh": "她在更好的僱主那裡找到了一份新工作。",
+    "word": "tender",
+    "pos": "adj.",
+    "zh": "溫柔的",
     "marks": [
      {
-      "form": "employer",
+      "page": 1,
+      "sentence": 3,
+      "token": 7,
+      "form": "tender",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 16
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "He spoke in a tender tone, expressing his affection and care.",
+    "example_zh": "他用溫柔的語氣說話，表達了他的愛意和關懷。"
    },
    {
     "n": 25,
-    "word": "fake",
-    "pos": "n.",
-    "zh": "冒牌貨；仿造品",
-    "example_en": "The painting was a fake and not an original.",
-    "example_zh": "這幅畫是贗品，不是原作。",
+    "word": "tug",
+    "pos": "v.",
+    "zh": "用力拉",
     "marks": [
      {
-      "form": "fakes",
+      "page": 4,
+      "sentence": 3,
+      "token": 1,
+      "form": "tugged",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 0,
-      "token": 7
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He tugged on the rope to pull the heavy object closer.",
+    "example_zh": "他拉了拉繩子，把重物拉近了。"
    },
    {
     "n": 26,
-    "word": "fold",
-    "pos": "n.",
-    "zh": "摺疊；褶（痕）",
-    "example_en": "There are many folds on her dress.",
-    "example_zh": "她的裙子上有很多摺痕。",
+    "word": "wax",
+    "pos": "v.",
+    "zh": "給…上蠟；（月亮）漸圓/漸滿",
     "marks": [
      {
-      "form": "fold",
-      "occurrence": 1,
-      "page": 5,
+      "page": 6,
       "sentence": 3,
-      "token": 12
-     }
-    ]
-   },
-   {
-    "n": 27,
-    "word": "housekeeper",
-    "pos": "n.",
-    "zh": "管家",
-    "example_en": "The housekeeper cleaned the rooms and kept everything tidy.",
-    "example_zh": "管家打掃房間並保持一切整潔。",
-    "marks": [
-     {
-      "form": "housekeeper",
+      "token": 3,
+      "form": "wax",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 5
+      "pos": "v."
      }
-    ]
-   },
-   {
-    "n": 28,
-    "word": "outline",
-    "pos": "n.",
-    "zh": "外形；輪廓",
-    "example_en": "From the hill, we could see the outline of the city.",
-    "example_zh": "從山丘上，我們能看見這座城市的輪廓。",
-    "marks": [
-     {
-      "form": "outline",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 2,
-      "token": 6
-     }
-    ]
-   },
-   {
-    "n": 29,
-    "word": "paw",
-    "pos": "n.",
-    "zh": "腳爪；爪子",
-    "example_en": "The cat hurt its paw and could not walk.",
-    "example_zh": "這隻貓弄傷了腳掌，無法走路。",
-    "marks": [
-     {
-      "form": "paws",
-      "occurrence": 1,
-      "page": 9,
-      "sentence": 0,
-      "token": 7
-     }
-    ]
-   },
-   {
-    "n": 30,
-    "word": "pole",
-    "pos": "n.",
-    "zh": "柱；竿",
-    "example_en": "He climbed to the top of the pole during the competition.",
-    "example_zh": "他在比賽中爬上了桿頂。",
-    "marks": [
-     {
-      "form": "poles",
-      "occurrence": 1,
-      "page": 8,
-      "sentence": 0,
-      "token": 7
-     }
-    ]
-   },
-   {
-    "n": 31,
-    "word": "thirst",
-    "pos": "n.",
-    "zh": "渴；口渴",
-    "example_en": "After the long hike, they quenched their thirst with cold water.",
-    "example_zh": "長途跋涉後，他們用冷水解渴。",
-    "marks": [
-     {
-      "form": "thirst",
-      "occurrence": 1,
-      "page": 9,
-      "sentence": 0,
-      "token": 23
-     }
-    ]
+    ],
+    "example_en": "The moon waxes and wanes throughout its lunar cycle.",
+    "example_zh": "月亮在整個週期中都會有盈虧變化。"
    }
   ]
  }

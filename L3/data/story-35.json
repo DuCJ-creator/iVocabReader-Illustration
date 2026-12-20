@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,26 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 35,
   "code": "L3U35",
+  "title_en": "Lemonade at the Bay",
+  "title_zh": "海灣邊的檸檬水",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In the quiet suburb of Greenwood lived an individual named Tom.",
-      "zh": "在寧靜的格林伍德郊區，住著一個名叫湯姆的人。"
+      "en": "Chia-Hao felt anxious on his first morning as a volunteer at Kaohsiung's harbor festival.",
+      "zh": "嘉豪在高雄港灣節慶擔任志工的第一個早晨，感到焦慮。"
      },
      {
-      "en": "Tom was a miner by profession, a job that was both a challenge and a duty he owed to his community.",
-      "zh": "湯姆的職業是礦工，這份工作既是挑戰，也是他對社區應盡的義務。"
+      "en": "He was fond of ships, but crowds, loudspeakers, and a new uniform made him nervous.",
+      "zh": "他喜歡船，但人群、擴音器和新制服讓他緊張。"
      },
      {
-      "en": "About five years ago, when Tom set off some fireworks, he carelessly caused an accident.",
-      "zh": "大約五年前，湯姆施放煙火時不小心造成了一場意外。"
+      "en": "His superior, a calm festival manager named Ms. Tsai, gave him a radio and a map.",
+      "zh": "他的上司、沉穩的節慶經理蔡小姐，給了他一台無線電和一張地圖。"
      },
      {
-      "en": "Although it was not very serious in the end — a burglar happened to be in the building when the fireworks went off and helped stop the fire from spreading — Tom felt regret for hurting his community.",
-      "zh": "雖然最後並不算太嚴重——煙火爆炸時，恰好有一名竊賊在建築物裡，幫忙阻止了火勢蔓延——但湯姆仍為傷害了社區而感到懊悔。"
+      "en": "She asked him to stand near the bay and guide families toward the pier.",
+      "zh": "她請他站在海灣附近，引導家庭前往碼頭。"
      }
     ]
    },
@@ -85,16 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "The community was polled on how Tom should be punished.",
-      "zh": "社區舉行了投票，決定該如何懲罰湯姆。"
+      "en": "A ship from the navy opened its deck to visitors, and sailors explained their work with patience.",
+      "zh": "一艘海軍的船開放甲板供訪客參觀，水手們耐心說明他們的工作。"
      },
      {
-      "en": "According to the results of the poll, it was commanded that Tom should take a job that improved the community.",
-      "zh": "根據投票結果，大家命令湯姆從事一份能改善社區的工作。"
+      "en": "One young sailor admitted he felt homesick whenever he saw families eating together on shore.",
+      "zh": "一位年輕水手承認，每當看到家庭在岸上一起用餐，他就想家。"
      },
      {
-      "en": "It turned out to be either the mine or the dam, and Tom chose to work in the mine.",
-      "zh": "結果不是礦場就是水壩，湯姆選擇了在礦場工作。"
+      "en": "Chia-Hao offered him lemonade from the volunteer tent and listened without interrupting.",
+      "zh": "嘉豪遞給他志工帳篷裡的檸檬水，並靜靜聆聽、不打斷他。"
+     },
+     {
+      "en": "The sailor smiled, wrapped a scarf around his neck against the wind, and returned to duty.",
+      "zh": "水手微笑，把圍巾圍在脖子上抵擋海風，然後回去執勤。"
      }
     ]
    },
@@ -102,20 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "Every day, Tom faced the same routine, yet he found a variety of experiences to make his life interesting.",
-      "zh": "每天，湯姆都面對相同的日常，卻總能找到各種經歷，讓生活變得有趣。"
+      "en": "At the port museum, Chia-Hao learned that smugglers who hid goods in fishing boats had once been jailed there.",
+      "zh": "在港口博物館，嘉豪得知把貨物藏在漁船裡的走私者曾經被關在那裡。"
      },
      {
-      "en": "In the morning, Tom woke up early, a small bulb glowing faintly in the dim light of his bedroom.",
-      "zh": "早晨，湯姆早早起床，臥室昏暗的光線中，一顆小燈泡微弱地發著光。"
+      "en": "A chart showed how exports from the harbor had changed Taiwan's towns over fifty years.",
+      "zh": "一張圖表顯示，港口的出口如何在五十年間改變了臺灣的城鎮。"
      },
      {
-      "en": "He ate a quick breakfast from a tray and prepared his tools for the day.",
-      "zh": "他用托盤快速吃完早餐，準備好當天的工具。"
+      "en": "Outside, a greedy seagull snatched a fry from a child's paper tray and flew away.",
+      "zh": "外面，一隻貪心的海鷗從孩子的紙盤裡搶走一根薯條，飛走了。"
      },
      {
-      "en": "As he walked through the hallway of his small house, he couldn’t help feeling a bit of envy toward his neighbors who worked in the city, far from the dangerous mines.",
-      "zh": "當他走過小屋的走廊時，不禁對那些在城市工作、遠離危險礦場的鄰居感到有點羨慕。"
+      "en": "Chia-Hao requested permission to move the snack stand under a roof before rain arrived.",
+      "zh": "嘉豪請求許可，在雨來之前把小吃攤移到屋簷下。"
      }
     ]
    },
@@ -123,8 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "Tom’s journey to the mine took him through the quiet suburbs and past the studio where local artists displayed their work.",
-      "zh": "湯姆前往礦場的路途，穿過寧靜的郊區，經過當地藝術家展示作品的工作室。"
+      "en": "Workers from the port union helped him carry tables while thunder rolled over the water.",
+      "zh": "港口工會的工人幫他搬桌子，雷聲在水面上滾動。"
+     },
+     {
+      "en": "In the school weekly, he later wrote that a harbor is a workplace before it is a postcard.",
+      "zh": "後來他在學校週刊上寫道，港口首先是工作場所，其次才是明信片上的風景。"
+     },
+     {
+      "en": "On Sunday, his class visited a small farm where a buffalo stood in mud and watched them calmly.",
+      "zh": "星期日，他的班級參觀一座小農場，一頭水牛站在泥裡平靜地看著他們。"
+     },
+     {
+      "en": "A farmer chipped dried mud from a tool while a rice cooker steamed lunch under a tree.",
+      "zh": "農夫削去工具上的乾泥，樹下的電鍋正蒸著午餐。"
      }
     ]
    },
@@ -132,8 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "He often thought about how different his life might be if there had not been the accident and if he had followed a different path.",
-      "zh": "他常想，如果沒有那場意外，如果他走的是另一條路，他的人生會有多麼不同。"
+      "en": "Chia-Hao thumbed through his notebook to find the sailor's name and hometown.",
+      "zh": "嘉豪用拇指翻動筆記本，尋找那位水手的名字和家鄉。"
+     },
+     {
+      "en": "A slow drip fell from the cooker's lid each time steam escaped into the warm air.",
+      "zh": "每當蒸氣逸入溫暖的空氣，電鍋蓋上就落下一滴緩慢的水滴。"
+     },
+     {
+      "en": "Ice in their cups melted quickly, so the farmer added more lemonade and told stories.",
+      "zh": "杯裡的冰很快融化，農夫便添了更多檸檬水，並說起故事。"
+     },
+     {
+      "en": "He described a pub near the old pier where sailors once sang, argued, and missed home.",
+      "zh": "他描述舊碼頭附近一家酒吧，水手們曾在那裡唱歌、爭吵，並思念家鄉。"
      }
     ]
    },
@@ -141,486 +172,492 @@
     "page": 6,
     "sentences": [
      {
-      "en": "Luckily, at the mine, Tom had his fellow miners to work with.",
-      "zh": "幸好，在礦場裡，湯姆有礦工同事們一起工作。"
+      "en": "In the evening, students pitched tents beside the stadium for a night of astronomy and songs.",
+      "zh": "傍晚，學生在體育場旁搭起帳篷，準備度過觀星與歌唱的夜晚。"
      },
      {
-      "en": "They descended into the earth and loaded heavy carts with rock all day.",
-      "zh": "他們深入地底，整天把沉重的推車裝滿岩石。"
+      "en": "Chia-Hao pressed his palm against the cool grass, and the sun sank into the sea.",
+      "zh": "嘉豪把手掌按在涼爽的草地上，太陽沉入海中。"
      },
      {
-      "en": "The work was hard, and the working area was clearly zoned, but there was a strong sense of friendship among them, and the moral they lived by was simple: look after one another.",
-      "zh": "工作很辛苦，工作區域劃分得很清楚，但他們之間有著深厚的友誼，他們遵循的道德準則很簡單：互相照顧。"
+      "en": "His interest in the harbor deepened because he had seen both its machines and its people.",
+      "zh": "他對港口的興趣加深了，因為他看見了它的機器，也看見了它的人。"
      },
      {
-      "en": "They often helped each other and made jokes together.",
-      "zh": "他們經常互相幫助，一起開玩笑。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "Even when a chip of stone fell from the wall, they laughed it off, and their jokes never chipped away at one another’s confidence; instead, they relieved the stress of work.",
-      "zh": "即使一小塊石頭從牆上掉下來，他們也會一笑置之，他們的玩笑從不削弱彼此的信心；相反地，玩笑舒緩了工作的壓力。"
-     }
-    ]
-   },
-   {
-    "page": 8,
-    "sentences": [
-     {
-      "en": "Everyone was looking forward to March, the only month when the mine would be closed for a safety check.",
-      "zh": "每個人都期待著三月，那是礦場唯一會為了安全檢查而關閉的月份。"
-     },
-     {
-      "en": "Many workmates usually took the time to travel abroad.",
-      "zh": "許多同事通常會利用這段時間出國旅行。"
-     },
-     {
-      "en": "Tom didn’t even have a passport, but he didn’t care.",
-      "zh": "湯姆甚至沒有護照，但他並不在意。"
-     },
-     {
-      "en": "For him, what made him relax was a quiet evening at home, relaxing in his small garden and watching the bubbles in his fish pond.",
-      "zh": "對他來說，能讓他放鬆的，是在家中寧靜的夜晚，在小花園裡放鬆，觀看魚池裡的泡泡。"
-     },
-     {
-      "en": "He hoped that one day he could be as free as all the fish in the pond, achieving real inner peace.",
-      "zh": "他希望有一天能像池裡所有的魚一樣自由，獲得真正的內心平靜。"
+      "en": "He no longer felt like a visitor; he felt responsible for a place that worked while others slept.",
+      "zh": "他不再覺得自己是訪客；他覺得自己對一個在他人沉睡時仍在運作的地方負有責任。"
      }
     ]
    }
   ],
-  "title_en": "The Inner Journey of a Miner",
-  "title_zh": "礦工的內心之旅",
-  "unit": 35,
   "vocabulary": [
    {
     "n": 1,
-    "word": "inner",
+    "word": "anxious",
     "pos": "adj.",
-    "zh": "內部的；內心的；隱藏的",
-    "example_en": "She explored her inner thoughts and feelings through meditation.",
-    "example_zh": "她透過冥想探索自己內心的想法和感受。",
+    "zh": "焦慮的；掛念的",
     "marks": [
      {
-      "form": "inner",
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "anxious",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 4,
-      "token": 19
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "She felt anxious about the upcoming presentation.",
+    "example_zh": "她對即將到來的演講感到焦慮。"
    },
    {
     "n": 2,
-    "word": "command",
-    "pos": "v.",
-    "zh": "命令；掌握；指揮；控制",
-    "example_en": "The commission intervened and commanded that work on the building cease.",
-    "example_zh": "委員會介入，下令停止這棟建築的施工。",
+    "word": "bay",
+    "pos": "n.",
+    "zh": "海灣",
     "marks": [
      {
-      "form": "commanded",
+      "page": 1,
+      "sentence": 3,
+      "token": 7,
+      "form": "bay",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 1,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The boat sailed into the peaceful bay.",
+    "example_zh": "船駛進了寧靜的海灣。"
    },
    {
     "n": 3,
-    "word": "load",
-    "pos": "v.",
-    "zh": "裝；裝載",
-    "example_en": "They loaded the truck with boxes and supplies.",
-    "example_zh": "他們把箱子和物資裝上卡車。",
+    "word": "buffalo",
+    "pos": "n.",
+    "zh": "水牛",
     "marks": [
      {
-      "form": "loaded",
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "buffalo",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 1,
-      "token": 6
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The buffalo grazed peacefully in the open field.",
+    "example_zh": "水牛在開闊的田野裡安詳地吃草。"
    },
    {
     "n": 4,
-    "word": "owe",
+    "word": "chip",
     "pos": "v.",
-    "zh": "欠（債等）；應給予；應該做",
-    "example_en": "He realized he still owed money to his friend and needed to repay it.",
-    "example_zh": "他意識到他還欠朋友錢，需要償還。",
+    "zh": "削；鑿；鏟",
     "marks": [
      {
-      "form": "owed",
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "chipped",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 17
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He accidentally chipped the edge of the glass while washing the dishes.",
+    "example_zh": "他在洗碗時不小心磕缺了玻璃杯的邊緣。"
    },
    {
     "n": 5,
-    "word": "poll",
-    "pos": "v.",
-    "zh": "對……進行民意測驗",
-    "example_en": "The research team decided to poll the participants to gather their opinions on the proposed changes.",
-    "example_zh": "研究團隊決定對參與者做民意調查，了解他們對提議變更的看法。",
+    "word": "cooker",
+    "pos": "n.",
+    "zh": "爐具；炊具",
     "marks": [
      {
-      "form": "polled",
+      "page": 4,
+      "sentence": 3,
+      "token": 11,
+      "form": "cooker",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 3
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She used the cooker to prepare a delicious meal.",
+    "example_zh": "她用爐具準備了一頓可口的餐點。"
    },
    {
     "n": 6,
-    "word": "zone",
+    "word": "deepen",
     "pos": "v.",
-    "zh": "劃出……為區",
-    "example_en": "The city has zoned the area for commercial development.",
-    "example_zh": "該市已將該地區劃為商業開發區。",
+    "zh": "加深；深入；使加深；使強烈；使變濃",
     "marks": [
      {
-      "form": "zoned",
-      "occurrence": 1,
       "page": 6,
       "sentence": 2,
-      "token": 10
+      "token": 5,
+      "form": "deepened",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The investigation will deepen to uncover the truth.",
+    "example_zh": "調查將深入以揭開真相。"
    },
    {
     "n": 7,
-    "word": "accident",
+    "word": "drip",
     "pos": "n.",
-    "zh": "事故；災禍",
-    "example_en": "The car accident caused significant damage to the vehicles involved.",
-    "example_zh": "車禍對涉事車輛造成重大損害。",
+    "zh": "滴；滴水聲",
     "marks": [
      {
-      "form": "accident",
+      "page": 5,
+      "sentence": 1,
+      "token": 2,
+      "form": "drip",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 14
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The sound of the raindrops hitting the roof created a soothing drip.",
+    "example_zh": "雨滴打在屋頂上的聲音形成舒緩的滴水聲。"
    },
    {
     "n": 8,
-    "word": "bubble",
+    "word": "export",
     "pos": "n.",
-    "zh": "水泡；氣泡",
-    "example_en": "She blew bubbles and watched them float in the air.",
-    "example_zh": "她吹泡泡，看著它們漂浮在空中。",
+    "zh": "出口",
     "marks": [
      {
-      "form": "bubbles",
+      "page": 3,
+      "sentence": 1,
+      "token": 4,
+      "form": "exports",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 3,
-      "token": 20
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The country relies heavily on the export of natural resources.",
+    "example_zh": "該國嚴重依賴自然資源的出口。"
    },
    {
     "n": 9,
-    "word": "bulb",
-    "pos": "n.",
-    "zh": "電燈泡",
-    "example_en": "The light bulb in the room flickered before finally going out.",
-    "example_zh": "房間裡的燈泡閃爍了一下，終於熄滅了。",
+    "word": "fond",
+    "pos": "adj.",
+    "zh": "喜歡的；感興趣的",
     "marks": [
      {
-      "form": "bulb",
-      "occurrence": 1,
-      "page": 3,
+      "page": 1,
       "sentence": 1,
-      "token": 9
+      "token": 2,
+      "form": "fond",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "She has been fond of playing the piano since childhood.",
+    "example_zh": "她從小就喜歡彈鋼琴。"
    },
    {
     "n": 10,
-    "word": "burglar",
-    "pos": "n.",
-    "zh": "夜賊；破門盜竊者",
-    "example_en": "The burglar broke into the house and stole valuable items.",
-    "example_zh": "竊賊闖入屋內偷走了貴重物品。",
+    "word": "greedy",
+    "pos": "adj.",
+    "zh": "貪心的",
     "marks": [
      {
-      "form": "burglar",
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "greedy",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 10
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "His greedy behavior and desire for more caused problems.",
+    "example_zh": "他貪婪的行為和對更多的渴望造成了問題。"
    },
    {
     "n": 11,
-    "word": "challenge",
-    "pos": "n.",
-    "zh": "挑戰；艱鉅的事",
-    "example_en": "Climbing the mountain was a challenge that required strength and determination.",
-    "example_zh": "爬山是一項挑戰，需要力量和決心。",
+    "word": "homesick",
+    "pos": "adj.",
+    "zh": "想家的",
     "marks": [
      {
-      "form": "challenge",
-      "occurrence": 1,
-      "page": 1,
+      "page": 2,
       "sentence": 1,
-      "token": 12
+      "token": 6,
+      "form": "homesick",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "I felt homesick while being away from my family and longing for the comfort of home.",
+    "example_zh": "我離開家時感到思鄉，渴望回到家的舒適與溫暖。"
    },
    {
     "n": 12,
-    "word": "chip",
-    "pos": "n.",
-    "zh": "晶片；碎片；洋芋片；籌碼",
-    "example_en": "He inserted a chip into his computer to upgrade its capabilities.",
-    "example_zh": "他在電腦裡裝了一個晶片，提升效能。",
+    "word": "jail",
+    "pos": "v.",
+    "zh": "監禁；拘留",
     "marks": [
      {
-      "form": "chip",
-      "occurrence": 1,
-      "page": 7,
+      "page": 3,
       "sentence": 0,
-      "token": 3
+      "token": 18,
+      "form": "jailed",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The judge decided to jail the criminal for his involvement in the robbery.",
+    "example_zh": "法官決定將參與搶劫的罪犯監禁。"
    },
    {
     "n": 13,
-    "word": "dam",
+    "word": "lemonade",
     "pos": "n.",
-    "zh": "水壩",
-    "example_en": "The dam controlled the flow of water in the river.",
-    "example_zh": "水壩控制著那條河流中的水流。",
+    "zh": "檸檬水",
     "marks": [
      {
-      "form": "dam",
-      "occurrence": 1,
       "page": 2,
       "sentence": 2,
-      "token": 10
+      "token": 4,
+      "form": "lemonade",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They quenched their thirst with a glass of refreshing lemonade.",
+    "example_zh": "他們喝了一杯提神的檸檬水解渴。"
    },
    {
     "n": 14,
-    "word": "envy",
-    "pos": "n.",
-    "zh": "妒忌；羨慕",
-    "example_en": "As she saw her friend's brand new car, a twinge of envy crept into her heart.",
-    "example_zh": "當她看到朋友的新車時，心中升起一絲嫉妒。",
+    "word": "melt",
+    "pos": "v.",
+    "zh": "融化；熔化",
     "marks": [
      {
-      "form": "envy",
+      "page": 5,
+      "sentence": 2,
+      "token": 4,
+      "form": "melted",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 3,
-      "token": 17
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The ice cream started to melt under the hot sun.",
+    "example_zh": "冰淇淋在烈日下開始融化。"
    },
    {
     "n": 15,
-    "word": "firework",
+    "word": "navy",
     "pos": "n.",
-    "zh": "煙火",
-    "example_en": "The sky lit up with colorful fireworks on New Year's Eve.",
-    "example_zh": "除夕夜，煙火照亮了天空。",
+    "zh": "海軍；深藍色",
     "marks": [
      {
-      "form": "fireworks",
+      "page": 2,
+      "sentence": 0,
+      "token": 4,
+      "form": "navy",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He served in the navy for several years before retiring.",
+    "example_zh": "退役前，他在海軍服役多年。"
    },
    {
     "n": 16,
-    "word": "hallway",
+    "word": "palm",
     "pos": "n.",
-    "zh": "玄關；門廳；走廊",
-    "example_en": "They walked down the long hallway, searching for their hotel room.",
-    "example_zh": "他們沿著長長的走廊走下去，尋找他們的旅館房間。",
+    "zh": "手掌",
     "marks": [
      {
-      "form": "hallway",
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "palm",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 3,
-      "token": 5
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He looked at the lines on the palm of his hand.",
+    "example_zh": "他看著自己手掌上的紋路。"
    },
    {
     "n": 17,
-    "word": "individual",
-    "pos": "n.",
-    "zh": "個人；個體",
-    "example_en": "Each individual has unique talents and abilities.",
-    "example_zh": "每個人都有獨特的才能和能力。",
+    "word": "pitch",
+    "pos": "v.",
+    "zh": "搭（帳篷）；紮（營）；為……定調；用力扔",
     "marks": [
      {
-      "form": "individual",
-      "occurrence": 1,
-      "page": 1,
+      "page": 6,
       "sentence": 0,
-      "token": 8
+      "token": 4,
+      "form": "pitched",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "We can pitch our tent on the grass.",
+    "example_zh": "我們可以把帳篷紮在草地上。"
    },
    {
     "n": 18,
-    "word": "March",
+    "word": "pub",
     "pos": "n.",
-    "zh": "三月",
-    "example_en": "They celebrated his birthday on the 15th of March.",
-    "example_zh": "他們在3月15日慶祝了他的生日。",
+    "zh": "酒吧",
     "marks": [
      {
-      "form": "March",
+      "page": 5,
+      "sentence": 3,
+      "token": 3,
+      "form": "pub",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 0,
-      "token": 5
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They met at the pub for a drink and some conversation.",
+    "example_zh": "他們在酒吧見面，喝了一杯，聊了聊。"
    },
    {
     "n": 19,
-    "word": "miner",
-    "pos": "n.",
-    "zh": "礦工",
-    "example_en": "The miner worked in the depths of the underground mine.",
-    "example_zh": "礦工在地下礦井深處工作。",
+    "word": "request",
+    "pos": "v.",
+    "zh": "請求給予",
     "marks": [
      {
-      "form": "miner",
+      "page": 3,
+      "sentence": 3,
+      "token": 2,
+      "form": "requested",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 3
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He decided to request a refund for the faulty product he had purchased.",
+    "example_zh": "他決定為買到的瑕疵產品申請退款。"
    },
    {
     "n": 20,
-    "word": "moral",
+    "word": "scarf",
     "pos": "n.",
-    "zh": "道德；品行；寓意",
-    "example_en": "The story teaches us an important moral about honesty.",
-    "example_zh": "這個故事告訴我們一個關於誠實的重要寓意。",
+    "zh": "圍巾",
     "marks": [
      {
-      "form": "moral",
+      "page": 2,
+      "sentence": 3,
+      "token": 5,
+      "form": "scarf",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 23
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She wrapped a warm scarf around her neck to protect herself from the cold.",
+    "example_zh": "她在脖子上圍了一條暖和的圍巾，以禦寒。"
    },
    {
     "n": 21,
-    "word": "passport",
-    "pos": "n.",
-    "zh": "護照；通行證；執照",
-    "example_en": "He presented his passport at the airport for identification.",
-    "example_zh": "他在機場出示了護照以供識別。",
+    "word": "sink",
+    "pos": "v.",
+    "zh": "沉下；陷於",
     "marks": [
      {
-      "form": "passport",
+      "page": 6,
+      "sentence": 1,
+      "token": 12,
+      "form": "sank",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 2,
-      "token": 5
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The ship sank in the storm.",
+    "example_zh": "在暴風雨中，船沉沒了。"
    },
    {
     "n": 22,
-    "word": "studio",
+    "word": "stadium",
     "pos": "n.",
-    "zh": "工作室；畫室；雕塑室；照相館",
-    "example_en": "The artist worked in his studio, creating beautiful paintings.",
-    "example_zh": "藝術家在他的工作室工作，創作美麗的畫作。",
+    "zh": "體育場；運動場；球場；競技場",
     "marks": [
      {
-      "form": "studio",
-      "occurrence": 1,
-      "page": 4,
+      "page": 6,
       "sentence": 0,
-      "token": 14
+      "token": 8,
+      "form": "stadium",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The stadium was filled with enthusiastic fans cheering for their team.",
+    "example_zh": "體育場內擠滿了熱情的球迷，為他們的球隊歡呼。"
    },
    {
     "n": 23,
-    "word": "suburb",
+    "word": "superior",
     "pos": "n.",
-    "zh": "郊區",
-    "example_en": "They lived in a quiet suburb away from the busy city.",
-    "example_zh": "他們住在遠離繁忙城市的安靜郊區。",
+    "zh": "上司；長官",
     "marks": [
      {
-      "form": "suburb",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 0,
-      "token": 3
+      "sentence": 2,
+      "token": 1,
+      "form": "superior",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He is my immediate superior.",
+    "example_zh": "他是我的直屬上司。"
    },
    {
     "n": 24,
-    "word": "tray",
-    "pos": "n.",
-    "zh": "盤子；託盤",
-    "example_en": "She carried a tray of drinks to the guests at the party.",
-    "example_zh": "她端著一盤飲料走向派對上的客人。",
+    "word": "thumb",
+    "pos": "v.",
+    "zh": "用拇指翻動；迅速翻閱；豎起拇指要求搭車",
     "marks": [
      {
-      "form": "tray",
+      "page": 5,
+      "sentence": 0,
+      "token": 2,
+      "form": "thumbed",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 2,
-      "token": 7
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "He thumbed through the book while waiting for his girlfriend.",
+    "example_zh": "他在等女朋友的時候快速翻閱了那本書。"
    },
    {
     "n": 25,
-    "word": "variety",
+    "word": "union",
     "pos": "n.",
-    "zh": "多樣化；變化",
-    "example_en": "The store offered a variety of products to suit different preferences.",
-    "example_zh": "這家商店提供各式各樣的產品，滿足不同喜好。",
+    "zh": "工會；結合",
     "marks": [
      {
-      "form": "variety",
-      "occurrence": 1,
-      "page": 3,
+      "page": 4,
       "sentence": 0,
-      "token": 11
+      "token": 4,
+      "form": "union",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The union fought for the rights and welfare of workers.",
+    "example_zh": "工會為工人的權利和福利而戰。"
+   },
+   {
+    "n": 26,
+    "word": "weekly",
+    "pos": "n.",
+    "zh": "週刊；週報",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "weekly",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I look forward to reading that weekly; it always has interesting articles.",
+    "example_zh": "我期待著閱讀那本週刊；它總是有有趣的文章。"
    }
   ]
  }

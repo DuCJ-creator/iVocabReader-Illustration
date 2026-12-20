@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,18 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 46,
   "code": "L3U46",
+  "title_en": "The Nun and the Old Temple",
+  "title_zh": "修女與古廟",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "A young boy named Little John lived in a small village with his father. ",
-      "zh": "一個名叫小約翰的男孩和父親住在一座小村莊裡。"
+      "en": "Hui-Min met Sister Anna, a nun from a small convent, on the stone steps of an old temple in Jiufen.",
+      "zh": "惠敏在九份一座古廟的石階上，遇見了來自小修道院的修女安娜修女。"
      },
      {
-      "en": "Little John's father was a hardworking man who had a ceramic shop in the village.",
-      "zh": "小約翰的父親是個勤奮的人，在村裡經營一家陶器店。"
+      "en": "Incense ash drifted from a bronze burner, and the air smelled of rain and tea.",
+      "zh": "香灰從銅爐中飄起，空氣裡有雨和茶的味道。"
+     },
+     {
+      "en": "Sister Anna came every month to help clean the temple, though her own faith was different.",
+      "zh": "安娜修女每個月都來幫忙打掃廟宇，儘管她自己的信仰不同。"
+     },
+     {
+      "en": "“Kindness needs no translation,” she said, and Hui-Min wrote the sentence in her notebook.",
+      "zh": "「善意不需要翻譯，」她說，惠敏把這句話寫進筆記本。"
      }
     ]
    },
@@ -77,40 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "Due to the electronic revolution, many people started buying electronic devices instead of ceramic goods. ",
-      "zh": "由於電子革命，許多人開始購買電子產品，而不再買陶器。"
+      "en": "Mrs. Luo, the temple housekeeper, asked Hui-Min to dust the shelves in the guest room.",
+      "zh": "廟裡的管家羅太太請惠敏撣去客房架子上的灰塵。"
      },
      {
-      "en": "This greatly affected Little John's father's business. ",
-      "zh": "這對小約翰父親的生意造成了很大的影響。"
+      "en": "Across the street, a small clinic had just opened, offering free checks for elderly villagers.",
+      "zh": "街對面剛開了一家小診所，為村裡的長者提供免費檢查。"
      },
      {
-      "en": "With the rent due and sales cycling up and down, mostly down, the shop was struggling to survive. ",
-      "zh": "房租到期，銷售額起起伏伏，而且多半往下跌，店鋪勉力求生。"
+      "en": "In the yard, ripe persimmons hung like orange lanterns from the bare branches.",
+      "zh": "院子裡，成熟的柿子像橘色燈籠一樣掛在光禿的樹枝上。"
      },
      {
-      "en": "More and more shops were affected, like bacteria spreading throughout a body, and cobwebs began to web the corners of empty shelves. ",
-      "zh": "越來越多店鋪受到影響，就像細菌在身體裡擴散一樣，空蕩蕩的架子角落也開始結滿蜘蛛網。"
-     },
-     {
-      "en": "Many shop owners were losing business and became drunks. ",
-      "zh": "許多店主生意做不下去，成了酒鬼。"
-     },
-     {
-      "en": "John's father, however, did not let the setbacks upset him, but remained positive and determined. ",
-      "zh": "然而，約翰的父親沒有讓挫折使他沮喪，反而保持樂觀與堅定。"
-     },
-     {
-      "en": "Encouraged by his father, Little John also tried to help in any way he could. ",
-      "zh": "受到父親的鼓勵，小約翰也盡力幫忙。"
-     },
-     {
-      "en": "He offered to edit the shop's website to attract more customers. ",
-      "zh": "他主動提出要編輯店鋪的網站，以吸引更多顧客。"
-     },
-     {
-      "en": "He knew that a strong online presence could help renew interest in the ceramic shop.",
-      "zh": "他知道，強大的網路曝光能幫助人們重新對陶器店產生興趣。"
+      "en": "Hui-Min picked a handful of fallen leaves and carried them to the compost bin.",
+      "zh": "惠敏撿起一把落葉，拿到堆肥桶去。"
      }
     ]
    },
@@ -118,12 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "One evening, as Little John and his father were about to dine on their favorite soup made with peas, they heard a loud noise coming from the shop, as if something had just exploded. ",
-      "zh": "一天晚上，小約翰和父親正準備享用他們最喜歡的豌豆湯時，聽見店裡傳來一聲巨響，彷彿有什麼東西剛剛爆炸了。"
+      "en": "By noon, tourism had brought visitors from many countries to the narrow street.",
+      "zh": "到了中午，觀光帶來了來自許多國家的遊客，擠滿狹窄的街道。"
      },
      {
-      "en": "They rushed to the source of the sound and found that the pipes had burst, causing water to flood the entire store.",
-      "zh": "他們衝向聲音的來源，發現水管爆裂，水淹了整間店。"
+      "en": "Some left litter behind, and Hui-Min had to crane her neck to see Sister Anna through the crowd.",
+      "zh": "有些人留下了廢棄物，惠敏必須伸長脖子，才能穿過人群看到安娜修女。"
+     },
+     {
+      "en": "A loud buzz rose from the food stalls, where vendors called out their specialties.",
+      "zh": "食物攤傳來響亮的嗡嗡聲，攤販們吆喝著自家的招牌菜。"
+     },
+     {
+      "en": "Sister Anna picked up bottles without complaint, and soon others joined her.",
+      "zh": "安娜修女毫無怨言地撿起瓶子，很快其他人也加入了她。"
      }
     ]
    },
@@ -131,24 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "Seeing what had happened, Little John's father remained calm and even joked, “What a mess! ",
-      "zh": "看到眼前的景象，小約翰的父親依然冷靜，甚至開玩笑說：「真是一團亂！"
+      "en": "In the temple library, Hui-Min read a passage about a monk who rebuilt the roof after a typhoon had nearly destroyed it.",
+      "zh": "在廟裡的藏書室，惠敏讀到一段文字，講一位僧人在颱風幾乎摧毀屋頂後將它重建。"
      },
      {
-      "en": "But we are lucky—this is only a burst pipe, not a murder.” ",
-      "zh": "不過我們很幸運——這只是水管爆裂，不是謀殺案。」"
+      "en": "Outside, political posters covered a wall, promising to protect the old street.",
+      "zh": "戶外，政治海報貼滿了一面牆，承諾要保護這條老街。"
      },
      {
-      "en": "Then a plumber was called; John had memorized the plumber's number from a sticker by the phone. ",
-      "zh": "接著他們叫了水電工；約翰早就記住了電話旁貼紙上的水電工號碼。"
+      "en": "A worker wiped sweat from his forehead as he repaired the stone steps.",
+      "zh": "一名工人修理石階時，擦去額頭上的汗水。"
      },
      {
-      "en": "While they waited, John used a pail to drain the excess water, and it somewhat worked. ",
-      "zh": "等待期間，約翰用一個水桶舀出多餘的水，還算有些效果。"
-     },
-     {
-      "en": "He kept draining water until the plumber arrived.",
-      "zh": "他一直舀水，直到水電工抵達。"
+      "en": "“A town's wisdom lives in its old stones,” Sister Anna said; she was quoting the monk.",
+      "zh": "「一個小鎮的智慧活在它的老石頭裡，」安娜修女說；她引用的是那位僧人的話。"
      }
     ]
    },
@@ -156,20 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "The unexpected incident did not discourage Little John. ",
-      "zh": "這場意外並沒有讓小約翰灰心。"
+      "en": "That evening, a man tried to steal the donation box from the temple hall.",
+      "zh": "那天傍晚，一名男子試圖偷走廟殿裡的捐款箱。"
      },
      {
-      "en": "He continued to work on his website. ",
-      "zh": "他繼續經營他的網站。"
+      "en": "Sister Anna stepped forward and began to scream for help, which seemed to frighten him badly.",
+      "zh": "安娜修女走上前大聲呼救，似乎把他嚇得不輕。"
      },
      {
-      "en": "One day, a famous editor stumbled upon the website and was impressed by Little John's creativity and skill. ",
-      "zh": "有一天，一位知名的編輯偶然發現了這個網站，對小約翰的創意與能力印象深刻。"
+      "en": "He dropped the box and ran down the dark alley behind the temple, but villagers blocked his way.",
+      "zh": "他丟下箱子，沿著廟後黑暗的通道逃跑，但村民擋住了他的去路。"
      },
      {
-      "en": "The editor decided to write a fable about Little John and his father, in which a small clay creature came to life to help them, highlighting their resilience and their fight for justice against unfair competition.",
-      "zh": "這位編輯決定寫一篇關於小約翰和他父親的寓言，故事中一個小小的黏土生物活了過來幫助他們，凸顯了他們的韌性，以及他們對抗不公平競爭、爭取正義的奮鬥。"
+      "en": "Hui-Min's heart pounded, yet she noticed Sister Anna's hands were perfectly calm.",
+      "zh": "惠敏的心怦怦直跳，但她注意到安娜修女的雙手十分平靜。"
      }
     ]
    },
@@ -177,435 +172,496 @@
     "page": 6,
     "sentences": [
      {
-      "en": "The fable became widely popular, and people from all over the country started visiting the little village to meet Little John and his father. ",
-      "zh": "這篇寓言廣受歡迎，全國各地的人都開始造訪這座小村莊，想見見小約翰和他的父親。"
+      "en": "Later, Hui-Min asked whether the day had been a plus or a minus for the temple.",
+      "zh": "後來，惠敏問這一天對廟宇來說是加分還是減分。"
      },
      {
-      "en": "The ceramic shop flourished once again, and the father-and-son duo became known as the heroes who revived the dying industry. ",
-      "zh": "陶器店再度興旺起來，這對父子也成了讓垂死產業起死回生的英雄。"
+      "en": "“People vary,” Sister Anna said. “Some take, some give, and most learn to give.”",
+      "zh": "「人各有不同，」安娜修女說，「有些人索取，有些人付出，而大多數人學會付出。」"
      },
      {
-      "en": "They were no longer seen as victims of the electronic revolution but as a courageous team who defied the odds. ",
-      "zh": "他們不再被視為電子革命的受害者，而是一支勇敢挑戰逆境的團隊。"
+      "en": "She said no one should be a slave to fear, not even when strangers crowded their home.",
+      "zh": "她說，沒有人應該成為恐懼的奴隸，即使陌生人擠滿了他們的家園也一樣。"
      },
      {
-      "en": "Not even the devil himself could hold them back.",
-      "zh": "就連魔鬼本人也無法阻擋他們。"
+      "en": "Hui-Min's journey home that night felt shorter, because she carried a new kind of courage with her.",
+      "zh": "那天晚上惠敏回家的旅程感覺變短了，因為她帶著一種新的勇氣。"
+     },
+     {
+      "en": "Besides cleaning, she had left a small note of thanks for Sister Anna at the temple gate before setting out for home.",
+      "zh": "除了打掃之外，她在啟程回家前，還在廟門口留了一張小小的感謝紙條給安娜修女。"
      }
     ]
    }
   ],
-  "title_en": "A Flame Rekindled at the Ceramic Shop",
-  "title_zh": "陶器店重燃的火焰",
-  "unit": 46,
   "vocabulary": [
    {
     "n": 1,
-    "word": "ceramic",
-    "pos": "adj.",
-    "zh": "陶器的；製陶藝術的",
-    "example_en": "The ceramic vase was beautifully crafted.",
-    "example_zh": "陶瓷花瓶做工精美。",
+    "word": "ash",
+    "pos": "n.",
+    "zh": "灰",
     "marks": [
      {
-      "form": "ceramic",
-      "occurrence": 1,
       "page": 1,
       "sentence": 1,
-      "token": 10
+      "token": 1,
+      "form": "ash",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The volcano erupted and covered the surroundings with ash.",
+    "example_zh": "火山噴發，火山灰覆蓋了周圍。"
    },
    {
     "n": 2,
-    "word": "due",
-    "pos": "adj.",
-    "zh": "應支付的；欠款的",
-    "example_en": "The assignment is due next week, so make sure to submit it on time.",
-    "example_zh": "作業將於下週到期，因此請務必按時繳交。",
+    "word": "besides",
+    "pos": "prep.",
+    "zh": "除……之外",
     "marks": [
      {
-      "form": "due",
-      "occurrence": 2,
-      "page": 2,
-      "sentence": 2,
-      "token": 3
+      "page": 6,
+      "sentence": 4,
+      "token": 0,
+      "form": "Besides",
+      "occurrence": 1,
+      "pos": "prep."
      }
-    ]
+    ],
+    "example_en": "Besides studying for exams, she also volunteers at the local animal shelter.",
+    "example_zh": "除了準備考試外，她還在當地動物收容所做義工。"
    },
    {
     "n": 3,
-    "word": "electronic",
-    "pos": "adj.",
-    "zh": "電子的",
-    "example_en": "The electronic device malfunctioned and stopped working.",
-    "example_zh": "電子裝置發生故障並停止工作。",
+    "word": "buzz",
+    "pos": "n.",
+    "zh": "嗡嗡聲",
     "marks": [
      {
-      "form": "electronic",
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "buzz",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 3
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The sound of the bees created a continuous buzz in the garden.",
+    "example_zh": "蜜蜂的聲音在花園裡引起了持續不斷的嗡嗡聲。"
    },
    {
     "n": 4,
-    "word": "affect",
-    "pos": "v.",
-    "zh": "影響",
-    "example_en": "His behavior began to affect the overall atmosphere of the room.",
-    "example_zh": "他的行為開始影響房間的整體氣氛。",
+    "word": "clinic",
+    "pos": "n.",
+    "zh": "診所；門診",
     "marks": [
      {
-      "form": "affected",
-      "occurrence": 1,
       "page": 2,
       "sentence": 1,
-      "token": 2
+      "token": 5,
+      "form": "clinic",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She visited the local clinic for a routine check-up.",
+    "example_zh": "她去當地診所進行例行檢查。"
    },
    {
     "n": 5,
-    "word": "cycle",
+    "word": "crane",
     "pos": "v.",
-    "zh": "循環；輪轉；騎乘",
-    "example_en": "He cycles to work every day to stay fit.",
-    "example_zh": "他每天騎腳踏車上班以保持健康。",
+    "zh": "伸（頸）",
     "marks": [
      {
-      "form": "cycling",
+      "page": 3,
+      "sentence": 1,
+      "token": 9,
+      "form": "crane",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 2,
-      "token": 6
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The construction workers had to crane their necks to see the top of the tall building they were working on.",
+    "example_zh": "建築工人不得不伸長脖子才能看到他們正在施工的高樓頂部。"
    },
    {
     "n": 6,
-    "word": "dine",
+    "word": "destroy",
     "pos": "v.",
-    "zh": "進餐；用餐",
-    "example_en": "They decided to dine at their favorite restaurant for their anniversary.",
-    "example_zh": "他們決定在他們最喜歡的餐廳用餐慶祝他們的週年紀念日。",
+    "zh": "毀壞；破壞",
     "marks": [
      {
-      "form": "dine",
-      "occurrence": 1,
-      "page": 3,
+      "page": 4,
       "sentence": 0,
-      "token": 11
+      "token": 21,
+      "form": "destroyed",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The earthquake destroyed many buildings in the city.",
+    "example_zh": "地震摧毀了城市中的許多建築物。"
    },
    {
     "n": 7,
-    "word": "drain",
+    "word": "dust",
     "pos": "v.",
-    "zh": "排出（液體）",
-    "example_en": "The water started to drain slowly in the clogged sink.",
-    "example_zh": "水開始在堵塞的水槽中緩慢流出。",
+    "zh": "撣去；擦去",
     "marks": [
      {
-      "form": "drain",
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "dust",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 3,
-      "token": 8
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She used a cloth to dust off the shelves and furniture.",
+    "example_zh": "她用布擦去架子和家具上的灰塵。"
    },
    {
     "n": 8,
-    "word": "edit",
-    "pos": "v.",
-    "zh": "編輯；校訂",
-    "example_en": "She had to edit her essay to improve its clarity and structure.",
-    "example_zh": "她不得不編輯她的文章以提高其清晰度和結構。",
+    "word": "faith",
+    "pos": "n.",
+    "zh": "信念；信任；完全信賴",
     "marks": [
      {
-      "form": "edit",
+      "page": 1,
+      "sentence": 2,
+      "token": 13,
+      "form": "faith",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 7,
-      "token": 3
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "Their faith in each other kept them strong during difficult times.",
+    "example_zh": "他們對彼此的信任使他們在困難時期保持堅強。"
    },
    {
     "n": 9,
-    "word": "explode",
+    "word": "frighten",
     "pos": "v.",
-    "zh": "使爆炸",
-    "example_en": "Bombs were exploding all around the city.",
-    "example_zh": "炸彈在城市各處爆炸。",
+    "zh": "使害怕；使吃驚",
     "marks": [
      {
-      "form": "exploded",
+      "page": 5,
+      "sentence": 1,
+      "token": 13,
+      "form": "frighten",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 33
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The sudden loud noise frightened the children.",
+    "example_zh": "突如其來的巨響把孩子們嚇壞了。"
    },
    {
     "n": 10,
-    "word": "memorize",
-    "pos": "v.",
-    "zh": "記住；背熟（美式拼字）",
-    "example_en": "She had to memorize a long list of vocabulary words for the exam.",
-    "example_zh": "為了考試，她不得不背熟一長串單字。",
+    "word": "handful",
+    "pos": "n.",
+    "zh": "一把；少量；少數",
     "marks": [
      {
-      "form": "memorized",
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "handful",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 2,
-      "token": 7
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She took a handful of nuts from the bowl.",
+    "example_zh": "她從碗裡拿出一把堅果。"
    },
    {
     "n": 11,
-    "word": "remain",
-    "pos": "v.",
-    "zh": "剩下；餘留；保持",
-    "example_en": "Despite the challenges, he remained determined to achieve his goals.",
-    "example_zh": "儘管困難重重，他仍然決心實現自己的目標。",
+    "word": "housekeeper",
+    "pos": "n.",
+    "zh": "管家",
     "marks": [
      {
-      "form": "remained",
-      "occurrence": 1,
       "page": 2,
-      "sentence": 5,
-      "token": 11
+      "sentence": 0,
+      "token": 4,
+      "form": "housekeeper",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The housekeeper cleaned the rooms and kept everything tidy.",
+    "example_zh": "管家打掃房間並保持一切整潔。"
    },
    {
     "n": 12,
-    "word": "renew",
-    "pos": "v.",
-    "zh": "換新；修補",
-    "example_en": "They decided to renew their gym membership for another year.",
-    "example_zh": "他們決定再續一年的健身房會員資格。",
+    "word": "journey",
+    "pos": "n.",
+    "zh": "旅行",
     "marks": [
      {
-      "form": "renew",
+      "page": 6,
+      "sentence": 3,
+      "token": 2,
+      "form": "journey",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 8,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The long journey took them through different cities and landscapes.",
+    "example_zh": "漫長的旅程帶著他們穿越了不同的城市和風景。"
    },
    {
     "n": 13,
-    "word": "upset",
-    "pos": "v.",
-    "zh": "使心煩意亂；翻倒；傾覆",
-    "example_en": "It upset him that nobody had bothered to tell him about it.",
-    "example_zh": "沒有人費心告訴他這件事，這讓他很不安。",
+    "word": "litter",
+    "pos": "n.",
+    "zh": "廢棄物；零亂之物",
     "marks": [
      {
-      "form": "upset",
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "litter",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 5,
-      "token": 8
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He picked up the litter and disposed of it in the trash bin.",
+    "example_zh": "他把垃圾撿起來扔進了垃圾桶。"
    },
    {
     "n": 14,
-    "word": "web",
-    "pos": "v.",
-    "zh": "（蜘蛛等）結網於；形成網狀",
-    "example_en": "The spider began to web the corner of the window.",
-    "example_zh": "蜘蛛開始在窗角結網。",
+    "word": "minus",
+    "pos": "n.",
+    "zh": "負號；缺點",
     "marks": [
      {
-      "form": "web",
+      "page": 6,
+      "sentence": 0,
+      "token": 13,
+      "form": "minus",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 3,
-      "token": 16
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "Let's consider the pluses and minuses of changing the system.",
+    "example_zh": "我們考慮一下換系統的利弊。"
    },
    {
     "n": 15,
-    "word": "bacterium",
+    "word": "nun",
     "pos": "n.",
-    "zh": "細菌",
-    "example_en": "A bacterium is a microscopic organism that can be found almost anywhere.",
-    "example_zh": "細菌是一種幾乎無所不在的微觀生物。",
+    "zh": "修女；尼姑",
     "marks": [
      {
-      "form": "bacteria",
+      "page": 1,
+      "sentence": 0,
+      "token": 6,
+      "form": "nun",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 3,
-      "token": 7
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The nun dedicated her life to religious service.",
+    "example_zh": "修女一生致力於宗教服務。"
    },
    {
     "n": 16,
-    "word": "creature",
+    "word": "passage",
     "pos": "n.",
-    "zh": "生物；動物",
-    "example_en": "The mythical creature was depicted as a fierce dragon.",
-    "example_zh": "神話中的生物被描繪成一條兇猛的龍。",
+    "zh": "通行；走廊；過道；文章",
     "marks": [
      {
-      "form": "creature",
+      "page": 4,
+      "sentence": 0,
+      "token": 8,
+      "form": "passage",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 3,
-      "token": 18
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "A dark narrow passage led to the main hall.",
+    "example_zh": "一條漆黑狹窄的通道通向主廳。"
    },
    {
     "n": 17,
-    "word": "devil",
-    "pos": "n.",
-    "zh": "魔鬼；惡魔",
-    "example_en": "The devil is often portrayed as a symbol of evil.",
-    "example_zh": "魔鬼經常被描繪成邪惡的象徵。",
+    "word": "political",
+    "pos": "adj.",
+    "zh": "政治的；政治上的",
     "marks": [
      {
-      "form": "devil",
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "political",
       "occurrence": 1,
-      "page": 6,
-      "sentence": 3,
-      "token": 3
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "They engaged in a political debate, discussing various issues and perspectives.",
+    "example_zh": "他們進行了政治辯論，討論了各種問題和觀點。"
    },
    {
     "n": 18,
-    "word": "drunk",
-    "pos": "n.",
-    "zh": "醉漢；酒鬼；酒宴；鬧飲",
-    "example_en": "The party was wild, with laughter and cheers filling the air as the drunks danced and sang into the early hours of the morning.",
-    "example_zh": "聚會很瘋狂，空氣中充滿了笑聲和歡呼聲，醉漢們載歌載舞，直到凌晨。",
+    "word": "quote",
+    "pos": "v.",
+    "zh": "引用；引述",
     "marks": [
      {
-      "form": "drunks",
+      "page": 4,
+      "sentence": 3,
+      "token": 13,
+      "form": "quoting",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 4,
-      "token": 8
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "She liked to quote her favorite authors to add depth to her arguments.",
+    "example_zh": "她喜歡引用她最喜歡的作家的話來增加她論點的深度。"
    },
    {
     "n": 19,
-    "word": "editor",
-    "pos": "n.",
-    "zh": "編者；校訂者",
-    "example_en": "The editor reviewed the manuscript for grammatical errors.",
-    "example_zh": "編輯審閱了手稿中的語法錯誤。",
+    "word": "ripe",
+    "pos": "adj.",
+    "zh": "成熟的",
     "marks": [
      {
-      "form": "editor",
-      "occurrence": 1,
-      "page": 5,
+      "page": 2,
       "sentence": 2,
-      "token": 4
+      "token": 3,
+      "form": "ripe",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The fruit was ripe and ready to be eaten.",
+    "example_zh": "果子熟透了，可以吃了。"
    },
    {
     "n": 20,
-    "word": "fable",
-    "pos": "n.",
-    "zh": "寓言",
-    "example_en": "The fable taught a moral lesson through an imaginative story.",
-    "example_zh": "這個寓言透過一個富有想像力的故事傳達了道德寓意。",
+    "word": "scream",
+    "pos": "v.",
+    "zh": "尖叫；放聲大哭",
     "marks": [
      {
-      "form": "fable",
-      "occurrence": 1,
       "page": 5,
-      "sentence": 3,
-      "token": 6
+      "sentence": 1,
+      "token": 7,
+      "form": "scream",
+      "occurrence": 1,
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The crowd screamed in excitement as the team scored a goal.",
+    "example_zh": "當球隊進球時，人群興奮地尖叫起來。"
    },
    {
     "n": 21,
-    "word": "justice",
+    "word": "slave",
     "pos": "n.",
-    "zh": "正義；公平",
-    "example_en": "Justice must be served for the victims of the crime.",
-    "example_zh": "必須為罪行的受害者伸張正義。",
+    "zh": "奴隸；完全依賴（某事物）的人",
     "marks": [
      {
-      "form": "justice",
+      "page": 6,
+      "sentence": 2,
+      "token": 7,
+      "form": "slave",
       "occurrence": 1,
-      "page": 5,
-      "sentence": 3,
-      "token": 32
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "During ancient times, slaves were often forced to work under harsh conditions.",
+    "example_zh": "在古代，奴隸常常被迫在惡劣的條件下工作。"
    },
    {
     "n": 22,
-    "word": "murder",
-    "pos": "n.",
-    "zh": "謀殺；兇殺",
-    "example_en": "The detective was investigating a murder.",
-    "example_zh": "偵探正在調查一起謀殺案。",
+    "word": "steal",
+    "pos": "v.",
+    "zh": "偷竊",
     "marks": [
      {
-      "form": "murder",
+      "page": 5,
+      "sentence": 0,
+      "token": 6,
+      "form": "steal",
       "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 12
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "Someone had tried to steal her wallet, but luckily she noticed.",
+    "example_zh": "有人試圖偷她的錢包，但幸運的是她注意到了。"
    },
    {
     "n": 23,
-    "word": "pail",
+    "word": "sweat",
     "pos": "n.",
-    "zh": "桶；提桶",
-    "example_en": "She filled the pail with water from the well.",
-    "example_zh": "她用井裡的水裝滿桶。",
+    "zh": "汗；汗水",
     "marks": [
      {
-      "form": "pail",
-      "occurrence": 1,
       "page": 4,
-      "sentence": 3,
-      "token": 6
+      "sentence": 2,
+      "token": 3,
+      "form": "sweat",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She wiped the sweat off her forehead after exercising.",
+    "example_zh": "鍛鍊完後，她擦了擦額頭上的汗水。"
    },
    {
     "n": 24,
-    "word": "pea",
+    "word": "tourism",
     "pos": "n.",
-    "zh": "豌豆",
-    "example_en": "They enjoyed fresh peas from their garden for dinner.",
-    "example_zh": "他們享用了自家花園裡的新鮮豌豆作為晚餐。",
+    "zh": "旅遊；觀光",
     "marks": [
      {
-      "form": "peas",
-      "occurrence": 1,
       "page": 3,
       "sentence": 0,
-      "token": 18
+      "token": 2,
+      "form": "tourism",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The town heavily relies on tourism for its economy.",
+    "example_zh": "該鎮的經濟高度依賴旅遊業。"
+   },
+   {
+    "n": 25,
+    "word": "vary",
+    "pos": "v.",
+    "zh": "不同；變化；使不同；變更；呈多樣化",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 1,
+      "form": "vary",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The prices vary depending on the size and quality of the product.",
+    "example_zh": "價格會因產品的大小和品質而有所不同。"
+   },
+   {
+    "n": 26,
+    "word": "wisdom",
+    "pos": "n.",
+    "zh": "智慧；才智；名言",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "wisdom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She shared her wisdom and knowledge with the younger generation.",
+    "example_zh": "她與年輕一代分享她的智慧和知識。"
    }
   ]
  }
