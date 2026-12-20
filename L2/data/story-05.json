@@ -1,1 +1,696 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 5, "code": "L2U5", "title_en": "Four Seasons on Our Street", "title_zh": "我們街上的四季", "pages": [{"page": 1, "sentences": [{"en": "When spring came to our Taichung street, I, a shy girl in my early teens, began a season journal for science class.", "zh": "當春天來到我們臺中的街道時，我這個十幾歲出頭、個性害羞的女孩，開始為自然課寫一本季節日誌。"}, {"en": "Our apartment complex faced a small park, so I could watch trees change from our balcony.", "zh": "我們住的公寓大樓正對著一座小公園，所以我每天早上都能從陽臺看著樹木的變化。"}, {"en": "Cleaning its lens carefully, I used my father's camera to photograph new leaves at the park's edge.", "zh": "我用爸爸的相機，小心擦乾淨鏡頭，拍下公園邊緣的新葉。"}, {"en": "I measured spring rain with a gauge and wrote numbers in blue ink.", "zh": "我用雨量計測量春雨，再用藍色墨水把數字寫下來。"}]}, {"page": 2, "sentences": [{"en": "By summer, the watermelon seller was busy all day, and neighbors shared cold slices after dinner.", "zh": "到了夏天，街角的西瓜攤從早忙到晚，鄰居們晚餐後還會分食冰涼的西瓜片。"}, {"en": "An army of ants marched across our kitchen floor, searching for crumbs near the sink.", "zh": "一個炎熱的下午，一大群螞蟻列隊穿過我們廚房的地板，在水槽附近尋找食物碎屑。"}, {"en": "My brother begged me to take him swimming, because staying indoors felt like a burden to him.", "zh": "弟弟懇求我帶他去游泳，因為整天待在室內對他來說像是一種負擔。"}, {"en": "Grandma styled my hair into a ponytail and reminded us to drink water and protect ourselves from the sun.", "zh": "奶奶幫我把頭髮整理成馬尾辮，提醒我們要喝水，也要保護皮膚、不要曬傷。"}]}, {"page": 3, "sentences": [{"en": "In autumn, cooler evenings made it easier to stay fit, so many neighbors joined a park walking group.", "zh": "秋天涼爽的傍晚讓人更容易保持健康，所以許多鄰居加入了繞公園散步的團體。"}, {"en": "Our school scheduled a cleanup by the river, and I decided to participate with two classmates.", "zh": "我們學校安排了一次河邊淨灘活動，我決定和兩位同學一起參加。"}, {"en": "A speaker from a nature center showed us how to read clouds and directed our eyes to migrating birds.", "zh": "一位來自自然中心的演講者教我們如何看雲，並指引我們的目光看向頭頂遷徙的鳥群。"}, {"en": "She said their journey was highly sensitive to weather, and small changes could alter where they rested.", "zh": "她說，鳥群漫長的旅程對天氣非常敏感，即使是小小的變化，也可能改變牠們休息的地方。"}]}, {"page": 4, "sentences": [{"en": "Winter brought our family's custom: making sweet rice balls and eating them hot on the winter solstice.", "zh": "冬天帶來了我們家最喜歡的習俗：一起搓湯圓，並在冬至那天熱熱地吃下。"}, {"en": "My brother called our electric blanket a cheat against the cold, but Grandma checked on the elderly neighbor every night.", "zh": "弟弟說我們的電毯是對抗寒冷的小秘技，但奶奶每晚仍然去探望隔壁的年長鄰居。"}, {"en": "One rainy night, that neighbor slipped on wet steps in an accident, so neighbors took turns bringing soup until she recovered.", "zh": "一個下雨的夜晚，那位鄰居在潮濕的階梯上滑倒，發生了一場小事故，鄰居們便輪流送湯給她，直到她康復。"}, {"en": "When I thanked them, several neighbors replied that helping one another was what winter asked of us.", "zh": "當我寫訊息向他們道謝時，幾位鄰居回答說，互相幫助正是冬天對我們的要求。"}]}, {"page": 5, "sentences": [{"en": "At New Year, we hung paper triangles in the pavilion and posed for a photo under the bare plum tree.", "zh": "新年時，我們在公園涼亭掛上紙做的三角形裝飾，並在光禿禿的梅樹下擺姿勢拍照。"}, {"en": "My brother stood further back than everyone else, making rabbit ears behind my head.", "zh": "弟弟站得比大家都還後面，在我頭後比出兔子耳朵的手勢。"}, {"en": "My journal showed that the existence of each season changed what we ate, wore, celebrated, and did for one another.", "zh": "翻看我的日誌，我發現每個季節的存在，都改變了我們吃什麼、穿什麼、慶祝什麼，以及為彼此做些什麼。"}, {"en": "Spring asked us to observe, summer to share and stay cool, autumn to move, and winter to look after people.", "zh": "春天要我們觀察，夏天要我們分享與消暑，秋天要我們活動身體，冬天要我們照顧身邊的人。"}]}, {"page": 6, "sentences": [{"en": "In March, plum blossoms opened again, and my teacher asked what the journal had taught me.", "zh": "三月，梅花再次綻放，老師問我這本日誌教會了我什麼。"}, {"en": "I answered that a season's worth was not only in its weather, but in how it changed a street's life.", "zh": "我回答說，一個季節真正的價值不只在於它的天氣，更在於它如何改變一整條街的生活。"}, {"en": "Then I turned to a fresh page, ready to watch our street change all over again.", "zh": "然後我翻開新的一頁，準備再次看著我們的街道變化。"}]}], "vocabulary": [{"n": 1, "word": "accident", "pos": "n.", "zh": "事故；災禍", "marks": [{"page": 4, "sentence": 2, "token": 11, "form": "accident", "occurrence": 1, "pos": "n."}], "example_en": "The car accident caused significant damage to the vehicles involved.", "example_zh": "車禍對涉事車輛造成重大損害。"}, {"n": 2, "word": "army", "pos": "n.", "zh": "軍隊；大群", "marks": [{"page": 2, "sentence": 1, "token": 1, "form": "army", "occurrence": 1, "pos": "n."}], "example_en": "The army marched through the town.", "example_zh": "軍隊穿過了城鎮。"}, {"n": 3, "word": "beg", "pos": "v.", "zh": "乞討；懇求", "marks": [{"page": 2, "sentence": 2, "token": 2, "form": "begged", "occurrence": 1, "pos": "v."}], "example_en": "The little boy had the courage to beg for some candy from his parents.", "example_zh": "小男孩鼓起勇氣向父母要糖。"}, {"n": 4, "word": "burden", "pos": "n.", "zh": "重擔；負擔", "marks": [{"page": 2, "sentence": 2, "token": 14, "form": "burden", "occurrence": 1, "pos": "n."}], "example_en": "Carrying heavy bags became a burden for her.", "example_zh": "背著沉重的包袱成了她的負擔。"}, {"n": 5, "word": "cheat", "pos": "n.", "zh": "騙子；欺詐；作弊", "marks": [{"page": 4, "sentence": 1, "token": 7, "form": "cheat", "occurrence": 1, "pos": "n."}], "example_en": "There's a cheat you can use to get to the next level in this game.", "example_zh": "這個遊戲裡有一個小秘技可以讓你進入下一關。"}, {"n": 6, "word": "complex", "pos": "n.", "zh": "複合物；建築群；情結", "marks": [{"page": 1, "sentence": 1, "token": 2, "form": "complex", "occurrence": 1, "pos": "n."}], "example_en": "I think he's got a complex about being bald.", "example_zh": "我認為他對禿頂有一種情結。"}, {"n": 7, "word": "custom", "pos": "n.", "zh": "習俗", "marks": [{"page": 4, "sentence": 0, "token": 4, "form": "custom", "occurrence": 1, "pos": "n."}], "example_en": "It was a custom to exchange gifts during the holiday season.", "example_zh": "在節日期間交換禮物是一種習俗。"}, {"n": 8, "word": "direct", "pos": "v.", "zh": "指引", "marks": [{"page": 3, "sentence": 2, "token": 13, "form": "directed", "occurrence": 1, "pos": "v."}], "example_en": "Can you direct me to the nearest gas station?", "example_zh": "請問附近哪裡有加油站？"}, {"n": 9, "word": "edge", "pos": "n.", "zh": "邊緣；優勢", "marks": [{"page": 1, "sentence": 2, "token": 16, "form": "edge", "occurrence": 1, "pos": "n."}], "example_en": "She walked along the edge of the cliff, enjoying the view.", "example_zh": "她沿著懸崖邊走，欣賞風景。"}, {"n": 10, "word": "existence", "pos": "n.", "zh": "存在；實在", "marks": [{"page": 5, "sentence": 2, "token": 5, "form": "existence", "occurrence": 1, "pos": "n."}], "example_en": "The existence of extraterrestrial life is still a subject of scientific exploration.", "example_zh": "地外生命是否存在仍是科學探索的課題。"}, {"n": 11, "word": "fit", "pos": "adj.", "zh": "適合的；恰當的；相稱的；健康的", "marks": [{"page": 3, "sentence": 0, "token": 9, "form": "fit", "occurrence": 1, "pos": "adj."}], "example_en": "She worked out regularly to stay fit and maintain her health.", "example_zh": "她定期鍛鍊以保持健康。"}, {"n": 12, "word": "further", "pos": "adv.", "zh": "而且；再者", "marks": [{"page": 5, "sentence": 1, "token": 3, "form": "further", "occurrence": 1, "pos": "adv."}], "example_en": "Can you stand a bit further away?", "example_zh": "你能再站遠一點嗎？"}, {"n": 13, "word": "highly", "pos": "adv.", "zh": "非常；很；高度地", "marks": [{"page": 3, "sentence": 3, "token": 5, "form": "highly", "occurrence": 1, "pos": "adv."}], "example_en": "The highly skilled surgeon performed a successful operation.", "example_zh": "技術精湛的外科醫生進行了一次成功的手術。"}, {"n": 14, "word": "ink", "pos": "n.", "zh": "墨水", "marks": [{"page": 1, "sentence": 3, "token": 12, "form": "ink", "occurrence": 1, "pos": "n."}], "example_en": "The pen ran out of ink, so she needed to replace it.", "example_zh": "這支筆沒有墨水了，所以她需要更換。"}, {"n": 15, "word": "lens", "pos": "n.", "zh": "透鏡；鏡片", "marks": [{"page": 1, "sentence": 2, "token": 2, "form": "lens", "occurrence": 1, "pos": "n."}], "example_en": "She put on her glasses and looked through the lenses.", "example_zh": "她戴上眼鏡，透過鏡片看得更清楚。"}, {"n": 16, "word": "measure", "pos": "v.", "zh": "測量；評估", "marks": [{"page": 1, "sentence": 3, "token": 1, "form": "measured", "occurrence": 1, "pos": "v."}], "example_en": "Please measure the length of the table before buying a tablecloth.", "example_zh": "請在購買桌布之前測量桌子的長度。"}, {"n": 17, "word": "participate", "pos": "v.", "zh": "參加；參與", "marks": [{"page": 3, "sentence": 1, "token": 12, "form": "participate", "occurrence": 1, "pos": "v."}], "example_en": "They actively participated in the discussion and shared their ideas.", "example_zh": "他們積極參與討論並分享了自己的想法。"}, {"n": 18, "word": "pose", "pos": "v.", "zh": "擺姿勢", "marks": [{"page": 5, "sentence": 0, "token": 11, "form": "posed", "occurrence": 1, "pos": "v."}], "example_en": "The model effortlessly posed for the camera.", "example_zh": "模特輕鬆地對著鏡頭擺好姿勢。"}, {"n": 19, "word": "protect", "pos": "v.", "zh": "保護", "marks": [{"page": 2, "sentence": 3, "token": 14, "form": "protect", "occurrence": 1, "pos": "v."}], "example_en": "She held up her umbrella to protect herself from the rain.", "example_zh": "她舉起傘來保護自己免受雨水的淋濕。"}, {"n": 20, "word": "reply", "pos": "v.", "zh": "回答", "marks": [{"page": 4, "sentence": 3, "token": 6, "form": "replied", "occurrence": 1, "pos": "v."}], "example_en": "I will reply to your email as soon as possible.", "example_zh": "我會盡快回覆您的郵件。"}, {"n": 21, "word": "schedule", "pos": "v.", "zh": "安排；將……列入計畫表", "marks": [{"page": 3, "sentence": 1, "token": 2, "form": "scheduled", "occurrence": 1, "pos": "v."}], "example_en": "She will schedule a meeting for next Tuesday to discuss the project.", "example_zh": "她將安排下週二開會討論該專案。"}, {"n": 22, "word": "shy", "pos": "adj.", "zh": "害羞的", "marks": [{"page": 1, "sentence": 0, "token": 9, "form": "shy", "occurrence": 1, "pos": "adj."}], "example_en": "She's shy and doesn't like to talk in public.", "example_zh": "她很害羞，不喜歡在公共場合講話。"}, {"n": 23, "word": "speaker", "pos": "n.", "zh": "演講者；喇叭", "marks": [{"page": 3, "sentence": 2, "token": 1, "form": "speaker", "occurrence": 1, "pos": "n."}], "example_en": "The speaker delivered an inspiring speech to the audience.", "example_zh": "演講者向聽眾發表了鼓舞人心的演講。"}, {"n": 24, "word": "style", "pos": "v.", "zh": "稱呼；命名；設計；整理（髮型）", "marks": [{"page": 2, "sentence": 3, "token": 1, "form": "styled", "occurrence": 1, "pos": "v."}], "example_en": "She carefully styled her hair for the special occasion.", "example_zh": "她為這個特殊場合精心整理髮型。"}, {"n": 25, "word": "teens", "pos": "n.", "zh": "青少年時期；十幾歲", "marks": [{"page": 1, "sentence": 0, "token": 14, "form": "teens", "occurrence": 1, "pos": "n."}], "example_en": "She started learning piano in her teens.", "example_zh": "她十幾歲時開始學鋼琴。"}, {"n": 26, "word": "triangle", "pos": "n.", "zh": "三角形", "marks": [{"page": 5, "sentence": 0, "token": 6, "form": "triangles", "occurrence": 1, "pos": "n."}], "example_en": "The triangle has three sides and three angles.", "example_zh": "三角形有三個邊和三個角。"}, {"n": 27, "word": "watermelon", "pos": "n.", "zh": "西瓜", "marks": [{"page": 2, "sentence": 0, "token": 3, "form": "watermelon", "occurrence": 1, "pos": "n."}], "example_en": "The juicy watermelon was the perfect refreshing snack for a hot summer day.", "example_zh": "多汁的西瓜是炎熱夏日的完美清涼小吃。"}, {"n": 28, "word": "worth", "pos": "n.", "zh": "價值", "marks": [{"page": 6, "sentence": 1, "token": 5, "form": "worth", "occurrence": 1, "pos": "n."}], "example_en": "The antique vase was a ten-thousand-pound worth of money.", "example_zh": "這個古董花瓶價值一萬英鎊。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 5,
+  "code": "L2U5",
+  "title_en": "Four Seasons on Our Street",
+  "title_zh": "我們街上的四季",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "When spring came to our Taichung street, I, a shy girl in my early teens, began a season journal for science class.",
+      "zh": "當春天來到我們臺中的街道時，我這個十幾歲出頭、個性害羞的女孩，開始為自然課寫一本季節日誌。"
+     },
+     {
+      "en": "Our apartment complex faced a small park, so I could watch trees change from our balcony.",
+      "zh": "我們住的公寓大樓正對著一座小公園，所以我每天早上都能從陽臺看著樹木的變化。"
+     },
+     {
+      "en": "Cleaning its lens carefully, I used my father's camera to photograph new leaves at the park's edge.",
+      "zh": "我用爸爸的相機，小心擦乾淨鏡頭，拍下公園邊緣的新葉。"
+     },
+     {
+      "en": "I measured spring rain with a gauge and wrote numbers in blue ink.",
+      "zh": "我用雨量計測量春雨，再用藍色墨水把數字寫下來。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "By summer, the watermelon seller was busy all day, and neighbors shared cold slices after dinner.",
+      "zh": "到了夏天，街角的西瓜攤從早忙到晚，鄰居們晚餐後還會分食冰涼的西瓜片。"
+     },
+     {
+      "en": "An army of ants marched across our kitchen floor, searching for crumbs near the sink.",
+      "zh": "一個炎熱的下午，一大群螞蟻列隊穿過我們廚房的地板，在水槽附近尋找食物碎屑。"
+     },
+     {
+      "en": "My brother begged me to take him swimming, because staying indoors felt like a burden to him.",
+      "zh": "弟弟懇求我帶他去游泳，因為整天待在室內對他來說像是一種負擔。"
+     },
+     {
+      "en": "Grandma styled my hair into a ponytail and reminded us to drink water and protect ourselves from the sun.",
+      "zh": "奶奶幫我把頭髮整理成馬尾辮，提醒我們要喝水，也要保護皮膚、不要曬傷。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "In autumn, cooler evenings made it easier to stay fit, so many neighbors joined a park walking group.",
+      "zh": "秋天涼爽的傍晚讓人更容易保持健康，所以許多鄰居加入了繞公園散步的團體。"
+     },
+     {
+      "en": "Our school scheduled a cleanup by the river, and I decided to participate with two classmates.",
+      "zh": "我們學校安排了一次河邊淨灘活動，我決定和兩位同學一起參加。"
+     },
+     {
+      "en": "A speaker from a nature center showed us how to read clouds and directed our eyes to migrating birds.",
+      "zh": "一位來自自然中心的演講者教我們如何看雲，並指引我們的目光看向頭頂遷徙的鳥群。"
+     },
+     {
+      "en": "She said their journey was highly sensitive to weather, and small changes could alter where they rested.",
+      "zh": "她說，鳥群漫長的旅程對天氣非常敏感，即使是小小的變化，也可能改變牠們休息的地方。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Winter brought our family's custom: making sweet rice balls and eating them hot on the winter solstice.",
+      "zh": "冬天帶來了我們家最喜歡的習俗：一起搓湯圓，並在冬至那天熱熱地吃下。"
+     },
+     {
+      "en": "My brother called our electric blanket a cheat against the cold, but Grandma checked on the elderly neighbor every night.",
+      "zh": "弟弟說我們的電毯是對抗寒冷的小秘技，但奶奶每晚仍然去探望隔壁的年長鄰居。"
+     },
+     {
+      "en": "One rainy night, that neighbor slipped on wet steps in an accident, so neighbors took turns bringing soup until she recovered.",
+      "zh": "一個下雨的夜晚，那位鄰居在潮濕的階梯上滑倒，發生了一場小事故，鄰居們便輪流送湯給她，直到她康復。"
+     },
+     {
+      "en": "When I thanked them, several neighbors replied that helping one another was what winter asked of us.",
+      "zh": "當我寫訊息向他們道謝時，幾位鄰居回答說，互相幫助正是冬天對我們的要求。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "At New Year, we hung paper triangles in the pavilion and posed for a photo under the bare plum tree.",
+      "zh": "新年時，我們在公園涼亭掛上紙做的三角形裝飾，並在光禿禿的梅樹下擺姿勢拍照。"
+     },
+     {
+      "en": "My brother stood further back than everyone else, making rabbit ears behind my head.",
+      "zh": "弟弟站得比大家都還後面，在我頭後比出兔子耳朵的手勢。"
+     },
+     {
+      "en": "My journal showed that the existence of each season changed what we ate, wore, celebrated, and did for one another.",
+      "zh": "翻看我的日誌，我發現每個季節的存在，都改變了我們吃什麼、穿什麼、慶祝什麼，以及為彼此做些什麼。"
+     },
+     {
+      "en": "Spring asked us to observe, summer to share and stay cool, autumn to move, and winter to look after people.",
+      "zh": "春天要我們觀察，夏天要我們分享與消暑，秋天要我們活動身體，冬天要我們照顧身邊的人。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In March, plum blossoms opened again, and my teacher asked what the journal had taught me.",
+      "zh": "三月，梅花再次綻放，老師問我這本日誌教會了我什麼。"
+     },
+     {
+      "en": "I answered that a season's worth was not only in its weather, but in how it changed a street's life.",
+      "zh": "我回答說，一個季節真正的價值不只在於它的天氣，更在於它如何改變一整條街的生活。"
+     },
+     {
+      "en": "Then I turned to a fresh page, ready to watch our street change all over again.",
+      "zh": "然後我翻開新的一頁，準備再次看著我們的街道變化。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "accident",
+    "pos": "n.",
+    "zh": "事故；災禍",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 11,
+      "form": "accident",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The car accident caused significant damage to the vehicles involved.",
+    "example_zh": "車禍對涉事車輛造成重大損害。"
+   },
+   {
+    "n": 2,
+    "word": "army",
+    "pos": "n.",
+    "zh": "軍隊；大群",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "army",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The army marched through the town.",
+    "example_zh": "軍隊穿過了城鎮。"
+   },
+   {
+    "n": 3,
+    "word": "beg",
+    "pos": "v.",
+    "zh": "乞討；懇求",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 2,
+      "form": "begged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The little boy had the courage to beg for some candy from his parents.",
+    "example_zh": "小男孩鼓起勇氣向父母要糖。"
+   },
+   {
+    "n": 4,
+    "word": "burden",
+    "pos": "n.",
+    "zh": "重擔；負擔",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 14,
+      "form": "burden",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Carrying heavy bags became a burden for her.",
+    "example_zh": "背著沉重的包袱成了她的負擔。"
+   },
+   {
+    "n": 5,
+    "word": "cheat",
+    "pos": "n.",
+    "zh": "騙子；欺詐；作弊",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 7,
+      "form": "cheat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There's a cheat you can use to get to the next level in this game.",
+    "example_zh": "這個遊戲裡有一個小秘技可以讓你進入下一關。"
+   },
+   {
+    "n": 6,
+    "word": "complex",
+    "pos": "n.",
+    "zh": "複合物；建築群；情結",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "complex",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I think he's got a complex about being bald.",
+    "example_zh": "我認為他對禿頂有一種情結。"
+   },
+   {
+    "n": 7,
+    "word": "custom",
+    "pos": "n.",
+    "zh": "習俗",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "custom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "It was a custom to exchange gifts during the holiday season.",
+    "example_zh": "在節日期間交換禮物是一種習俗。"
+   },
+   {
+    "n": 8,
+    "word": "direct",
+    "pos": "v.",
+    "zh": "指引",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 13,
+      "form": "directed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Can you direct me to the nearest gas station?",
+    "example_zh": "請問附近哪裡有加油站？"
+   },
+   {
+    "n": 9,
+    "word": "edge",
+    "pos": "n.",
+    "zh": "邊緣；優勢",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 16,
+      "form": "edge",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She walked along the edge of the cliff, enjoying the view.",
+    "example_zh": "她沿著懸崖邊走，欣賞風景。"
+   },
+   {
+    "n": 10,
+    "word": "existence",
+    "pos": "n.",
+    "zh": "存在；實在",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "existence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The existence of extraterrestrial life is still a subject of scientific exploration.",
+    "example_zh": "地外生命是否存在仍是科學探索的課題。"
+   },
+   {
+    "n": 11,
+    "word": "fit",
+    "pos": "adj.",
+    "zh": "適合的；恰當的；相稱的；健康的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "fit",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She worked out regularly to stay fit and maintain her health.",
+    "example_zh": "她定期鍛鍊以保持健康。"
+   },
+   {
+    "n": 12,
+    "word": "further",
+    "pos": "adv.",
+    "zh": "而且；再者",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "further",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Further, we need to consider the cost.",
+    "example_zh": "再者，我們需要考慮費用。"
+   },
+   {
+    "n": 13,
+    "word": "highly",
+    "pos": "adv.",
+    "zh": "非常；很；高度地",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "highly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The highly skilled surgeon performed a successful operation.",
+    "example_zh": "技術精湛的外科醫生進行了一次成功的手術。"
+   },
+   {
+    "n": 14,
+    "word": "ink",
+    "pos": "n.",
+    "zh": "墨水",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 12,
+      "form": "ink",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pen ran out of ink, so she needed to replace it.",
+    "example_zh": "這支筆沒有墨水了，所以她需要更換。"
+   },
+   {
+    "n": 15,
+    "word": "lens",
+    "pos": "n.",
+    "zh": "透鏡；鏡片",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "lens",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She put on her glasses and looked through the lenses.",
+    "example_zh": "她戴上眼鏡，透過鏡片看得更清楚。"
+   },
+   {
+    "n": 16,
+    "word": "measure",
+    "pos": "v.",
+    "zh": "測量；評估",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "measured",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please measure the length of the table before buying a tablecloth.",
+    "example_zh": "請在購買桌布之前測量桌子的長度。"
+   },
+   {
+    "n": 17,
+    "word": "participate",
+    "pos": "v.",
+    "zh": "參加；參與",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 12,
+      "form": "participate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They actively participated in the discussion and shared their ideas.",
+    "example_zh": "他們積極參與討論並分享了自己的想法。"
+   },
+   {
+    "n": 18,
+    "word": "pose",
+    "pos": "v.",
+    "zh": "擺姿勢",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 11,
+      "form": "posed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The model effortlessly posed for the camera.",
+    "example_zh": "模特輕鬆地對著鏡頭擺好姿勢。"
+   },
+   {
+    "n": 19,
+    "word": "protect",
+    "pos": "v.",
+    "zh": "保護",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 14,
+      "form": "protect",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She held up her umbrella to protect herself from the rain.",
+    "example_zh": "她舉起傘來保護自己免受雨水的淋濕。"
+   },
+   {
+    "n": 20,
+    "word": "reply",
+    "pos": "v.",
+    "zh": "回答",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 6,
+      "form": "replied",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I will reply to your email as soon as possible.",
+    "example_zh": "我會盡快回覆您的郵件。"
+   },
+   {
+    "n": 21,
+    "word": "schedule",
+    "pos": "v.",
+    "zh": "安排；將……列入計畫表",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "scheduled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She will schedule a meeting for next Tuesday to discuss the project.",
+    "example_zh": "她將安排下週二開會討論該專案。"
+   },
+   {
+    "n": 22,
+    "word": "shy",
+    "pos": "adj.",
+    "zh": "害羞的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "shy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She's shy and doesn't like to talk in public.",
+    "example_zh": "她很害羞，不喜歡在公共場合講話。"
+   },
+   {
+    "n": 23,
+    "word": "speaker",
+    "pos": "n.",
+    "zh": "演講者；喇叭",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 1,
+      "form": "speaker",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The speaker delivered an inspiring speech to the audience.",
+    "example_zh": "演講者向聽眾發表了鼓舞人心的演講。"
+   },
+   {
+    "n": 24,
+    "word": "style",
+    "pos": "v.",
+    "zh": "稱呼；命名；設計；整理（髮型）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 1,
+      "form": "styled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She carefully styled her hair for the special occasion.",
+    "example_zh": "她為這個特殊場合精心整理髮型。"
+   },
+   {
+    "n": 25,
+    "word": "teens",
+    "pos": "n.",
+    "zh": "青少年時期；十幾歲",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 14,
+      "form": "teens",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She started learning piano in her teens.",
+    "example_zh": "她十幾歲時開始學鋼琴。"
+   },
+   {
+    "n": 26,
+    "word": "triangle",
+    "pos": "n.",
+    "zh": "三角形",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 6,
+      "form": "triangles",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The triangle has three sides and three angles.",
+    "example_zh": "三角形有三個邊和三個角。"
+   },
+   {
+    "n": 27,
+    "word": "watermelon",
+    "pos": "n.",
+    "zh": "西瓜",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "watermelon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The juicy watermelon was the perfect refreshing snack for a hot summer day.",
+    "example_zh": "多汁的西瓜是炎熱夏日的完美清涼小吃。"
+   },
+   {
+    "n": 28,
+    "word": "worth",
+    "pos": "n.",
+    "zh": "價值",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 5,
+      "form": "worth",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The worth of the antique vase was ten thousand pounds.",
+    "example_zh": "這個古董花瓶的價值是一萬英鎊。"
+   }
+  ]
+ }
+}

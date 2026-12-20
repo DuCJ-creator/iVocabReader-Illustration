@@ -48,7 +48,7 @@
   // Splits a sentence into plain / vocabulary parts using the mark index.
   function splitSentence(markIndex, pageNo, sentenceIdx, en) {
     var parts = [];
-    var re = /[A-Za-z]+(?:['\u2019][A-Za-z]+)?/g;
+    var re = /[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['\u2019][A-Za-zÀ-ÖØ-öø-ÿ]+)?/g;
     var last = 0, tokenIdx = 0, m;
     while ((m = re.exec(en)) !== null) {
       if (m.index > last) parts.push({ text: en.slice(last, m.index) });
@@ -57,7 +57,9 @@
       if (hit) {
         // Guard against stale marks after a text edit: never mark a token
         // whose form no longer matches the recorded one.
-        if (m[0].replace(/\u2019/g, "'").toLowerCase() === String(hit.form).toLowerCase()) {
+        var tokLower = m[0].replace(/\u2019/g, "'").toLowerCase();
+        var formLower = String(hit.form).toLowerCase();
+        if (tokLower === formLower || tokLower === formLower + "'s") {
           vocab = hit.vocab;
         } else if (window.console && console.warn) {
           console.warn("Vocabulary mark mismatch at page " + pageNo +
@@ -216,7 +218,6 @@
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function coverSrc(unit) { return "images/story-" + pad2(unit) + "/cover.webp"; }
   function pageSrc(unit, page) { return "images/story-" + pad2(unit) + "/p" + page + ".webp"; }
-  function quizUrl(unit) { return "https://ducj-creator.github.io/iVocab-Readers/L2.html?unit=" + unit; }
   function courseUrl(unit) { return "https://ducj-creator.github.io/iVocab-Self-Practice/L2ss.html?unit=" + unit; }
 
   var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>';
@@ -237,7 +238,7 @@
   var storyCache = {};
   function loadStory(unit) {
     if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
-    var url = "data/story-" + pad2(unit) + ".json?v=3";
+    var url = "data/story-" + pad2(unit) + ".json?v=4";
     var fromFallback = function () {
       var s = (window.IVOCAB_STORIES || {})[unit];
       if (!s) throw new Error("找不到故事資料");
@@ -473,8 +474,7 @@
         "<h2>" + esc(story.titleEn) + "</h2>" +
         '<p class="zh">' + esc(story.titleZh) + "</p>" +
         '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button>" +
-        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">閱讀理解測驗（Unit ' + story.unit + "）</a>" +
-        ' · <a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">社會科學課程（L2U' + story.unit + "）</a></p></div>";
+        '<p class="quiz-link"><a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">社會科學課程（L2U' + story.unit + "）</a></p></div>";
     } else if (page) {
       var seenVocab = {};
       story.pages.slice(0, slide - 1).forEach(function (pg) {
@@ -526,8 +526,7 @@
         '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
         '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
-        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a>" +
-        ' · <a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">進入社會科學課程（L2U' + story.unit + "）</a></p><p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
+        '<p class="quiz-link"><a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">進入社會科學課程（L2U' + story.unit + "）</a></p><p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
     }
 
     app.innerHTML =

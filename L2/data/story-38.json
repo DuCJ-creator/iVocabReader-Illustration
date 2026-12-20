@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Balancing Tradition and Modernization in a Rural Village",
-  "Balancing Life Between the City and the Countryside",
-  "A Day of Discovery in the Village of Harmony",
-  "The Festival of Pinewood Village",
-  "The Social Impact of Seasonal Changes",
-  "The Challenges of Winter in a Small Town",
-  "The Vibrant Life of a Small Town Community",
-  "The Humble Community of Rivertown",
-  "A Rare Community Spirit",
-  "The Circle of Influence",
-  "Seeds of Change",
-  "The Power of Opinions",
-  "The Future of Fun",
-  "The Underground Adventure",
-  "The Kingdom of the Environment",
-  "The Forest’s Hidden Wonders",
-  "The Fox and The Choice",
-  "Town Heroes",
-  "The Hidden Treasure of River Valley",
-  "The Curious Case of a Lone Whale",
-  "The Hero of Rebuilding",
-  "The Job-Hopping Journey",
-  "A Day of Running",
-  "The Hidden Talent",
-  "Breaking the Standard",
-  "The Melody of Time",
-  "The Price of Independence",
-  "The Dentist with a Dream",
-  "The Branded Beginning",
-  "Noah’s Invention",
-  "Leo’s Leadership",
-  "The Magician’s Final Trick",
-  "A Brunch to Remember",
-  "The Puzzle of Choice",
-  "The Festival of Teamwork",
-  "The Trust Experiment",
-  "A Day at Education Fair",
-  "Through the Tunnel",
-  "A Stormy Night",
-  "My Awesome Uncle",
-  "Typhoon Season and the Power of Cooperation",
-  "A Sudden Battle at the Grassy Settlement",
-  "Debate Under the Storm",
-  "Youth Projects and Global Sharing",
-  "On the International Stage",
-  "Straight Lessons from the Past: Confucius in the Modern Classroom",
-  "From Textbooks to Real Life",
-  "Barbecue and Beyond",
-  "The Tower of Hobbies: A Global Youth Exchange",
-  "Forward Together: A Community Emergency Experience"
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -57,28 +57,30 @@
   "title_zh": "初二英文繪本",
   "total_stories": 50
  },
- "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
+  "unit": 38,
   "code": "L2U38",
+  "title_en": "Plan B at the School Fair",
+  "title_zh": "學校園遊會的備案",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "It started as a school trip to study mountain ecosystems, but it ended with a powerful lesson on how people can share resources and help each other in times of crisis — a key idea in social science.",
-      "zh": "這原本是一趟研究山地生態系統的校外教學，最後卻變成一堂深刻的課，教我們人們如何在危機時分享資源、互相幫助——這是社會科學的一個重要概念。"
+      "en": "Our class ran a barbecue stall at the school fair, selling corn, mushrooms, and sweet guava juice.",
+      "zh": "我們班在學校園遊會經營烤肉攤，賣玉米、香菇和甜甜的芭樂汁。"
      },
      {
-      "en": "Our bus broke down near a tunnel, stopping the forward movement of the bus.",
-      "zh": "我們的公車在隧道附近拋錨了，公車向前的行進因此停了下來。"
+      "en": "I kept the money box in a drawer and wrote every amount in a notebook.",
+      "zh": "我把錢盒放在抽屜裡，把每一筆金額寫在筆記本上。"
      },
      {
-      "en": "We started walking toward the nearest help center, passing wide plains below the mountains.",
-      "zh": "我們開始朝最近的救援中心走去，途中經過山下寬廣的平原。"
+      "en": "The fee for our stall was small, but we still hoped to earn enough for new library books.",
+      "zh": "我們攤位的費用不高，但我們仍希望賺到足夠的錢買新的圖書館書籍。"
      },
      {
-      "en": "Some students felt hunger creep in, and a few started to complain.",
-      "zh": "有些學生開始感到飢餓，幾個人抱怨了起來。"
+      "en": "Our poster design showed a smiling corn, and the printer had worked perfectly that morning.",
+      "zh": "我們的海報設計畫了一根微笑的玉米，印表機那天早上運作得非常順利。"
      }
     ]
    },
@@ -86,16 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "One student, a quiet but gentle boy named Ken, helped a classmate carry her bag.",
-      "zh": "有一位學生叫 Ken，是個安靜又溫柔的男孩，他幫一位同學提包包。"
+      "en": "At noon, black clouds rolled toward the school, and wind shook our tent like a swing.",
+      "zh": "中午，烏雲朝學校滾來，風把我們的帳篷搖得像鞦韆一樣。"
      },
      {
-      "en": "We decided to arrange ourselves in small groups and stay together.",
-      "zh": "我們決定把自己排列成小組，待在一起。"
+      "en": "Rain poured within minutes, soaking the cereal bars, paper cups, and my left sock.",
+      "zh": "雨在幾分鐘內傾盆而下，淋濕了麥片棒、紙杯和我的左腳短襪。"
      },
      {
-      "en": "We took wet napkins and passed them around to help students cool down in the heat.",
-      "zh": "我們拿出濕紙巾傳給大家，幫助同學在炎熱中降溫。"
+      "en": "Younger children cried near the gate, and the loudspeaker suddenly stopped working altogether.",
+      "zh": "年紀較小的孩子在校門附近哭了，廣播喇叭也突然完全停止運作。"
+     },
+     {
+      "en": "Our teacher said, \"First, safety; second, clear information; third, save what we can.\"",
+      "zh": "老師說：「第一，安全；第二，清楚的資訊；第三，搶救能搶救的東西。」"
      }
     ]
    },
@@ -103,20 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "When we finally reached a ranger station, we learned that the tunnel had caved in behind us.",
-      "zh": "當我們終於抵達護林員站時，才得知我們身後的隧道已經塌陷了。"
+      "en": "We moved children under the covered walkway and checked the escape route stayed open and dry.",
+      "zh": "我們把孩子移到有遮棚的走廊下，並確認逃生路線保持暢通乾燥。"
      },
      {
-      "en": "Our bus driver had gone for help; he had not deserted us.",
-      "zh": "我們的公車司機已經去求援了；他並沒有遺棄我們。"
+      "en": "I refused to let anyone run back for money until the lightning had clearly passed.",
+      "zh": "我拒絕讓任何人跑回去拿錢，直到閃電明顯過去為止。"
      },
      {
-      "en": "It was not dangerous, but it meant we had to stay the night.",
-      "zh": "情況並不危險，但這表示我們必須在那裡過夜。"
+      "en": "Mei stepped forth with a mug of hot tea and gave each shaking child a sip.",
+      "zh": "小美端著一杯熱茶走上前，給每一位發抖的孩子一小口。"
      },
      {
-      "en": "Our teacher explained that the situation would require patience and cooperation.",
-      "zh": "老師解釋，這種情況需要耐心和合作。"
+      "en": "A salesperson from the drink shop lent us dry towels without asking for anything back.",
+      "zh": "飲料店的一位店員借給我們乾毛巾，什麼回報也不要。"
      }
     ]
    },
@@ -124,16 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "Meals were simple: we were each given a single sandwich and a cup of water, and two bottles of water per student had to last until morning.",
-      "zh": "餐點很簡單：我們每人分到一個三明治和一杯水，每位學生兩瓶水必須撐到早上。"
+      "en": "We lacked a working loudspeaker, so runners carried messages between the gate and the gym.",
+      "zh": "我們缺乏能運作的廣播喇叭，所以傳令的同學在校門和體育館之間傳遞訊息。"
      },
      {
-      "en": "Despite the difficulty, no one was a cheat who tried to take more than a fair portion.",
-      "zh": "儘管很困難，沒有人作弊想多拿超過自己應得的一份。"
+      "en": "Every opinion was heard quickly, but one person made the final call each time.",
+      "zh": "每個人的意見都被迅速聽取，但每次都由一個人做最後決定。"
      },
      {
-      "en": "Students shared their extra food with those who were still hungry — a powerful symbol of trust and generosity.",
-      "zh": "學生們把多出來的食物分享給還餓著的人——這是信任與慷慨的有力象徵。"
+      "en": "Calm manners mattered: we spoke slowly, named the problem, and said what would happen next.",
+      "zh": "沉著的態度很重要：我們慢慢說話、說出問題，並說明接下來會發生什麼。"
+     },
+     {
+      "en": "There was no shame in crying, and no blame for the wet poster.",
+      "zh": "哭泣沒有什麼羞恥，弄濕的海報也沒有人被責怪。"
      }
     ]
    },
@@ -141,24 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "We were told to select a few students to help the staff.",
-      "zh": "我們被要求挑選幾位學生來協助工作人員。"
+      "en": "Jun coined a name for our team, \"Plan B Crew,\" and the younger children began to smile.",
+      "zh": "阿俊為我們團隊創造了一個名字「備案小隊」，年紀較小的孩子開始笑了。"
      },
      {
-      "en": "I was picked to assist a bony old man who, despite his appearance, was a kind and smart gentleman.",
-      "zh": "我被選中去協助一位骨瘦如柴的老人，儘管他的外表如此，他卻是一位善良又聰明的紳士。"
+      "en": "We saved the cream cakes in a cooler and sold them later at half price indoors.",
+      "zh": "我們把奶油蛋糕保存在保冷箱裡，稍後在室內半價賣出。"
      },
      {
-      "en": "He taught me how to stay calm and focus under pressure.",
-      "zh": "他教我如何在壓力下保持冷靜、專注。"
+      "en": "The plus side of the storm was learning which jobs truly mattered under pressure.",
+      "zh": "這場暴風雨有益的一面，是讓我們學到壓力下哪些工作真正重要。"
      },
      {
-      "en": "Not everything went smoothly: some students tried to play card games but ended up arguing, which bothered those who were trying to rest.",
-      "zh": "事情並非一切順利：有些學生想玩撲克牌遊戲，結果吵了起來，煩擾了想休息的人。"
-     },
-     {
-      "en": "Still, most of us managed to stay united, and we talked about how animals in the wild also live in separate groups but often work together to succeed.",
-      "zh": "儘管如此，我們大多數人仍保持團結，我們聊到野外的動物也生活在各自的群體中，卻常常合作以獲得成功。"
+      "en": "I learned the importance of clear roles: who leads, who checks, and who comforts.",
+      "zh": "我學到清楚分工的重要性：誰領導、誰檢查、誰安慰。"
      }
     ]
    },
@@ -166,511 +172,528 @@
     "page": 6,
     "sentences": [
      {
-      "en": "That night, I saw Ken pray before eating.",
-      "zh": "那天晚上，我看到 Ken 在吃東西前禱告。"
+      "en": "Afterward, we valued every helper's work, from the towel lender to the message runners.",
+      "zh": "事後，我們重視每一位幫忙者的工作，從借毛巾的人到傳訊息的同學。"
      },
      {
-      "en": "He said he was not asking for more food — just giving thanks that we were safe.",
-      "zh": "他說他不是在祈求更多食物——只是感謝我們平安無事。"
+      "en": "Workers later stoned the muddy path by the gate so the next fair would be safer.",
+      "zh": "後來工人用石頭鋪了校門邊泥濘的小路，讓下一次園遊會更安全。"
      },
      {
-      "en": "When he offered to share the last bite of his already tasty snack, I understood what strength really looks like.",
-      "zh": "當他提出要分享他那份已經很好吃的點心的最後一口時，我明白了真正的堅強是什麼樣子。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "In the morning, swallows flew over the station as the ranger told us the tunnel would be cleared soon.",
-      "zh": "早上，燕子飛過護林員站上空，護林員告訴我們隧道很快就會疏通。"
+      "en": "The storm was a bother, but it never became a disaster because we acted in order.",
+      "zh": "這場暴風雨是個麻煩，但因為我們依序行動，它從未變成災難。"
      },
      {
-      "en": "We did not fail the test of teamwork — in fact, we had grown stronger.",
-      "zh": "我們沒有在團隊合作的考驗中失敗——事實上，我們變得更堅強了。"
-     },
-     {
-      "en": "I realized the trip resulted in more than a geography lesson: it showed me what happens when people help one another.",
-      "zh": "我意識到，這趟旅程帶來的結果不只是一堂地理課：它讓我看到人們互相幫助時會發生什麼。"
-     },
-     {
-      "en": "Around noon, a fireman broke through the blocked tunnel with the rescue team, bringing fresh food and water, and everyone’s spirits were lifted!",
-      "zh": "中午左右，一位消防隊員和救援隊一起突破了堵塞的隧道，帶來新鮮的食物和水，大家的精神都振奮了起來！"
-     },
-     {
-      "en": "Later, our teacher said, “This was more than a lesson about nature; this was about people, and how they handle difficulty.”",
-      "zh": "後來，老師說：「這不只是一堂關於大自然的課；這是關於人，以及他們如何面對困難。」"
-     },
-     {
-      "en": "Even now, I still remember how one boy offered a sandwich, and how I had to put aside my pride and accept help — that is the kind of experience that changes you and shows what society is really built on.",
-      "zh": "直到現在，我仍記得一個男孩如何遞出三明治，而我又如何必須放下自尊、接受幫助——這種經歷會改變一個人，也讓人看見社會真正的根基是什麼。"
+      "en": "Crisis management, I learned, is calm thinking made visible: assess, communicate, act, then review.",
+      "zh": "我學到，危機管理是讓冷靜思考看得見：評估、溝通、行動，然後檢討。"
      }
     ]
    }
   ],
-  "title_en": "Through the Tunnel",
-  "title_zh": "穿越隧道",
-  "unit": 38,
   "vocabulary": [
    {
-    "marks": [
-     {
-      "form": "bony",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 1,
-      "token": 6
-     }
-    ],
     "n": 1,
-    "pos": "adj.",
-    "word": "bony",
-    "zh": "骨的；似骨的",
-    "example_en": "The old man had a bony appearance, with his thin and protruding bones.",
-    "example_zh": "老者骨瘦如柴，骨瘦如柴。"
-   },
-   {
+    "word": "amount",
+    "pos": "n.",
+    "zh": "數量；總數",
     "marks": [
      {
-      "form": "dangerous",
+      "page": 1,
+      "sentence": 1,
+      "token": 11,
+      "form": "amount",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 2,
-      "token": 3
+      "pos": "n."
      }
     ],
+    "example_en": "The recipe requires a small amount of sugar.",
+    "example_zh": "該食譜需要少量糖。"
+   },
+   {
     "n": 2,
-    "pos": "adj.",
-    "word": "dangerous",
-    "zh": "危險的",
-    "example_en": "It's important to be cautious around dangerous situations and take necessary precautions.",
-    "example_zh": "在危險情況下保持謹慎並採取必要的預防措施非常重要。"
-   },
-   {
+    "word": "barbecue",
+    "pos": "n.",
+    "zh": "（在戶外）烤；烤肉",
     "marks": [
      {
-      "form": "forward",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 1,
-      "token": 9
+      "sentence": 0,
+      "token": 4,
+      "form": "barbecue",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
+    "example_en": "We had a delicious barbecue in the backyard.",
+    "example_zh": "我們在後院吃了一頓美味的烤肉。"
+   },
+   {
     "n": 3,
-    "pos": "adj.",
-    "word": "forward",
-    "zh": "前面的；向前的",
-    "example_en": "No one can stop the forward movement of history.",
-    "example_zh": "沒有人可以阻擋歷史的前進。"
-   },
-   {
-    "marks": [
-     {
-      "form": "gentle",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 5
-     }
-    ],
-    "n": 4,
-    "pos": "adj.",
-    "word": "gentle",
-    "zh": "溫柔的",
-    "example_en": "She had a gentle touch and treated everyone with kindness.",
-    "example_zh": "她溫柔體貼，善待每一個人。"
-   },
-   {
-    "marks": [
-     {
-      "form": "separate",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 4,
-      "token": 20
-     }
-    ],
-    "n": 5,
-    "pos": "adj.",
-    "word": "separate",
-    "zh": "單獨的",
-    "example_en": "Raw meat must be kept separate from cooked meat.",
-    "example_zh": "生肉和熟肉必須分開。"
-   },
-   {
-    "marks": [
-     {
-      "form": "single",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 8
-     }
-    ],
-    "n": 6,
-    "pos": "adj.",
-    "word": "single",
-    "zh": "單一的；獨身的",
-    "example_en": "Being single allows you to focus on yourself and personal growth.",
-    "example_zh": "單身可以讓你專注於自己和個人成長。"
-   },
-   {
-    "marks": [
-     {
-      "form": "tasty",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 11
-     }
-    ],
-    "n": 7,
-    "pos": "adj.",
-    "word": "tasty",
-    "zh": "高雅的；大方的；好吃的",
-    "example_en": "The cake had a tasty flavor, leaving everyone satisfied.",
-    "example_zh": "蛋糕味道鮮美，讓每個人都很滿意。"
-   },
-   {
-    "marks": [
-     {
-      "form": "arrange",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 1,
-      "token": 3
-     }
-    ],
-    "n": 8,
-    "pos": "v.",
-    "word": "arrange",
-    "zh": "排列；整理",
-    "example_en": "She took the time to arrange the flowers beautifully in a vase.",
-    "example_zh": "她花時間把花漂亮地插在花瓶裡。"
-   },
-   {
-    "marks": [
-     {
-      "form": "bothered",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 3,
-      "token": 16
-     }
-    ],
-    "n": 9,
-    "pos": "v.",
     "word": "bother",
-    "zh": "煩擾",
-    "example_en": "Please don't bother him while he's working on an important project.",
-    "example_zh": "他正在處理重要專案時請不要打擾他。"
-   },
-   {
+    "pos": "n.",
+    "zh": "煩惱；麻煩",
     "marks": [
      {
-      "form": "deserted",
+      "page": 6,
+      "sentence": 2,
+      "token": 4,
+      "form": "bother",
       "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I don't want to put you to any bother.",
+    "example_zh": "我不想給你添亂。"
+   },
+   {
+    "n": 4,
+    "word": "cereal",
+    "pos": "n.",
+    "zh": "麥片",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 6,
+      "form": "cereal",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He enjoyed a bowl of cereal with milk for breakfast.",
+    "example_zh": "他早餐吃了一碗加牛奶的麥片。"
+   },
+   {
+    "n": 5,
+    "word": "coin",
+    "pos": "v.",
+    "zh": "鑄造（貨幣）；創造",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "coined",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Many new words are coined nowadays due to the influence of the internet.",
+    "example_zh": "如今，網際網路的影響創造出了很多新單字。"
+   },
+   {
+    "n": 6,
+    "word": "cream",
+    "pos": "n.",
+    "zh": "奶油",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "cream",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cake was topped with cream.",
+    "example_zh": "蛋糕上面覆蓋著一層奶油。"
+   },
+   {
+    "n": 7,
+    "word": "design",
+    "pos": "n.",
+    "zh": "圖案；設計",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 2,
+      "form": "design",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The designer came up with a new design for the dress.",
+    "example_zh": "設計師為這條裙子提出了一個新的設計。"
+   },
+   {
+    "n": 8,
+    "word": "drawer",
+    "pos": "n.",
+    "zh": "抽屜",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "drawer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She stored her belongings in the drawer.",
+    "example_zh": "她把自己的東西放在抽屜裡。"
+   },
+   {
+    "n": 9,
+    "word": "escape",
+    "pos": "n.",
+    "zh": "逃跑；逃脫；逃避現實",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 10,
+      "form": "escape",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "That was a narrow escape for him.",
+    "example_zh": "他死裡逃生。"
+   },
+   {
+    "n": 10,
+    "word": "fee",
+    "pos": "n.",
+    "zh": "費用",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "fee",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There is an admission fee to enter the museum.",
+    "example_zh": "進入博物館需要支付入場費。"
+   },
+   {
+    "n": 11,
+    "word": "forth",
+    "pos": "adv.",
+    "zh": "向前；向前方；向外",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "forth",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "They set forth on their journey, excited for the adventures ahead.",
+    "example_zh": "他們開始了他們的旅程，對未來的冒險感到興奮。"
+   },
+   {
+    "n": 12,
+    "word": "guava",
+    "pos": "n.",
+    "zh": "芭樂",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 15,
+      "form": "guava",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The ripe guava was sweet and juicy, a delightful tropical fruit.",
+    "example_zh": "成熟的芭樂又甜又多汁，是一種美味的熱帶水果。"
+   },
+   {
+    "n": 13,
+    "word": "importance",
+    "pos": "n.",
+    "zh": "重要性",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 3,
+      "form": "importance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The importance of education cannot be overstated.",
+    "example_zh": "教育的重要性怎麼強調都不為過。"
+   },
+   {
+    "n": 14,
+    "word": "lack",
+    "pos": "v.",
+    "zh": "缺乏",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 1,
+      "form": "lacked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He lacks confidence.",
+    "example_zh": "她缺乏信心。"
+   },
+   {
+    "n": 15,
+    "word": "manner",
+    "pos": "n.",
+    "zh": "舉止；態度",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 1,
+      "form": "manners",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He behaved in a polite and respectful manner.",
+    "example_zh": "他舉止彬彬有禮，彬彬有禮。"
+   },
+   {
+    "n": 16,
+    "word": "mug",
+    "pos": "n.",
+    "zh": "（有柄）大杯子",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 5,
+      "form": "mug",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I like to drink my coffee from a big mug in the morning.",
+    "example_zh": "我喜歡用大杯子喝咖啡。"
+   },
+   {
+    "n": 17,
+    "word": "opinion",
+    "pos": "n.",
+    "zh": "意見",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "opinion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Everyone is entitled to their own opinion.",
+    "example_zh": "每個人都有自己的觀點。"
+   },
+   {
+    "n": 18,
+    "word": "plus",
+    "pos": "adj.",
+    "zh": "正的；外加的；有益的；陽性的；正電的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 1,
+      "form": "plus",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "On the plus side, he shows respect to everyone, although he is not good at studying.",
+    "example_zh": "雖然他課業不佳，但他的優點是對每個人都很尊重。"
+   },
+   {
+    "n": 19,
+    "word": "printer",
+    "pos": "n.",
+    "zh": "印表機；印刷業者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 9,
+      "form": "printer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The printer ran out of ink, so we had to replace the cartridge.",
+    "example_zh": "印表機墨水用完了，所以我們不得不更換墨匣。"
+   },
+   {
+    "n": 20,
+    "word": "refuse",
+    "pos": "v.",
+    "zh": "拒絕",
+    "marks": [
+     {
       "page": 3,
       "sentence": 1,
-      "token": 10
+      "token": 1,
+      "form": "refused",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
-    "n": 10,
-    "pos": "v.",
-    "word": "desert",
-    "zh": "遺棄；離棄；逃跑",
-    "example_en": "The family decided to desert the busy city life and move to a peaceful rural area.",
-    "example_zh": "一家人決定逃離繁忙的城市生活，搬到寧靜的農村。"
+    "example_en": "Despite the temptation, she refused to give in to unhealthy habits.",
+    "example_zh": "儘管誘惑，她拒絕了不健康的習慣。"
    },
    {
+    "n": 21,
+    "word": "salesperson",
+    "pos": "n.",
+    "zh": "店員",
     "marks": [
      {
-      "form": "fail",
+      "page": 3,
+      "sentence": 3,
+      "token": 1,
+      "form": "salesperson",
       "occurrence": 1,
-      "page": 7,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The salesperson provided excellent service to the customers.",
+    "example_zh": "銷售人員為顧客提供了優質的服務。"
+   },
+   {
+    "n": 22,
+    "word": "shame",
+    "pos": "n.",
+    "zh": "羞恥（心）；羞愧（感）",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 3,
+      "form": "shame",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He felt a deep sense of shame for his past actions.",
+    "example_zh": "他為自己過去的所作所為感到深深的恥辱。"
+   },
+   {
+    "n": 23,
+    "word": "sock",
+    "pos": "n.",
+    "zh": "短襪",
+    "marks": [
+     {
+      "page": 2,
       "sentence": 1,
-      "token": 3
+      "token": 13,
+      "form": "sock",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
-    "n": 11,
-    "pos": "v.",
-    "word": "fail",
-    "zh": "失敗；不及格",
-    "example_en": "Despite their efforts, they couldn't help but feel like they were bound to fail.",
-    "example_zh": "儘管他們付出了努力，但他們還是忍不住覺得自己注定要失敗。"
+    "example_en": "She wore cozy socks to keep her feet warm during the cold winter days.",
+    "example_zh": "在寒冷的冬天，她穿著舒適的襪子讓雙腳保持溫暖。"
    },
    {
+    "n": 24,
+    "word": "stone",
+    "pos": "v.",
+    "zh": "用石頭舖（砸）",
     "marks": [
      {
-      "form": "pray",
+      "page": 6,
+      "sentence": 1,
+      "token": 2,
+      "form": "stoned",
       "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Their classroom windows were stoned.",
+    "example_zh": "有人用石頭砸了他們的教室窗戶。"
+   },
+   {
+    "n": 25,
+    "word": "swing",
+    "pos": "n.",
+    "zh": "鞦韆；搖擺音樂",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "swing",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The children laughed and giggled as they took turns on the swing.",
+    "example_zh": "孩子們輪流在鞦韆上笑個不停。"
+   },
+   {
+    "n": 26,
+    "word": "toward",
+    "pos": "prep.",
+    "zh": "向；對",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "toward",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "He took a step toward me and asked if I needed help.",
+    "example_zh": "他向我走近了一步，問我是否需要幫助。"
+   },
+   {
+    "n": 27,
+    "word": "value",
+    "pos": "v.",
+    "zh": "估價；重視",
+    "marks": [
+     {
       "page": 6,
       "sentence": 0,
-      "token": 5
+      "token": 2,
+      "form": "valued",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
-    "n": 12,
-    "pos": "v.",
-    "word": "pray",
-    "zh": "禱告",
-    "example_en": "He took a moment to pray and reflect on his thoughts.",
-    "example_zh": "他花了一點時間祈禱並反思自己的想法。"
+    "example_en": "Family and friendship are valued by her.",
+    "example_zh": "家庭和友誼是她所重視的。"
    },
    {
-    "marks": [
-     {
-      "form": "require",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 3,
-      "token": 7
-     }
-    ],
-    "n": 13,
-    "pos": "v.",
-    "word": "require",
-    "zh": "需要",
-    "example_en": "Keeping a pet requires a lot of care and attention.",
-    "example_zh": "養寵物需要很多的照顧和關心。"
-   },
-   {
-    "marks": [
-     {
-      "form": "resulted",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 2,
-      "token": 4
-     }
-    ],
-    "n": 14,
-    "pos": "v.",
-    "word": "result",
-    "zh": "發生",
-    "example_en": "The intensive training and practice resulted in her winning the competition.",
-    "example_zh": "密集的訓練和練習使她贏得了比賽。"
-   },
-   {
-    "marks": [
-     {
-      "form": "select",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 0,
-      "token": 4
-     }
-    ],
-    "n": 15,
-    "pos": "v.",
-    "word": "select",
-    "zh": "挑選",
-    "example_en": "She carefully selected the best outfit for the occasion.",
-    "example_zh": "她精心挑選了最適合這個場合的服裝。"
-   },
-   {
-    "marks": [
-     {
-      "form": "share",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 21
-     }
-    ],
-    "n": 16,
-    "pos": "v.",
-    "word": "share",
-    "zh": "分享",
-    "example_en": "They decided to share the responsibilities and work as a team.",
-    "example_zh": "他們決定分擔責任並作為一個團隊工作。"
-   },
-   {
-    "marks": [
-     {
-      "form": "succeed",
-      "occurrence": 1,
-      "page": 5,
-      "sentence": 4,
-      "token": 27
-     }
-    ],
-    "n": 17,
-    "pos": "v.",
-    "word": "succeed",
-    "zh": "成功",
-    "example_en": "With determination and perseverance, they were able to succeed in their endeavors.",
-    "example_zh": "憑藉決心和毅力，他們能夠在努力中取得成功。"
-   },
-   {
-    "marks": [
-     {
-      "form": "per",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 20
-     }
-    ],
-    "n": 18,
+    "n": 28,
+    "word": "within",
     "pos": "prep.",
-    "word": "per",
-    "zh": "每一",
-    "example_en": "Rooms cost 50 dollars per person, per night.",
-    "example_zh": "房間的花費是每人每晚50元。"
-   },
-   {
+    "zh": "在……裡；不超過",
     "marks": [
      {
-      "form": "cheat",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 7
-     }
-    ],
-    "n": 19,
-    "pos": "n.",
-    "word": "cheat",
-    "zh": "騙子；欺詐；作弊",
-    "example_en": "There's a cheat you can use to get to the next level in this game.",
-    "example_zh": "這個遊戲裡有一個小秘技可以讓你進入下一關。"
-   },
-   {
-    "marks": [
-     {
-      "form": "difficulty",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 2
-     }
-    ],
-    "n": 20,
-    "pos": "n.",
-    "word": "difficulty",
-    "zh": "困難",
-    "example_en": "Overcoming difficulty requires resilience and a positive mindset.",
-    "example_zh": "克服困難需要韌性和積極的心態。"
-   },
-   {
-    "marks": [
-     {
-      "form": "fireman",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 3,
-      "token": 3
-     }
-    ],
-    "n": 21,
-    "pos": "n.",
-    "word": "fireman",
-    "zh": "消防隊員",
-    "example_en": "The fireman bravely entered the burning building to rescue those trapped inside.",
-    "example_zh": "消防隊員勇敢地進入燃燒的建築物，營救被困在裡面的人。"
-   },
-   {
-    "marks": [
-     {
-      "form": "hunger",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 3
-     }
-    ],
-    "n": 22,
-    "pos": "n.",
-    "word": "hunger",
-    "zh": "飢餓",
-    "example_en": "After a long day, hunger struck and they eagerly sat down for a meal.",
-    "example_zh": "漫長的一天過後，飢餓襲來，他們迫不及待地坐下來吃飯。"
-   },
-   {
-    "marks": [
-     {
-      "form": "napkins",
-      "occurrence": 1,
       "page": 2,
-      "sentence": 2,
-      "token": 3
-     }
-    ],
-    "n": 23,
-    "pos": "n.",
-    "word": "napkin",
-    "zh": "餐巾",
-    "example_en": "She used a napkin to wipe her mouth after enjoying the delicious meal.",
-    "example_zh": "享用完美味佳餚後，她用餐巾擦了擦嘴。"
-   },
-   {
-    "marks": [
-     {
-      "form": "plains",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 10
-     }
-    ],
-    "n": 24,
-    "pos": "n.",
-    "word": "plain",
-    "zh": "平原",
-    "example_en": "Herds of buffalo roamed these plains.",
-    "example_zh": "成群的水牛在這些平原上漫遊。"
-   },
-   {
-    "marks": [
-     {
-      "form": "swallows",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 0,
-      "token": 3
-     }
-    ],
-    "n": 25,
-    "pos": "n.",
-    "word": "swallow",
-    "zh": "燕子；吞嚥",
-    "example_en": "I spotted a group of swallows flying in perfect formation, gracefully swooping and catching insects on the wing.",
-    "example_zh": "我看到一群燕子排著完美的隊形，飛翔中一邊優雅地俯衝到地面捕捉昆蟲。"
-   },
-   {
-    "marks": [
-     {
-      "form": "symbol",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 2,
-      "token": 13
-     }
-    ],
-    "n": 26,
-    "pos": "n.",
-    "word": "symbol",
-    "zh": "符號；象徵",
-    "example_en": "Symbols have significant meanings and represent various concepts.",
-    "example_zh": "符號具有重要意義並代表各種概念。"
-   },
-   {
-    "marks": [
-     {
-      "form": "tunnel",
-      "occurrence": 1,
-      "page": 1,
       "sentence": 1,
-      "token": 6
+      "token": 2,
+      "form": "within",
+      "occurrence": 1,
+      "pos": "prep."
      }
     ],
-    "n": 27,
-    "pos": "n.",
-    "word": "tunnel",
-    "zh": "隧道",
-    "example_en": "They drove through a dark tunnel, surrounded by walls of rock.",
-    "example_zh": "他們開車穿過一條漆黑的隧道，周圍是石牆。"
+    "example_en": "The answer lies within yourself; you have the power to find it.",
+    "example_zh": "答案就在你自己身上；你有能力找到它。"
    }
   ]
  }

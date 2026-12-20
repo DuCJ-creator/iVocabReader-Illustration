@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Balancing Tradition and Modernization in a Rural Village",
-  "Balancing Life Between the City and the Countryside",
-  "A Day of Discovery in the Village of Harmony",
-  "The Festival of Pinewood Village",
-  "The Social Impact of Seasonal Changes",
-  "The Challenges of Winter in a Small Town",
-  "The Vibrant Life of a Small Town Community",
-  "The Humble Community of Rivertown",
-  "A Rare Community Spirit",
-  "The Circle of Influence",
-  "Seeds of Change",
-  "The Power of Opinions",
-  "The Future of Fun",
-  "The Underground Adventure",
-  "The Kingdom of the Environment",
-  "The Forest’s Hidden Wonders",
-  "The Fox and The Choice",
-  "Town Heroes",
-  "The Hidden Treasure of River Valley",
-  "The Curious Case of a Lone Whale",
-  "The Hero of Rebuilding",
-  "The Job-Hopping Journey",
-  "A Day of Running",
-  "The Hidden Talent",
-  "Breaking the Standard",
-  "The Melody of Time",
-  "The Price of Independence",
-  "The Dentist with a Dream",
-  "The Branded Beginning",
-  "Noah’s Invention",
-  "Leo’s Leadership",
-  "The Magician’s Final Trick",
-  "A Brunch to Remember",
-  "The Puzzle of Choice",
-  "The Festival of Teamwork",
-  "The Trust Experiment",
-  "A Day at Education Fair",
-  "Through the Tunnel",
-  "A Stormy Night",
-  "My Awesome Uncle",
-  "Typhoon Season and the Power of Cooperation",
-  "A Sudden Battle at the Grassy Settlement",
-  "Debate Under the Storm",
-  "Youth Projects and Global Sharing",
-  "On the International Stage",
-  "Straight Lessons from the Past: Confucius in the Modern Classroom",
-  "From Textbooks to Real Life",
-  "Barbecue and Beyond",
-  "The Tower of Hobbies: A Global Youth Exchange",
-  "Forward Together: A Community Emergency Experience"
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -57,32 +57,30 @@
   "title_zh": "初二英文繪本",
   "total_stories": 50
  },
- "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
+  "unit": 24,
   "code": "L2U24",
+  "title_en": "The Girl Who Heard Broken Things",
+  "title_zh": "聽得見故障的女孩",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In a small town stood a wonderful café called “The Golden Rabbit”.",
-      "zh": "一座小鎮上有一間很棒的咖啡廳，名叫「金兔子」。"
+      "en": "A-Ling had a talent nobody noticed at first: she could hear what was wrong with a broken machine.",
+      "zh": "阿玲有一種起初沒人注意到的才能：她聽得出機器哪裡壞了。"
      },
      {
-      "en": "It was known for delicious meals, loaves of freshly baked bread, and a beautiful view in spring.",
-      "zh": "它以美味的餐點、剛出爐的一條條麵包，以及春天的美景聞名。"
+      "en": "She carried tools in her backpack and repaired fans, radios, and bicycles for neighbors.",
+      "zh": "她在背包裡帶著工具，為鄰居修理電風扇、收音機和腳踏車。"
      },
      {
-      "en": "A real rabbit slept in a basket by the door, greeting guests with sleepy eyes.",
-      "zh": "一隻真正的兔子睡在門邊的籃子裡，用惺忪的眼睛迎接客人。"
+      "en": "When the tire of my bicycle went flat, she fixed it during lunch break.",
+      "zh": "當我腳踏車的輪胎沒氣時，她在午休時間把它修好了。"
      },
      {
-      "en": "The hostess was friendly and had a serious talent for making everyone feel welcome.",
-      "zh": "女主人很友善，而且非常有才華，能讓每個人都感到受歡迎。"
-     },
-     {
-      "en": "One teen named Alex loved to spend time there after school.",
-      "zh": "一位名叫 Alex 的青少年喜歡放學後待在那裡。"
+      "en": "She would press her ear to a radio and listen before touching a single screw.",
+      "zh": "她會把耳朵壓在收音機上聆聽，然後才碰任何一顆螺絲。"
      }
     ]
    },
@@ -90,20 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "One day, Alex decided to start an art group for young artists.",
-      "zh": "有一天，Alex 決定為年輕藝術家成立一個藝術團體。"
+      "en": "Her grandfather, who had suffered hearing loss, taught her to feel vibrations with her fingers.",
+      "zh": "她遭受聽力損失的阿公，教她用手指感受振動。"
      },
      {
-      "en": "The role of the group was to bring artists together to share their work.",
-      "zh": "這個團體的角色是把藝術家聚集在一起，分享他們的作品。"
+      "en": "He played classical music on an old piano, and the folks from his childhood village sang along.",
+      "zh": "他用一架舊鋼琴彈古典音樂，他兒時村裡的鄉親們也跟著唱。"
      },
      {
-      "en": "Alex was excited, but he faced a struggle.",
-      "zh": "Alex 很興奮，但他面臨一項掙扎。"
+      "en": "A-Ling learned to perfect each repair, testing it again and again until it worked smoothly.",
+      "zh": "阿玲學會把每次修理做到完美，一遍又一遍測試，直到運作順暢。"
      },
      {
-      "en": "He wanted to detect hidden talents in his friends, yet he did not know how to encourage them.",
-      "zh": "他想發掘朋友們隱藏的才華，卻不知道該如何鼓勵他們。"
+      "en": "She never blamed the owner, even when the problem was a false alarm and nothing was broken.",
+      "zh": "她從不歸咎主人，即使問題只是假警報、根本沒壞。"
      }
     ]
    },
@@ -111,20 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "Alex thought a copy of a famous painting might inspire them, so he asked a local painter for help.",
-      "zh": "Alex 認為一幅名畫的副本或許能啟發他們，所以請一位當地畫家幫忙。"
+      "en": "During a blackout, she lit a candle and repaired our domestic fan by its small light.",
+      "zh": "停電時，她點起蠟燭，在微小的燭光下修理我們家用的電風扇。"
      },
      {
-      "en": "The painter agreed and suggested meeting in the café's basement, beside the old cookers in the kitchen corner.",
-      "zh": "畫家同意了，並建議在咖啡廳的地下室聚會，就在廚房角落的舊廚具旁。"
+      "en": "She climbed onto the roof with her father to fix the school loudspeaker after a storm.",
+      "zh": "暴風雨後，她和爸爸爬上屋頂修理學校的廣播喇叭。"
      },
      {
-      "en": "They would paint, draw, and finally glue their works together into one large collage.",
-      "zh": "他們會繪畫、素描，最後把作品黏在一起，做成一幅大型拼貼畫。"
+      "en": "After a long delay, the loudspeaker crackled back to life.",
+      "zh": "經過長時間的延遲，廣播喇叭劈啪作響地恢復了。"
      },
      {
-      "en": "Later, they could club together to buy frames and publish a small booklet of their art.",
-      "zh": "之後，他們可以集資購買畫框，並出版一本他們作品的小冊子。"
+      "en": "She adjusted the volume control until every classroom could hear clearly.",
+      "zh": "她調整音量鈕，直到每間教室都能聽得清楚。"
      }
     ]
    },
@@ -132,20 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "Alex wrote invitation letters and sent them out in envelopes.",
-      "zh": "Alex 寫了邀請信，把它們裝進信封寄出。"
+      "en": "A teacher selected her to join a young inventors' show in the city.",
+      "zh": "一位老師挑選她參加市裡的年輕發明家展覽。"
      },
      {
-      "en": "On the day of the meeting, he dialed each friend's number to remind them.",
-      "zh": "聚會當天，他撥打每位朋友的電話號碼提醒他們。"
+      "en": "She built an instrument from pipes that could play a wide range of notes.",
+      "zh": "她用管子做了一件樂器，能演奏很廣的音域範圍。"
      },
      {
-      "en": "As the artists arrived, he noticed a pile of canvases and art supplies by the door.",
-      "zh": "藝術家們抵達時，他注意到門邊有一堆畫布和美術用品。"
+      "en": "It was not a standard instrument, and some judges looked puzzled at first.",
+      "zh": "那不是一件標準的樂器，有些評審起初看起來很困惑。"
      },
      {
-      "en": "Each teen brought something unique; nothing was a repeat of another work.",
-      "zh": "每位青少年都帶來獨特的東西；沒有任何一件作品是另一件的重複。"
+      "en": "Then she played a melody from a novel she loved, and the hall grew quiet.",
+      "zh": "然後她演奏了一段她喜愛的小說裡的旋律，大廳安靜了下來。"
      }
     ]
    },
@@ -153,20 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "They hung their first sketches on the basement wall so everyone could see them.",
-      "zh": "他們把第一批素描掛在地下室的牆上，讓每個人都能看見。"
+      "en": "The song belonged to a minority community in the mountains, and she had learned it with respect.",
+      "zh": "這首歌屬於山裡一個少數族群的社區，她帶著尊重學會了它。"
      },
      {
-      "en": "As they created, Alex remembered a childhood game of making up stories about drawings.",
-      "zh": "創作時，Alex 想起童年時為圖畫編故事的遊戲。"
+      "en": "She emptied her backpack on the stage to show the simple tools behind her music.",
+      "zh": "她在舞台上倒空背包，展示她音樂背後簡單的工具。"
      },
      {
-      "en": "The room filled with laughter and ideas.",
-      "zh": "房間裡充滿了笑聲和想法。"
+      "en": "A judge, whom everyone respected, asked how she had learned such patience.",
+      "zh": "一位受大家尊敬的評審問她，如何學會這樣的耐心。"
      },
      {
-      "en": "It was a wonderful sight to see every talent shining in its own way.",
-      "zh": "看見每份才華以自己的方式發光，真是很棒的景象。"
+      "en": "A-Ling smiled and said talent grows when you aid others with it every day.",
+      "zh": "阿玲微笑著說，當你每天用才能幫助別人時，才能就會成長。"
      }
     ]
    },
@@ -174,482 +172,492 @@
     "page": 6,
     "sentences": [
      {
-      "en": "By the end of the day, Alex realized that neither he nor anyone else needed to be a professional artist.",
-      "zh": "一天結束時，Alex 明白，無論是他還是其他任何人，都不需要成為專業藝術家。"
+      "en": "She did not win gold, but a music teacher offered her free lessons.",
+      "zh": "她沒有贏得黃金獎牌，但一位音樂老師提出免費教她。"
      },
      {
-      "en": "Their secret weapon was not skill alone, but the joy of creation.",
-      "zh": "他們的秘密武器不只是技巧，而是創作的喜悅。"
+      "en": "During her morning jog, she listened to the sounds of the waking town.",
+      "zh": "在早晨慢跑時，她聆聽小鎮甦醒的聲音。"
      },
      {
-      "en": "The new club left the café with full hearts and plans to meet again.",
-      "zh": "這個新社團帶著滿滿的心離開咖啡廳，並計畫再次聚會。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "They had formed a wonderful bond through friendship and creativity.",
-      "zh": "他們透過友誼和創意建立了美好的連結。"
+      "en": "She uploaded a video of her pipe instrument so other students could build their own.",
+      "zh": "她上傳了管樂器的影片，讓其他學生也能自己做一件。"
      },
      {
-      "en": "Alex understood that the best talents are sometimes hidden until friends help them shine.",
-      "zh": "Alex 明白，最好的才華有時會被隱藏，直到朋友幫助它們發光。"
-     },
-     {
-      "en": "And at The Golden Rabbit, there would always be a place for every young artist to belong.",
-      "zh": "而在「金兔子」，永遠會有一個讓每位年輕藝術家感到歸屬的地方。"
+      "en": "Now she slides her tools into her backpack each morning, ready to turn broken things into music.",
+      "zh": "現在她每天早上把工具滑進背包，準備把壞掉的東西變成音樂。"
      }
     ]
    }
   ],
-  "title_en": "The Hidden Talent",
-  "title_zh": "隱藏的才華",
-  "unit": 24,
   "vocabulary": [
    {
-    "marks": [
-     {
-      "form": "Golden",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 10
-     }
-    ],
     "n": 1,
-    "pos": "adj.",
-    "word": "golden",
-    "zh": "金色的",
-    "example_en": "She received a golden medal for her outstanding performance.",
-    "example_zh": "她因出色的表現獲得了金牌。"
-   },
-   {
-    "marks": [
-     {
-      "form": "serious",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 7
-     }
-    ],
-    "n": 2,
-    "pos": "adj.",
-    "word": "serious",
-    "zh": "嚴肅的；嚴重的；認真的",
-    "example_en": "He had a serious expression on his face as he discussed the issue.",
-    "example_zh": "談起這個問題時，他臉上的表情很嚴肅。"
-   },
-   {
-    "marks": [
-     {
-      "form": "wonderful",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 6
-     }
-    ],
-    "n": 3,
-    "pos": "adj.",
-    "word": "wonderful",
-    "zh": "很棒的；奇妙的",
-    "example_en": "It was a wonderful experience to explore the beautiful countryside.",
-    "example_zh": "探索美麗的鄉村是一次美妙的經歷。"
-   },
-   {
-    "marks": [
-     {
-      "form": "club",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 3,
-      "token": 3
-     }
-    ],
-    "n": 4,
+    "word": "aid",
     "pos": "v.",
-    "word": "club",
-    "zh": "募集；捐獻；集資；用棍棒打",
-    "example_en": "They clubbed together to buy a new computer for the class.",
-    "example_zh": "他們集資為班級買了一個新的電腦。"
-   },
-   {
+    "zh": "幫助；有助於",
     "marks": [
      {
-      "form": "detect",
+      "page": 5,
+      "sentence": 3,
+      "token": 9,
+      "form": "aid",
       "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The organization aims to aid communities in need by providing access to clean water and medical supplies.",
+    "example_zh": "該組織旨在透過提供清潔水和醫療用品來幫助有需要的社群。"
+   },
+   {
+    "n": 2,
+    "word": "backpack",
+    "pos": "n.",
+    "zh": "背包",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "backpack",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She packed her backpack with books and supplies for the trip.",
+    "example_zh": "她在背包裡裝滿了旅行所需的書籍和用品。"
+   },
+   {
+    "n": 3,
+    "word": "blame",
+    "pos": "v.",
+    "zh": "歸咎於",
+    "marks": [
+     {
       "page": 2,
       "sentence": 3,
-      "token": 3
+      "token": 2,
+      "form": "blamed",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
+    "example_en": "Don't blame others for your mistakes.",
+    "example_zh": "不要因為你的錯誤而責怪別人。"
+   },
+   {
+    "n": 4,
+    "word": "candle",
+    "pos": "n.",
+    "zh": "蠟燭",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 6,
+      "form": "candle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The scented candle filled the room with a warm and inviting aroma.",
+    "example_zh": "香氛蠟燭讓房間充滿了溫暖和誘人的香氣。"
+   },
+   {
     "n": 5,
-    "pos": "v.",
-    "word": "detect",
-    "zh": "查出",
-    "example_en": "The detective used his skills to detect the hidden clues.",
-    "example_zh": "偵探利用他的技能偵破了隱藏的線索。"
-   },
-   {
+    "word": "classical",
+    "pos": "adj.",
+    "zh": "古典的",
     "marks": [
      {
-      "form": "dialed",
-      "occurrence": 1,
-      "page": 4,
+      "page": 2,
       "sentence": 1,
-      "token": 7
+      "token": 2,
+      "form": "classical",
+      "occurrence": 1,
+      "pos": "adj."
      }
     ],
-    "n": 6,
-    "pos": "v.",
-    "word": "dial",
-    "zh": "撥(電話號碼)",
-    "example_en": "She dialed the phone number to make a call.",
-    "example_zh": "她撥通了電話號碼。"
+    "example_en": "Classical music is known for its timeless beauty and complexity.",
+    "example_zh": "古典音樂以其永恆的美麗和複雜性而聞名。"
    },
    {
+    "n": 6,
+    "word": "control",
+    "pos": "n.",
+    "zh": "支配；控制；操縱裝置；指揮部",
     "marks": [
      {
-      "form": "glue",
+      "page": 3,
+      "sentence": 3,
+      "token": 4,
+      "form": "control",
       "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He had good control over his emotions.",
+    "example_zh": "他對自己的情緒控制得很好。"
+   },
+   {
+    "n": 7,
+    "word": "delay",
+    "pos": "n.",
+    "zh": "延遲；耽擱",
+    "marks": [
+     {
       "page": 3,
       "sentence": 2,
-      "token": 6
+      "token": 3,
+      "form": "delay",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
-    "n": 7,
-    "pos": "v.",
-    "word": "glue",
-    "zh": "黏住；緊附",
-    "example_en": "He glued the pieces of paper together.",
-    "example_zh": "他用膠水把紙片黏在一起。"
+    "example_en": "We apologize for the delay in answering your letter.",
+    "example_zh": "來信收悉，遲復為歉。"
    },
    {
+    "n": 8,
+    "word": "domestic",
+    "pos": "adj.",
+    "zh": "國內的；家用的；家庭的",
     "marks": [
      {
-      "form": "hung",
+      "page": 3,
+      "sentence": 0,
+      "token": 10,
+      "form": "domestic",
       "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Domestic chores such as cleaning and cooking are part of everyday life.",
+    "example_zh": "清潔和做飯等家事是日常生活的一部分。"
+   },
+   {
+    "n": 9,
+    "word": "empty",
+    "pos": "v.",
+    "zh": "倒空；流空",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 1,
+      "form": "emptied",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He carefully emptied the contents of the box onto the table.",
+    "example_zh": "他小心翼翼地將盒子裡的東西倒在桌子上。"
+   },
+   {
+    "n": 10,
+    "word": "false",
+    "pos": "adj.",
+    "zh": "假的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 11,
+      "form": "false",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His claim about the event was proven to be false.",
+    "example_zh": "他對事件的說法被證明是虛假的。"
+   },
+   {
+    "n": 11,
+    "word": "folk",
+    "pos": "n.",
+    "zh": "人們；百姓；鄉親",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "folks",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Wait a minute, folks; something is wrong here.",
+    "example_zh": "等一下，各位；這裡出了點問題。"
+   },
+   {
+    "n": 12,
+    "word": "gold",
+    "pos": "n.",
+    "zh": "黃金",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 4,
+      "form": "gold",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wore a beautiful gold necklace.",
+    "example_zh": "她戴著一條漂亮的金項鍊。"
+   },
+   {
+    "n": 13,
+    "word": "jog",
+    "pos": "n.",
+    "zh": "輕推；輕撞；慢跑；緩行；暗示",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 3,
+      "form": "jog",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She went for a jog in the park to stay fit and active.",
+    "example_zh": "她去公園慢跑，保持身體健康和活躍。"
+   },
+   {
+    "n": 14,
+    "word": "loss",
+    "pos": "n.",
+    "zh": "損失",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "loss",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They experienced a loss when their team was defeated in the game.",
+    "example_zh": "當他們的球隊在比賽中被擊敗時，他們經歷了一場失利。"
+   },
+   {
+    "n": 15,
+    "word": "minority",
+    "pos": "n.",
+    "zh": "少數；少數族群；未成年",
+    "marks": [
+     {
       "page": 5,
       "sentence": 0,
-      "token": 1
+      "token": 5,
+      "form": "minority",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
-    "n": 8,
-    "pos": "v.",
-    "word": "hang",
-    "zh": "把…掛起；吊",
-    "example_en": "They hung the painting on the wall for everyone to see.",
-    "example_zh": "他們把這幅畫掛在牆上，讓每個人都能看到。"
+    "example_en": "The rights of minorities should be protected and respected.",
+    "example_zh": "少數族群的權利應受到保護和尊重。"
    },
    {
-    "marks": [
-     {
-      "form": "neither",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 0,
-      "token": 9
-     }
-    ],
-    "n": 9,
-    "pos": "adv.",
-    "word": "neither",
-    "zh": "也不",
-    "example_en": "I neither knew nor cared what he had done.",
-    "example_zh": "我既不知道，也不關係他做了什麼。"
-   },
-   {
-    "marks": [
-     {
-      "form": "basement",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 10
-     }
-    ],
-    "n": 10,
-    "pos": "n.",
-    "word": "basement",
-    "zh": "地下室",
-    "example_en": "They stored their belongings in the basement for safekeeping.",
-    "example_zh": "他們將自己的財物存放在地下室以便妥善保管。"
-   },
-   {
-    "marks": [
-     {
-      "form": "caf",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 7
-     }
-    ],
-    "n": 11,
-    "pos": "n.",
-    "word": "café",
-    "zh": "咖啡廳",
-    "example_en": "They met at the café for a cup of coffee and a chat.",
-    "example_zh": "他們在咖啡廳見面喝咖啡聊天。"
-   },
-   {
-    "marks": [
-     {
-      "form": "cookers",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 14
-     }
-    ],
-    "n": 12,
-    "pos": "n.",
-    "word": "cooker",
-    "zh": "廚具",
-    "example_en": "She used the cooker to prepare a delicious meal.",
-    "example_zh": "她用廚具準備了一頓可口的餐點。"
-   },
-   {
-    "marks": [
-     {
-      "form": "copy",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 3
-     }
-    ],
-    "n": 13,
-    "pos": "n.",
-    "word": "copy",
-    "zh": "副本；副本",
-    "example_en": "He made a copy of the document for his records.",
-    "example_zh": "他影印了一份檔案作為記錄。"
-   },
-   {
-    "marks": [
-     {
-      "form": "envelopes",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 0,
-      "token": 9
-     }
-    ],
-    "n": 14,
-    "pos": "n.",
-    "word": "envelope",
-    "zh": "信封",
-    "example_en": "She sealed the letter in an envelope before sending it.",
-    "example_zh": "寄出前，她把信封在信封裡。"
-   },
-   {
-    "marks": [
-     {
-      "form": "hostess",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 1
-     }
-    ],
-    "n": 15,
-    "pos": "n.",
-    "word": "hostess",
-    "zh": "女主人",
-    "example_en": "The hostess greeted the guests with a warm smile.",
-    "example_zh": "女主人帶著溫暖的微笑迎接客人。"
-   },
-   {
-    "marks": [
-     {
-      "form": "loaves",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 6
-     }
-    ],
     "n": 16,
+    "word": "novel",
     "pos": "n.",
-    "word": "loaf",
-    "zh": "一條(麵包)",
-    "example_en": "They bought a fresh loaf of bread from the bakery.",
-    "example_zh": "他們從麵包店買了一條新鮮的麵包。"
-   },
-   {
+    "zh": "小說",
     "marks": [
      {
-      "form": "painter",
+      "page": 4,
+      "sentence": 3,
+      "token": 7,
+      "form": "novel",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 16
+      "pos": "n."
      }
     ],
+    "example_en": "He wrote a captivating novel that became a bestseller.",
+    "example_zh": "他寫了一部引人入勝的小說，成為暢銷書。"
+   },
+   {
     "n": 17,
-    "pos": "n.",
-    "word": "painter",
-    "zh": "油漆工；畫家",
-    "example_en": "The painter created a beautiful artwork on the canvas.",
-    "example_zh": "畫家在畫布上創作了一幅美麗的藝術品。"
-   },
-   {
+    "word": "perfect",
+    "pos": "v.",
+    "zh": "使完美；做完",
     "marks": [
      {
-      "form": "pile",
-      "occurrence": 1,
-      "page": 4,
+      "page": 2,
       "sentence": 2,
-      "token": 7
+      "token": 4,
+      "form": "perfect",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
+    "example_en": "The actor has perfected his acting performance over the years.",
+    "example_zh": "這位演員多年來已把演技磨練得完美無缺。"
+   },
+   {
     "n": 18,
-    "pos": "n.",
-    "word": "pile",
-    "zh": "一堆",
-    "example_en": "They stacked a pile of books on the shelf.",
-    "example_zh": "他們在書架上堆放了一堆書。"
-   },
-   {
+    "word": "press",
+    "pos": "v.",
+    "zh": "壓",
     "marks": [
      {
-      "form": "Rabbit",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 0,
-      "token": 11
+      "sentence": 3,
+      "token": 2,
+      "form": "press",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
+    "example_en": "She pressed the button to start the machine.",
+    "example_zh": "她按下按鈕啟動機器。"
+   },
+   {
     "n": 19,
+    "word": "range",
     "pos": "n.",
-    "word": "rabbit",
-    "zh": "兔子",
-    "example_en": "They spotted a cute rabbit hopping in the garden.",
-    "example_zh": "他們發現一隻可愛的兔子在花園裡跳來跳去。"
-   },
-   {
+    "zh": "範圍；等級；多爐爐子",
     "marks": [
      {
-      "form": "repeat",
-      "occurrence": 1,
       "page": 4,
-      "sentence": 3,
-      "token": 8
+      "sentence": 1,
+      "token": 11,
+      "form": "range",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
+    "example_en": "The archer hit the target within a range of 50 meters.",
+    "example_zh": "射手射中了50米範圍內的目標。"
+   },
+   {
     "n": 20,
+    "word": "roof",
     "pos": "n.",
-    "word": "repeat",
-    "zh": "重複；重播；複寫；副本",
-    "example_en": "The actor doesn't want a repeat performance of his famous play.",
-    "example_zh": "這個演員不想重演他最著名的劇。"
-   },
-   {
+    "zh": "屋頂",
     "marks": [
      {
-      "form": "role",
-      "occurrence": 1,
-      "page": 2,
+      "page": 3,
       "sentence": 1,
-      "token": 1
+      "token": 4,
+      "form": "roof",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
+    "example_en": "The roof of the building was damaged in the storm.",
+    "example_zh": "大樓的屋頂在暴風雨中受損。"
+   },
+   {
     "n": 21,
-    "pos": "n.",
-    "word": "role",
-    "zh": "角色",
-    "example_en": "She played a crucial role in the success of the project.",
-    "example_zh": "她對專案的成功起到了至關重要的作用。"
-   },
-   {
+    "word": "select",
+    "pos": "v.",
+    "zh": "挑選",
     "marks": [
      {
-      "form": "spring",
+      "page": 4,
+      "sentence": 0,
+      "token": 2,
+      "form": "selected",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 16
+      "pos": "v."
      }
     ],
+    "example_en": "She carefully selected the best outfit for the occasion.",
+    "example_zh": "她精心挑選了最適合這個場合的服裝。"
+   },
+   {
     "n": 22,
-    "pos": "n.",
-    "word": "spring",
-    "zh": "春天；泉；彈簧；發條；跳躍；朝氣",
-    "example_en": "The flowers bloomed beautifully in the spring.",
-    "example_zh": "春天的花朵開得很漂亮。"
-   },
-   {
+    "word": "slide",
+    "pos": "v.",
+    "zh": "滑動",
     "marks": [
      {
-      "form": "struggle",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 2,
-      "token": 7
-     }
-    ],
-    "n": 23,
-    "pos": "n.",
-    "word": "struggle",
-    "zh": "使勁；掙扎",
-    "example_en": "Many young people experience a struggle for independence.",
-    "example_zh": "很多年輕人都會經歷爭取獨立的鬥爭。"
-   },
-   {
-    "marks": [
-     {
-      "form": "talent",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 3,
-      "token": 8
-     }
-    ],
-    "n": 24,
-    "pos": "n.",
-    "word": "talent",
-    "zh": "天才",
-    "example_en": "She showcased her talent through her mesmerizing performance.",
-    "example_zh": "她透過迷人的表演展示了她的才華。"
-   },
-   {
-    "marks": [
-     {
-      "form": "teen",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 4,
-      "token": 1
-     }
-    ],
-    "n": 25,
-    "pos": "n.",
-    "word": "teen",
-    "zh": "青少年",
-    "example_en": "He was a talented teen musician who played multiple instruments.",
-    "example_zh": "他是一位才華橫溢的青少年音樂家，會演奏多種樂器。"
-   },
-   {
-    "marks": [
-     {
-      "form": "weapon",
-      "occurrence": 1,
       "page": 6,
-      "sentence": 1,
-      "token": 2
+      "sentence": 3,
+      "token": 2,
+      "form": "slides",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
-    "n": 26,
+    "example_en": "The children slide down the playground slide.",
+    "example_zh": "孩子們從操場的溜滑梯滑下來。"
+   },
+   {
+    "n": 23,
+    "word": "standard",
+    "pos": "adj.",
+    "zh": "一般性的；標準的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "standard",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They followed the standard procedures to complete the task.",
+    "example_zh": "他們按照標準程式完成任務。"
+   },
+   {
+    "n": 24,
+    "word": "tire",
     "pos": "n.",
-    "word": "weapon",
-    "zh": "武器",
-    "example_en": "The weapon was carefully handled by the trained professionals.",
-    "example_zh": "該武器由訓練有素的專業人員小心處理。"
+    "zh": "輪胎（美式拼字）",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "tire",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I need to change the tire on my car.",
+    "example_zh": "我需要更換輪胎。"
+   },
+   {
+    "n": 25,
+    "word": "upload",
+    "pos": "v.",
+    "zh": "上傳",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 1,
+      "form": "uploaded",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He uploaded the photos to his social media account.",
+    "example_zh": "他將照片上傳到自己的社群媒體帳戶。"
+   },
+   {
+    "n": 26,
+    "word": "whom",
+    "pos": "pron.",
+    "zh": "誰（受格）",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 2,
+      "form": "whom",
+      "occurrence": 1,
+      "pos": "pron."
+     }
+    ],
+    "example_en": "Whom did you invite to the party?",
+    "example_zh": "你邀請了誰來參加派對？"
    }
   ]
  }

@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Tom's Mobile Adventure",
-  "Sarah's Sensible Success",
-  "The Identity of a Sofa",
-  "A Getaway to the Mighty Violet Cabin",
-  "A Classical Engagement",
-  "The Frozen Hearts Melt",
-  "The Parade of Hope",
-  "A Weekend Adventure",
-  "A Day at the Beach",
-  "A Democratic Exhibition",
-  "An Adventure by the Harbor",
-  "A Visit to the Indoor Market",
-  "An Announcement",
-  "A Community Experiment",
-  "The Value of Advice in Aging Gracefully",
-  "A Bright Weekend for a Bright Future",
-  "A Summer at the Farm",
-  "A Work-Life Balance",
-  "An Unexpected Adventure",
-  "A Journey Through the Historical Village",
-  "A Day at the Science Fair",
-  "A Day in the Life of a Knight",
-  "Lily's Coconut Stall",
-  "A Memorable Day",
-  "A Day of Adventure and Lessons",
-  "A Day in Paradise",
-  "An Adventure in the Mountains",
-  "A Journey of Creative Discovery",
-  "The Ambitious Author's Journey",
-  "A Day at the Palace Gardens",
-  "A Memorable Hiking Trip",
-  "A Brilliant Journey Outdoors",
-  "A Manageable Hike",
-  "A Memorable Family Trip",
-  "The Inner Journey of a Miner",
-  "Redbrook Fair: A Day of Surprises and Unity",
-  "A Day at the Science Fair",
-  "A Visit to the Dairy Company",
-  "A Sense of Renewal",
-  "An Escape from the Ivory Tower",
-  "The Journey of Discovery in Science",
-  "A Grand Awards Ceremony",
-  "The Surfer's Redemption",
-  "The Circus in Town",
-  "Memories of an Old Oak Tree",
-  "A Flame Rekindled at the Ceramic Shop",
-  "A Lively Concert",
-  "The Mystery of the Docks",
-  "A Historic Adventure in the Land of the Buffalo",
-  "The Merry Festival of Champions"
+  "The Missing Seal",
+  "A Mission by the River",
+  "The Porcelain Clue",
+  "A Stir at the School Fair",
+  "Farther Than the Fence",
+  "The Rocket by the Hut",
+  "Grandpa Lin's Song",
+  "The Garage Library",
+  "Election Day",
+  "After the Storm",
+  "The Tangerines Opposite the Court",
+  "The Knight, the Penguin, and the Headline",
+  "Every Penny, Every Vote",
+  "The Troop and the Magical Monthly",
+  "A Wage, a Flame, and a Tasty Soup",
+  "The Shepherd, the Emperor, and the Brass",
+  "A Wander at the Dairy",
+  "The Cave, the Dam, and the Koala",
+  "Shortly After the Dock",
+  "The Studio Garden",
+  "The Inn by the Dolphin Sea",
+  "Ah-Bao the Donkey of Taitung",
+  "The Festival Oven",
+  "The Alley Before the Wedding",
+  "Voices of the Night Market",
+  "Blossoms Above the Clouds",
+  "The Village Above the River",
+  "The Bakery in the Heart of the City",
+  "The House That Remembers",
+  "Two Roads from One Home",
+  "The Jar That Told the Truth",
+  "The Barn That Stayed",
+  "Above the Clouds",
+  "The Audio Guide of Old Tainan",
+  "Lemonade at the Bay",
+  "The Town the Hills Hold",
+  "A Vote and a Garden",
+  "Jazz by the Fountain",
+  "Saving the Old Cinema",
+  "Puppets in the Urban Park",
+  "The Night the Birds Came Home",
+  "The Lighthouse Cleanup",
+  "The Fort in the Thunderstorm",
+  "Grandma's Dumpling Shop by the Lake",
+  "The Novelist's Last Chapter",
+  "The Nun and the Old Temple",
+  "The Train to Hualien",
+  "The Cabin Above the Clouds",
+  "Backstage at the School Theater",
+  "The Yearly Festival at the Harbor"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -58,22 +58,29 @@
   "total_stories": 50
  },
  "story": {
+  "unit": 7,
   "code": "L3U7",
+  "title_en": "Grandpa Lin's Song",
+  "title_zh": "林阿公的歌",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In a normal town, there was a wealthy businessman named Mr. Johnson.",
-      "zh": "在一個平凡的小鎮上，有一位富有的商人，名叫詹森先生。"
+      "en": "Every Saturday I volunteered at a community center where elderly neighbors came for lunch and exercise.",
+      "zh": "每個星期六，我在一間社區中心當志工，年長的鄰居們來那裡吃午餐和運動。"
      },
      {
-      "en": "He was known for being loose with his money and generous by nature, always making himself available to those in need.",
-      "zh": "他出手大方、天性慷慨，總是隨時幫助有需要的人，因此廣為人知。"
+      "en": "The center had a mobile library, a small van that carried books to villages without a branch.",
+      "zh": "中心有一座移動式圖書館，是一輛把書載到沒有分館的村莊的小貨車。"
      },
      {
-      "en": "One day, he received a letter written on a typewriter from a young man named Tim, who had been orphaned as a small child and admitted that he was struggling to make ends meet, even though he had already tried to dodge extra expenses, chop down his spending, and build up his savings.",
-      "zh": "有一天，他收到一封用打字機打的信，寄信人是名叫提姆的年輕人；提姆小時候就成了孤兒，他坦承自己難以維持生計，儘管他已經試著避開額外開銷、削減支出，並累積儲蓄。"
+      "en": "I made a poster about drinking enough water, because healthy kidneys need water every day.",
+      "zh": "我做了一張關於喝足夠水的海報，因為健康的腎臟每天都需要水。"
+     },
+     {
+      "en": "A nurse said it was sensible and clear, so we put it beside the faucet in the kitchen.",
+      "zh": "一位護理師說海報合理又清楚，所以我們把它貼在廚房水龍頭旁。"
      }
     ]
    },
@@ -81,20 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "Mr. Johnson was deeply moved by Tim's plea for help and decided to take action.",
-      "zh": "詹森先生被提姆的求助深深打動，決定採取行動。"
+      "en": "Grandpa Lin, who had a talent for singing, told us about his long career as a railway worker.",
+      "zh": "有唱歌天賦的林阿公，告訴我們他當鐵路工人的漫長職業生涯。"
      },
      {
-      "en": "He first asked his team to conduct a survey of the hardships faced by orphans in the town.",
-      "zh": "他先請團隊調查鎮上孤兒所面臨的困境。"
+      "en": "He remembered the war years, when enemy planes bombed the harbor near his childhood home.",
+      "zh": "他記得戰爭年代，敵機轟炸了他童年家附近的港口。"
      },
      {
-      "en": "The results of the survey showed that orphans were more likely to have less money, less emotional support, and less education.",
-      "zh": "調查結果顯示，孤兒比較可能缺乏金錢、情感支持和教育。"
+      "en": "His family hid in the hills, eating peas and sweet potatoes while they waited for the noise to end.",
+      "zh": "他的家人躲在山裡，吃著豌豆和地瓜，等待噪音結束。"
      },
      {
-      "en": "Mr. Johnson knew it was time to bring about change.",
-      "zh": "詹森先生知道，是時候帶來改變了。"
+      "en": "That story gave me an opportunity to ask questions I had never asked my own grandparents.",
+      "zh": "那個故事給我一個機會，問出我從未問過自己祖父母的問題。"
      }
     ]
    },
@@ -102,16 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "Realizing that he could not do much by himself, Mr. Johnson decided to organize all the residents to parade through the town.",
-      "zh": "詹森先生意識到自己一個人做不了多少事，於是決定號召所有居民在鎮上遊行。"
+      "en": "At lunch, Grandpa Lin joked that his favorite cocktail was simply fruit in icy juice, and everyone asked for a second cup.",
+      "zh": "午餐時，林爺爺開玩笑說他最喜歡的雞尾酒就是冰冷果汁裡加水果，大家都要求再來一杯。"
      },
      {
-      "en": "The purpose of the parade was to raise awareness of the difficulties faced by orphans like Tim, so that they would not become victims.",
-      "zh": "這場遊行的目的是讓大家注意到像提姆這樣的孤兒所面臨的困難，以免他們成為受害者。"
+      "en": "A little girl visiting her grandmother got a lollipop and shared her drawing with us.",
+      "zh": "一個來探望祖母的小女孩得到一支棒棒糖，並把她的畫分享給我們看。"
      },
      {
-      "en": "In the next couple of days, the whole town was buzzing with excitement as people prepared for the event.",
-      "zh": "接下來的幾天，整個小鎮都因人們為活動做準備而充滿興奮的氣氛。"
+      "en": "My legs ached after carrying chairs, but I did not want to stop helping.",
+      "zh": "搬完椅子後，我的腿持續疼痛，但我不想停止幫忙。"
+     },
+     {
+      "en": "The automatic door kept opening whenever the wind shook it, so we zippered our jackets against the cold air.",
+      "zh": "每當風吹得自動門晃動，它就一直打開，所以我們拉上外套拉鍊抵擋冷空氣。"
      }
     ]
    },
@@ -119,32 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "On the day of the parade, Mr. Johnson stood at the front.",
-      "zh": "遊行當天，詹森先生站在隊伍最前面。"
+      "en": "Outside, dirt from the garden covered our shoes after we planted herbs.",
+      "zh": "在外面，我們種完香草後，花園的爛泥沾滿了鞋子。"
      },
      {
-      "en": "He could feel the energy and happiness in the air.",
-      "zh": "他能感受到空氣中的活力與喜悅。"
+      "en": "There was a wide gap between the old fence boards, and a cricket sang from the grass beside it.",
+      "zh": "舊柵欄的木板之間有一道寬裂口，一隻蟋蟀在旁邊的草叢裡鳴叫。"
      },
      {
-      "en": "People cheered and clapped as they marched through the town, holding signs that called for action to support orphans in need.",
-      "zh": "人們一邊在鎮上行進，一邊歡呼鼓掌，手中舉著呼籲大家採取行動、支持有需要的孤兒的標語。"
+      "en": "I made a hasty decision to fix the fence myself, then realized I needed proper tools.",
+      "zh": "我倉促決定自己修理柵欄，然後才發現我需要合適的工具。"
      },
      {
-      "en": "During the parade, Mr. Johnson made an announcement.",
-      "zh": "遊行期間，詹森先生發表了一項宣布。"
-     },
-     {
-      "en": "He revealed that he had set up a special fund for the education and welfare of orphans.",
-      "zh": "他透露自己已設立一筆專門用於孤兒教育與福利的基金。"
-     },
-     {
-      "en": "He asked the community to come forward and donate their resources to tighten the safety net around these vulnerable children.",
-      "zh": "他請求社區挺身而出，捐出資源，讓保護這些弱勢孩子的安全網更加牢固。"
-     },
-     {
-      "en": "The response from the crowd was overwhelming.",
-      "zh": "民眾的反應十分熱烈。"
+      "en": "Grandpa Lin stitched a torn curtain while I held the cloth steady for him.",
+      "zh": "林阿公縫補破掉的窗簾，我幫他把布扶穩。"
      }
     ]
    },
@@ -152,12 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "As the parade came to an end, Mr. Johnson felt a sense of accomplishment.",
-      "zh": "遊行結束時，詹森先生感到很有成就感。"
+      "en": "His vision was still sharp, and he threaded the needle faster than I could.",
+      "zh": "他的視力依然敏銳，穿針的速度比我還快。"
      },
      {
-      "en": "He had successfully brought the issue of orphan welfare to people's minds.",
-      "zh": "他成功地讓孤兒福利議題進入人們心中。"
+      "en": "When the van broke down, the center arranged other transport so the books could still reach the villages.",
+      "zh": "貨車故障時，中心安排了其他交通工具，讓書仍能送到村莊。"
+     },
+     {
+      "en": "The children's reaction to the new picture books made all our work feel worthwhile.",
+      "zh": "孩子們對新繪本的反應，讓我們所有的付出都值得了。"
+     },
+     {
+      "en": "One boy said he wanted to drive the library van someday and bring stories to his grandmother's village.",
+      "zh": "一個男孩說，他將來有一天想開圖書館的貨車，把故事帶到祖母的村莊。"
      }
     ]
    },
@@ -165,351 +172,492 @@
     "page": 6,
     "sentences": [
      {
-      "en": "Through his efforts, he hoped to create a society where no child would have to suffer for lack of resources or support.",
-      "zh": "他希望透過自己的努力，創造一個沒有孩子會因缺乏資源或支持而受苦的社會。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "The local newspaper published a special edition about Mr. Johnson, and his story spread far and wide, inspiring others to take similar actions in their own communities.",
-      "zh": "當地報紙刊出了關於詹森先生的特刊，他的故事廣為流傳，激勵其他人在自己的社區採取類似行動。"
+      "en": "That evening, Grandpa Lin sang an old railway song, and the whole room joined in softly.",
+      "zh": "那天晚上，林阿公唱了一首舊鐵路歌，整間屋子的人都輕聲跟著唱。"
      },
      {
-      "en": "Not only Mr. Johnson but also the whole town became a symbol of unity and compassion, all because of one man's determination to make a difference.",
-      "zh": "不只是詹森先生，整個小鎮也成了團結與同情心的象徵，這一切都源於一個人立志要帶來改變的決心。"
-     }
-    ]
-   },
-   {
-    "page": 8,
-    "sentences": [
-     {
-      "en": "In the following years, Mr. Johnson continued his mission to help orphans find a better future.",
-      "zh": "在接下來的幾年裡，詹森先生持續他的使命，幫助孤兒找到更美好的未來。"
+      "en": "I thought about how a life can hold war, work, music, and still end with kindness.",
+      "zh": "我想到，一個人生可以容納戰爭、工作、音樂，最後仍以善意作結。"
      },
      {
-      "en": "His dedication and passion became an example for his followers.",
-      "zh": "他的奉獻與熱情成為追隨者的榜樣。"
+      "en": "On the bus home, I wrote down his story so I would not forget a single detail.",
+      "zh": "在回家的公車上，我寫下他的故事，以免忘記任何細節。"
      },
      {
-      "en": "The town flourished, not only in wealth but also in the way its residents cared for one another.",
-      "zh": "這個小鎮不僅在財富上繁榮起來，居民彼此關懷的方式也更加深厚。"
+      "en": "Some lessons arrive quietly, I decided, while you are simply helping someone carry a chair.",
+      "zh": "我決定，有些功課是在你只是幫別人搬一張椅子時，悄悄到來的。"
      }
     ]
    }
   ],
-  "title_en": "The Parade of Hope",
-  "title_zh": "希望遊行",
-  "unit": 7,
   "vocabulary": [
    {
     "n": 1,
-    "word": "available",
-    "pos": "adj.",
-    "zh": "可用的；可得到的；有空的",
-    "example_en": "The product is currently available for purchase.",
-    "example_zh": "該產品目前可供購買。",
+    "word": "ache",
+    "pos": "v.",
+    "zh": "（持續地）疼痛；渴望",
     "marks": [
      {
-      "form": "available",
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "ached",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 16
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "My muscles ache after a long day of physical activity.",
+    "example_zh": "經過一整天的體力活動後，我的肌肉疼痛。"
    },
    {
     "n": 2,
-    "word": "loose",
+    "word": "automatic",
     "pos": "adj.",
-    "zh": "鬆的；寬鬆的",
-    "example_en": "Her dress felt loose and needed some alterations.",
-    "example_zh": "她的裙子感覺很寬鬆，需要修改一下。",
+    "zh": "自動的；習慣性的",
     "marks": [
      {
-      "form": "loose",
+      "page": 3,
+      "sentence": 3,
+      "token": 1,
+      "form": "automatic",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 5
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The automatic doors opened as we approached the entrance.",
+    "example_zh": "當我們接近入口時，自動門開啟了。"
    },
    {
     "n": 3,
-    "word": "normal",
-    "pos": "adj.",
-    "zh": "正常的；正規的",
-    "example_en": "It's normal for people to have different preferences and opinions.",
-    "example_zh": "人們有不同的喜好和意見是正常的。",
+    "word": "bomb",
+    "pos": "v.",
+    "zh": "轟炸",
     "marks": [
      {
-      "form": "normal",
+      "page": 2,
+      "sentence": 1,
+      "token": 8,
+      "form": "bombed",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 2
+      "pos": "v."
      }
-    ]
+    ],
+    "example_en": "The city was heavily bombed in the war.",
+    "example_zh": "城市在戰爭中遭到了猛烈轟炸。"
    },
    {
     "n": 4,
-    "word": "wealthy",
-    "pos": "adj.",
-    "zh": "富裕的；豐富的",
-    "example_en": "He became wealthy after his successful business venture.",
-    "example_zh": "創業成功後，他變得富有。",
+    "word": "career",
+    "pos": "n.",
+    "zh": "職業；生涯；歷程",
     "marks": [
      {
-      "form": "wealthy",
-      "occurrence": 1,
-      "page": 1,
+      "page": 2,
       "sentence": 0,
-      "token": 7
+      "token": 13,
+      "form": "career",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "He pursued a career in medicine.",
+    "example_zh": "他從事醫學事業。"
    },
    {
     "n": 5,
-    "word": "admit",
-    "pos": "v.",
-    "zh": "承認；準許進入；可容納",
-    "example_en": "She had to admit her mistake and apologize.",
-    "example_zh": "她不得不承認錯誤並道歉。",
+    "word": "cocktail",
+    "pos": "n.",
+    "zh": "雞尾酒",
     "marks": [
      {
-      "form": "admitted",
+      "page": 3,
+      "sentence": 0,
+      "token": 8,
+      "form": "cocktail",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 25
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They enjoyed a refreshing cocktail at the rooftop bar.",
+    "example_zh": "他們在屋頂酒吧享用了清爽的雞尾酒。"
    },
    {
     "n": 6,
-    "word": "chop",
-    "pos": "v.",
-    "zh": "砍；劈；斬",
-    "example_en": "He used a sharp knife to chop the vegetables.",
-    "example_zh": "他用一把鋒利的刀切蔬菜。",
+    "word": "cricket",
+    "pos": "n.",
+    "zh": "蟋蟀；板球",
     "marks": [
      {
-      "form": "chop",
+      "page": 4,
+      "sentence": 1,
+      "token": 12,
+      "form": "cricket",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 44
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They played cricket in the park on a sunny day.",
+    "example_zh": "他們在陽光明媚的日子裡在公園裡打板球。"
    },
    {
     "n": 7,
-    "word": "dodge",
-    "pos": "v.",
-    "zh": "閃開；迴避",
-    "example_en": "He managed to dodge the oncoming car just in time.",
-    "example_zh": "他及時躲開了迎面而來的汽車。",
+    "word": "dirt",
+    "pos": "n.",
+    "zh": "汙垢；爛泥；灰塵",
     "marks": [
      {
-      "form": "dodge",
+      "page": 4,
+      "sentence": 0,
+      "token": 1,
+      "form": "dirt",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 41
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The floor was covered in dirt and needed to be cleaned.",
+    "example_zh": "地板上滿是灰塵，需要清潔。"
    },
    {
     "n": 8,
-    "word": "orphan",
-    "pos": "v.",
-    "zh": "使成孤兒",
-    "example_en": "The devastating earthquake orphaned many children, leaving them without parents or guardians.",
-    "example_zh": "毀滅性的地震使許多兒童成為孤兒，使他們失去了父母或監護人。",
+    "word": "elderly",
+    "pos": "adj.",
+    "zh": "年長的；上了年紀的",
     "marks": [
      {
-      "form": "orphaned",
-      "occurrence": 1,
       "page": 1,
-      "sentence": 2,
-      "token": 19
+      "sentence": 0,
+      "token": 9,
+      "form": "elderly",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The elderly couple enjoyed their retirement years together.",
+    "example_zh": "這對老年夫婦一起享受退休生活。"
    },
    {
     "n": 9,
-    "word": "parade",
-    "pos": "v.",
-    "zh": "在...遊行",
-    "example_en": "The marching band will parade through the streets, spreading joy with their lively music.",
-    "example_zh": "行進樂團將在街道上遊行，用活潑的音樂傳播歡樂。",
+    "word": "faucet",
+    "pos": "n.",
+    "zh": "水龍頭",
     "marks": [
      {
-      "form": "parade",
+      "page": 1,
+      "sentence": 3,
+      "token": 14,
+      "form": "faucet",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 18
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The faucet in the kitchen started leaking and needed repair.",
+    "example_zh": "廚房的水龍頭開始漏水，需要維修。"
    },
    {
     "n": 10,
-    "word": "tighten",
-    "pos": "v.",
-    "zh": "變緊；繃緊",
-    "example_en": "She tightened the screws to secure the furniture.",
-    "example_zh": "她擰緊了固定家具的螺絲。",
+    "word": "gap",
+    "pos": "n.",
+    "zh": "裂口；缺口",
     "marks": [
      {
-      "form": "tighten",
-      "occurrence": 1,
       "page": 4,
-      "sentence": 5,
-      "token": 12
+      "sentence": 1,
+      "token": 4,
+      "form": "gap",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "There was a small gap between the two buildings.",
+    "example_zh": "兩座建築物之間有一個小縫隙。"
    },
    {
     "n": 11,
-    "word": "edition",
-    "pos": "n.",
-    "zh": "版本",
-    "example_en": "The bookstore had a limited edition of the popular novel.",
-    "example_zh": "書店有一本流行小說的限量版。",
+    "word": "hasty",
+    "pos": "adj.",
+    "zh": "倉促的；輕率的",
     "marks": [
      {
-      "form": "edition",
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "hasty",
       "occurrence": 1,
-      "page": 7,
-      "sentence": 0,
-      "token": 6
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "He made a hasty decision without considering the consequences.",
+    "example_zh": "他沒有考慮後果就草率做出了決定。"
    },
    {
     "n": 12,
-    "word": "follower",
-    "pos": "n.",
-    "zh": "追隨者；信徒",
-    "example_en": "He became a loyal follower of the religious leader.",
-    "example_zh": "他成為宗教領袖的忠實追隨者。",
+    "word": "icy",
+    "pos": "adj.",
+    "zh": "冰冷的；結冰的；覆冰的",
     "marks": [
      {
-      "form": "followers",
+      "page": 3,
+      "sentence": 0,
+      "token": 13,
+      "form": "icy",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 1,
-      "token": 9
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "The roads became icy after the snowstorm.",
+    "example_zh": "暴風雪過後，道路結冰了。"
    },
    {
     "n": 13,
-    "word": "mission",
+    "word": "kidney",
     "pos": "n.",
-    "zh": "使命；任務；使節團",
-    "example_en": "Their mission was to provide aid and assistance to those in need.",
-    "example_zh": "他們的使命是為有需要的人提供援助。",
+    "zh": "腎臟",
     "marks": [
      {
-      "form": "mission",
+      "page": 1,
+      "sentence": 2,
+      "token": 10,
+      "form": "kidneys",
       "occurrence": 1,
-      "page": 8,
-      "sentence": 0,
-      "token": 8
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The patient needs a new kidney.",
+    "example_zh": "這位病人需要一顆新的腎臟。"
    },
    {
     "n": 14,
-    "word": "saving",
+    "word": "lollipop",
     "pos": "n.",
-    "zh": "儲蓄；節約；挽救",
-    "example_en": "His savings helped him pay for school.",
-    "example_zh": "他的儲蓄幫助他支付學費。",
+    "zh": "棒棒糖",
     "marks": [
      {
-      "form": "savings",
+      "page": 3,
+      "sentence": 1,
+      "token": 8,
+      "form": "lollipop",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 52
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The child licked the lollipop with delight.",
+    "example_zh": "孩子高興地舔著棒棒糖。"
    },
    {
     "n": 15,
-    "word": "survey",
-    "pos": "n.",
-    "zh": "調查；調查報告",
-    "example_en": "They conducted a survey to gather feedback from customers.",
-    "example_zh": "他們進行了一項調查，以收集顧客的意見。",
+    "word": "mobile",
+    "pos": "adj.",
+    "zh": "移動式的；流動的",
     "marks": [
      {
-      "form": "survey",
-      "occurrence": 1,
-      "page": 2,
+      "page": 1,
       "sentence": 1,
-      "token": 8
+      "token": 4,
+      "form": "mobile",
+      "occurrence": 1,
+      "pos": "adj."
      }
-    ]
+    ],
+    "example_en": "A mobile library visits the village every week.",
+    "example_zh": "一輛流動圖書館車每週到村裡服務。"
    },
    {
     "n": 16,
-    "word": "typewriter",
+    "word": "opportunity",
     "pos": "n.",
-    "zh": "打字機",
-    "example_en": "He typed his manuscript on an old typewriter.",
-    "example_zh": "他用一台舊打字機打他的手稿。",
+    "zh": "機會；良機",
     "marks": [
      {
-      "form": "typewriter",
+      "page": 2,
+      "sentence": 3,
+      "token": 5,
+      "form": "opportunity",
       "occurrence": 1,
-      "page": 1,
-      "sentence": 2,
-      "token": 9
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "She saw the job opportunity as a chance to grow and learn.",
+    "example_zh": "她將工作機會視為成長和學習的機會。"
    },
    {
     "n": 17,
-    "word": "victim",
+    "word": "pea",
     "pos": "n.",
-    "zh": "受害者",
-    "example_en": "The victim of the crime was taken to the hospital for treatment.",
-    "example_zh": "犯罪受害人被送往醫院接受治療。",
+    "zh": "豌豆",
     "marks": [
      {
-      "form": "victims",
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "peas",
       "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 23
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "They enjoyed fresh peas from their garden for dinner.",
+    "example_zh": "他們享用了自家花園裡的新鮮豌豆作為晚餐。"
    },
    {
     "n": 18,
-    "word": "wealth",
+    "word": "poster",
     "pos": "n.",
-    "zh": "財富；大量",
-    "example_en": "He achieved great wealth through his successful investments.",
-    "example_zh": "他透過成功的投資獲得了巨大的財富。",
+    "zh": "海報；廣告（畫）",
     "marks": [
      {
-      "form": "wealth",
-      "occurrence": 1,
-      "page": 8,
+      "page": 1,
       "sentence": 2,
-      "token": 6
+      "token": 3,
+      "form": "poster",
+      "occurrence": 1,
+      "pos": "n."
      }
-    ]
+    ],
+    "example_en": "The poster advertised the upcoming concert.",
+    "example_zh": "海報宣傳即將舉行的音樂會。"
+   },
+   {
+    "n": 19,
+    "word": "reaction",
+    "pos": "n.",
+    "zh": "反應；感應",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 2,
+      "form": "reaction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her reaction to the surprise was one of shock and disbelief.",
+    "example_zh": "她對驚喜的反應是震驚和難以置信。"
+   },
+   {
+    "n": 20,
+    "word": "sensible",
+    "pos": "adj.",
+    "zh": "明智的；合理的；懂事的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 5,
+      "form": "sensible",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She always approached problems in a sensible and logical manner.",
+    "example_zh": "她總是以明智和合乎邏輯的方式處理問題。"
+   },
+   {
+    "n": 21,
+    "word": "someday",
+    "pos": "adv.",
+    "zh": "將來有一天",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 10,
+      "form": "someday",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "They promised to meet someday in the future.",
+    "example_zh": "他們約定將來某天見面。"
+   },
+   {
+    "n": 22,
+    "word": "stitch",
+    "pos": "v.",
+    "zh": "縫；繡；編結",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "stitched",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She used a needle and thread to stitch the torn fabric.",
+    "example_zh": "她用針和線縫合了撕破的布料。"
+   },
+   {
+    "n": 23,
+    "word": "talent",
+    "pos": "n.",
+    "zh": "天賦；才華；天才",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "talent",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She showcased her talent through her mesmerizing performance.",
+    "example_zh": "她透過迷人的表演展示了她的才華。"
+   },
+   {
+    "n": 24,
+    "word": "transport",
+    "pos": "n.",
+    "zh": "交通工具；運輸；運送",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 9,
+      "form": "transport",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Public transport is efficient in this city.",
+    "example_zh": "這座城市的大眾運輸很有效率。"
+   },
+   {
+    "n": 25,
+    "word": "vision",
+    "pos": "n.",
+    "zh": "視力；視覺；洞察力",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "vision",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She had a clear vision of her goals and worked towards them.",
+    "example_zh": "她對自己的目標有清楚的願景，並為之努力。"
+   },
+   {
+    "n": 26,
+    "word": "zipper",
+    "pos": "v.",
+    "zh": "拉上拉鍊",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 12,
+      "form": "zippered",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please zipper your jacket before going out.",
+    "example_zh": "出門前請把外套拉鍊拉上。"
    }
   ]
  }

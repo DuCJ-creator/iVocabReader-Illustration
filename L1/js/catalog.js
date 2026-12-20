@@ -270,7 +270,7 @@ window.IVOCAB_CATALOG = [
   "titleEn": "The Old Mine Town",
   "titleZh": "舊礦山小鎮",
   "pageCount": 6,
-  "vocabCount": 28
+  "vocabCount": 27
  },
  {
   "unit": 35,

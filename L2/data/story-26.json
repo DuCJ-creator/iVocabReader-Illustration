@@ -1,55 +1,55 @@
 {
  "all_story_titles": [
-  "Balancing Tradition and Modernization in a Rural Village",
-  "Balancing Life Between the City and the Countryside",
-  "A Day of Discovery in the Village of Harmony",
-  "The Festival of Pinewood Village",
-  "The Social Impact of Seasonal Changes",
-  "The Challenges of Winter in a Small Town",
-  "The Vibrant Life of a Small Town Community",
-  "The Humble Community of Rivertown",
-  "A Rare Community Spirit",
-  "The Circle of Influence",
-  "Seeds of Change",
-  "The Power of Opinions",
-  "The Future of Fun",
-  "The Underground Adventure",
-  "The Kingdom of the Environment",
-  "The Forest’s Hidden Wonders",
-  "The Fox and The Choice",
-  "Town Heroes",
-  "The Hidden Treasure of River Valley",
-  "The Curious Case of a Lone Whale",
-  "The Hero of Rebuilding",
-  "The Job-Hopping Journey",
-  "A Day of Running",
-  "The Hidden Talent",
-  "Breaking the Standard",
-  "The Melody of Time",
-  "The Price of Independence",
-  "The Dentist with a Dream",
-  "The Branded Beginning",
-  "Noah’s Invention",
-  "Leo’s Leadership",
-  "The Magician’s Final Trick",
-  "A Brunch to Remember",
-  "The Puzzle of Choice",
-  "The Festival of Teamwork",
-  "The Trust Experiment",
-  "A Day at Education Fair",
-  "Through the Tunnel",
-  "A Stormy Night",
-  "My Awesome Uncle",
-  "Typhoon Season and the Power of Cooperation",
-  "A Sudden Battle at the Grassy Settlement",
-  "Debate Under the Storm",
-  "Youth Projects and Global Sharing",
-  "On the International Stage",
-  "Straight Lessons from the Past: Confucius in the Modern Classroom",
-  "From Textbooks to Real Life",
-  "Barbecue and Beyond",
-  "The Tower of Hobbies: A Global Youth Exchange",
-  "Forward Together: A Community Emergency Experience"
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
  ],
  "book": {
   "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
@@ -57,24 +57,30 @@
   "title_zh": "初二英文繪本",
   "total_stories": 50
  },
- "source_note": "Online reading edition. © Tr. Shirley Du 杜老師. All rights reserved; please respect copyright and do not copy or redistribute without permission.",
  "story": {
+  "unit": 26,
   "code": "L2U26",
+  "title_en": "Grandma's Flowers, Our New Bags",
+  "title_zh": "阿嬤的花，我們的新包包",
   "pages": [
    {
     "page": 1,
     "sentences": [
      {
-      "en": "In an ancient village nestled between rolling hills, a famous baker named Elias was known for his sweet pudding and warm hospitality.",
-      "zh": "在群山環抱的一座古老村莊裡，一位著名的麵包師 Elias 以他的甜布丁和熱情好客聞名。"
+      "en": "My grandmother's Hakka floral cloth was folded in a drawer, bright red peonies on a dark blue surface.",
+      "zh": "阿嬤的客家花布摺放在抽屜裡，鮮紅的牡丹開在深藍色的表面上。"
      },
      {
-      "en": "His friendly nature and the lively melody played by a flute band made the bakery a gathering place.",
-      "zh": "他友善的性格，以及長笛樂團演奏的活潑旋律，使麵包店成為人們聚集的地方。"
+      "en": "She said the patterns mirrored the mountains and flowers of her childhood village.",
+      "zh": "她說這些圖案反映了她童年村莊的山和花。"
      },
      {
-      "en": "There, people exchanged stories and laughter.",
-      "zh": "在那裡，人們交換故事與笑聲。"
+      "en": "In rapid modern life, however, few young people wore the cloth anymore.",
+      "zh": "然而，在迅速變化的現代生活中，很少有年輕人再穿這種布了。"
+     },
+     {
+      "en": "I did not want our heritage to become a museum piece that nobody touched.",
+      "zh": "我不希望我們的文化遺產變成沒人碰的博物館展品。"
      }
     ]
    },
@@ -82,20 +88,20 @@
     "page": 2,
     "sentences": [
      {
-      "en": "One day, while rearranging supplies, Elias found an old coin lying flat in a sack of flour.",
-      "zh": "有一天，Elias 在整理用品時，發現一枚舊硬幣平躺在一袋麵粉裡。"
+      "en": "With Grandma's encouragement, our class visited her old dye workshop in Miaoli.",
+      "zh": "在阿嬤的鼓勵下，我們班參觀了她在苗栗的舊染坊。"
      },
      {
-      "en": "It bore the images of a prince and a princess, their faces worn yet regal.",
-      "zh": "硬幣上有王子與公主的圖像，他們的臉龐雖已磨損，卻依然威嚴。"
+      "en": "A clever designer showed us how to scan the patterns and print them on tote bags.",
+      "zh": "一位聰明的設計師教我們如何掃描圖案，印在托特包上。"
      },
      {
-      "en": "Intrigued, he brought it to Mira, the town historian.",
-      "zh": "他感到好奇，便把硬幣拿給鎮上的歷史學者 Mira 看。"
+      "en": "We fashioned phone cases and notebook covers from small pieces of the cloth.",
+      "zh": "我們用小塊花布塑造成手機殼和筆記本封面。"
      },
      {
-      "en": "“This is from the royal era,” Mira explained. “It holds great value — not in money, but in history.”",
-      "zh": "「這來自王室時代，」Mira 解釋。「它有很大的價值——不在金錢，而在歷史。」"
+      "en": "Each design carried a personal story, written by the student who made it.",
+      "zh": "每個設計都帶著一個個人的故事，由製作的學生親自寫下。"
      }
     ]
    },
@@ -103,16 +109,20 @@
     "page": 3,
     "sentences": [
      {
-      "en": "Determined to learn more, Elias visited his grandmother's house, where the scent of fresh toast and tomato paste filled the air.",
-      "zh": "Elias 決心了解更多，便去拜訪祖母家，那裡瀰漫著新鮮烤吐司和番茄醬的香氣。"
+      "en": "At the night market, our stall sold bags beside delicious Hakka rice cakes.",
+      "zh": "在夜市，我們的攤位在好吃的客家米糕旁邊賣包包。"
      },
      {
-      "en": "She searched through an old box and pulled out a faded film reel.",
-      "zh": "她翻找一個舊箱子，拿出一卷褪色的底片。"
+      "en": "A rooster and a goose from the farm next door became our unofficial mascots.",
+      "zh": "隔壁農場的一隻雄雞和一隻鵝，成了我們非官方的吉祥物。"
      },
      {
-      "en": "“Your great-grandfather recorded a festival where they honored this very coin,” she said.",
-      "zh": "「你的曾祖父記錄了一場節慶，人們在節慶上向這枚硬幣致敬，」她說。"
+      "en": "Their feathers seemed to dot the yard with white and gold.",
+      "zh": "牠們的羽毛彷彿以白色和金色點綴著院子。"
+     },
+     {
+      "en": "Grandma taught us to obey the old dyeing rules: wait, rinse, and never hurry the color.",
+      "zh": "阿嬤教我們服從古老的染色規則：等待、沖洗，永遠不要催促顏色。"
      }
     ]
    },
@@ -120,16 +130,20 @@
     "page": 4,
     "sentences": [
      {
-      "en": "Elias decided to restore the footage.",
-      "zh": "Elias 決定修復這段影片。"
+      "en": "A shop owner pressured us to sell cheap copies made overseas, but we refused.",
+      "zh": "一位店主迫使我們賣海外製造的便宜仿品，但我們拒絕了。"
      },
      {
-      "en": "He carefully taped the broken parts together and played it on an old television.",
-      "zh": "他小心地用膠帶把斷裂的部分黏好，並在舊電視上播放。"
+      "en": "We wanted a joint effort between elders and students, not a quick profit.",
+      "zh": "我們想要長輩和學生共同的努力，而不是快速的利潤。"
      },
      {
-      "en": "The screen flickered to life: villagers harvesting produce in the fields, mules transporting goods, and laundry — shirts and underwear — drying on lines.",
-      "zh": "螢幕閃爍著亮了起來：村民在田裡收穫農產品，騾子運送貨物，晾衣繩上曬著襯衫和內衣。"
+      "en": "Our online page gained a small following of people who loved handmade things.",
+      "zh": "我們的網路頁面獲得了一小批追隨者，都是喜愛手作的人。"
+     },
+     {
+      "en": "In every conversation, Grandma explained what each flower meant.",
+      "zh": "在每一次對話中，阿嬤都解釋每朵花的意義。"
      }
     ]
    },
@@ -137,16 +151,20 @@
     "page": 5,
     "sentences": [
      {
-      "en": "Inspired, Elias wanted to recreate the lost festival.",
-      "zh": "受到啟發，Elias 想重現那場失落的節慶。"
+      "en": "We hunted through old family albums for patterns that had almost disappeared.",
+      "zh": "我們在舊家庭相簿裡搜尋幾乎消失的圖案。"
      },
      {
-      "en": "He knew the town had changed: now a supermarket stood where the old market once was, and the younger generation spent more time glued to screens than embracing traditions.",
-      "zh": "他知道小鎮已經改變：如今超市矗立在舊市場曾經所在的地方，年輕一代花更多時間盯著螢幕，而不是擁抱傳統。"
+      "en": "In the album, one page was a blank except for a pressed flower and Grandma's young handwriting.",
+      "zh": "相簿裡有一頁是一片空白，只有一朵壓花和阿嬤年輕時的筆跡。"
      },
      {
-      "en": "But he believed he could bring both worlds together.",
-      "zh": "但他相信自己能把兩個世界連結在一起。"
+      "en": "The old loom was in a poor state, so we repaired it with help from a carpenter.",
+      "zh": "舊織布機狀態很差，所以我們請木匠幫忙修理它。"
+     },
+     {
+      "en": "When the first new cloth slipped off the loom, everyone cheered.",
+      "zh": "當第一塊新布從織布機上滑下時，大家都歡呼起來。"
      }
     ]
    },
@@ -154,545 +172,528 @@
     "page": 6,
     "sentences": [
      {
-      "en": "He enlisted the help of local soldiers to set up decorations.",
-      "zh": "他請當地士兵幫忙布置裝飾。"
+      "en": "We aimed our camera at Grandma's hands and filmed a short video for a school fair in Taipei, the capital.",
+      "zh": "我們把相機瞄準阿嬤的雙手，拍了一支短片，準備帶去首都台北的學校博覽會。"
      },
      {
-      "en": "He borrowed a fridge from the bakery to store different sorts of traditional dishes.",
-      "zh": "他向麵包店借了一台冰箱，存放各種類型的傳統菜餚。"
+      "en": "She wrapped each bag in tissue paper and placed it on the upper shelf of our stall.",
+      "zh": "她用面紙把每個包包包好，放在攤位較高的架子上。"
      },
      {
-      "en": "His favorite pick was the signature pudding, made from a recipe handed down in a similar manner to the one his ancestors had followed.",
-      "zh": "他最喜歡的選擇是招牌布丁，做法來自一份以與祖先相似的方式傳承下來的食譜。"
-     }
-    ]
-   },
-   {
-    "page": 7,
-    "sentences": [
-     {
-      "en": "The day of the festival arrived.",
-      "zh": "節慶的日子到了。"
+      "en": "With a little luck, our bags sold out, and I felt a stronger sense of self in every pattern.",
+      "zh": "帶著一點好運，我們的包包賣完了，我在每個圖案中感受到更強烈的自我。"
      },
      {
-      "en": "As villagers gathered, musicians began to hum the old festival tune.",
-      "zh": "村民聚集時，音樂家開始哼起古老的節慶曲調。"
-     },
-     {
-      "en": "Elias watched in delight as elders and children alike joined the dance, skirting the village square in a wide, joyful circle.",
-      "zh": "Elias 欣喜地看著長者和孩子一起加入舞蹈，繞著村莊廣場形成一個寬廣、歡樂的圓圈。"
-     },
-     {
-      "en": "Even the town's mayor, known for his strict ways, could not help but press his hands together in applause.",
-      "zh": "就連以嚴格著稱的鎮長，也忍不住把雙手合在一起鼓掌。"
-     },
-     {
-      "en": "The echoes of laughter reminded everyone that history was not meant to be forgotten — it was meant to evolve, just like the village itself.",
-      "zh": "笑聲的迴響提醒每個人，歷史不是為了被遺忘，而是為了演進，就像村莊本身一樣。"
-     },
-     {
-      "en": "And so, with every festival to come, their heritage would live on to a great degree, carried by a new generation.",
-      "zh": "於是，隨著每一場未來的節慶，他們的傳統將在很大程度上延續下去，由新一代承載。"
+      "en": "Heritage is not backward or wild; it lives when young hands carry old patterns into daily life.",
+      "zh": "文化遺產不是落後的，也不是野生的；當年輕的雙手把古老圖案帶進日常生活時，它就活著。"
      }
     ]
    }
   ],
-  "title_en": "The Melody of Time",
-  "title_zh": "時間的旋律",
-  "unit": 26,
   "vocabulary": [
    {
-    "marks": [
-     {
-      "form": "ancient",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 2
-     }
-    ],
     "n": 1,
-    "pos": "adj.",
-    "word": "ancient",
-    "zh": "古代的",
-    "example_en": "The ancient ruins are a popular tourist attraction.",
-    "example_zh": "古代遺址是一個受歡迎的旅遊景點。"
-   },
-   {
+    "word": "aim",
+    "pos": "v.",
+    "zh": "瞄準",
     "marks": [
      {
-      "form": "famous",
-      "occurrence": 1,
-      "page": 1,
+      "page": 6,
       "sentence": 0,
-      "token": 9
+      "token": 1,
+      "form": "aimed",
+      "occurrence": 1,
+      "pos": "v."
      }
     ],
+    "example_en": "He aimed carefully and hit the target with precision.",
+    "example_zh": "他仔細瞄準，精準命中。"
+   },
+   {
     "n": 2,
+    "word": "backward",
     "pos": "adj.",
-    "word": "famous",
-    "zh": "著名的",
-    "example_en": "She is a famous actress known for her brilliant performances.",
-    "example_zh": "她是一位著名的女演員，以其出色的表演而聞名。"
-   },
-   {
+    "zh": "向後的；落後的",
     "marks": [
      {
-      "form": "friendly",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 1
-     }
-    ],
-    "n": 3,
-    "pos": "adj.",
-    "word": "friendly",
-    "zh": "友善的",
-    "example_en": "They have a friendly relationship with their neighbors.",
-    "example_zh": "他們與鄰居有著友善的關係。"
-   },
-   {
-    "marks": [
-     {
-      "form": "similar",
-      "occurrence": 1,
       "page": 6,
-      "sentence": 2,
-      "token": 15
-     }
-    ],
-    "n": 4,
-    "pos": "adj.",
-    "word": "similar",
-    "zh": "相似的",
-    "example_en": "The two paintings have a similar style and color palette.",
-    "example_zh": "這兩幅畫具有相似的風格和調色盤。"
-   },
-   {
-    "marks": [
-     {
-      "form": "hum",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 1,
-      "token": 6
-     }
-    ],
-    "n": 5,
-    "pos": "v.",
-    "word": "hum",
-    "zh": "哼曲子",
-    "example_en": "He hummed a catchy tune as he worked.",
-    "example_zh": "他邊工作邊哼著朗朗上口的曲子。"
-   },
-   {
-    "marks": [
-     {
-      "form": "press",
-      "occurrence": 1,
-      "page": 7,
       "sentence": 3,
-      "token": 13
+      "token": 3,
+      "form": "backward",
+      "occurrence": 1,
+      "pos": "adj."
      }
     ],
-    "n": 6,
-    "pos": "v.",
-    "word": "press",
-    "zh": "壓",
-    "example_en": "She pressed the button to start the machine.",
-    "example_zh": "她按下按鈕啟動機器。"
+    "example_en": "He took a backward step to look at the picture on the wall.",
+    "example_zh": "他退後一步看牆上的畫。"
    },
    {
-    "marks": [
-     {
-      "form": "skirting",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 2,
-      "token": 12
-     }
-    ],
-    "n": 7,
-    "pos": "v.",
-    "word": "skirt",
-    "zh": "繞開；環繞…的四周",
-    "example_en": "He skirted the real issue.",
-    "example_zh": "他繞開了真正的問題所在。"
-   },
-   {
-    "marks": [
-     {
-      "form": "taped",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 1,
-      "token": 2
-     }
-    ],
-    "n": 8,
-    "pos": "v.",
-    "word": "tape",
-    "zh": "用帶子捆紮；用錄音帶錄製",
-    "example_en": "He taped the broken book spine up.",
-    "example_zh": "他用膠帶把斷了的書脊固定好了。"
-   },
-   {
-    "marks": [
-     {
-      "form": "flat",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 11
-     }
-    ],
-    "n": 9,
-    "pos": "adv.",
-    "word": "flat",
-    "zh": "平直地；正好；斷然地",
-    "example_en": "You need to relax; lie flat and breathe deeply.",
-    "example_zh": "你需要放鬆。躺下，深呼吸。"
-   },
-   {
-    "marks": [
-     {
-      "form": "coin",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 0,
-      "token": 9
-     }
-    ],
-    "n": 10,
+    "n": 3,
+    "word": "blank",
     "pos": "n.",
-    "word": "coin",
-    "zh": "硬幣",
-    "example_en": "He found a rare coin while metal detecting.",
-    "example_zh": "他在金屬探測時發現了一枚稀有硬幣。"
-   },
-   {
+    "zh": "空白",
     "marks": [
      {
-      "form": "degree",
-      "occurrence": 1,
-      "page": 7,
-      "sentence": 5,
-      "token": 15
-     }
-    ],
-    "n": 11,
-    "pos": "n.",
-    "word": "degree",
-    "zh": "程度； 學位",
-    "example_en": "She earned a degree in computer science.",
-    "example_zh": "她獲得了電腦科學學位。"
-   },
-   {
-    "marks": [
-     {
-      "form": "film",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 1,
-      "token": 11
-     }
-    ],
-    "n": 12,
-    "pos": "n.",
-    "word": "film",
-    "zh": "底片；影片",
-    "example_en": "They watched a film at the movie theater.",
-    "example_zh": "他們在電影院看了一部電影。"
-   },
-   {
-    "marks": [
-     {
-      "form": "fridge",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 1,
-      "token": 3
-     }
-    ],
-    "n": 13,
-    "pos": "n.",
-    "word": "fridge",
-    "zh": "電冰箱",
-    "example_en": "They kept their groceries in the fridge to keep them fresh.",
-    "example_zh": "他們把雜貨放在冰箱裡以保持新鮮。"
-   },
-   {
-    "marks": [
-     {
-      "form": "manner",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 16
-     }
-    ],
-    "n": 14,
-    "pos": "n.",
-    "word": "manner",
-    "zh": "舉止；態度",
-    "example_en": "He behaved in a polite and respectful manner.",
-    "example_zh": "他舉止彬彬有禮，彬彬有禮。"
-   },
-   {
-    "marks": [
-     {
-      "form": "melody",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 1,
-      "token": 6
-     }
-    ],
-    "n": 15,
-    "pos": "n.",
-    "word": "melody",
-    "zh": "旋律；主調",
-    "example_en": "The musician played a beautiful melody on the piano.",
-    "example_zh": "音樂家用鋼琴彈奏出優美的旋律。"
-   },
-   {
-    "marks": [
-     {
-      "form": "mules",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 2,
-      "token": 11
-     }
-    ],
-    "n": 16,
-    "pos": "n.",
-    "word": "mule",
-    "zh": "騾；固執的人",
-    "example_en": "They used a mule to transport their goods.",
-    "example_zh": "他們用騾子來運送貨物。"
-   },
-   {
-    "marks": [
-     {
-      "form": "paste",
-      "occurrence": 1,
-      "page": 3,
-      "sentence": 0,
-      "token": 17
-     }
-    ],
-    "n": 17,
-    "pos": "n.",
-    "word": "paste",
-    "zh": "漿糊",
-    "example_en": "She used paste to stick the paper to the wall.",
-    "example_zh": "她用漿糊把紙黏在牆上。"
-   },
-   {
-    "marks": [
-     {
-      "form": "pick",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 2,
-      "token": 2
-     }
-    ],
-    "n": 18,
-    "pos": "n.",
-    "word": "pick",
-    "zh": "精華； 選中的人或物",
-    "example_en": "Who is your pick for the best dancer?",
-    "example_zh": "你選誰為最佳舞者？"
-   },
-   {
-    "marks": [
-     {
-      "form": "prince",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 1,
-      "token": 6
-     }
-    ],
-    "n": 19,
-    "pos": "n.",
-    "word": "prince",
-    "zh": "王子",
-    "example_en": "The prince ruled over the kingdom with wisdom and grace.",
-    "example_zh": "王子以智慧和優雅統治著王國。"
-   },
-   {
-    "marks": [
-     {
-      "form": "princess",
-      "occurrence": 1,
-      "page": 2,
-      "sentence": 1,
-      "token": 9
-     }
-    ],
-    "n": 20,
-    "pos": "n.",
-    "word": "princess",
-    "zh": "公主",
-    "example_en": "The princess wore a stunning gown to the royal ball.",
-    "example_zh": "公主穿著一件漂亮的禮服參加皇家舞會。"
-   },
-   {
-    "marks": [
-     {
-      "form": "produce",
-      "occurrence": 1,
-      "page": 4,
-      "sentence": 2,
-      "token": 7
-     }
-    ],
-    "n": 21,
-    "pos": "n.",
-    "word": "produce",
-    "zh": "農產品",
-    "example_en": "The shop sells organic produce.",
-    "example_zh": "這家店賣有機農產品。"
-   },
-   {
-    "marks": [
-     {
-      "form": "pudding",
-      "occurrence": 1,
-      "page": 1,
-      "sentence": 0,
-      "token": 18
-     }
-    ],
-    "n": 22,
-    "pos": "n.",
-    "word": "pudding",
-    "zh": "布丁",
-    "example_en": "They enjoyed a creamy pudding for dessert.",
-    "example_zh": "他們享用了奶油布丁作為甜點。"
-   },
-   {
-    "marks": [
-     {
-      "form": "soldiers",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 0,
-      "token": 6
-     }
-    ],
-    "n": 23,
-    "pos": "n.",
-    "word": "soldier",
-    "zh": "軍人",
-    "example_en": "The soldier stood tall and proud in his uniform.",
-    "example_zh": "士兵身著制服，挺拔而自豪。"
-   },
-   {
-    "marks": [
-     {
-      "form": "sorts",
-      "occurrence": 1,
-      "page": 6,
-      "sentence": 1,
-      "token": 10
-     }
-    ],
-    "n": 24,
-    "pos": "n.",
-    "word": "sort",
-    "zh": "類型；種類",
-    "example_en": "I like all sorts of music.",
-    "example_zh": "我喜歡各種類型的音樂。"
-   },
-   {
-    "marks": [
-     {
-      "form": "supermarket",
-      "occurrence": 1,
       "page": 5,
       "sentence": 1,
-      "token": 8
+      "token": 7,
+      "form": "blank",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
-    "n": 25,
-    "pos": "n.",
-    "word": "supermarket",
-    "zh": "超級市場",
-    "example_en": "They bought groceries from the local supermarket.",
-    "example_zh": "他們從當地的超市買了雜貨。"
+    "example_en": "If you cannot answer the question, leave a blank.",
+    "example_zh": "如果回答不了這個問題，就空著。"
    },
    {
+    "n": 4,
+    "word": "capital",
+    "pos": "n.",
+    "zh": "首都；資本",
     "marks": [
      {
-      "form": "television",
+      "page": 6,
+      "sentence": 0,
+      "token": 19,
+      "form": "capital",
       "occurrence": 1,
-      "page": 4,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The capital is known for its historical landmarks and cultural heritage.",
+    "example_zh": "首都以其歷史地標和文化遺產而聞名。"
+   },
+   {
+    "n": 5,
+    "word": "clever",
+    "pos": "adj.",
+    "zh": "聰明伶俐的",
+    "marks": [
+     {
+      "page": 2,
       "sentence": 1,
-      "token": 13
+      "token": 1,
+      "form": "clever",
+      "occurrence": 1,
+      "pos": "adj."
      }
     ],
-    "n": 26,
-    "pos": "n.",
-    "word": "television",
-    "zh": "電視",
-    "example_en": "They watched their favorite show on television.",
-    "example_zh": "他們在電視上觀看了他們最喜歡的節目。"
+    "example_en": "He is a clever student who always comes up with creative solutions.",
+    "example_zh": "他是一個聰明的學生，總是想出創造性的解決方案。"
    },
    {
+    "n": 6,
+    "word": "conversation",
+    "pos": "n.",
+    "zh": "會話；對話",
     "marks": [
      {
-      "form": "toast",
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "conversation",
       "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They engaged in a deep and meaningful conversation.",
+    "example_zh": "他們進行了一次深入而有意義的對話。"
+   },
+   {
+    "n": 7,
+    "word": "delicious",
+    "pos": "adj.",
+    "zh": "好吃的",
+    "marks": [
+     {
       "page": 3,
       "sentence": 0,
-      "token": 14
+      "token": 9,
+      "form": "delicious",
+      "occurrence": 1,
+      "pos": "adj."
      }
     ],
-    "n": 27,
-    "pos": "n.",
-    "word": "toast",
-    "zh": "烤吐司",
-    "example_en": "I usually have French toast for breakfast.",
-    "example_zh": "我早餐通常吃法式吐司。"
+    "example_en": "The chocolate cake was incredibly delicious, leaving me craving for more.",
+    "example_zh": "那個巧克力蛋糕非常美味，讓我意猶未盡。"
    },
    {
+    "n": 8,
+    "word": "dot",
+    "pos": "v.",
+    "zh": "點綴；打點",
     "marks": [
      {
-      "form": "underwear",
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "dot",
       "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She dotted each item on the checklist.",
+    "example_zh": "她在清單上的每一項上做打點標記。"
+   },
+   {
+    "n": 9,
+    "word": "encouragement",
+    "pos": "n.",
+    "zh": "鼓勵",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "encouragement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He received encouragement from his friends to pursue his dreams.",
+    "example_zh": "他從朋友那裡得到鼓勵去追求他的夢想。"
+   },
+   {
+    "n": 10,
+    "word": "fashion",
+    "pos": "v.",
+    "zh": "把…塑造成",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "fashioned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She carefully fashioned a beautiful necklace using beads and string.",
+    "example_zh": "她用珠子和繩子精心製作了一條漂亮的項鍊。"
+   },
+   {
+    "n": 11,
+    "word": "following",
+    "pos": "n.",
+    "zh": "一批追隨者；下列事（或人員）",
+    "marks": [
+     {
       "page": 4,
       "sentence": 2,
-      "token": 18
+      "token": 6,
+      "form": "following",
+      "occurrence": 1,
+      "pos": "n."
      }
     ],
-    "n": 28,
-    "pos": "n.",
-    "word": "underwear",
-    "zh": "內衣",
-    "example_en": "She folded her clean underwear and put it in the drawer.",
-    "example_zh": "她把乾淨的內褲疊好，放進抽屜裡。"
+    "example_en": "The following is a summary of the research findings.",
+    "example_zh": "以下是研究結果的一個綜述。"
    },
    {
+    "n": 12,
+    "word": "goose",
+    "pos": "n.",
+    "zh": "鵝",
     "marks": [
      {
-      "form": "value",
+      "page": 3,
+      "sentence": 1,
+      "token": 4,
+      "form": "goose",
       "occurrence": 1,
-      "page": 2,
-      "sentence": 3,
-      "token": 11
+      "pos": "n."
      }
     ],
-    "n": 29,
+    "example_en": "The goose honked loudly as it waddled across the park.",
+    "example_zh": "鵝嘎嘎叫著穿過公園。"
+   },
+   {
+    "n": 13,
+    "word": "hunt",
+    "pos": "v.",
+    "zh": "追獵",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "hunted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The predator stealthily hunts its prey in the dense forest.",
+    "example_zh": "捕食者在茂密的森林中偷偷捕獵。"
+   },
+   {
+    "n": 14,
+    "word": "joint",
+    "pos": "adj.",
+    "zh": "共同的；聯合的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "joint",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They opened a joint bank account together.",
+    "example_zh": "他們開了一個共同的銀行帳戶。"
+   },
+   {
+    "n": 15,
+    "word": "luck",
     "pos": "n.",
-    "word": "value",
-    "zh": "價值",
-    "example_en": "They appraised the value of the antique furniture.",
-    "example_zh": "他們估價了古董家具的價值。"
+    "zh": "好運；幸運",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 3,
+      "form": "luck",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Good luck with your upcoming exam!",
+    "example_zh": "祝你即將到來的考試好運！"
+   },
+   {
+    "n": 16,
+    "word": "mirror",
+    "pos": "v.",
+    "zh": "反映",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "mirrored",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She saw herself mirrored in the window.",
+    "example_zh": "她看到自己在窗玻璃上映出的影像。"
+   },
+   {
+    "n": 17,
+    "word": "obey",
+    "pos": "v.",
+    "zh": "服從",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 4,
+      "form": "obey",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It's important to obey the rules and regulations.",
+    "example_zh": "遵守規章制度很重要。"
+   },
+   {
+    "n": 18,
+    "word": "personal",
+    "pos": "adj.",
+    "zh": "個人的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "personal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "My personal opinion is that everyone should have equal rights.",
+    "example_zh": "我個人的意見是每個人都應該有平等的權利。"
+   },
+   {
+    "n": 19,
+    "word": "pressure",
+    "pos": "v.",
+    "zh": "對……施加壓力；迫使",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 3,
+      "form": "pressured",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The coach will pressure the team to perform their best in the upcoming game.",
+    "example_zh": "教練將向球隊施加壓力，要求他們在接下來的比賽中發揮出最佳水準。"
+   },
+   {
+    "n": 20,
+    "word": "rapid",
+    "pos": "adj.",
+    "zh": "迅速的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "rapid",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The car sped away at a rapid pace.",
+    "example_zh": "車子飛快地開走了。"
+   },
+   {
+    "n": 21,
+    "word": "rooster",
+    "pos": "n.",
+    "zh": "雄雞；狂妄自負的人",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 1,
+      "form": "rooster",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The rooster crows in the morning to wake everyone up.",
+    "example_zh": "公雞會在早上啼叫叫醒大家。"
+   },
+   {
+    "n": 22,
+    "word": "self",
+    "pos": "n.",
+    "zh": "自身；自己；自我",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 15,
+      "form": "self",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Only with a few close friends could I be my real self.",
+    "example_zh": "只有在跟幾個親近的朋友在一起的時候，我才能表現出真實的自己。"
+   },
+   {
+    "n": 23,
+    "word": "slip",
+    "pos": "v.",
+    "zh": "滑動；鬆脫；溜過",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 5,
+      "form": "slipped",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She accidentally slipped on the wet floor.",
+    "example_zh": "她不小心在濕地板上滑倒了。"
+   },
+   {
+    "n": 24,
+    "word": "state",
+    "pos": "n.",
+    "zh": "狀態；美國的州",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 7,
+      "form": "state",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The state of California is known for its sunny weather.",
+    "example_zh": "加州以其晴朗的天氣而聞名。"
+   },
+   {
+    "n": 25,
+    "word": "surface",
+    "pos": "n.",
+    "zh": "表面",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 17,
+      "form": "surface",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She spilled coffee on the surface of the table.",
+    "example_zh": "她把咖啡灑在了桌子上。"
+   },
+   {
+    "n": 26,
+    "word": "tissue",
+    "pos": "n.",
+    "zh": "面紙；（動植物的）組織",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 5,
+      "form": "tissue",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She used a tissue to wipe away her tears.",
+    "example_zh": "她用面紙擦乾眼淚。"
+   },
+   {
+    "n": 27,
+    "word": "upper",
+    "pos": "adj.",
+    "zh": "較高的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 12,
+      "form": "upper",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The upper deck of the ship offered breathtaking views of the ocean.",
+    "example_zh": "船的上層甲板可以欣賞到令人驚嘆的海景。"
+   },
+   {
+    "n": 28,
+    "word": "wild",
+    "pos": "adj.",
+    "zh": "野生的；無法無天的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 5,
+      "form": "wild",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They encountered wild animals during their safari in Africa.",
+    "example_zh": "他們在非洲遊獵期間遇到了野生動物。"
    }
   ]
  }
