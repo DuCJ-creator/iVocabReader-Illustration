@@ -1,1 +1,682 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 32, "code": "L2U32", "title_en": "Live from the Forest Trail", "title_zh": "森林步道現場直播", "pages": [{"page": 1, "sentences": [{"en": "At six in the morning, I stood at the entrance of the forest trail with a phone and a microphone.", "zh": "早上六點，我拿著手機和麥克風，站在森林步道的入口。"}, {"en": "Our school was holding a trail run, and I had promised to broadcast it live for parents at home.", "zh": "我們學校舉辦步道跑，我答應要現場直播給在家的家長看。"}, {"en": "The sky was cloudy, the air was cool, and my favorite red sweater kept me warm.", "zh": "天空多雲，空氣涼爽，我最喜愛的紅毛衣讓我保持溫暖。"}, {"en": "A snail crossed the first step so slowly that viewers sent laughing faces in the chat.", "zh": "一隻蝸牛爬過第一級臺階，慢得讓觀眾在聊天室送出笑臉。"}]}, {"page": 2, "sentences": [{"en": "When the first runner passed, I read her number aloud and checked it twice before speaking.", "zh": "第一位賽跑者經過時，我大聲唸出她的號碼，開口前還檢查了兩次。"}, {"en": "Live words cannot be taken back, so my judgment had to be slower than my excitement.", "zh": "直播說出的話收不回來，所以我的判斷必須比我的興奮更慢、更穩。"}, {"en": "A viewer claimed a boy had cheated, but I doubted the message and asked a teacher first.", "zh": "一位觀眾聲稱有個男生作弊，但我懷疑那則訊息，先去問了老師。"}, {"en": "The boy had only stopped to tie his shoe, and my calm tone kept the chat from turning angry.", "zh": "那個男生只是停下來綁鞋帶，我平靜的語調讓聊天室沒有變得憤怒。"}]}, {"page": 3, "sentences": [{"en": "Halfway up, the signal weakened, and the picture froze on a grand view of misty mountains.", "zh": "爬到半山腰，訊號變弱，畫面停在霧氣繚繞的雄偉山景上。"}, {"en": "I had to depend on my partner below, who received my messages and answered viewers for me.", "zh": "我必須依賴山下的夥伴，他收到我的訊息，替我回覆觀眾。"}, {"en": "We separated facts from guesses, saying \"we know\" only when a teacher confirmed it.", "zh": "我們把事實和猜測分開，只有老師確認時才說「我們知道」。"}, {"en": "That honesty changed the mood of the chat; people began cheering for every runner, fast or slow.", "zh": "那份誠實改變了聊天室的心情；大家開始為每一位賽跑者加油，不論快慢。"}]}, {"page": 4, "sentences": [{"en": "Near the finish line, our drama club princess handed water to runners in her stage costume.", "zh": "在終點線附近，我們戲劇社的公主穿著舞台服裝，遞水給賽跑者。"}, {"en": "A male volunteer carried pizza boxes for the finish-line team, still wearing his race number.", "zh": "一位男性志工還戴著比賽號碼，抱著披薩盒走向終點線的工作團隊。"}, {"en": "One user asked why we hid runners' full names, so I explained we protected each student's identity.", "zh": "一位使用者問我們為什麼不公開賽跑者的全名，我解釋我們要保護每位學生的身分。"}, {"en": "A local shop then made an offer to lend us a better microphone for the next broadcast.", "zh": "接著，一家當地商店主動提出，下次直播可以借我們更好的麥克風。"}]}, {"page": 5, "sentences": [{"en": "At the rest tent, a pot of ginger tea was coming to a boil for cold, tired runners.", "zh": "在休息帳篷裡，一鍋薑茶正要沸騰，準備給又冷又累的賽跑者喝。"}, {"en": "I tried to keep a balance between excitement and accuracy, cheering without inventing results.", "zh": "我試著在興奮與正確之間保持平衡，熱情加油，但不編造結果。"}, {"en": "When I misread a number, I corrected it at once, though it took courage to admit the mistake.", "zh": "當我唸錯號碼時，我立刻更正，雖然承認錯誤需要勇氣。"}, {"en": "A small error, left alone, can cause big harm when hundreds of people hear it live.", "zh": "一個小錯誤若放著不管，在數百人即時聽到的情況下，可能造成很大的傷害。"}]}, {"page": 6, "sentences": [{"en": "By noon, grandparents at home and students on the trail had shared the same morning, and worried and cheered alike.", "zh": "到了中午，在家的祖父母和步道上的學生共享了同一個早晨，同樣擔心，也同樣加油。"}, {"en": "Parents thanked us, not for perfect pictures, but for telling them what we knew and did not know.", "zh": "家長謝謝我們，不是因為畫面完美，而是因為我們告訴他們我們知道什麼、不知道什麼。"}, {"en": "Next time, I will bring spare batteries, a paper list, and a partner who checks every name.", "zh": "下次，我會帶備用電池、紙本名單，以及一位檢查每個名字的夥伴。"}, {"en": "A live broadcast, I learned, is fast by nature, so the broadcaster must be careful by choice.", "zh": "我學到，現場直播天生快速，所以直播的人必須主動選擇謹慎。"}]}], "vocabulary": [{"n": 1, "word": "alike", "pos": "adv.", "zh": "一樣地", "marks": [{"page": 6, "sentence": 0, "token": 19, "form": "alike", "occurrence": 1, "pos": "adv."}], "example_en": "The twins dressed alike for the party.", "example_zh": "這對雙胞胎在聚會上穿著相似。"}, {"n": 2, "word": "balance", "pos": "n.", "zh": "平衡", "marks": [{"page": 5, "sentence": 1, "token": 5, "form": "balance", "occurrence": 1, "pos": "n."}], "example_en": "He maintained a balance between work and personal life.", "example_zh": "他在工作和個人生活之間保持平衡。"}, {"n": 3, "word": "boil", "pos": "n.", "zh": "沸騰；煮沸；翻滾", "marks": [{"page": 5, "sentence": 0, "token": 13, "form": "boil", "occurrence": 1, "pos": "n."}], "example_en": "Bring the water to the boil in a kettle to make tea.", "example_zh": "用熱水壺把水燒開然後泡茶。"}, {"n": 4, "word": "cause", "pos": "v.", "zh": "導致；使發生；引起", "marks": [{"page": 5, "sentence": 3, "token": 6, "form": "cause", "occurrence": 1, "pos": "v."}], "example_en": "How the fire was caused is still under investigation.", "example_zh": "火災的原因仍在調查中。"}, {"n": 5, "word": "cloudy", "pos": "adj.", "zh": "多雲的；陰天的", "marks": [{"page": 1, "sentence": 2, "token": 3, "form": "cloudy", "occurrence": 1, "pos": "adj."}], "example_en": "The sky was cloudy, with gray clouds covering the sun.", "example_zh": "天空多雲，灰色的烏雲遮住了太陽。"}, {"n": 6, "word": "courage", "pos": "n.", "zh": "勇氣", "marks": [{"page": 5, "sentence": 2, "token": 13, "form": "courage", "occurrence": 1, "pos": "n."}], "example_en": "It took a lot of courage for her to face her fears.", "example_zh": "面對恐懼，她需要很大的勇氣。"}, {"n": 7, "word": "depend", "pos": "v.", "zh": "依賴", "marks": [{"page": 3, "sentence": 1, "token": 3, "form": "depend", "occurrence": 1, "pos": "v."}], "example_en": "The success of the project will depend on the dedication and teamwork of the entire staff.", "example_zh": "這個專案的成功將取決於整個團隊的奉獻和合作精神。"}, {"n": 8, "word": "doubt", "pos": "v.", "zh": "懷疑", "marks": [{"page": 2, "sentence": 2, "token": 9, "form": "doubted", "occurrence": 1, "pos": "v."}], "example_en": "She never doubts her abilities to pursue her goals.", "example_zh": "她從不懷疑自己追求目標的能力。"}, {"n": 9, "word": "entrance", "pos": "n.", "zh": "入口", "marks": [{"page": 1, "sentence": 0, "token": 9, "form": "entrance", "occurrence": 1, "pos": "n."}], "example_en": "They entered the concert venue through the main entrance.", "example_zh": "他們從正門進入音樂會場地。"}, {"n": 10, "word": "favorite", "pos": "adj.", "zh": "最喜愛的（美式拼字）", "marks": [{"page": 1, "sentence": 2, "token": 10, "form": "favorite", "occurrence": 1, "pos": "adj."}], "example_en": "Chocolate chip cookies are my all-time favorite treat.", "example_zh": "巧克力餅乾是我一直以來最喜歡的款待。"}, {"n": 11, "word": "forest", "pos": "n.", "zh": "森林", "marks": [{"page": 1, "sentence": 0, "token": 12, "form": "forest", "occurrence": 1, "pos": "n."}], "example_en": "The dense forest was filled with tall trees and wildlife.", "example_zh": "茂密的森林中滿是高聳的樹木和野生動物。"}, {"n": 12, "word": "grand", "pos": "adj.", "zh": "雄偉的；總的", "marks": [{"page": 3, "sentence": 0, "token": 11, "form": "grand", "occurrence": 1, "pos": "adj."}], "example_en": "His wedding was a grand occasion.", "example_zh": "他的婚禮場面非常隆重。"}, {"n": 13, "word": "identity", "pos": "n.", "zh": "身分", "marks": [{"page": 4, "sentence": 2, "token": 16, "form": "identity", "occurrence": 1, "pos": "n."}], "example_en": "She couldn't remember her own identity after the accident.", "example_zh": "事故發生後，她不記得自己的身分了。"}, {"n": 14, "word": "judgment", "pos": "n.", "zh": "審判；裁判；判斷力", "marks": [{"page": 2, "sentence": 1, "token": 8, "form": "judgment", "occurrence": 1, "pos": "n."}], "example_en": "She relied on her judgment to make important decisions.", "example_zh": "她依靠自己的判斷力做出重要決定。"}, {"n": 15, "word": "male", "pos": "adj.", "zh": "男性的", "marks": [{"page": 4, "sentence": 1, "token": 1, "form": "male", "occurrence": 1, "pos": "adj."}], "example_en": "He is a male actor who has appeared in many films.", "example_zh": "他是一位出演過多部電影的男演員。"}, {"n": 16, "word": "mood", "pos": "n.", "zh": "心情；心境；情緒", "marks": [{"page": 3, "sentence": 3, "token": 4, "form": "mood", "occurrence": 1, "pos": "n."}], "example_en": "She was in a cheerful mood and greeted everyone with a smile.", "example_zh": "她心情開朗，微笑著和大家打招呼。"}, {"n": 17, "word": "offer", "pos": "n.", "zh": "提供；特價優惠", "marks": [{"page": 4, "sentence": 3, "token": 6, "form": "offer", "occurrence": 1, "pos": "n."}], "example_en": "The store had a special offer on their products for a limited time.", "example_zh": "這家商店在有限的時間內對其產品進行特別優惠。"}, {"n": 18, "word": "pizza", "pos": "n.", "zh": "披薩", "marks": [{"page": 4, "sentence": 1, "token": 4, "form": "pizza", "occurrence": 1, "pos": "n."}], "example_en": "They ordered a large pizza with extra toppings for dinner.", "example_zh": "他們訂了一個加了額外配料的大披薩作為晚餐。"}, {"n": 19, "word": "princess", "pos": "n.", "zh": "公主", "marks": [{"page": 4, "sentence": 0, "token": 7, "form": "princess", "occurrence": 1, "pos": "n."}], "example_en": "The princess wore a stunning gown to the royal ball.", "example_zh": "公主穿著一件漂亮的禮服參加皇家舞會。"}, {"n": 20, "word": "receive", "pos": "v.", "zh": "收到", "marks": [{"page": 3, "sentence": 1, "token": 9, "form": "received", "occurrence": 1, "pos": "v."}], "example_en": "I was happy to receive the gift from my friend.", "example_zh": "我很高興收到了朋友的禮物。"}, {"n": 21, "word": "runner", "pos": "n.", "zh": "賽跑者；逃亡者", "marks": [{"page": 2, "sentence": 0, "token": 3, "form": "runner", "occurrence": 1, "pos": "n."}], "example_en": "The runner crossed the finish line, exhausted but satisfied.", "example_zh": "賽跑者衝過終點線，筋疲力盡但心滿意足。"}, {"n": 22, "word": "separate", "pos": "v.", "zh": "分隔；分開", "marks": [{"page": 3, "sentence": 2, "token": 1, "form": "separated", "occurrence": 1, "pos": "v."}], "example_en": "They decided to separate their personal and professional lives.", "example_zh": "他們決定將個人生活和工作分開。"}, {"n": 23, "word": "snail", "pos": "n.", "zh": "蝸牛", "marks": [{"page": 1, "sentence": 3, "token": 1, "form": "snail", "occurrence": 1, "pos": "n."}], "example_en": "The snail moved slowly across the garden, leaving a glistening trail behind.", "example_zh": "蝸牛在花園裡緩慢爬行，留下一條閃閃發亮的痕跡。"}, {"n": 24, "word": "step", "pos": "n.", "zh": "步；臺階", "marks": [{"page": 1, "sentence": 3, "token": 5, "form": "step", "occurrence": 1, "pos": "n."}], "example_en": "Be careful not to trip on the step.", "example_zh": "注意不要絆倒在臺階上。"}, {"n": 25, "word": "sweater", "pos": "n.", "zh": "毛衣", "marks": [{"page": 1, "sentence": 2, "token": 12, "form": "sweater", "occurrence": 1, "pos": "n."}], "example_en": "He put on a warm sweater to protect himself from the cold.", "example_zh": "他穿上了一件暖和的毛衣來禦寒。"}, {"n": 26, "word": "tone", "pos": "n.", "zh": "音色；音調；色調", "marks": [{"page": 2, "sentence": 3, "token": 12, "form": "tone", "occurrence": 1, "pos": "n."}], "example_en": "The tone of her voice made it clear that she was upset.", "example_zh": "她的聲音語氣清晰地表明她很不高興。"}, {"n": 27, "word": "user", "pos": "n.", "zh": "使用者", "marks": [{"page": 4, "sentence": 2, "token": 1, "form": "user", "occurrence": 1, "pos": "n."}], "example_en": "The user logged into the website using their credentials.", "example_zh": "使用者使用他們的憑據登入網站。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 32,
+  "code": "L2U32",
+  "title_en": "Live from the Forest Trail",
+  "title_zh": "森林步道現場直播",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "At six in the morning, I stood at the entrance of the forest trail with a phone and a microphone.",
+      "zh": "早上六點，我拿著手機和麥克風，站在森林步道的入口。"
+     },
+     {
+      "en": "Our school was holding a trail run, and I had promised to broadcast it live for parents at home.",
+      "zh": "我們學校舉辦步道跑，我答應要現場直播給在家的家長看。"
+     },
+     {
+      "en": "The sky was cloudy, the air was cool, and my favorite red sweater kept me warm.",
+      "zh": "天空多雲，空氣涼爽，我最喜愛的紅毛衣讓我保持溫暖。"
+     },
+     {
+      "en": "A snail crossed the first step so slowly that viewers sent laughing faces in the chat.",
+      "zh": "一隻蝸牛爬過第一級臺階，慢得讓觀眾在聊天室送出笑臉。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "When the first runner passed, I read her number aloud and checked it twice before speaking.",
+      "zh": "第一位賽跑者經過時，我大聲唸出她的號碼，開口前還檢查了兩次。"
+     },
+     {
+      "en": "Live words cannot be taken back, so my judgment had to be slower than my excitement.",
+      "zh": "直播說出的話收不回來，所以我的判斷必須比我的興奮更慢、更穩。"
+     },
+     {
+      "en": "A viewer claimed a boy had cheated, but I doubted the message and asked a teacher first.",
+      "zh": "一位觀眾聲稱有個男生作弊，但我懷疑那則訊息，先去問了老師。"
+     },
+     {
+      "en": "The boy had only stopped to tie his shoe, and my calm tone kept the chat from turning angry.",
+      "zh": "那個男生只是停下來綁鞋帶，我平靜的語調讓聊天室沒有變得憤怒。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Halfway up, the signal weakened, and the picture froze on a grand view of misty mountains.",
+      "zh": "爬到半山腰，訊號變弱，畫面停在霧氣繚繞的雄偉山景上。"
+     },
+     {
+      "en": "I had to depend on my partner below, who received my messages and answered viewers for me.",
+      "zh": "我必須依賴山下的夥伴，他收到我的訊息，替我回覆觀眾。"
+     },
+     {
+      "en": "We separated facts from guesses, saying \"we know\" only when a teacher confirmed it.",
+      "zh": "我們把事實和猜測分開，只有老師確認時才說「我們知道」。"
+     },
+     {
+      "en": "That honesty changed the mood of the chat; people began cheering for every runner, fast or slow.",
+      "zh": "那份誠實改變了聊天室的心情；大家開始為每一位賽跑者加油，不論快慢。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Near the finish line, our drama club princess handed water to runners in her stage costume.",
+      "zh": "在終點線附近，我們戲劇社的公主穿著舞台服裝，遞水給賽跑者。"
+     },
+     {
+      "en": "A male volunteer carried pizza boxes for the finish-line team, still wearing his race number.",
+      "zh": "一位男性志工還戴著比賽號碼，抱著披薩盒走向終點線的工作團隊。"
+     },
+     {
+      "en": "One user asked why we hid runners' full names, so I explained we protected each student's identity.",
+      "zh": "一位使用者問我們為什麼不公開賽跑者的全名，我解釋我們要保護每位學生的身分。"
+     },
+     {
+      "en": "A local shop then made an offer to lend us a better microphone for the next broadcast.",
+      "zh": "接著，一家當地商店主動提出，下次直播可以借我們更好的麥克風。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "At the rest tent, a pot of ginger tea was coming to a boil for cold, tired runners.",
+      "zh": "在休息帳篷裡，一鍋薑茶正要沸騰，準備給又冷又累的賽跑者喝。"
+     },
+     {
+      "en": "I tried to keep a balance between excitement and accuracy, cheering without inventing results.",
+      "zh": "我試著在興奮與正確之間保持平衡，熱情加油，但不編造結果。"
+     },
+     {
+      "en": "When I misread a number, I corrected it at once, though it took courage to admit the mistake.",
+      "zh": "當我唸錯號碼時，我立刻更正，雖然承認錯誤需要勇氣。"
+     },
+     {
+      "en": "A small error, left alone, can cause big harm when hundreds of people hear it live.",
+      "zh": "一個小錯誤若放著不管，在數百人即時聽到的情況下，可能造成很大的傷害。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "By noon, grandparents at home and students on the trail had shared the same morning, and worried and cheered alike.",
+      "zh": "到了中午，在家的祖父母和步道上的學生共享了同一個早晨，同樣擔心，也同樣加油。"
+     },
+     {
+      "en": "Parents thanked us, not for perfect pictures, but for telling them what we knew and did not know.",
+      "zh": "家長謝謝我們，不是因為畫面完美，而是因為我們告訴他們我們知道什麼、不知道什麼。"
+     },
+     {
+      "en": "Next time, I will bring spare batteries, a paper list, and a partner who checks every name.",
+      "zh": "下次，我會帶備用電池、紙本名單，以及一位檢查每個名字的夥伴。"
+     },
+     {
+      "en": "A live broadcast, I learned, is fast by nature, so the broadcaster must be careful by choice.",
+      "zh": "我學到，現場直播天生快速，所以直播的人必須主動選擇謹慎。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "alike",
+    "pos": "adv.",
+    "zh": "一樣地",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 19,
+      "form": "alike",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The twins dressed alike for the party.",
+    "example_zh": "這對雙胞胎在聚會上穿著相似。"
+   },
+   {
+    "n": 2,
+    "word": "balance",
+    "pos": "n.",
+    "zh": "平衡",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 5,
+      "form": "balance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He maintained a balance between work and personal life.",
+    "example_zh": "他在工作和個人生活之間保持平衡。"
+   },
+   {
+    "n": 3,
+    "word": "boil",
+    "pos": "n.",
+    "zh": "沸騰；煮沸；翻滾",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 13,
+      "form": "boil",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Bring the water to the boil in a kettle to make tea.",
+    "example_zh": "用熱水壺把水燒開然後泡茶。"
+   },
+   {
+    "n": 4,
+    "word": "cause",
+    "pos": "v.",
+    "zh": "導致；使發生；引起",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 6,
+      "form": "cause",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "How the fire was caused is still under investigation.",
+    "example_zh": "火災的原因仍在調查中。"
+   },
+   {
+    "n": 5,
+    "word": "cloudy",
+    "pos": "adj.",
+    "zh": "多雲的；陰天的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "cloudy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The sky was cloudy, with gray clouds covering the sun.",
+    "example_zh": "天空多雲，灰色的烏雲遮住了太陽。"
+   },
+   {
+    "n": 6,
+    "word": "courage",
+    "pos": "n.",
+    "zh": "勇氣",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 13,
+      "form": "courage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "It took a lot of courage for her to face her fears.",
+    "example_zh": "面對恐懼，她需要很大的勇氣。"
+   },
+   {
+    "n": 7,
+    "word": "depend",
+    "pos": "v.",
+    "zh": "依賴",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 3,
+      "form": "depend",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The success of the project will depend on the dedication and teamwork of the entire staff.",
+    "example_zh": "這個專案的成功將取決於整個團隊的奉獻和合作精神。"
+   },
+   {
+    "n": 8,
+    "word": "doubt",
+    "pos": "v.",
+    "zh": "懷疑",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 9,
+      "form": "doubted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She never doubts her abilities to pursue her goals.",
+    "example_zh": "她從不懷疑自己追求目標的能力。"
+   },
+   {
+    "n": 9,
+    "word": "entrance",
+    "pos": "n.",
+    "zh": "入口",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "entrance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They entered the concert venue through the main entrance.",
+    "example_zh": "他們從正門進入音樂會場地。"
+   },
+   {
+    "n": 10,
+    "word": "favorite",
+    "pos": "adj.",
+    "zh": "最喜愛的（美式拼字）",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 10,
+      "form": "favorite",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Chocolate chip cookies are my all-time favorite treat.",
+    "example_zh": "巧克力餅乾是我一直以來最喜歡的款待。"
+   },
+   {
+    "n": 11,
+    "word": "forest",
+    "pos": "n.",
+    "zh": "森林",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 12,
+      "form": "forest",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The dense forest was filled with tall trees and wildlife.",
+    "example_zh": "茂密的森林中滿是高聳的樹木和野生動物。"
+   },
+   {
+    "n": 12,
+    "word": "grand",
+    "pos": "adj.",
+    "zh": "雄偉的；總的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 11,
+      "form": "grand",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His wedding was a grand occasion.",
+    "example_zh": "他的婚禮場面非常隆重。"
+   },
+   {
+    "n": 13,
+    "word": "identity",
+    "pos": "n.",
+    "zh": "身分",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 16,
+      "form": "identity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She couldn't remember her own identity after the accident.",
+    "example_zh": "事故發生後，她不記得自己的身分了。"
+   },
+   {
+    "n": 14,
+    "word": "judgment",
+    "pos": "n.",
+    "zh": "審判；裁判；判斷力",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 8,
+      "form": "judgment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She relied on her judgment to make important decisions.",
+    "example_zh": "她依靠自己的判斷力做出重要決定。"
+   },
+   {
+    "n": 15,
+    "word": "male",
+    "pos": "adj.",
+    "zh": "男性的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "male",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is a male actor who has appeared in many films.",
+    "example_zh": "他是一位出演過多部電影的男演員。"
+   },
+   {
+    "n": 16,
+    "word": "mood",
+    "pos": "n.",
+    "zh": "心情；心境；情緒",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 4,
+      "form": "mood",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She was in a cheerful mood and greeted everyone with a smile.",
+    "example_zh": "她心情開朗，微笑著和大家打招呼。"
+   },
+   {
+    "n": 17,
+    "word": "offer",
+    "pos": "n.",
+    "zh": "提供；特價優惠",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 6,
+      "form": "offer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The store had a special offer on their products for a limited time.",
+    "example_zh": "這家商店在有限的時間內對其產品進行特別優惠。"
+   },
+   {
+    "n": 18,
+    "word": "pizza",
+    "pos": "n.",
+    "zh": "披薩",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "pizza",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They ordered a large pizza with extra toppings for dinner.",
+    "example_zh": "他們訂了一個加了額外配料的大披薩作為晚餐。"
+   },
+   {
+    "n": 19,
+    "word": "princess",
+    "pos": "n.",
+    "zh": "公主",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 7,
+      "form": "princess",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The princess wore a stunning gown to the royal ball.",
+    "example_zh": "公主穿著一件漂亮的禮服參加皇家舞會。"
+   },
+   {
+    "n": 20,
+    "word": "receive",
+    "pos": "v.",
+    "zh": "收到",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 9,
+      "form": "received",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I was happy to receive the gift from my friend.",
+    "example_zh": "我很高興收到了朋友的禮物。"
+   },
+   {
+    "n": 21,
+    "word": "runner",
+    "pos": "n.",
+    "zh": "賽跑者；逃亡者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "runner",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The runner crossed the finish line, exhausted but satisfied.",
+    "example_zh": "賽跑者衝過終點線，筋疲力盡但心滿意足。"
+   },
+   {
+    "n": 22,
+    "word": "separate",
+    "pos": "v.",
+    "zh": "分隔；分開",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 1,
+      "form": "separated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to separate their personal and professional lives.",
+    "example_zh": "他們決定將個人生活和工作分開。"
+   },
+   {
+    "n": 23,
+    "word": "snail",
+    "pos": "n.",
+    "zh": "蝸牛",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "snail",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The snail moved slowly across the garden, leaving a glistening trail behind.",
+    "example_zh": "蝸牛在花園裡緩慢爬行，留下一條閃閃發亮的痕跡。"
+   },
+   {
+    "n": 24,
+    "word": "step",
+    "pos": "n.",
+    "zh": "步；臺階",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 5,
+      "form": "step",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Be careful not to trip on the step.",
+    "example_zh": "注意不要絆倒在臺階上。"
+   },
+   {
+    "n": 25,
+    "word": "sweater",
+    "pos": "n.",
+    "zh": "毛衣",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 12,
+      "form": "sweater",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He put on a warm sweater to protect himself from the cold.",
+    "example_zh": "他穿上了一件暖和的毛衣來禦寒。"
+   },
+   {
+    "n": 26,
+    "word": "tone",
+    "pos": "n.",
+    "zh": "音色；音調；色調",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 12,
+      "form": "tone",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The tone of her voice made it clear that she was upset.",
+    "example_zh": "她的聲音語氣清晰地表明她很不高興。"
+   },
+   {
+    "n": 27,
+    "word": "user",
+    "pos": "n.",
+    "zh": "使用者",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 1,
+      "form": "user",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The user logged into the website using their credentials.",
+    "example_zh": "使用者使用他們的憑據登入網站。"
+   }
+  ]
+ }
+}
