@@ -1,1 +1,696 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 22, "code": "L2U22", "title_en": "The Station Clerk Who Started Moving", "title_zh": "開始前進的車站職員", "pages": [{"page": 1, "sentences": [{"en": "My uncle had worked at the small railroad station for fifteen years, and every day looked exactly the same.", "zh": "我叔叔在這座小小的鐵路車站工作了十五年，每一天看起來都一模一樣。"}, {"en": "He arrived before the fog lifted, opened the office, and checked the stamp on each ticket.", "zh": "他在霧散去之前就到達，開了辦公室，檢查每張車票上的印章。"}, {"en": "Only six trains a day averaged twenty passengers each, and he knew most faces by heart.", "zh": "一天只有六班火車，平均每班二十位乘客，他幾乎記得每一張臉。"}, {"en": "His contract was renewed each year, but his employment never brought a new challenge or a raise.", "zh": "他的合約每年續約，但他的工作從未帶來新的挑戰或加薪。"}]}, {"page": 2, "sentences": [{"en": "He seldom complained, yet at dinner he often looked sleepy and far away.", "zh": "他很少抱怨，但在晚餐時常常看起來想睡又心不在焉。"}, {"en": "\"I feel like a human clock,\" he said, \"useful, but never moving ahead.\"", "zh": "「我覺得自己像一座人形時鐘，」他說，「有用，卻從未向前進。」"}, {"en": "A local farmer brought milk from his goat and a jar of jam to cheer him up.", "zh": "一位當地居民農夫帶來他山羊的奶和一罐果醬，想讓他開心一點。"}, {"en": "On weekends he walked the rocky path behind the station, where a deer sometimes watched him from the trees.", "zh": "週末他走車站後面多岩石的小路，一隻鹿有時會從樹林裡看著他。"}]}, {"page": 3, "sentences": [{"en": "One morning, the president of the community association asked him to teach children about trains.", "zh": "一天早上，社區協會會長請他教孩子們關於火車的知識。"}, {"en": "He wanted to cancel, because he had not stood before a blackboard since his own school days.", "zh": "他想取消，因為自從他自己上學以來，就再也沒有站在黑板前過。"}, {"en": "In his old notebook he wrote one question per page, preparing a little every night.", "zh": "他在舊筆記本裡每一頁寫一個問題，每晚準備一點點。"}, {"en": "He divided the class into small groups and let each group design its own dream station.", "zh": "他把全班分成小組，讓每一組設計自己夢想中的車站。"}]}, {"page": 4, "sentences": [{"en": "The children loved his classic stories about steam trains and the old station cat.", "zh": "孩子們喜歡他那些關於蒸汽火車和老站貓的經典故事。"}, {"en": "He taught them to support one another and to play fair when their models broke.", "zh": "他教他們互相支持，在模型壞掉時也要公平地玩。"}, {"en": "A minor change in his week had given his days a new color.", "zh": "他一週裡一個較小的改變，為他的日子帶來了新的色彩。"}, {"en": "He began a weekend course at the university, studying local history one subject at a time.", "zh": "他開始在大學上週末課程，一次讀一門在地歷史的科目。"}]}, {"page": 5, "sentences": [{"en": "He stayed at the station till six, then hurried to class with his notebook under his arm.", "zh": "他在車站待到六點，然後夾著筆記本趕去上課。"}, {"en": "For the first time in years, he felt his whole life was moving, not just the trains.", "zh": "多年來第一次，他感覺自己完整的人生在前進，不只是火車在動。"}, {"en": "He did not quit his job or chase a grand dream overnight.", "zh": "他沒有辭掉工作，也沒有一夜之間追逐偉大的夢想。"}, {"en": "Instead, he turned the waiting room into a tiny museum of tickets, maps, and photographs.", "zh": "相反地，他把候車室變成一座小小的博物館，展示車票、地圖和照片。"}]}, {"page": 6, "sentences": [{"en": "Travelers who once rushed past now stopped to read the stories on the wall.", "zh": "曾經匆匆走過的旅客，現在會停下來讀牆上的故事。"}, {"en": "My uncle still checks tickets each morning, but now he also guides, teaches, and learns.", "zh": "我叔叔每天早上仍然查票，但現在他也導覽、教學和學習。"}, {"en": "A career may stand still for a while, but a person does not have to stand still with it.", "zh": "職涯可能停滯一陣子，但一個人不需要跟著停滯。"}]}], "vocabulary": [{"n": 1, "word": "ahead", "pos": "adv.", "zh": "在前；向前；預先；事前", "marks": [{"page": 2, "sentence": 1, "token": 12, "form": "ahead", "occurrence": 1, "pos": "adv."}], "example_en": "There are still many challenges ahead.", "example_zh": "前方還有很多挑戰。"}, {"n": 2, "word": "average", "pos": "v.", "zh": "算出…的平均數；平均為", "marks": [{"page": 1, "sentence": 2, "token": 5, "form": "averaged", "occurrence": 1, "pos": "v."}], "example_en": "To calculate the final grade, the teacher averaged the scores of all the exams.", "example_zh": "為了計算最終成績，老師算出了所有考試成績的平均分數。"}, {"n": 3, "word": "blackboard", "pos": "n.", "zh": "黑板", "marks": [{"page": 3, "sentence": 1, "token": 11, "form": "blackboard", "occurrence": 1, "pos": "n."}], "example_en": "The teacher wrote on the blackboard to illustrate the lesson.", "example_zh": "老師在黑板上寫字來說明課文。"}, {"n": 4, "word": "cancel", "pos": "v.", "zh": "取消", "marks": [{"page": 3, "sentence": 1, "token": 3, "form": "cancel", "occurrence": 1, "pos": "v."}], "example_en": "They had to cancel the meeting due to unforeseen circumstances.", "example_zh": "由於不可預見的情況，他們不得不取消會議。"}, {"n": 5, "word": "classic", "pos": "adj.", "zh": "典型的；古典的", "marks": [{"page": 4, "sentence": 0, "token": 4, "form": "classic", "occurrence": 1, "pos": "adj."}], "example_en": "The classic novel continues to captivate readers with its timeless story.", "example_zh": "這本經典小說以其永恆的故事仍然吸引著讀者。"}, {"n": 6, "word": "contract", "pos": "n.", "zh": "合約", "marks": [{"page": 1, "sentence": 3, "token": 1, "form": "contract", "occurrence": 1, "pos": "n."}], "example_en": "They signed a contract to formalize their agreement.", "example_zh": "他們簽署了一份合約，使協議正式化。"}, {"n": 7, "word": "deer", "pos": "n.", "zh": "鹿", "marks": [{"page": 2, "sentence": 3, "token": 12, "form": "deer", "occurrence": 1, "pos": "n."}], "example_en": "The deer gracefully leaped over the fence and into the meadow.", "example_zh": "那隻鹿優雅地跳過籬笆，進入草地。"}, {"n": 8, "word": "divide", "pos": "v.", "zh": "分開；除以；分配", "marks": [{"page": 3, "sentence": 3, "token": 1, "form": "divided", "occurrence": 1, "pos": "v."}], "example_en": "They decided to divide the tasks equally among the team members for better efficiency.", "example_zh": "他們決定平均分配任務給團隊成員，以提高效率。"}, {"n": 9, "word": "employment", "pos": "n.", "zh": "僱用；受僱", "marks": [{"page": 1, "sentence": 3, "token": 8, "form": "employment", "occurrence": 1, "pos": "n."}], "example_en": "He found employment at a local company.", "example_zh": "他在當地一家公司找到了工作。"}, {"n": 10, "word": "fair", "pos": "adv.", "zh": "公平地", "marks": [{"page": 4, "sentence": 1, "token": 10, "form": "fair", "occurrence": 1, "pos": "adv."}], "example_en": "We won the competition fair and square.", "example_zh": "我們公平公正地贏得了比賽。"}, {"n": 11, "word": "fog", "pos": "n.", "zh": "霧", "marks": [{"page": 1, "sentence": 1, "token": 4, "form": "fog", "occurrence": 1, "pos": "n."}], "example_en": "The fog was so thick that I could barely see in front of me.", "example_zh": "霧太濃了，我幾乎看不見前方。"}, {"n": 12, "word": "goat", "pos": "n.", "zh": "山羊", "marks": [{"page": 2, "sentence": 2, "token": 7, "form": "goat", "occurrence": 1, "pos": "n."}], "example_en": "They watched the playful goat climb and jump on the rocks.", "example_zh": "他們看著頑皮的山羊在岩石上攀爬跳躍。"}, {"n": 13, "word": "human", "pos": "n.", "zh": "人", "marks": [{"page": 2, "sentence": 1, "token": 4, "form": "human", "occurrence": 1, "pos": "n."}], "example_en": "We are all humans and make mistakes.", "example_zh": "我們都是人類，都會犯錯。"}, {"n": 14, "word": "jam", "pos": "n.", "zh": "果醬；擁塞", "marks": [{"page": 2, "sentence": 2, "token": 12, "form": "jam", "occurrence": 1, "pos": "n."}], "example_en": "She spread jam on her toast for breakfast.", "example_zh": "她在吐司片上塗抹果醬作為早餐。"}, {"n": 15, "word": "local", "pos": "n.", "zh": "當地居民", "marks": [{"page": 2, "sentence": 2, "token": 1, "form": "local", "occurrence": 1, "pos": "n."}], "example_en": "The locals are all friendly.", "example_zh": "當地居民都很友善。"}, {"n": 16, "word": "minor", "pos": "adj.", "zh": "較小的；較次要的", "marks": [{"page": 4, "sentence": 2, "token": 1, "form": "minor", "occurrence": 1, "pos": "adj."}], "example_en": "He just underwent a minor surgery.", "example_zh": "他剛做了一個小手術。"}, {"n": 17, "word": "notebook", "pos": "n.", "zh": "筆記本", "marks": [{"page": 3, "sentence": 2, "token": 3, "form": "notebook", "occurrence": 1, "pos": "n."}], "example_en": "He took notes in his notebook during the lecture.", "example_zh": "他在講課時在筆記本上做筆記。"}, {"n": 18, "word": "per", "pos": "prep.", "zh": "每一", "marks": [{"page": 3, "sentence": 2, "token": 8, "form": "per", "occurrence": 1, "pos": "prep."}], "example_en": "Rooms cost 50 dollars per person, per night.", "example_zh": "房間的花費是每人每晚50元。"}, {"n": 19, "word": "president", "pos": "n.", "zh": "校長；總統；會長", "marks": [{"page": 3, "sentence": 0, "token": 3, "form": "president", "occurrence": 1, "pos": "n."}], "example_en": "The president delivered a speech to address the nation.", "example_zh": "總統發表講話向全國發表講話。"}, {"n": 20, "word": "railroad", "pos": "n.", "zh": "鐵路", "marks": [{"page": 1, "sentence": 0, "token": 7, "form": "railroad", "occurrence": 1, "pos": "n."}], "example_en": "The sound of the train passing by on the railroad was deafening.", "example_zh": "火車在鐵路上經過時發出震耳欲聾的聲音。"}, {"n": 21, "word": "rocky", "pos": "adj.", "zh": "岩石的；多岩石的", "marks": [{"page": 2, "sentence": 3, "token": 5, "form": "rocky", "occurrence": 1, "pos": "adj."}], "example_en": "They climbed the rocky terrain to reach the mountain peak.", "example_zh": "他們翻過崎嶇的地形，到達山頂。"}, {"n": 22, "word": "seldom", "pos": "adv.", "zh": "很少地", "marks": [{"page": 2, "sentence": 0, "token": 1, "form": "seldom", "occurrence": 1, "pos": "adv."}], "example_en": "He seldom went out at night and preferred staying in.", "example_zh": "他晚上很少出門，寧願待在家裡。"}, {"n": 23, "word": "sleepy", "pos": "adj.", "zh": "想睡的", "marks": [{"page": 2, "sentence": 0, "token": 9, "form": "sleepy", "occurrence": 1, "pos": "adj."}], "example_en": "After a long day at work, I felt extremely sleepy and couldn't keep my eyes open.", "example_zh": "在工作了一整天之後，我感到非常睏倦，眼睛都睜不開了。"}, {"n": 24, "word": "stamp", "pos": "n.", "zh": "郵票；印章", "marks": [{"page": 1, "sentence": 1, "token": 12, "form": "stamp", "occurrence": 1, "pos": "n."}], "example_en": "He collected stamps from different countries as a hobby.", "example_zh": "他的興趣是收集不同國家的郵票。"}, {"n": 25, "word": "support", "pos": "v.", "zh": "支持", "marks": [{"page": 4, "sentence": 1, "token": 4, "form": "support", "occurrence": 1, "pos": "v."}], "example_en": "All her friends and family support her studying abroad.", "example_zh": "她的朋友和家人都支援她出國留學。"}, {"n": 26, "word": "till", "pos": "prep.", "zh": "直到", "marks": [{"page": 5, "sentence": 0, "token": 5, "form": "till", "occurrence": 1, "pos": "prep."}], "example_en": "I will love you till the end of life.", "example_zh": "我愛你，至死不渝。"}, {"n": 27, "word": "university", "pos": "n.", "zh": "大學", "marks": [{"page": 4, "sentence": 3, "token": 7, "form": "university", "occurrence": 1, "pos": "n."}], "example_en": "He graduated from a prestigious university with a degree in engineering.", "example_zh": "他畢業於一所著名大學，獲得工程學位。"}, {"n": 28, "word": "whole", "pos": "adj.", "zh": "完整的", "marks": [{"page": 5, "sentence": 1, "token": 9, "form": "whole", "occurrence": 1, "pos": "adj."}], "example_en": "The whole town was affected by the storm.", "example_zh": "整個城鎮都受到了風暴的影響。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 22,
+  "code": "L2U22",
+  "title_en": "The Station Clerk Who Started Moving",
+  "title_zh": "開始前進的車站職員",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "My uncle had worked at the small railroad station for fifteen years, and every day looked exactly the same.",
+      "zh": "我叔叔在這座小小的鐵路車站工作了十五年，每一天看起來都一模一樣。"
+     },
+     {
+      "en": "He arrived before the fog lifted, opened the office, and checked the stamp on each ticket.",
+      "zh": "他在霧散去之前就到達，開了辦公室，檢查每張車票上的印章。"
+     },
+     {
+      "en": "Only six trains a day averaged twenty passengers each, and he knew most faces by heart.",
+      "zh": "一天只有六班火車，平均每班二十位乘客，他幾乎記得每一張臉。"
+     },
+     {
+      "en": "His contract was renewed each year, but his employment never brought a new challenge or a raise.",
+      "zh": "他的合約每年續約，但他的工作從未帶來新的挑戰或加薪。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "He seldom complained, yet at dinner he often looked sleepy and far away.",
+      "zh": "他很少抱怨，但在晚餐時常常看起來想睡又心不在焉。"
+     },
+     {
+      "en": "\"I feel like a clock, not a human,\" he said, \"useful, but never moving ahead.\"",
+      "zh": "「我覺得自己像一座時鐘，不像一個人，」他說，「有用，卻從不向前走。」"
+     },
+     {
+      "en": "A local brought milk from his goat and a jar of jam to cheer him up.",
+      "zh": "一位當地居民帶來他家山羊的牛奶和一罐果醬，想逗他開心。"
+     },
+     {
+      "en": "On weekends he walked the rocky path behind the station, where a deer sometimes watched him from the trees.",
+      "zh": "週末他走車站後面多岩石的小路，一隻鹿有時會從樹林裡看著他。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One morning, the president of the community association asked him to teach children about trains.",
+      "zh": "一天早上，社區協會會長請他教孩子們關於火車的知識。"
+     },
+     {
+      "en": "He wanted to cancel, because he had not stood before a blackboard since his own school days.",
+      "zh": "他想取消，因為自從他自己上學以來，就再也沒有站在黑板前過。"
+     },
+     {
+      "en": "In his old notebook he wrote one question per page, preparing a little every night.",
+      "zh": "他在舊筆記本裡每一頁寫一個問題，每晚準備一點點。"
+     },
+     {
+      "en": "He divided the class into small groups and let each group design its own dream station.",
+      "zh": "他把全班分成小組，讓每一組設計自己夢想中的車站。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The children loved his classic stories about steam trains and the old station cat.",
+      "zh": "孩子們喜歡他那些關於蒸汽火車和老站貓的經典故事。"
+     },
+     {
+      "en": "He taught them to support one another and to play fair when their models broke.",
+      "zh": "他教他們互相支持，在模型壞掉時也要公平地玩。"
+     },
+     {
+      "en": "A minor change in his week had given his days a new color.",
+      "zh": "他一週裡一個較小的改變，為他的日子帶來了新的色彩。"
+     },
+     {
+      "en": "He began a weekend course at the university, studying local history one subject at a time.",
+      "zh": "他開始在大學上週末課程，一次讀一門在地歷史的科目。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "He stayed at the station till six, then hurried to class with his notebook under his arm.",
+      "zh": "他在車站待到六點，然後夾著筆記本趕去上課。"
+     },
+     {
+      "en": "For the first time in years, he felt his whole life was moving, not just the trains.",
+      "zh": "多年來第一次，他感覺自己完整的人生在前進，不只是火車在動。"
+     },
+     {
+      "en": "He did not quit his job or chase a grand dream overnight.",
+      "zh": "他沒有辭掉工作，也沒有一夜之間追逐偉大的夢想。"
+     },
+     {
+      "en": "Instead, he turned the waiting room into a tiny museum of tickets, maps, and photographs.",
+      "zh": "相反地，他把候車室變成一座小小的博物館，展示車票、地圖和照片。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Travelers who once rushed past now stopped to read the stories on the wall.",
+      "zh": "曾經匆匆走過的旅客，現在會停下來讀牆上的故事。"
+     },
+     {
+      "en": "My uncle still checks tickets each morning, but now he also guides, teaches, and learns.",
+      "zh": "我叔叔每天早上仍然查票，但現在他也導覽、教學和學習。"
+     },
+     {
+      "en": "A career may stand still for a while, but a person does not have to stand still with it.",
+      "zh": "職涯可能停滯一陣子，但一個人不需要跟著停滯。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "ahead",
+    "pos": "adv.",
+    "zh": "在前；向前；預先；事前",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 14,
+      "form": "ahead",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "There are still many challenges ahead.",
+    "example_zh": "前方還有很多挑戰。"
+   },
+   {
+    "n": 2,
+    "word": "average",
+    "pos": "v.",
+    "zh": "算出…的平均數；平均為",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "averaged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "To calculate the final grade, the teacher averaged the scores of all the exams.",
+    "example_zh": "為了計算最終成績，老師算出了所有考試成績的平均分數。"
+   },
+   {
+    "n": 3,
+    "word": "blackboard",
+    "pos": "n.",
+    "zh": "黑板",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 11,
+      "form": "blackboard",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teacher wrote on the blackboard to illustrate the lesson.",
+    "example_zh": "老師在黑板上寫字來說明課文。"
+   },
+   {
+    "n": 4,
+    "word": "cancel",
+    "pos": "v.",
+    "zh": "取消",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 3,
+      "form": "cancel",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They had to cancel the meeting due to unforeseen circumstances.",
+    "example_zh": "由於不可預見的情況，他們不得不取消會議。"
+   },
+   {
+    "n": 5,
+    "word": "classic",
+    "pos": "adj.",
+    "zh": "典型的；古典的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "classic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The classic novel continues to captivate readers with its timeless story.",
+    "example_zh": "這本經典小說以其永恆的故事仍然吸引著讀者。"
+   },
+   {
+    "n": 6,
+    "word": "contract",
+    "pos": "n.",
+    "zh": "合約",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "contract",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They signed a contract to formalize their agreement.",
+    "example_zh": "他們簽署了一份合約，使協議正式化。"
+   },
+   {
+    "n": 7,
+    "word": "deer",
+    "pos": "n.",
+    "zh": "鹿",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 12,
+      "form": "deer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The deer gracefully leaped over the fence and into the meadow.",
+    "example_zh": "那隻鹿優雅地跳過籬笆，進入草地。"
+   },
+   {
+    "n": 8,
+    "word": "divide",
+    "pos": "v.",
+    "zh": "分開；除以；分配",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 1,
+      "form": "divided",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to divide the tasks equally among the team members for better efficiency.",
+    "example_zh": "他們決定平均分配任務給團隊成員，以提高效率。"
+   },
+   {
+    "n": 9,
+    "word": "employment",
+    "pos": "n.",
+    "zh": "僱用；受僱",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 8,
+      "form": "employment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He found employment at a local company.",
+    "example_zh": "他在當地一家公司找到了工作。"
+   },
+   {
+    "n": 10,
+    "word": "fair",
+    "pos": "adv.",
+    "zh": "公平地",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 10,
+      "form": "fair",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "We won the competition fair and square.",
+    "example_zh": "我們公平公正地贏得了比賽。"
+   },
+   {
+    "n": 11,
+    "word": "fog",
+    "pos": "n.",
+    "zh": "霧",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "fog",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fog was so thick that I could barely see in front of me.",
+    "example_zh": "霧太濃了，我幾乎看不見前方。"
+   },
+   {
+    "n": 12,
+    "word": "goat",
+    "pos": "n.",
+    "zh": "山羊",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "goat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They watched the playful goat climb and jump on the rocks.",
+    "example_zh": "他們看著頑皮的山羊在岩石上攀爬跳躍。"
+   },
+   {
+    "n": 13,
+    "word": "human",
+    "pos": "n.",
+    "zh": "人",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 7,
+      "form": "human",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "We are all humans and make mistakes.",
+    "example_zh": "我們都是人類，都會犯錯。"
+   },
+   {
+    "n": 14,
+    "word": "jam",
+    "pos": "n.",
+    "zh": "果醬；擁塞",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 11,
+      "form": "jam",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She spread jam on her toast for breakfast.",
+    "example_zh": "她在吐司片上塗抹果醬作為早餐。"
+   },
+   {
+    "n": 15,
+    "word": "local",
+    "pos": "n.",
+    "zh": "當地居民",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "local",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The locals are all friendly.",
+    "example_zh": "當地居民都很友善。"
+   },
+   {
+    "n": 16,
+    "word": "minor",
+    "pos": "adj.",
+    "zh": "較小的；較次要的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 1,
+      "form": "minor",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He just underwent a minor surgery.",
+    "example_zh": "他剛做了一個小手術。"
+   },
+   {
+    "n": 17,
+    "word": "notebook",
+    "pos": "n.",
+    "zh": "筆記本",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 3,
+      "form": "notebook",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took notes in his notebook during the lecture.",
+    "example_zh": "他在講課時在筆記本上做筆記。"
+   },
+   {
+    "n": 18,
+    "word": "per",
+    "pos": "prep.",
+    "zh": "每一",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 8,
+      "form": "per",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Rooms cost 50 dollars per person, per night.",
+    "example_zh": "房間的花費是每人每晚50元。"
+   },
+   {
+    "n": 19,
+    "word": "president",
+    "pos": "n.",
+    "zh": "校長；總統；會長",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 3,
+      "form": "president",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The president delivered a speech to address the nation.",
+    "example_zh": "總統發表講話向全國發表講話。"
+   },
+   {
+    "n": 20,
+    "word": "railroad",
+    "pos": "n.",
+    "zh": "鐵路",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "railroad",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The sound of the train passing by on the railroad was deafening.",
+    "example_zh": "火車在鐵路上經過時發出震耳欲聾的聲音。"
+   },
+   {
+    "n": 21,
+    "word": "rocky",
+    "pos": "adj.",
+    "zh": "岩石的；多岩石的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 5,
+      "form": "rocky",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They climbed the rocky terrain to reach the mountain peak.",
+    "example_zh": "他們翻過崎嶇的地形，到達山頂。"
+   },
+   {
+    "n": 22,
+    "word": "seldom",
+    "pos": "adv.",
+    "zh": "很少地",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 1,
+      "form": "seldom",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "He seldom went out at night and preferred staying in.",
+    "example_zh": "他晚上很少出門，寧願待在家裡。"
+   },
+   {
+    "n": 23,
+    "word": "sleepy",
+    "pos": "adj.",
+    "zh": "想睡的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "sleepy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "After a long day at work, I felt extremely sleepy and couldn't keep my eyes open.",
+    "example_zh": "在工作了一整天之後，我感到非常睏倦，眼睛都睜不開了。"
+   },
+   {
+    "n": 24,
+    "word": "stamp",
+    "pos": "n.",
+    "zh": "郵票；印章",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 12,
+      "form": "stamp",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He collected stamps from different countries as a hobby.",
+    "example_zh": "他的興趣是收集不同國家的郵票。"
+   },
+   {
+    "n": 25,
+    "word": "support",
+    "pos": "v.",
+    "zh": "支持",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "support",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "All her friends and family support her studying abroad.",
+    "example_zh": "她的朋友和家人都支援她出國留學。"
+   },
+   {
+    "n": 26,
+    "word": "till",
+    "pos": "prep.",
+    "zh": "直到",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 5,
+      "form": "till",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "I will love you till the end of life.",
+    "example_zh": "我愛你，至死不渝。"
+   },
+   {
+    "n": 27,
+    "word": "university",
+    "pos": "n.",
+    "zh": "大學",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 7,
+      "form": "university",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He graduated from a prestigious university with a degree in engineering.",
+    "example_zh": "他畢業於一所著名大學，獲得工程學位。"
+   },
+   {
+    "n": 28,
+    "word": "whole",
+    "pos": "adj.",
+    "zh": "完整的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 9,
+      "form": "whole",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The whole town was affected by the storm.",
+    "example_zh": "整個城鎮都受到了風暴的影響。"
+   }
+  ]
+ }
+}

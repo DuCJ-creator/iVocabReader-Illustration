@@ -1,1 +1,696 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 25, "code": "L2U25", "title_en": "My Blue Shoes", "title_zh": "我的藍色鞋子", "pages": [{"page": 1, "sentences": [{"en": "This spring, every girl in my class seemed to wear the same white shoes with a red dot.", "zh": "今年春天，我們班每個女生似乎都穿著同樣的白鞋，上面有一個紅色小圓點。"}, {"en": "The fashion spread so fast, and the great shoe hunt took over our class.", "zh": "這股流行傳得好快，一場盛大的找鞋搜尋占領了我們班。"}, {"en": "My best classmate, Yu-Ting, said I would look strange in my old blue shoes.", "zh": "我最好的同學雨婷說，我穿舊藍鞋會看起來很奇怪。"}, {"en": "I felt the pressure to fit in, although nobody had ordered me to change.", "zh": "我感受到融入群體的壓力，雖然沒有人命令我改變。"}]}, {"page": 2, "sentences": [{"en": "I stood before the mirror and practiced smiling like everyone else.", "zh": "我站在鏡子前，練習像其他人一樣微笑。"}, {"en": "My aim had always been to save money for a camera, not to buy shoes I did not need.", "zh": "我的目標一直是存錢買相機，不是買我不需要的鞋子。"}, {"en": "The shoes cost more than I expected, and their width did not even fit my feet well.", "zh": "鞋子比我預期的貴，而且寬度甚至不合我的腳。"}, {"en": "A sales clerk handed me a slip of paper with a discount, as if the decision were already made.", "zh": "店員遞給我一張折扣紙條，好像決定已經做了一樣。"}]}, {"page": 3, "sentences": [{"en": "I delayed my answer and walked home under the golden evening light.", "zh": "我延緩了回答，在金色的傍晚光線下走回家。"}, {"en": "My older sister, who had backpacked alone across Japan, laughed when I told her.", "zh": "我姊姊曾獨自背著簡便行李走遍日本，她聽我說完笑了。"}, {"en": "\"Do not let a crowd control your wallet,\" she said, giving me a handful of nuts.", "zh": "「不要讓大家的眼光控制你的錢包，」她說著，給我一把堅果。"}, {"en": "The following day, Yu-Ting wore the new shoes and looked happy in them.", "zh": "接著的一天，雨婷穿著新鞋，看起來很開心。"}]}, {"page": 4, "sentences": [{"en": "I did not want to mock her choice; I only wanted my own choice to be mine.", "zh": "我不想嘲笑她的選擇；我只希望自己的選擇屬於我自己。"}, {"en": "During the last period, our teacher talked about the standard of beauty in advertisements.", "zh": "最後一堂課，老師談到廣告中的美麗標準。"}, {"en": "She encouraged us to ask who benefits when everyone wants the same thing.", "zh": "她鼓勵我們問：當每個人都想要同樣的東西時，誰受益？"}, {"en": "Prices for the shoes ranged from cheap copies to expensive originals, yet all promised belonging.", "zh": "鞋子的價格從便宜的仿品到昂貴的正品都有，但全都承諾給人歸屬感。"}]}, {"page": 5, "sentences": [{"en": "That night I surfed the internet and saw hundreds of identical photos.", "zh": "那天晚上我在網路上搜尋資料，看見幾百張一模一樣的照片。"}, {"en": "The search tired me, so I lowered my phone and listened to the rain.", "zh": "搜尋使我疲勞，所以我放下手機，聆聽雨聲。"}, {"en": "Rain drummed upon the roof that Grandpa had roofed with red tiles years ago.", "zh": "雨敲打在阿公多年前用紅瓦蓋好的屋頂之上。"}, {"en": "On the blank page of my notebook, I wrote my name with a big capital letter: I, myself.", "zh": "在筆記本空白的一頁上，我用一個大寫字母寫下自己的名字：我，就是我自己。"}]}, {"page": 6, "sentences": [{"en": "The next morning I wore my blue shoes and jogged to school, feeling light.", "zh": "隔天早上我穿著藍鞋慢跑去學校，感覺很輕鬆。"}, {"en": "Yu-Ting joined me, and our different shoes made a funny pair in the class photo.", "zh": "雨婷加入我，我們不同的鞋子在班級照片裡成了一對有趣的組合。"}, {"en": "The selection of shoes was small, but the choice taught me that fitting in should never cost me myself.", "zh": "鞋子的選擇很小，但這個抉擇教我：融入群體永遠不該以失去自己為代價。"}]}], "vocabulary": [{"n": 1, "word": "aim", "pos": "n.", "zh": "目標", "marks": [{"page": 2, "sentence": 1, "token": 1, "form": "aim", "occurrence": 1, "pos": "n."}], "example_en": "She went to Taipei with the aim of finding a job.", "example_zh": "她帶著找工作的目標去了臺北。"}, {"n": 2, "word": "backpack", "pos": "v.", "zh": "把…放入背包；背負簡便行李旅行", "marks": [{"page": 3, "sentence": 1, "token": 5, "form": "backpacked", "occurrence": 1, "pos": "v."}], "example_en": "They went backpacking in Spain last year.", "example_zh": "去年他們去西班牙背包旅行。"}, {"n": 3, "word": "blank", "pos": "adj.", "zh": "空白的；空的", "marks": [{"page": 5, "sentence": 3, "token": 2, "form": "blank", "occurrence": 1, "pos": "adj."}], "example_en": "The page remains blank, waiting to be filled with words.", "example_zh": "頁面仍然空白，等待著填滿文字。"}, {"n": 4, "word": "capital", "pos": "adj.", "zh": "可處死刑的；大寫的", "marks": [{"page": 5, "sentence": 3, "token": 14, "form": "capital", "occurrence": 1, "pos": "adj."}], "example_en": "Drug dealing is a capital offense.", "example_zh": "販毒是死罪。"}, {"n": 5, "word": "classmate", "pos": "n.", "zh": "同學", "marks": [{"page": 1, "sentence": 2, "token": 2, "form": "classmate", "occurrence": 1, "pos": "n."}], "example_en": "My classmate helped me with my homework.", "example_zh": "我的同學幫我做功課。"}, {"n": 6, "word": "control", "pos": "v.", "zh": "控制", "marks": [{"page": 3, "sentence": 2, "token": 5, "form": "control", "occurrence": 1, "pos": "v."}], "example_en": "Learning to control your emotions is an important skill.", "example_zh": "學會控制自己的情緒是一項重要的技能。"}, {"n": 7, "word": "delay", "pos": "v.", "zh": "延緩；使延期", "marks": [{"page": 3, "sentence": 0, "token": 1, "form": "delayed", "occurrence": 1, "pos": "v."}], "example_en": "The train was delayed due to technical issues.", "example_zh": "由於技術問題，火車誤點了。"}, {"n": 8, "word": "dot", "pos": "n.", "zh": "點；小圓點", "marks": [{"page": 1, "sentence": 0, "token": 17, "form": "dot", "occurrence": 1, "pos": "n."}], "example_en": "He marked a small dot on the map to indicate their meeting point.", "example_zh": "他在地圖上標出一個小點來表示他們的會合點。"}, {"n": 9, "word": "encourage", "pos": "v.", "zh": "鼓勵；助長", "marks": [{"page": 4, "sentence": 2, "token": 1, "form": "encouraged", "occurrence": 1, "pos": "v."}], "example_en": "My parents have always encouraged me in my choice of career.", "example_zh": "我的父母一直在我的職涯選擇方面給我鼓勵。"}, {"n": 10, "word": "fashion", "pos": "n.", "zh": "流行式樣；時尚", "marks": [{"page": 1, "sentence": 1, "token": 1, "form": "fashion", "occurrence": 1, "pos": "n."}], "example_en": "She followed the latest fashion trends and always dressed stylishly.", "example_zh": "她緊跟最新的流行趨勢，總是穿著時髦。"}, {"n": 11, "word": "following", "pos": "adj.", "zh": "接著的", "marks": [{"page": 3, "sentence": 3, "token": 1, "form": "following", "occurrence": 1, "pos": "adj."}], "example_en": "Please answer the following questions.", "example_zh": "請回答以下問題。"}, {"n": 12, "word": "golden", "pos": "adj.", "zh": "金色的", "marks": [{"page": 3, "sentence": 0, "token": 9, "form": "golden", "occurrence": 1, "pos": "adj."}], "example_en": "She received a golden medal for her outstanding performance.", "example_zh": "她因出色的表現獲得了金牌。"}, {"n": 13, "word": "hunt", "pos": "n.", "zh": "打獵；搜尋", "marks": [{"page": 1, "sentence": 1, "token": 9, "form": "hunt", "occurrence": 1, "pos": "n."}], "example_en": "Good luck with your job hunt.", "example_zh": "祝你找工作順利。"}, {"n": 14, "word": "jog", "pos": "v.", "zh": "慢跑", "marks": [{"page": 6, "sentence": 0, "token": 9, "form": "jogged", "occurrence": 1, "pos": "v."}], "example_en": "They usually jog in the park to stay active.", "example_zh": "他們經常去公園慢跑以保持活躍。"}, {"n": 15, "word": "lower", "pos": "v.", "zh": "放下；降低", "marks": [{"page": 5, "sentence": 1, "token": 6, "form": "lowered", "occurrence": 1, "pos": "v."}], "example_en": "The company decided to lower the prices to attract more customers.", "example_zh": "公司決定降低價格以吸引更多顧客。"}, {"n": 16, "word": "mirror", "pos": "n.", "zh": "鏡子", "marks": [{"page": 2, "sentence": 0, "token": 4, "form": "mirror", "occurrence": 1, "pos": "n."}], "example_en": "She admired herself in the mirror, satisfied with her appearance.", "example_zh": "她對著鏡子欣賞自己，對自己的容貌很滿意。"}, {"n": 17, "word": "nut", "pos": "n.", "zh": "核果；堅果", "marks": [{"page": 3, "sentence": 2, "token": 15, "form": "nuts", "occurrence": 1, "pos": "n."}], "example_en": "He cracked open a nut and enjoyed its contents.", "example_zh": "他開啟一顆堅果，享用其中的內容。"}, {"n": 18, "word": "period", "pos": "n.", "zh": "一段時間；一堂課；句號", "marks": [{"page": 4, "sentence": 1, "token": 3, "form": "period", "occurrence": 1, "pos": "n."}], "example_en": "My next period is Spanish.", "example_zh": "下一節課是西班牙文課。"}, {"n": 19, "word": "pressure", "pos": "n.", "zh": "壓力", "marks": [{"page": 1, "sentence": 3, "token": 3, "form": "pressure", "occurrence": 1, "pos": "n."}], "example_en": "The pressure was high to meet the project deadline.", "example_zh": "趕在專案截止日期之前壓力很大。"}, {"n": 20, "word": "range", "pos": "v.", "zh": "排列；包括（從……到……）之間；在……範圍內變動", "marks": [{"page": 4, "sentence": 3, "token": 4, "form": "ranged", "occurrence": 1, "pos": "v."}], "example_en": "Estimates of the damage range between $1 million and $5 million.", "example_zh": "損失估計在100萬到500萬之間。"}, {"n": 21, "word": "roof", "pos": "v.", "zh": "給…蓋屋頂；覆蓋", "marks": [{"page": 5, "sentence": 2, "token": 8, "form": "roofed", "occurrence": 1, "pos": "v."}], "example_en": "The shopping center is not roofed over.", "example_zh": "這個購物中心是露天的。"}, {"n": 22, "word": "selection", "pos": "n.", "zh": "選擇；選拔", "marks": [{"page": 6, "sentence": 2, "token": 1, "form": "selection", "occurrence": 1, "pos": "n."}], "example_en": "They made a selection from the menu and ordered their meals.", "example_zh": "他們從選單中做出選擇並點餐。"}, {"n": 23, "word": "slip", "pos": "n.", "zh": "滑倒；疏漏；紙條", "marks": [{"page": 2, "sentence": 3, "token": 6, "form": "slip", "occurrence": 1, "pos": "n."}], "example_en": "I wrote his number down on a slip of paper.", "example_zh": "我在一張紙條上寫下他的號碼。"}, {"n": 24, "word": "standard", "pos": "n.", "zh": "標準", "marks": [{"page": 4, "sentence": 1, "token": 9, "form": "standard", "occurrence": 1, "pos": "n."}], "example_en": "The company followed industry standards in their operations.", "example_zh": "該公司在其營運中遵循行業標準做法。"}, {"n": 25, "word": "surf", "pos": "v.", "zh": "衝浪；在網路或頻道上搜尋資料", "marks": [{"page": 5, "sentence": 0, "token": 3, "form": "surfed", "occurrence": 1, "pos": "v."}], "example_en": "They went to the beach to surf and catch some waves.", "example_zh": "他們去海灘衝浪，趕浪。"}, {"n": 26, "word": "tire", "pos": "v.", "zh": "（使）疲勞", "marks": [{"page": 5, "sentence": 1, "token": 2, "form": "tired", "occurrence": 1, "pos": "v."}], "example_en": "After the accident, he tires easily.", "example_zh": "那次事故以後，他很容易感到疲勞。"}, {"n": 27, "word": "upon", "pos": "prep.", "zh": "在……之上", "marks": [{"page": 5, "sentence": 2, "token": 2, "form": "upon", "occurrence": 1, "pos": "prep."}], "example_en": "Upon arriving at the airport, they were greeted by a warm breeze.", "example_zh": "到達機場後，迎面而來的是一陣溫暖的微風。"}, {"n": 28, "word": "width", "pos": "n.", "zh": "寬度", "marks": [{"page": 2, "sentence": 2, "token": 9, "form": "width", "occurrence": 1, "pos": "n."}], "example_en": "The width of the river was too wide to swim across.", "example_zh": "這條河太寬了，無法游泳。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 25,
+  "code": "L2U25",
+  "title_en": "My Blue Shoes",
+  "title_zh": "我的藍色鞋子",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "This spring, every girl in my class seemed to wear the same white shoes with a red dot.",
+      "zh": "今年春天，我們班每個女生似乎都穿著同樣的白鞋，上面有一個紅色小圓點。"
+     },
+     {
+      "en": "The fashion spread so fast, and the great shoe hunt took over our class.",
+      "zh": "這股流行傳得好快，一場盛大的找鞋搜尋占領了我們班。"
+     },
+     {
+      "en": "My best classmate, Yu-Ting, said I would look strange in my old blue shoes.",
+      "zh": "我最好的同學雨婷說，我穿舊藍鞋會看起來很奇怪。"
+     },
+     {
+      "en": "I felt the pressure to fit in, although nobody had ordered me to change.",
+      "zh": "我感受到融入群體的壓力，雖然沒有人命令我改變。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "I stood before the mirror and practiced smiling like everyone else.",
+      "zh": "我站在鏡子前，練習像其他人一樣微笑。"
+     },
+     {
+      "en": "My aim had always been to save money for a camera, not to buy shoes I did not need.",
+      "zh": "我的目標一直是存錢買相機，不是買我不需要的鞋子。"
+     },
+     {
+      "en": "The shoes cost more than I expected, and their width did not even fit my feet well.",
+      "zh": "鞋子比我預期的貴，而且寬度甚至不合我的腳。"
+     },
+     {
+      "en": "A sales clerk handed me a slip of paper with a discount, as if the decision were already made.",
+      "zh": "店員遞給我一張折扣紙條，好像決定已經做了一樣。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "I delayed my answer and walked home under the golden evening light.",
+      "zh": "我延緩了回答，在金色的傍晚光線下走回家。"
+     },
+     {
+      "en": "My older sister, who had backpacked alone across Japan, laughed when I told her.",
+      "zh": "我姊姊曾獨自背著簡便行李走遍日本，她聽我說完笑了。"
+     },
+     {
+      "en": "\"Do not let a crowd control your wallet,\" she said, giving me a handful of nuts.",
+      "zh": "「不要讓大家的眼光控制你的錢包，」她說著，給我一把堅果。"
+     },
+     {
+      "en": "The following day, Yu-Ting wore the new shoes and looked happy in them.",
+      "zh": "接著的一天，雨婷穿著新鞋，看起來很開心。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "I did not want to mock her choice; I only wanted my own choice to be mine.",
+      "zh": "我不想嘲笑她的選擇；我只希望自己的選擇屬於我自己。"
+     },
+     {
+      "en": "During the last period, our teacher talked about the standard of beauty in advertisements.",
+      "zh": "最後一堂課，老師談到廣告中的美麗標準。"
+     },
+     {
+      "en": "She encouraged us to ask who benefits when everyone wants the same thing.",
+      "zh": "她鼓勵我們問：當每個人都想要同樣的東西時，誰受益？"
+     },
+     {
+      "en": "Prices for the shoes ranged from cheap copies to expensive originals, yet all promised belonging.",
+      "zh": "鞋子的價格從便宜的仿品到昂貴的正品都有，但全都承諾給人歸屬感。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "That night I surfed the internet and saw hundreds of identical photos.",
+      "zh": "那天晚上我在網路上搜尋資料，看見幾百張一模一樣的照片。"
+     },
+     {
+      "en": "The search tired me, so I lowered my phone and listened to the rain.",
+      "zh": "搜尋使我疲勞，所以我放下手機，聆聽雨聲。"
+     },
+     {
+      "en": "Rain drummed upon the roof that Grandpa had roofed with red tiles years ago.",
+      "zh": "雨敲打在阿公多年前用紅瓦蓋好的屋頂之上。"
+     },
+     {
+      "en": "On the blank page of my notebook, I wrote my name with a big capital letter: I, myself.",
+      "zh": "在筆記本空白的一頁上，我用一個大寫字母寫下自己的名字：我，就是我自己。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The next morning I wore my blue shoes and jogged to school, feeling light.",
+      "zh": "隔天早上我穿著藍鞋慢跑去學校，感覺很輕鬆。"
+     },
+     {
+      "en": "Yu-Ting joined me, and our different shoes made a funny pair in the class photo.",
+      "zh": "雨婷加入我，我們不同的鞋子在班級照片裡成了一對有趣的組合。"
+     },
+     {
+      "en": "The selection of shoes was small, but the choice taught me that fitting in should never cost me myself.",
+      "zh": "鞋子的選擇很小，但這個抉擇教我：融入群體永遠不該以失去自己為代價。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "aim",
+    "pos": "n.",
+    "zh": "目標",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "aim",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She went to Taipei with the aim of finding a job.",
+    "example_zh": "她帶著找工作的目標去了臺北。"
+   },
+   {
+    "n": 2,
+    "word": "backpack",
+    "pos": "v.",
+    "zh": "把……放入背包；背負簡便行李旅行",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "backpacked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They backpacked in Spain last year.",
+    "example_zh": "去年他們在西班牙背著簡便行李旅行。"
+   },
+   {
+    "n": 3,
+    "word": "blank",
+    "pos": "adj.",
+    "zh": "空白的；空的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 2,
+      "form": "blank",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The page remains blank, waiting to be filled with words.",
+    "example_zh": "頁面仍然空白，等待著填滿文字。"
+   },
+   {
+    "n": 4,
+    "word": "capital",
+    "pos": "adj.",
+    "zh": "可處死刑的；大寫的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 14,
+      "form": "capital",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Drug dealing is a capital offense.",
+    "example_zh": "販毒是死罪。"
+   },
+   {
+    "n": 5,
+    "word": "classmate",
+    "pos": "n.",
+    "zh": "同學",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "classmate",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "My classmate helped me with my homework.",
+    "example_zh": "我的同學幫我做功課。"
+   },
+   {
+    "n": 6,
+    "word": "control",
+    "pos": "v.",
+    "zh": "控制",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 5,
+      "form": "control",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Learning to control your emotions is an important skill.",
+    "example_zh": "學會控制自己的情緒是一項重要的技能。"
+   },
+   {
+    "n": 7,
+    "word": "delay",
+    "pos": "v.",
+    "zh": "延緩；使延期",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 1,
+      "form": "delayed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The train was delayed due to technical issues.",
+    "example_zh": "由於技術問題，火車誤點了。"
+   },
+   {
+    "n": 8,
+    "word": "dot",
+    "pos": "n.",
+    "zh": "點；小圓點",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 17,
+      "form": "dot",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He marked a small dot on the map to indicate their meeting point.",
+    "example_zh": "他在地圖上標出一個小點來表示他們的會合點。"
+   },
+   {
+    "n": 9,
+    "word": "encourage",
+    "pos": "v.",
+    "zh": "鼓勵；助長",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 1,
+      "form": "encouraged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "My parents have always encouraged me in my choice of career.",
+    "example_zh": "我的父母一直在我的職涯選擇方面給我鼓勵。"
+   },
+   {
+    "n": 10,
+    "word": "fashion",
+    "pos": "n.",
+    "zh": "流行式樣；時尚",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 1,
+      "form": "fashion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She followed the latest fashion trends and always dressed stylishly.",
+    "example_zh": "她緊跟最新的流行趨勢，總是穿著時髦。"
+   },
+   {
+    "n": 11,
+    "word": "following",
+    "pos": "adj.",
+    "zh": "接著的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 1,
+      "form": "following",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Please answer the following questions.",
+    "example_zh": "請回答以下問題。"
+   },
+   {
+    "n": 12,
+    "word": "golden",
+    "pos": "adj.",
+    "zh": "金色的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "golden",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She received a golden medal for her outstanding performance.",
+    "example_zh": "她因出色的表現獲得了金牌。"
+   },
+   {
+    "n": 13,
+    "word": "hunt",
+    "pos": "n.",
+    "zh": "打獵；搜尋",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "hunt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Good luck with your job hunt.",
+    "example_zh": "祝你找工作順利。"
+   },
+   {
+    "n": 14,
+    "word": "jog",
+    "pos": "v.",
+    "zh": "慢跑",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 9,
+      "form": "jogged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They usually jog in the park to stay active.",
+    "example_zh": "他們經常去公園慢跑以保持活躍。"
+   },
+   {
+    "n": 15,
+    "word": "lower",
+    "pos": "v.",
+    "zh": "放下；降低",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 6,
+      "form": "lowered",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company decided to lower the prices to attract more customers.",
+    "example_zh": "公司決定降低價格以吸引更多顧客。"
+   },
+   {
+    "n": 16,
+    "word": "mirror",
+    "pos": "n.",
+    "zh": "鏡子",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 4,
+      "form": "mirror",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She admired herself in the mirror, satisfied with her appearance.",
+    "example_zh": "她對著鏡子欣賞自己，對自己的容貌很滿意。"
+   },
+   {
+    "n": 17,
+    "word": "nut",
+    "pos": "n.",
+    "zh": "核果；堅果",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 15,
+      "form": "nuts",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He cracked open a nut and enjoyed its contents.",
+    "example_zh": "他開啟一顆堅果，享用其中的內容。"
+   },
+   {
+    "n": 18,
+    "word": "period",
+    "pos": "n.",
+    "zh": "一段時間；一堂課；句號",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "period",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "My next period is Spanish.",
+    "example_zh": "下一節課是西班牙文課。"
+   },
+   {
+    "n": 19,
+    "word": "pressure",
+    "pos": "n.",
+    "zh": "壓力",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 3,
+      "form": "pressure",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pressure was high to meet the project deadline.",
+    "example_zh": "趕在專案截止日期之前壓力很大。"
+   },
+   {
+    "n": 20,
+    "word": "range",
+    "pos": "v.",
+    "zh": "排列；包括（從……到……）之間；在……範圍內變動",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 4,
+      "form": "ranged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Estimates of the damage range between $1 million and $5 million.",
+    "example_zh": "損失估計在100萬到500萬之間。"
+   },
+   {
+    "n": 21,
+    "word": "roof",
+    "pos": "v.",
+    "zh": "給…蓋屋頂；覆蓋",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 8,
+      "form": "roofed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The shopping center is not roofed over.",
+    "example_zh": "這個購物中心是露天的。"
+   },
+   {
+    "n": 22,
+    "word": "selection",
+    "pos": "n.",
+    "zh": "選擇；選拔",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 1,
+      "form": "selection",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They made a selection from the menu and ordered their meals.",
+    "example_zh": "他們從選單中做出選擇並點餐。"
+   },
+   {
+    "n": 23,
+    "word": "slip",
+    "pos": "n.",
+    "zh": "滑倒；疏漏；紙條",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 6,
+      "form": "slip",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I wrote his number down on a slip of paper.",
+    "example_zh": "我在一張紙條上寫下他的號碼。"
+   },
+   {
+    "n": 24,
+    "word": "standard",
+    "pos": "n.",
+    "zh": "標準",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "standard",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The company followed industry standards in their operations.",
+    "example_zh": "該公司在其營運中遵循行業標準做法。"
+   },
+   {
+    "n": 25,
+    "word": "surf",
+    "pos": "v.",
+    "zh": "衝浪；在網路或頻道上搜尋資料",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "surfed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They went to the beach to surf and catch some waves.",
+    "example_zh": "他們去海灘衝浪，趕浪。"
+   },
+   {
+    "n": 26,
+    "word": "tire",
+    "pos": "v.",
+    "zh": "（使）疲勞",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 2,
+      "form": "tired",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "After the accident, he tires easily.",
+    "example_zh": "那次事故以後，他很容易感到疲勞。"
+   },
+   {
+    "n": 27,
+    "word": "upon",
+    "pos": "prep.",
+    "zh": "在……之上",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 2,
+      "form": "upon",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Upon arriving at the airport, they were greeted by a warm breeze.",
+    "example_zh": "到達機場後，迎面而來的是一陣溫暖的微風。"
+   },
+   {
+    "n": 28,
+    "word": "width",
+    "pos": "n.",
+    "zh": "寬度",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 9,
+      "form": "width",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The width of the river was too wide to swim across.",
+    "example_zh": "這條河太寬了，無法游泳。"
+   }
+  ]
+ }
+}

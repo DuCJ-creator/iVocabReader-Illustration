@@ -1,1 +1,678 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 27, "code": "L2U27", "title_en": "One Road, One Library, My Own Promise", "title_zh": "一條路、一座圖書館、我自己的承諾", "pages": [{"page": 1, "sentences": [{"en": "I wanted to ride my bicycle alone to the town library on Saturday morning, but Mom wanted to track my phone the whole way.", "zh": "我想獨自騎腳踏車去鎮上的圖書館，但媽媽想追蹤我的手機。"}, {"en": "\"You are fourteen,\" she said, \"not a hunter crossing the mountains alone.\"", "zh": "「你才十四歲，」她說，「不是獨自翻山越嶺的獵人。」"}, {"en": "Dad read his magazine and pretended not to listen.", "zh": "爸爸看著他的雜誌，假裝沒有在聽。"}, {"en": "The click of the door lock sounded like the end of the discussion.", "zh": "門鎖的卡嗒聲，聽起來像這場討論的結束。"}]}, {"page": 2, "sentences": [{"en": "I felt upset, because the rules felt like a double lock on my life.", "zh": "我感到苦惱，因為這些規則感覺像我人生上的雙重鎖。"}, {"en": "In my cartoon, the hero escaped through a window and flew away on an aircraft made of cardboard.", "zh": "在我的卡通裡，主角從窗戶逃出去，乘著紙板做的航空器飛走了。"}, {"en": "Real life, I knew, had a different ending, one where I still needed permission for almost everything.", "zh": "我知道，現實生活有不同的結局。"}, {"en": "Following our argument, Mom and I sat down to talk like adults.", "zh": "在我們爭吵之後，媽媽和我坐下來，像大人一樣談話。"}]}, {"page": 3, "sentences": [{"en": "I stated my plan clearly: one road, one library, and home before dinner.", "zh": "我清楚地陳述我的計畫：一條路、一座圖書館，晚餐前回家。"}, {"en": "Mom admitted her fear had surfaced because a cop had warned about fast scooters near the bridge.", "zh": "媽媽承認她的恐懼浮現出來，是因為一位警察警告過橋邊機車騎得很快。"}, {"en": "We agreed on rules that would govern the trip without controlling every minute.", "zh": "我們同意訂下管理這趟旅程的規則，但不控制每一分鐘。"}, {"en": "I would deliver a message when I arrived and another when I left.", "zh": "我到達時會傳達一則訊息，離開時再傳一則。"}]}, {"page": 4, "sentences": [{"en": "My personality is careful, not selfish, and Mom finally said she trusted that.", "zh": "我的人格是謹慎的，不是自私的，媽媽終於說她信任這一點。"}, {"en": "I packed a blanket for the grass, a novel, and the rare feeling of freedom.", "zh": "我打包了鋪在草地上的毯子、一本小說，和那份罕見的自由感。"}, {"en": "Grandma, wearing her favorite slippers, waved like a royal queen from the porch.", "zh": "阿嬤穿著她最愛的拖鞋，像皇家女王一樣在門廊揮手。"}, {"en": "My knee joint ached a little on the hill, but the wind felt wonderful.", "zh": "上坡時我的膝關節有點痛，但風吹起來很舒服。"}]}, {"page": 5, "sentences": [{"en": "At the library, I chose a book with a title about explorers and read under a tree.", "zh": "在圖書館，我選了一本標題關於探險家的書，在樹下閱讀。"}, {"en": "A strange object in the grass turned out to be a lost toy compass.", "zh": "草地裡一個奇怪的物件，原來是一個遺失的玩具指南針。"}, {"en": "I did not let my imagination run wild; I checked the time and kept my promise.", "zh": "我沒有讓想像力狂野地奔跑；我看了時間，守住了承諾。"}, {"en": "The mix of freedom and responsibility tasted better than either one alone.", "zh": "自由和責任的混合，滋味比任何單獨一種都好。"}]}, {"page": 6, "sentences": [{"en": "When I returned, Mom's pride was clear, even though she tried to hide her smile.", "zh": "我回來時，媽媽的自豪很明顯，雖然她試著藏住微笑。"}, {"en": "We both learned that independence is not leaving your fate to chance.", "zh": "我們都學到，獨立不是把命運交給運氣。"}, {"en": "It is trust, built step by step and tested in small journeys, until control slowly turns into confidence in each other.", "zh": "它是一步一步建立的信任，直到控制慢慢變成對彼此的信心。"}]}], "vocabulary": [{"n": 1, "word": "aircraft", "pos": "n.", "zh": "航空器；飛機", "marks": [{"page": 2, "sentence": 1, "token": 14, "form": "aircraft", "occurrence": 1, "pos": "n."}], "example_en": "The aircraft took off smoothly, soaring through the sky towards its destination.", "example_zh": "飛機平穩起飛，在空中翱翔向目的地飛去。"}, {"n": 2, "word": "blanket", "pos": "n.", "zh": "毯子", "marks": [{"page": 4, "sentence": 1, "token": 3, "form": "blanket", "occurrence": 1, "pos": "n."}], "example_en": "She wrapped herself in a warm blanket to stay cozy.", "example_zh": "她把自己裹在溫暖的毯子裡以保持舒適。"}, {"n": 3, "word": "cartoon", "pos": "n.", "zh": "卡通", "marks": [{"page": 2, "sentence": 1, "token": 2, "form": "cartoon", "occurrence": 1, "pos": "n."}], "example_en": "He enjoys watching animated cartoon shows.", "example_zh": "他喜歡看卡通。"}, {"n": 4, "word": "click", "pos": "n.", "zh": "卡嗒聲", "marks": [{"page": 1, "sentence": 3, "token": 1, "form": "click", "occurrence": 1, "pos": "n."}], "example_en": "He heard a click when he pressed the button.", "example_zh": "當他按下按鈕時，他聽到喀噠一聲。"}, {"n": 5, "word": "cop", "pos": "n.", "zh": "警察", "marks": [{"page": 3, "sentence": 1, "token": 8, "form": "cop", "occurrence": 1, "pos": "n."}], "example_en": "The cop arrested the suspect for breaking and entering.", "example_zh": "警察因為闖入行為逮捕了嫌疑人。"}, {"n": 6, "word": "deliver", "pos": "v.", "zh": "遞送；發表；傳達", "marks": [{"page": 3, "sentence": 3, "token": 2, "form": "deliver", "occurrence": 1, "pos": "v."}], "example_en": "The courier will deliver the package to your doorstep.", "example_zh": "快遞員會將包裹送到您家門口。"}, {"n": 7, "word": "double", "pos": "adj.", "zh": "雙重的", "marks": [{"page": 2, "sentence": 0, "token": 9, "form": "double", "occurrence": 1, "pos": "adj."}], "example_en": "She ordered a double espresso to give her an extra boost of energy.", "example_zh": "她點了一份雙份濃縮咖啡來給她額外的能量。"}, {"n": 8, "word": "ending", "pos": "n.", "zh": "結局", "marks": [{"page": 2, "sentence": 2, "token": 7, "form": "ending", "occurrence": 1, "pos": "n."}], "example_en": "The book had a surprising ending that left readers in awe.", "example_zh": "這本書有一個出人意料的結局，讓讀者驚嘆不已。"}, {"n": 9, "word": "fate", "pos": "n.", "zh": "命運", "marks": [{"page": 6, "sentence": 1, "token": 9, "form": "fate", "occurrence": 1, "pos": "n."}], "example_en": "She wondered what fate had in store for her.", "example_zh": "她想知道命運為她準備了什麼。"}, {"n": 10, "word": "following", "pos": "prep.", "zh": "在……以後", "marks": [{"page": 2, "sentence": 3, "token": 0, "form": "Following", "occurrence": 1, "pos": "prep."}], "example_en": "He took charge of the family business following his father's death.", "example_zh": "父親去世後，他接管了家族生意。"}, {"n": 11, "word": "govern", "pos": "v.", "zh": "統治；管理", "marks": [{"page": 3, "sentence": 2, "token": 6, "form": "govern", "occurrence": 1, "pos": "v."}], "example_en": "The government works to govern and manage the country.", "example_zh": "政府致力於治理和管理國家。"}, {"n": 12, "word": "hunter", "pos": "n.", "zh": "獵人", "marks": [{"page": 1, "sentence": 1, "token": 7, "form": "hunter", "occurrence": 1, "pos": "n."}], "example_en": "The hunter patiently waited for his prey.", "example_zh": "獵人耐心等待他的獵物。"}, {"n": 13, "word": "joint", "pos": "n.", "zh": "接頭；關節", "marks": [{"page": 4, "sentence": 3, "token": 2, "form": "joint", "occurrence": 1, "pos": "n."}], "example_en": "There must be something wrong with his knee joint.", "example_zh": "他的膝關節肯定有什麼不對。"}, {"n": 14, "word": "magazine", "pos": "n.", "zh": "雜誌", "marks": [{"page": 1, "sentence": 2, "token": 3, "form": "magazine", "occurrence": 1, "pos": "n."}], "example_en": "She enjoyed reading fashion magazines to stay updated on the latest trends.", "example_zh": "她喜歡閱讀時尚雜誌，以瞭解最新的潮流趨勢。"}, {"n": 15, "word": "mix", "pos": "n.", "zh": "混合；混合料", "marks": [{"page": 5, "sentence": 3, "token": 1, "form": "mix", "occurrence": 1, "pos": "n."}], "example_en": "The DJ played a mix of popular songs at the party.", "example_zh": "DJ在聚會上播放了多首流行歌曲。"}, {"n": 16, "word": "object", "pos": "n.", "zh": "物件", "marks": [{"page": 5, "sentence": 1, "token": 2, "form": "object", "occurrence": 1, "pos": "n."}], "example_en": "The shiny object caught my attention as it glittered in the sunlight.", "example_zh": "那個閃亮的物體在陽光下閃耀，引起了我的注意。"}, {"n": 17, "word": "personality", "pos": "n.", "zh": "人格；品格", "marks": [{"page": 4, "sentence": 0, "token": 1, "form": "personality", "occurrence": 1, "pos": "n."}], "example_en": "His outgoing personality made him popular among his peers.", "example_zh": "他外向的性格使他在同齡人中很受歡迎。"}, {"n": 18, "word": "pride", "pos": "n.", "zh": "自豪", "marks": [{"page": 6, "sentence": 0, "token": 4, "form": "pride", "occurrence": 1, "pos": "n."}], "example_en": "He took great pride in his cultural heritage.", "example_zh": "他對自己的文化遺產感到非常自豪。"}, {"n": 19, "word": "rare", "pos": "adj.", "zh": "罕見的", "marks": [{"page": 4, "sentence": 1, "token": 11, "form": "rare", "occurrence": 1, "pos": "adj."}], "example_en": "The rare species of bird could only be found in that specific area.", "example_zh": "這種罕見的鳥類只能在特定區域找到。"}, {"n": 20, "word": "royal", "pos": "adj.", "zh": "皇家的", "marks": [{"page": 4, "sentence": 2, "token": 8, "form": "royal", "occurrence": 1, "pos": "adj."}], "example_en": "The royal couple arrived at the charity gala in a luxurious carriage.", "example_zh": "皇室夫婦乘坐豪華馬車出席了慈善晚宴。"}, {"n": 21, "word": "selfish", "pos": "adj.", "zh": "自私的", "marks": [{"page": 4, "sentence": 0, "token": 5, "form": "selfish", "occurrence": 1, "pos": "adj."}], "example_en": "Don't be selfish; share with your friends.", "example_zh": "不要自私，要和朋友分享。"}, {"n": 22, "word": "slipper", "pos": "n.", "zh": "拖鞋", "marks": [{"page": 4, "sentence": 2, "token": 4, "form": "slippers", "occurrence": 1, "pos": "n."}], "example_en": "He slipped on his comfortable slippers after a long day.", "example_zh": "漫長的一天後，他穿上舒適的拖鞋。"}, {"n": 23, "word": "state", "pos": "v.", "zh": "陳述", "marks": [{"page": 3, "sentence": 0, "token": 1, "form": "stated", "occurrence": 1, "pos": "v."}], "example_en": "Please state your position clearly in the introduction part.", "example_zh": "請在開頭引言部分就陳述清楚自己的立場。"}, {"n": 24, "word": "surface", "pos": "v.", "zh": "顯露；露面", "marks": [{"page": 3, "sentence": 1, "token": 5, "form": "surfaced", "occurrence": 1, "pos": "v."}], "example_en": "She carefully surfaced the wooden table to restore its shine and protect it from stains.", "example_zh": "她小心翼翼地給木桌打磨表面，使其恢復光澤並防止弄髒。"}, {"n": 25, "word": "title", "pos": "n.", "zh": "標題；頭銜", "marks": [{"page": 5, "sentence": 0, "token": 9, "form": "title", "occurrence": 1, "pos": "n."}], "example_en": "She won the title of the champion in the competition.", "example_zh": "她在比賽中獲得了冠軍的稱號。"}, {"n": 26, "word": "upset", "pos": "adj.", "zh": "心煩的；苦惱的", "marks": [{"page": 2, "sentence": 0, "token": 2, "form": "upset", "occurrence": 1, "pos": "adj."}], "example_en": "She was upset by the news of her friend's accident.", "example_zh": "聽到她朋友出事的訊息，她很傷心。"}, {"n": 27, "word": "wild", "pos": "adv.", "zh": "狂暴地；無控制地；胡亂地", "marks": [{"page": 5, "sentence": 2, "token": 7, "form": "wild", "occurrence": 1, "pos": "adv."}], "example_en": "He danced wild on the stage.", "example_zh": "他在舞台上狂舞。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 27,
+  "code": "L2U27",
+  "title_en": "One Road, One Library, My Own Promise",
+  "title_zh": "一條路、一座圖書館、我自己的承諾",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "I wanted to ride my bicycle alone to the town library on Saturday morning, but Mom wanted to track my phone the whole way.",
+      "zh": "我想獨自騎腳踏車去鎮上的圖書館，但媽媽想追蹤我的手機。"
+     },
+     {
+      "en": "\"You are fourteen,\" she said, \"not a hunter crossing the mountains alone.\"",
+      "zh": "「你才十四歲，」她說，「不是獨自翻山越嶺的獵人。」"
+     },
+     {
+      "en": "Dad read his magazine and pretended not to listen.",
+      "zh": "爸爸看著他的雜誌，假裝沒有在聽。"
+     },
+     {
+      "en": "The click of the door lock sounded like the end of the discussion.",
+      "zh": "門鎖的卡嗒聲，聽起來像這場討論的結束。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "I felt upset, because the rules felt like a double lock on my life.",
+      "zh": "我感到苦惱，因為這些規則感覺像我人生上的雙重鎖。"
+     },
+     {
+      "en": "In my cartoon, the hero escaped through a window and flew away on an aircraft made of cardboard.",
+      "zh": "在我的卡通裡，主角從窗戶逃出去，乘著紙板做的航空器飛走了。"
+     },
+     {
+      "en": "Real life, I knew, had a different ending, one where I still needed permission for almost everything.",
+      "zh": "我知道，現實生活有不同的結局。"
+     },
+     {
+      "en": "Following our argument, Mom and I sat down to talk like adults.",
+      "zh": "在我們爭吵之後，媽媽和我坐下來，像大人一樣談話。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "I stated my plan clearly: one road, one library, and home before dinner.",
+      "zh": "我清楚地陳述我的計畫：一條路、一座圖書館，晚餐前回家。"
+     },
+     {
+      "en": "Mom admitted her fear had surfaced because a cop had warned about fast scooters near the bridge.",
+      "zh": "媽媽承認她的恐懼浮現出來，是因為一位警察警告過橋邊機車騎得很快。"
+     },
+     {
+      "en": "We agreed on rules that would govern the trip without controlling every minute.",
+      "zh": "我們同意訂下管理這趟旅程的規則，但不控制每一分鐘。"
+     },
+     {
+      "en": "I would deliver a message when I arrived and another when I left.",
+      "zh": "我到達時會傳達一則訊息，離開時再傳一則。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "My personality is careful, not selfish, and Mom finally said she trusted that.",
+      "zh": "我的人格是謹慎的，不是自私的，媽媽終於說她信任這一點。"
+     },
+     {
+      "en": "I packed a blanket for the grass, a novel, and the rare feeling of freedom.",
+      "zh": "我打包了鋪在草地上的毯子、一本小說，和那份罕見的自由感。"
+     },
+     {
+      "en": "Grandma, wearing her favorite slippers, waved like a royal queen from the porch.",
+      "zh": "阿嬤穿著她最愛的拖鞋，像皇家女王一樣在門廊揮手。"
+     },
+     {
+      "en": "My knee joint ached a little on the hill, but the wind felt wonderful.",
+      "zh": "上坡時我的膝關節有點痛，但風吹起來很舒服。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "At the library, I chose a book with a title about explorers and read under a tree.",
+      "zh": "在圖書館，我選了一本標題關於探險家的書，在樹下閱讀。"
+     },
+     {
+      "en": "A strange object in the grass turned out to be a lost toy compass.",
+      "zh": "草地裡一個奇怪的物件，原來是一個遺失的玩具指南針。"
+     },
+     {
+      "en": "I did not let my imagination run wild; I checked the time and kept my promise.",
+      "zh": "我沒有讓想像力狂野地奔跑；我看了時間，守住了承諾。"
+     },
+     {
+      "en": "The mix of freedom and responsibility tasted better than either one alone.",
+      "zh": "自由和責任的混合，滋味比任何單獨一種都好。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "When I returned, Mom's pride was clear, even though she tried to hide her smile.",
+      "zh": "我回來時，媽媽的自豪很明顯，雖然她試著藏住微笑。"
+     },
+     {
+      "en": "We both learned that independence is not leaving your fate to chance.",
+      "zh": "我們都學到，獨立不是把命運交給運氣。"
+     },
+     {
+      "en": "It is trust, built step by step and tested in small journeys, until control slowly turns into confidence in each other.",
+      "zh": "它是一步一步建立的信任，直到控制慢慢變成對彼此的信心。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "aircraft",
+    "pos": "n.",
+    "zh": "航空器；飛機",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 14,
+      "form": "aircraft",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The aircraft took off smoothly, soaring through the sky towards its destination.",
+    "example_zh": "飛機平穩起飛，在空中翱翔向目的地飛去。"
+   },
+   {
+    "n": 2,
+    "word": "blanket",
+    "pos": "n.",
+    "zh": "毯子",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "blanket",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wrapped herself in a warm blanket to stay cozy.",
+    "example_zh": "她把自己裹在溫暖的毯子裡以保持舒適。"
+   },
+   {
+    "n": 3,
+    "word": "cartoon",
+    "pos": "n.",
+    "zh": "卡通",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "cartoon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He enjoys watching animated cartoon shows.",
+    "example_zh": "他喜歡看卡通。"
+   },
+   {
+    "n": 4,
+    "word": "click",
+    "pos": "n.",
+    "zh": "卡嗒聲",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "click",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He heard a click when he pressed the button.",
+    "example_zh": "當他按下按鈕時，他聽到喀噠一聲。"
+   },
+   {
+    "n": 5,
+    "word": "cop",
+    "pos": "n.",
+    "zh": "警察",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 8,
+      "form": "cop",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cop arrested the suspect for breaking and entering.",
+    "example_zh": "警察因為闖入行為逮捕了嫌疑人。"
+   },
+   {
+    "n": 6,
+    "word": "deliver",
+    "pos": "v.",
+    "zh": "遞送；發表；傳達",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 2,
+      "form": "deliver",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The courier will deliver the package to your doorstep.",
+    "example_zh": "快遞員會將包裹送到您家門口。"
+   },
+   {
+    "n": 7,
+    "word": "double",
+    "pos": "adj.",
+    "zh": "雙重的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "double",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She ordered a double espresso to give her an extra boost of energy.",
+    "example_zh": "她點了一份雙份濃縮咖啡來給她額外的能量。"
+   },
+   {
+    "n": 8,
+    "word": "ending",
+    "pos": "n.",
+    "zh": "結局",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "ending",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The book had a surprising ending that left readers in awe.",
+    "example_zh": "這本書有一個出人意料的結局，讓讀者驚嘆不已。"
+   },
+   {
+    "n": 9,
+    "word": "fate",
+    "pos": "n.",
+    "zh": "命運",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "fate",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wondered what fate had in store for her.",
+    "example_zh": "她想知道命運為她準備了什麼。"
+   },
+   {
+    "n": 10,
+    "word": "following",
+    "pos": "prep.",
+    "zh": "在……以後",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 0,
+      "form": "Following",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "He took charge of the family business following his father's death.",
+    "example_zh": "父親去世後，他接管了家族生意。"
+   },
+   {
+    "n": 11,
+    "word": "govern",
+    "pos": "v.",
+    "zh": "統治；管理",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 6,
+      "form": "govern",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The government works to govern and manage the country.",
+    "example_zh": "政府致力於治理和管理國家。"
+   },
+   {
+    "n": 12,
+    "word": "hunter",
+    "pos": "n.",
+    "zh": "獵人",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "hunter",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hunter patiently waited for his prey.",
+    "example_zh": "獵人耐心等待他的獵物。"
+   },
+   {
+    "n": 13,
+    "word": "joint",
+    "pos": "n.",
+    "zh": "接頭；關節",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "joint",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There must be something wrong with his knee joint.",
+    "example_zh": "他的膝關節肯定有什麼不對。"
+   },
+   {
+    "n": 14,
+    "word": "magazine",
+    "pos": "n.",
+    "zh": "雜誌",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "magazine",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She enjoyed reading fashion magazines to stay updated on the latest trends.",
+    "example_zh": "她喜歡閱讀時尚雜誌，以瞭解最新的潮流趨勢。"
+   },
+   {
+    "n": 15,
+    "word": "mix",
+    "pos": "n.",
+    "zh": "混合；混合料",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 1,
+      "form": "mix",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The DJ played a mix of popular songs at the party.",
+    "example_zh": "DJ在聚會上播放了多首流行歌曲。"
+   },
+   {
+    "n": 16,
+    "word": "object",
+    "pos": "n.",
+    "zh": "物件",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 2,
+      "form": "object",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The shiny object caught my attention as it glittered in the sunlight.",
+    "example_zh": "那個閃亮的物體在陽光下閃耀，引起了我的注意。"
+   },
+   {
+    "n": 17,
+    "word": "personality",
+    "pos": "n.",
+    "zh": "人格；品格",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 1,
+      "form": "personality",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His outgoing personality made him popular among his peers.",
+    "example_zh": "他外向的性格使他在同齡人中很受歡迎。"
+   },
+   {
+    "n": 18,
+    "word": "pride",
+    "pos": "n.",
+    "zh": "自豪",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 4,
+      "form": "pride",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took great pride in his cultural heritage.",
+    "example_zh": "他對自己的文化遺產感到非常自豪。"
+   },
+   {
+    "n": 19,
+    "word": "rare",
+    "pos": "adj.",
+    "zh": "罕見的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 11,
+      "form": "rare",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The rare species of bird could only be found in that specific area.",
+    "example_zh": "這種罕見的鳥類只能在特定區域找到。"
+   },
+   {
+    "n": 20,
+    "word": "royal",
+    "pos": "adj.",
+    "zh": "皇家的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "royal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The royal couple arrived at the charity gala in a luxurious carriage.",
+    "example_zh": "皇室夫婦乘坐豪華馬車出席了慈善晚宴。"
+   },
+   {
+    "n": 21,
+    "word": "selfish",
+    "pos": "adj.",
+    "zh": "自私的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 5,
+      "form": "selfish",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Don't be selfish; share with your friends.",
+    "example_zh": "不要自私，要和朋友分享。"
+   },
+   {
+    "n": 22,
+    "word": "slipper",
+    "pos": "n.",
+    "zh": "拖鞋",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "slippers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He slipped on his comfortable slippers after a long day.",
+    "example_zh": "漫長的一天後，他穿上舒適的拖鞋。"
+   },
+   {
+    "n": 23,
+    "word": "state",
+    "pos": "v.",
+    "zh": "陳述",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 1,
+      "form": "stated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please state your position clearly in the introduction part.",
+    "example_zh": "請在開頭引言部分就陳述清楚自己的立場。"
+   },
+   {
+    "n": 24,
+    "word": "surface",
+    "pos": "v.",
+    "zh": "顯露；露面",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "surfaced",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The submarine surfaced after a long dive.",
+    "example_zh": "潛水艇長時間潛航後浮出水面。"
+   },
+   {
+    "n": 25,
+    "word": "title",
+    "pos": "n.",
+    "zh": "標題；頭銜",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 9,
+      "form": "title",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She won the title of the champion in the competition.",
+    "example_zh": "她在比賽中獲得了冠軍的稱號。"
+   },
+   {
+    "n": 26,
+    "word": "upset",
+    "pos": "adj.",
+    "zh": "心煩的；苦惱的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "upset",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was upset by the news of her friend's accident.",
+    "example_zh": "聽到她朋友出事的訊息，她很傷心。"
+   },
+   {
+    "n": 27,
+    "word": "wild",
+    "pos": "adv.",
+    "zh": "狂暴地；無控制地；胡亂地",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 7,
+      "form": "wild",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The horse ran wild across the field.",
+    "example_zh": "馬在田野裡無控制地狂奔。"
+   }
+  ]
+ }
+}

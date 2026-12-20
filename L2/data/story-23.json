@@ -1,1 +1,696 @@
-{"all_story_titles": ["The Teapot and the Phone Screen", "Two Homes, One Road", "The Puppet Theatre by the Port", "The Long Table of Harvest", "Four Seasons on Our Street", "When the Sidewalk Opened", "The Fair on Our Street", "Smoke, Yams, and New Neighbors", "The New Resident on the Fifth Floor", "The Zoo Team", "One Bag of Garlic", "The Gathering at the Old House", "Everyone on Stage", "After the Typhoon", "The River Beyond the Bridge", "The Honest Result", "The Little Hotel by the Metro", "The Alley Garden We Saved Together", "Many Hands on the Mountain Trail", "The Dolphin on the Morning Sand", "How Our Town Rose Again", "The Station Clerk Who Started Moving", "Second Place, First in Respect", "The Girl Who Heard Broken Things", "My Blue Shoes", "Grandma's Flowers, Our New Bags", "One Road, One Library, My Own Promise", "Taste First, Hurry Later", "Toast Before the First Match", "The Dryer That Listened to the Wind", "The Captain Who Listened First", "Live from the Forest Trail", "The Rules Nobody Wrote Down", "Two Summers, One Choice", "Under the Flat Mountain", "Everyone's Playground", "The Week Mom Traveled", "Plan B at the School Fair", "The Wolf in My Drawing", "A Wider World in Tainan", "Three Minutes We Practiced For", "Ask Before You Share", "Courage on the Same Page", "Many Tables, One Courtyard", "The Forum by the River", "Confucius in Our Classroom", "The Dare I Did Not Take", "Guests Who Became Friends", "Tents, Trust, and Bamboo Shoots", "Before the Typhoon Comes"], "book": {"format": "English + Traditional Chinese translation (toggle) + English read-aloud", "title_en": "iVocab Reader Level 2", "title_zh": "初二英文繪本", "total_stories": 50}, "story": {"unit": 23, "code": "L2U23", "title_en": "Second Place, First in Respect", "title_zh": "第二名，尊重第一", "pages": [{"page": 1, "sentences": [{"en": "Our school relay team reached the final of the junior division with only a tiny lead in points.", "zh": "我們學校接力隊以微小的積分領先，進入了少年組的決賽。"}, {"en": "I was the lone runner who had never won a medal, and my hands shook at the start.", "zh": "我是唯一從未贏過獎牌的跑者，站在起跑線時雙手發抖。"}, {"en": "Coach Lin, who was recovering from cancer, told us to respect every runner on the track.", "zh": "正在從癌症中康復的林教練告訴我們，要尊重跑道上的每一位跑者。"}, {"en": "\"Your role is not only to run fast,\" she said, \"but to run honestly.\"", "zh": "「你們的角色不只是跑得快，」她說，「還要跑得誠實。」"}]}, {"page": 2, "sentences": [{"en": "The press from the local newspaper photographed our select team beside the school gate.", "zh": "在地報紙的新聞記者在校門旁為我們這支精選隊伍拍照。"}, {"en": "A minor like me needed a parent's signature, so Mom signed the form at the school fair booth that morning.", "zh": "像我這樣的未成年者需要家長簽名，所以媽媽那天早上在學校博覽會攤位簽了表格。"}, {"en": "Dark clouds gathered, and rain began to fog my glasses.", "zh": "烏雲聚集，雨水開始使我的眼鏡起霧。"}, {"en": "I put on a raincoat and tried to avoid the puddles near the warm-up area.", "zh": "我穿上雨衣，試著避開熱身區附近的水窪。"}]}, {"page": 3, "sentences": [{"en": "My teammate Kai jammed his finger catching a ball, and the nurse gave him first aid.", "zh": "我的隊友阿凱接球時夾傷了手指，護理師給了他急救幫助。"}, {"en": "The degree of pain was small, but he could not grip the baton safely.", "zh": "疼痛的程度不大，但他無法安全地握住接力棒。"}, {"en": "\"Unless you feel truly ready, do not run,\" Coach Lin said.", "zh": "「除非你覺得真的準備好了，否則不要跑，」林教練說。"}, {"en": "Kai chose to cheer instead, and nobody put the blame on him.", "zh": "阿凱選擇在旁邊加油，沒有人把責備放在他身上。"}]}, {"page": 4, "sentences": [{"en": "During the race, my calf muscle contracted suddenly, and I nearly fell.", "zh": "比賽中，我的小腿肌肉突然收縮，差點跌倒。"}, {"en": "I stamped my foot in frustration, then remembered Coach's words and kept going.", "zh": "我沮喪地頓足，然後想起教練的話，繼續跑下去。"}, {"en": "The other team's runner slowed beside me and asked if I was all right.", "zh": "另一隊的跑者在我身旁放慢速度，問我還好嗎。"}, {"en": "I supposed he wanted to win as much as I did, yet he still showed kindness.", "zh": "我猜想他和我一樣想贏，但他仍然表現出善意。"}]}, {"page": 5, "sentences": [{"en": "Our last runner crossed the line second, behind the team that took the gold medal.", "zh": "我們的最後一棒第二個衝過終點，落後拿下金牌的隊伍。"}, {"en": "The stands were almost empty by then, but our class cheered as if we had won.", "zh": "那時看台幾乎是空的，但我們班歡呼得好像我們贏了一樣。"}, {"en": "Coach called the race a classic, not because it was perfect, but because everyone had run with heart.", "zh": "教練說這場比賽是經典之作，不是因為它完美，而是因為每個人都用心在跑。"}, {"en": "A novel idea came to us: invite the winning team to train with us next month.", "zh": "我們想到一個新奇的主意：邀請獲勝隊伍下個月和我們一起訓練。"}]}, {"page": 6, "sentences": [{"en": "They accepted, and we shared oranges beside the slide on the playground.", "zh": "他們接受了，我們在遊樂場溜滑梯旁分享橘子。"}, {"en": "The humble winner said our injured teammate had shown real courage by stepping aside.", "zh": "謙恭的獲勝者說，我們受傷的隊友退下來，展現了真正的勇氣。"}, {"en": "We lost the medal, but as a whole, our team had won something better: respect for ourselves and for our rivals.", "zh": "我們輸了獎牌，但就整體而言，我們隊贏得了更好的東西：對自己和對手的尊重。"}]}], "vocabulary": [{"n": 1, "word": "aid", "pos": "n.", "zh": "幫助；助手；助聽器", "marks": [{"page": 3, "sentence": 0, "token": 15, "form": "aid", "occurrence": 1, "pos": "n."}], "example_en": "The first aid kit is essential for emergencies.", "example_zh": "急救箱對於緊急情況至關重要。"}, {"n": 2, "word": "avoid", "pos": "v.", "zh": "避免", "marks": [{"page": 2, "sentence": 3, "token": 8, "form": "avoid", "occurrence": 1, "pos": "v."}], "example_en": "She tried to avoid conflict by staying calm.", "example_zh": "她試圖透過保持冷靜來避免衝突。"}, {"n": 3, "word": "blame", "pos": "n.", "zh": "責備；指責；責任", "marks": [{"page": 3, "sentence": 3, "token": 9, "form": "blame", "occurrence": 1, "pos": "n."}], "example_en": "He tried to shift the blame onto someone else.", "example_zh": "他試圖將責任推到別人身上。"}, {"n": 4, "word": "cancer", "pos": "n.", "zh": "癌症", "marks": [{"page": 1, "sentence": 2, "token": 6, "form": "cancer", "occurrence": 1, "pos": "n."}], "example_en": "The diagnosis revealed that he had cancer.", "example_zh": "診斷結果顯示他得了癌症。"}, {"n": 5, "word": "classic", "pos": "n.", "zh": "古典著作；經典", "marks": [{"page": 5, "sentence": 2, "token": 5, "form": "classic", "occurrence": 1, "pos": "n."}], "example_en": "His new novel is considered a modern classic.", "example_zh": "他的新小說被認為是現代經典。"}, {"n": 6, "word": "contract", "pos": "v.", "zh": "締結；訂契約；承包；收縮", "marks": [{"page": 4, "sentence": 0, "token": 6, "form": "contracted", "occurrence": 1, "pos": "v."}], "example_en": "They plan to contract a professional designer to create the company's new logo.", "example_zh": "他們計畫委託專業設計師設計公司的新標誌。"}, {"n": 7, "word": "degree", "pos": "n.", "zh": "程度；學位", "marks": [{"page": 3, "sentence": 1, "token": 1, "form": "degree", "occurrence": 1, "pos": "n."}], "example_en": "She earned a degree in computer science.", "example_zh": "她獲得了電腦科學學位。"}, {"n": 8, "word": "division", "pos": "n.", "zh": "區域；部分；除法；分歧", "marks": [{"page": 1, "sentence": 0, "token": 10, "form": "division", "occurrence": 1, "pos": "n."}], "example_en": "Division is a mathematical operation that involves splitting numbers.", "example_zh": "除法是一種涉及拆分數字的數學運算。"}, {"n": 9, "word": "empty", "pos": "adj.", "zh": "空的", "marks": [{"page": 5, "sentence": 1, "token": 4, "form": "empty", "occurrence": 1, "pos": "adj."}], "example_en": "The empty room echoed with every step.", "example_zh": "空蕩蕩的房間隨著腳步聲迴盪。"}, {"n": 10, "word": "fair", "pos": "n.", "zh": "商品展覽會；博覽會", "marks": [{"page": 2, "sentence": 1, "token": 16, "form": "fair", "occurrence": 1, "pos": "n."}], "example_en": "He is going to the job fair tomorrow.", "example_zh": "他明天要去就業博覽會。"}, {"n": 11, "word": "fog", "pos": "v.", "zh": "以霧籠罩；使困惑；使模糊", "marks": [{"page": 2, "sentence": 2, "token": 7, "form": "fog", "occurrence": 1, "pos": "v."}], "example_en": "The government tries to fog the real issues.", "example_zh": "政府試圖模糊真正的問題。"}, {"n": 12, "word": "gold", "pos": "adj.", "zh": "金製的", "marks": [{"page": 5, "sentence": 0, "token": 13, "form": "gold", "occurrence": 1, "pos": "adj."}], "example_en": "The Olympic gold medalist ran faster than anyone else.", "example_zh": "奧運會的金牌得主跑得比任何人都快。"}, {"n": 13, "word": "humble", "pos": "adj.", "zh": "謙恭的；微賤的", "marks": [{"page": 6, "sentence": 1, "token": 1, "form": "humble", "occurrence": 1, "pos": "adj."}], "example_en": "Despite his success, he remained humble and down-to-earth.", "example_zh": "儘管取得了成功，他保持謙遜和踏實。"}, {"n": 14, "word": "jam", "pos": "v.", "zh": "擠；夾傷", "marks": [{"page": 3, "sentence": 0, "token": 3, "form": "jammed", "occurrence": 1, "pos": "v."}], "example_en": "The traffic jammed up the highway, causing delays for commuters.", "example_zh": "高速公路上交通壅塞，導致通勤者延誤。"}, {"n": 15, "word": "lone", "pos": "adj.", "zh": "孤單的；無伴的", "marks": [{"page": 1, "sentence": 1, "token": 3, "form": "lone", "occurrence": 1, "pos": "adj."}], "example_en": "He is like a lone star in the sky.", "example_zh": "他就像天空中一顆孤獨的星星。"}, {"n": 16, "word": "minor", "pos": "n.", "zh": "未成年者；輔系", "marks": [{"page": 2, "sentence": 1, "token": 1, "form": "minor", "occurrence": 1, "pos": "n."}], "example_en": "The teenager is considered a minor and is not yet of legal age.", "example_zh": "這名少年被視為未成年人，尚未達到法定年齡。"}, {"n": 17, "word": "novel", "pos": "adj.", "zh": "新的；新奇的", "marks": [{"page": 5, "sentence": 3, "token": 1, "form": "novel", "occurrence": 1, "pos": "adj."}], "example_en": "This disease is caused by a novel virus closely related to the one that causes AIDS.", "example_zh": "這種疾病是由一種與導致愛滋病的病毒密切相關的新型病毒引起的。"}, {"n": 18, "word": "perfect", "pos": "adj.", "zh": "完美的", "marks": [{"page": 5, "sentence": 2, "token": 10, "form": "perfect", "occurrence": 1, "pos": "adj."}], "example_en": "She made a perfect score on the exam, answering all the questions correctly.", "example_zh": "她在考試中取得了滿分，正確回答了所有問題。"}, {"n": 19, "word": "press", "pos": "n.", "zh": "新聞輿論", "marks": [{"page": 2, "sentence": 0, "token": 1, "form": "press", "occurrence": 1, "pos": "n."}], "example_en": "The event was reported in the press and on TV.", "example_zh": "這件事已經在報紙雜誌和電視上報導了。"}, {"n": 20, "word": "raincoat", "pos": "n.", "zh": "雨衣", "marks": [{"page": 2, "sentence": 3, "token": 4, "form": "raincoat", "occurrence": 1, "pos": "n."}], "example_en": "Wear a raincoat when it rains.", "example_zh": "下雨時要穿雨衣。"}, {"n": 21, "word": "role", "pos": "n.", "zh": "角色", "marks": [{"page": 1, "sentence": 3, "token": 1, "form": "role", "occurrence": 1, "pos": "n."}], "example_en": "She played a crucial role in the success of the project.", "example_zh": "她對專案的成功起到了至關重要的作用。"}, {"n": 22, "word": "select", "pos": "adj.", "zh": "精選的；卓越的", "marks": [{"page": 2, "sentence": 0, "token": 8, "form": "select", "occurrence": 1, "pos": "adj."}], "example_en": "Only a select few were invited to his wedding.", "example_zh": "他的婚禮只邀請了少數至親好友。"}, {"n": 23, "word": "slide", "pos": "n.", "zh": "溜滑梯；土崩", "marks": [{"page": 6, "sentence": 0, "token": 8, "form": "slide", "occurrence": 1, "pos": "n."}], "example_en": "The children had fun going down the slide in the playground.", "example_zh": "孩子們在操場上溜溜滑梯玩得很開心。"}, {"n": 24, "word": "stamp", "pos": "v.", "zh": "頓足；蓋印", "marks": [{"page": 4, "sentence": 1, "token": 1, "form": "stamped", "occurrence": 1, "pos": "v."}], "example_en": "The officer stamped the date on the passport.", "example_zh": "官員在護照上加蓋日期。"}, {"n": 25, "word": "suppose", "pos": "v.", "zh": "猜想；以為；假定", "marks": [{"page": 4, "sentence": 3, "token": 1, "form": "supposed", "occurrence": 1, "pos": "v."}], "example_en": "Let's suppose that the plan doesn't work and consider other options.", "example_zh": "我們先假設計畫行不通，再考慮其他選擇。"}, {"n": 26, "word": "tiny", "pos": "adj.", "zh": "微小的", "marks": [{"page": 1, "sentence": 0, "token": 14, "form": "tiny", "occurrence": 1, "pos": "adj."}], "example_en": "The tiny kitten was so small that it could fit in the palm of your hand.", "example_zh": "小貓咪非常小，可以放在手掌上。"}, {"n": 27, "word": "unless", "pos": "conj.", "zh": "如果不；除非", "marks": [{"page": 3, "sentence": 2, "token": 0, "form": "Unless", "occurrence": 1, "pos": "conj."}], "example_en": "We won't succeed unless we work together.", "example_zh": "除非我們共同努力，否則我們不會成功。"}, {"n": 28, "word": "whole", "pos": "n.", "zh": "全部；全體；整體", "marks": [{"page": 6, "sentence": 2, "token": 7, "form": "whole", "occurrence": 1, "pos": "n."}], "example_en": "On the whole, I agree with this idea.", "example_zh": "整體來說，我贊同這個想法。"}]}}
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 23,
+  "code": "L2U23",
+  "title_en": "Second Place, First in Respect",
+  "title_zh": "第二名，尊重第一",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Our school relay team reached the final of the junior division with only a tiny lead in points.",
+      "zh": "我們學校接力隊以微小的積分領先，進入了少年組的決賽。"
+     },
+     {
+      "en": "I was the lone runner who had never won a medal, and my hands shook at the start.",
+      "zh": "我是唯一從未贏過獎牌的跑者，站在起跑線時雙手發抖。"
+     },
+     {
+      "en": "Coach Lin, who was recovering from cancer, told us to respect every runner on the track.",
+      "zh": "正在從癌症中康復的林教練告訴我們，要尊重跑道上的每一位跑者。"
+     },
+     {
+      "en": "\"Your role is not only to run fast,\" she said, \"but to run honestly.\"",
+      "zh": "「你們的角色不只是跑得快，」她說，「還要跑得誠實。」"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The press from the local newspaper photographed our select team beside the school gate.",
+      "zh": "在地報紙的新聞記者在校門旁為我們這支精選隊伍拍照。"
+     },
+     {
+      "en": "A minor like me needed a parent's signature, so Mom signed the form at the school fair booth that morning.",
+      "zh": "像我這樣的未成年者需要家長簽名，所以媽媽那天早上在學校博覽會攤位簽了表格。"
+     },
+     {
+      "en": "Dark clouds gathered, and rain began to fog my glasses.",
+      "zh": "烏雲聚集，雨水開始使我的眼鏡起霧。"
+     },
+     {
+      "en": "I put on a raincoat and tried to avoid the puddles near the warm-up area.",
+      "zh": "我穿上雨衣，試著避開熱身區附近的水窪。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "My teammate Kai jammed his finger catching a ball, and the nurse gave him first aid.",
+      "zh": "我的隊友阿凱接球時夾傷了手指，護理師給了他急救幫助。"
+     },
+     {
+      "en": "The degree of pain was small, but he could not grip the baton safely.",
+      "zh": "疼痛的程度不大，但他無法安全地握住接力棒。"
+     },
+     {
+      "en": "\"Unless you feel truly ready, do not run,\" Coach Lin said.",
+      "zh": "「除非你覺得真的準備好了，否則不要跑，」林教練說。"
+     },
+     {
+      "en": "Kai chose to cheer instead, and nobody put the blame on him.",
+      "zh": "阿凱選擇在旁邊加油，沒有人把責備放在他身上。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "During the race, my calf muscle contracted suddenly, and I nearly fell.",
+      "zh": "比賽中，我的小腿肌肉突然收縮，差點跌倒。"
+     },
+     {
+      "en": "I stamped my foot in frustration, then remembered Coach's words and kept going.",
+      "zh": "我沮喪地頓足，然後想起教練的話，繼續跑下去。"
+     },
+     {
+      "en": "The other team's runner slowed beside me and asked if I was all right.",
+      "zh": "另一隊的跑者在我身旁放慢速度，問我還好嗎。"
+     },
+     {
+      "en": "I supposed he wanted to win as much as I did, yet he still showed kindness.",
+      "zh": "我猜想他和我一樣想贏，但他仍然表現出善意。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Our last runner crossed the line second, behind the team that took the gold medal.",
+      "zh": "我們的最後一棒第二個衝過終點，落後拿下金牌的隊伍。"
+     },
+     {
+      "en": "The stands were almost empty by then, but our class cheered as if we had won.",
+      "zh": "那時看台幾乎是空的，但我們班歡呼得好像我們贏了一樣。"
+     },
+     {
+      "en": "Coach called the race a classic, not because it was perfect, but because everyone had run with heart.",
+      "zh": "教練說這場比賽是經典之作，不是因為它完美，而是因為每個人都用心在跑。"
+     },
+     {
+      "en": "A novel idea came to us: invite the winning team to train with us next month.",
+      "zh": "我們想到一個新奇的主意：邀請獲勝隊伍下個月和我們一起訓練。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "They accepted, and we shared oranges beside the slide on the playground.",
+      "zh": "他們接受了，我們在遊樂場溜滑梯旁分享橘子。"
+     },
+     {
+      "en": "The humble winner said our injured teammate had shown real courage by stepping aside.",
+      "zh": "謙恭的獲勝者說，我們受傷的隊友退下來，展現了真正的勇氣。"
+     },
+     {
+      "en": "We lost the medal, but as a whole, our team had won something better: respect for ourselves and for our rivals.",
+      "zh": "我們輸了獎牌，但就整體而言，我們隊贏得了更好的東西：對自己和對手的尊重。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "aid",
+    "pos": "n.",
+    "zh": "幫助；助手；助聽器",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 15,
+      "form": "aid",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The first aid kit is essential for emergencies.",
+    "example_zh": "急救箱對於緊急情況至關重要。"
+   },
+   {
+    "n": 2,
+    "word": "avoid",
+    "pos": "v.",
+    "zh": "避免",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 8,
+      "form": "avoid",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She tried to avoid conflict by staying calm.",
+    "example_zh": "她試圖透過保持冷靜來避免衝突。"
+   },
+   {
+    "n": 3,
+    "word": "blame",
+    "pos": "n.",
+    "zh": "責備；指責；責任",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 9,
+      "form": "blame",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He tried to shift the blame onto someone else.",
+    "example_zh": "他試圖將責任推到別人身上。"
+   },
+   {
+    "n": 4,
+    "word": "cancer",
+    "pos": "n.",
+    "zh": "癌症",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 6,
+      "form": "cancer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The diagnosis revealed that he had cancer.",
+    "example_zh": "診斷結果顯示他得了癌症。"
+   },
+   {
+    "n": 5,
+    "word": "classic",
+    "pos": "n.",
+    "zh": "古典著作；經典",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "classic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His new novel is considered a modern classic.",
+    "example_zh": "他的新小說被認為是現代經典。"
+   },
+   {
+    "n": 6,
+    "word": "contract",
+    "pos": "v.",
+    "zh": "締結；訂契約；承包；收縮",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 6,
+      "form": "contracted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They plan to contract a professional designer to create the company's new logo.",
+    "example_zh": "他們計畫委託專業設計師設計公司的新標誌。"
+   },
+   {
+    "n": 7,
+    "word": "degree",
+    "pos": "n.",
+    "zh": "程度；學位",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 1,
+      "form": "degree",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She earned a degree in computer science.",
+    "example_zh": "她獲得了電腦科學學位。"
+   },
+   {
+    "n": 8,
+    "word": "division",
+    "pos": "n.",
+    "zh": "區域；部分；除法；分歧",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "division",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Division is a mathematical operation that involves splitting numbers.",
+    "example_zh": "除法是一種涉及拆分數字的數學運算。"
+   },
+   {
+    "n": 9,
+    "word": "empty",
+    "pos": "adj.",
+    "zh": "空的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 4,
+      "form": "empty",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The empty room echoed with every step.",
+    "example_zh": "空蕩蕩的房間隨著腳步聲迴盪。"
+   },
+   {
+    "n": 10,
+    "word": "fair",
+    "pos": "n.",
+    "zh": "商品展覽會；博覽會",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 16,
+      "form": "fair",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He is going to the job fair tomorrow.",
+    "example_zh": "他明天要去就業博覽會。"
+   },
+   {
+    "n": 11,
+    "word": "fog",
+    "pos": "v.",
+    "zh": "以霧籠罩；使困惑；使模糊",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "fog",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The government tries to fog the real issues.",
+    "example_zh": "政府試圖模糊真正的問題。"
+   },
+   {
+    "n": 12,
+    "word": "gold",
+    "pos": "adj.",
+    "zh": "金製的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 13,
+      "form": "gold",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She wore a gold watch.",
+    "example_zh": "她戴著金錶。"
+   },
+   {
+    "n": 13,
+    "word": "humble",
+    "pos": "adj.",
+    "zh": "謙恭的；微賤的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 1,
+      "form": "humble",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Despite his success, he remained humble and down-to-earth.",
+    "example_zh": "儘管取得了成功，他保持謙遜和踏實。"
+   },
+   {
+    "n": 14,
+    "word": "jam",
+    "pos": "v.",
+    "zh": "擠；夾傷",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 3,
+      "form": "jammed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The traffic jammed up the highway, causing delays for commuters.",
+    "example_zh": "高速公路上交通壅塞，導致通勤者延誤。"
+   },
+   {
+    "n": 15,
+    "word": "lone",
+    "pos": "adj.",
+    "zh": "孤單的；無伴的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "lone",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is like a lone star in the sky.",
+    "example_zh": "他就像天空中一顆孤獨的星星。"
+   },
+   {
+    "n": 16,
+    "word": "minor",
+    "pos": "n.",
+    "zh": "未成年者；輔系",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "minor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teenager is considered a minor and is not yet of legal age.",
+    "example_zh": "這名少年被視為未成年人，尚未達到法定年齡。"
+   },
+   {
+    "n": 17,
+    "word": "novel",
+    "pos": "adj.",
+    "zh": "新的；新奇的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 1,
+      "form": "novel",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "This disease is caused by a novel virus closely related to the one that causes AIDS.",
+    "example_zh": "這種疾病是由一種與導致愛滋病的病毒密切相關的新型病毒引起的。"
+   },
+   {
+    "n": 18,
+    "word": "perfect",
+    "pos": "adj.",
+    "zh": "完美的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 10,
+      "form": "perfect",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She made a perfect score on the exam, answering all the questions correctly.",
+    "example_zh": "她在考試中取得了滿分，正確回答了所有問題。"
+   },
+   {
+    "n": 19,
+    "word": "press",
+    "pos": "n.",
+    "zh": "新聞輿論",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 1,
+      "form": "press",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The event was reported in the press and on TV.",
+    "example_zh": "這件事已經在報紙雜誌和電視上報導了。"
+   },
+   {
+    "n": 20,
+    "word": "raincoat",
+    "pos": "n.",
+    "zh": "雨衣",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "raincoat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Wear a raincoat when it rains.",
+    "example_zh": "下雨時要穿雨衣。"
+   },
+   {
+    "n": 21,
+    "word": "role",
+    "pos": "n.",
+    "zh": "角色",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "role",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She played a crucial role in the success of the project.",
+    "example_zh": "她對專案的成功起到了至關重要的作用。"
+   },
+   {
+    "n": 22,
+    "word": "select",
+    "pos": "adj.",
+    "zh": "精選的；卓越的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "select",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Only a select few were invited to his wedding.",
+    "example_zh": "他的婚禮只邀請了少數至親好友。"
+   },
+   {
+    "n": 23,
+    "word": "slide",
+    "pos": "n.",
+    "zh": "溜滑梯；土崩",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 8,
+      "form": "slide",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The children had fun going down the slide in the playground.",
+    "example_zh": "孩子們在操場上溜溜滑梯玩得很開心。"
+   },
+   {
+    "n": 24,
+    "word": "stamp",
+    "pos": "v.",
+    "zh": "頓足；蓋印",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "stamped",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The officer stamped the date on the passport.",
+    "example_zh": "官員在護照上加蓋日期。"
+   },
+   {
+    "n": 25,
+    "word": "suppose",
+    "pos": "v.",
+    "zh": "猜想；以為；假定",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 1,
+      "form": "supposed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Let's suppose that the plan doesn't work and consider other options.",
+    "example_zh": "我們先假設計畫行不通，再考慮其他選擇。"
+   },
+   {
+    "n": 26,
+    "word": "tiny",
+    "pos": "adj.",
+    "zh": "微小的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 14,
+      "form": "tiny",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The tiny kitten was so small that it could fit in the palm of your hand.",
+    "example_zh": "小貓咪非常小，可以放在手掌上。"
+   },
+   {
+    "n": 27,
+    "word": "unless",
+    "pos": "conj.",
+    "zh": "如果不；除非",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 0,
+      "form": "Unless",
+      "occurrence": 1,
+      "pos": "conj."
+     }
+    ],
+    "example_en": "We won't succeed unless we work together.",
+    "example_zh": "除非我們共同努力，否則我們不會成功。"
+   },
+   {
+    "n": 28,
+    "word": "whole",
+    "pos": "n.",
+    "zh": "全部；全體；整體",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 7,
+      "form": "whole",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "On the whole, I agree with this idea.",
+    "example_zh": "整體來說，我贊同這個想法。"
+   }
+  ]
+ }
+}
