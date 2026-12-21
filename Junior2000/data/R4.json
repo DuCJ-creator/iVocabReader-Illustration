@@ -1,0 +1,4230 @@
+{
+ "id": "R4",
+ "book": "I",
+ "section": "I",
+ "units": "U16-U20",
+ "unit_ids": [
+  "U16",
+  "U17",
+  "U18",
+  "U19",
+  "U20"
+ ],
+ "title_en": "From a Seed to Our Lunch",
+ "title_zh": "從一顆種子到我們的午餐",
+ "concept_en": "Food, Nutrition & Photosynthesis",
+ "concept_zh": "食物、營養與光合作用",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "On Monday in spring, in the morning, Teacher Chen carried a box into the classroom.",
+     "zh": "在春天的一個星期一早晨，陳老師抱著一個小盒子走進教室。"
+    },
+    {
+     "en": "\"Hi, everyone,\" she said, and the class gave her their full attention.",
+     "zh": "「嗨，大家好，」她說，全班立刻專心看著她。"
+    },
+    {
+     "en": "Inside were nine paper cups for our class of eighteen in pairs, bean seeds, and a card from a cartoon showing a flower; Teacher Chen asked what it needed to grow.",
+     "zh": "裡面有九個紙杯，給我們十八人兩人一組用，還有豆子種子和一張畫著花的卡通卡片；陳老師問它需要什麼才能生長。"
+    },
+    {
+     "en": "Yu-ting agreed with Kai: dry seeds looked too plain to become food.",
+     "zh": "郁婷同意小凱的看法：乾的種子看起來太平凡了，不像能變成食物。"
+    },
+    {
+     "en": "\"Someone once told me sunlight helps plants make food, and food in almost each meal begins with that work,\" Teacher Chen said.",
+     "zh": "「曾經有人告訴我，陽光幫助植物製造食物，幾乎每一餐的食物都從那份工作開始。」陳老師說。"
+    },
+    {
+     "en": "In pairs, students would plant seeds in cups, set them in the downstairs garden, stick labels on with paste, then move seedlings to soil under the window and tie strings for them to climb.",
+     "zh": "學生兩人一組，把種子栽種在杯子裡，放在樓下的花園，用漿糊貼上標籤，然後把幼苗移到窗下的土壤裡，並綁上繩子讓它們攀爬。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Before going out, Teacher Chen held a mirror herself to bounce a patch of sunlight onto the wall, showing that light travels in a straight line; outside, we checked where sunlight actually fell in the garden before placing the cups, and she warned us never to look at the sun or shine it in eyes.",
+     "zh": "出去之前，陳老師親自拿著一面鏡子，把一小片陽光反射到牆上，顯示光是直線前進的；到了外面，我們先檢查陽光實際落在花園的哪裡，再放杯子，她也警告我們絕不要直視太陽或把光照進眼睛。"
+    },
+    {
+     "en": "A green leaf uses light from the sun, water, and carbon dioxide to make glucose, a sugar, releasing oxygen.",
+     "zh": "一片綠葉利用陽光、水和二氧化碳製造葡萄糖，一種糖，並釋放氧氣。"
+    },
+    {
+     "en": "\"The root takes in water and minerals below the soil surface, the stem carries them up, and leaves make food,\" she added.",
+     "zh": "「根在土壤表面下吸收水和礦物質，莖把它們往上送，葉子製造食物。」她補充說。"
+    },
+    {
+     "en": "Yu-ting wrote everything in her notebook, even Kai's joke about hungry leaves.",
+     "zh": "郁婷把每件事情都寫進筆記本，連小凱說的「葉子肚子餓」的笑話也寫了下來。"
+    },
+    {
+     "en": "When thunder rolled over the school that afternoon, she worried rain would wash the cups away. Kai moved the cups under the eaves until the rain eased.",
+     "zh": "那天下午，雷聲滾過學校上空，她擔心雨水會把紙杯沖走。小凱把紙杯移到屋簷下，直到雨勢緩和。"
+    },
+    {
+     "en": "\"Do not quit on the first day,\" Kai said. \"Seeds need time, water, and care.\"",
+     "zh": "「第一天不要放棄，」小凱說，「種子需要時間、水和照顧。」"
+    },
+    {
+     "en": "By Friday shoots had pushed through soil in eight of nine cups; the ninth sprouted a week later, so we kept watering it and waited.",
+     "zh": "到了星期五，九個杯子裡有八個的幼芽已經穿過土壤；第九個在一週後才發芽，所以我們繼續澆水等待。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On Saturday of that weekend, the class visited a farm near Taichung to see where food for their lunch grew.",
+     "zh": "那個週末的星期六，全班參觀了臺中附近的一座農場，看他們午餐的食物在哪裡生長。"
+    },
+    {
+     "en": "They walked along a narrow path, crossed a small bridge, and met Mr. Huang, the farmer.",
+     "zh": "他們沿著一條窄窄的小路走，過了一座小橋，遇見了農夫黃先生。"
+    },
+    {
+     "en": "At dawn he had fed the hens that gave the farm eggs and checked the ox that pulled a cart on farm paths.",
+     "zh": "黎明時，他已經餵了下蛋的母雞，並檢查了在農場小路上拉車的牛。"
+    },
+    {
+     "en": "A goat, a sheep, and its lamb watched us while a pig slept after eating; each had its own food and space, and we must not tease them.",
+     "zh": "一隻山羊、一隻綿羊和牠的小羊看著我們，一隻豬吃完後睡著了；每隻動物都有自己的食物和空間，我們不可以逗弄牠們。"
+    },
+    {
+     "en": "\"Please do not feed them bread or cake,\" Mr. Huang said. \"The wrong food can affect their health.\"",
+     "zh": "「請不要餵牠們麵包或蛋糕，」黃先生說，「不對的食物會影響牠們的健康。」"
+    },
+    {
+     "en": "The friendly dog guarded the gate as we waited around the corner, while a noisy turkey flapped its wings by the far fence.",
+     "zh": "友善的狗守著大門，我們在轉角附近等候；一隻吵鬧的火雞在遠處的圍欄旁拍著翅膀。"
+    },
+    {
+     "en": "Yu-ting found a warm egg a hen had laid in straw; Mr. Huang collected it, and she washed her hands.",
+     "zh": "郁婷發現一顆溫溫的蛋，那是母雞產在稻草裡的；黃先生把蛋收起來，她洗了手。"
+    },
+    {
+     "en": "\"OK,\" she whispered. \"Now I understand why breakfast does not start at the table.\"",
+     "zh": "「好吧，」她小聲說，「我現在懂了，為什麼早餐不是從餐桌開始的。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Vegetables grew in rows by the part we eat: cabbage and lettuce for leaves, and potatoes — underground stems called tubers — in the spring soil.",
+     "zh": "蔬菜按我們食用的部位一排排生長：高麗菜和萵苣吃葉子，馬鈴薯——稱為塊莖的地下莖——在春天的土壤裡。"
+    },
+    {
+     "en": "Each student could pick one carrot, one onion, and lettuce leaves to wash.",
+     "zh": "每個學生可以摘一根胡蘿蔔、一顆洋蔥和萵苣葉去清洗。"
+    },
+    {
+     "en": "Guavas and papayas hung green, mangoes were small in spring, and tangerines would come in winter, so we only looked: each kind kept its season.",
+     "zh": "芭樂和木瓜還青綠地掛著，芒果在春天還小，橘子要到冬天才有，所以我們只看：每一種都有自己的季節。"
+    },
+    {
+     "en": "Lemons hung at the corner for cooking, and vines heavy with grapes spread over the front of the shed, shading tools below.",
+     "zh": "檸檬掛在角落，供烹飪使用；結滿葡萄的藤蔓蔓延在小屋前面，為下面的工具遮蔭。"
+    },
+    {
+     "en": "\"A farmer must protect young plants during dry weeks,\" he said. \"Water, shade, and patience all matter.\"",
+     "zh": "「在乾旱的幾週裡，農夫必須保護幼小的植物。」他說。「水、遮陰和耐心都很重要。」"
+    },
+    {
+     "en": "He offered a drink of water and pointed to a sign: \"Take only what you need.\"",
+     "zh": "他請他們喝一杯水，並指著一塊標誌：「請只拿你需要的。」"
+    },
+    {
+     "en": "None took extra fruit; the harvest belonged to many families.",
+     "zh": "沒有一個學生多拿水果；收成屬於許多家庭。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On Sunday the cooking club planned a brunch at school with Mrs. Lin, a housewife and parent volunteer who cooked for her family each day.",
+     "zh": "星期日，烹飪社和林太太在學校規劃早午餐；她是家庭主婦，也是家長志工，每天為家人做菜。"
+    },
+    {
+     "en": "She set an apple, a pear, and a banana on the table, held the apple in her hand, and asked what each fruit gave the body before we ate.",
+     "zh": "她把一顆蘋果、一顆梨子和一根香蕉放在桌上，把蘋果拿在手裡，在我們吃之前問每一種水果給身體什麼。"
+    },
+    {
+     "en": "\"Fruit gives energy, fiber, and vitamins,\" Yu-ting said. \"Plants make food; humans cannot, so humans also need protein, water, and vegetables,\" Mrs. Lin replied.",
+     "zh": "「水果給我們能量、纖維和維生素。」郁婷說。「植物製造食物；人類不能，所以人類也需要蛋白質、水和蔬菜。」林太太回答。"
+    },
+    {
+     "en": "Kai chose rice, tofu, beans, a small piece of cheese, and the farm vegetables, a plate with energy and protein.",
+     "zh": "小凱選了米飯、豆腐、豆子、一小塊起司和農場蔬菜，組成一盤有能量和蛋白質的餐點。"
+    },
+    {
+     "en": "For protein, the menu listed beef, pork, chicken, fish, and seafood; we voted for chicken, and Mrs. Lin served the cooked meat in small portions after checking who could not eat it.",
+     "zh": "蛋白質方面，菜單上列了牛肉、豬肉、雞肉、魚和海鮮；我們投票選雞肉，林太太確認誰不能吃之後，把煮熟的肉小份供應。"
+    },
+    {
+     "en": "A spoon of oil and butter adds flavor, a saucer of sauce seasons tofu, and too much salt, eaten often, harms the body.",
+     "zh": "一匙油和奶油增添風味，一小碟醬汁為豆腐調味，而常常吃太多鹽會傷害身體。"
+    },
+    {
+     "en": "Before plates were ready, hunger made Kai reach for candy and a cookie; Mrs. Lin told him to wash and wait, and he did.",
+     "zh": "餐盤還沒準備好時，飢餓讓小凱伸手去拿糖果和餅乾；林太太叫他先洗手、等一等，他照做了。"
+    },
+    {
+     "en": "\"A snack is fine,\" Mrs. Lin said, \"but dessert should not replace a real meal.\" Kai nodded and waited.",
+     "zh": "「吃點心沒關係，」林太太說，「但甜點不應該取代正餐。」小凱點點頭，等待自己的餐盤。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Teacher Chen used a red arrow to indicate food's path: mouth, stomach, then intestines, where most nutrients are absorbed.",
+     "zh": "陳老師用紅色箭頭指出食物的路徑：嘴巴、胃，然後腸子——大多數營養素在腸子裡被吸收。"
+    },
+    {
+     "en": "\"We chew and swallow; juices break food down, nutrients pass into blood, and fiber and water help the rest move on.\"",
+     "zh": "「我們咀嚼和吞嚥；消化液分解食物，營養進入血液，纖維和水幫助其餘部分移動。」"
+    },
+    {
+     "en": "Kai objected to more, saying his stomach felt like a drum after rice, chicken, and beans.",
+     "zh": "小凱反對再吃，說吃了飯、雞肉和豆子之後，他的胃像一面鼓。"
+    },
+    {
+     "en": "Yu-ting smiled and said a balanced diet was not the same as trying to diet all the time. Mrs. Lin smiled and said eating well should not feel like punishment.",
+     "zh": "郁婷微笑著說，均衡的飲食和一直節食是不一樣的。林太太微笑著說，吃得好不應該感覺像懲罰。"
+    },
+    {
+     "en": "The body can store extra energy, as a bean seed stores food for a shoot, though in different ways.",
+     "zh": "身體可以貯存多餘的能量，就像豆子種子為幼芽貯存食物一樣，不過方式不同。"
+    },
+    {
+     "en": "\"That is why a daily breakfast matters,\" Mrs. Lin added, \"especially before a school day.\"",
+     "zh": "「這就是為什麼每天的早餐很重要，」林太太補充說，「尤其是在上學的日子之前。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Next week we visited a bakery near the town center to read food labels.",
+     "zh": "隔週，我們去市中心附近的一家麵包店，學習看食品標示。"
+    },
+    {
+     "en": "Beside the sign at the bus stop outside, where our group gathered so no one was lost, Yu-ting photographed a sweet-drink label in the bakery window with permission, checked its sugar, and drank water instead.",
+     "zh": "在外面公車站的標誌旁，我們這一組集合在那裡，以免有人走失；郁婷得到許可後，拍下麵包店櫥窗裡一張含糖飲料標籤，檢查它的糖分，改喝水。"
+    },
+    {
+     "en": "\"This bottle costs almost as much as noodles,\" Kai said, reading the window price tag.",
+     "zh": "「這瓶飲料幾乎跟麵一樣貴。」小凱看著櫥窗裡的價格牌說。"
+    },
+    {
+     "en": "\"Thank you, ma'am,\" Yu-ting told the baker, who washed flour from her hands before explaining labels.",
+     "zh": "「謝謝您，女士。」郁婷對麵包師說；她先洗掉手上的麵粉，才解釋標籤。"
+    },
+    {
+     "en": "On the counter, chocolate topped a cake for sale; its label listed cream too, so the sweet top had a cost beyond price.",
+     "zh": "櫃檯上，巧克力覆蓋在一塊待售的蛋糕上；它的標籤也列了鮮奶油，所以這層甜甜的表面，代價不只是價格。"
+    },
+    {
+     "en": "Teacher Chen directed two groups: one compared labels; one looked for the truth about hidden sugar.",
+     "zh": "陳老師指揮兩組：一組比較標籤；一組尋找隱藏糖分的真相。"
+    },
+    {
+     "en": "A sign from the health department reminded them that sweet drinks should not replace water.",
+     "zh": "衛生部門的一塊標誌提醒他們，甜飲料不應該取代水。"
+    },
+    {
+     "en": "Kai pointed at a cookie without touching it, then decided not to buy it, proud his will was strong enough to choose himself.",
+     "zh": "凱指著一塊餅乾，沒有碰它，然後決定不買，為自己的意志夠堅強、能自己選擇而自豪。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In June, as summer neared, bean plants under the window had climbed their strings past it; even the ninth cup's shoot, a week behind the others, had reached halfway up its string.",
+     "zh": "六月，夏天接近時，窗下的豆子植株已經沿著繩子爬過窗戶；就連第九個杯子的幼芽，雖然比其他慢一週，也爬到了繩子的一半高。"
+    },
+    {
+     "en": "Teacher Chen held a small evening party for the harvest; her niece helped, bringing milk and an LED lamp.",
+     "zh": "陳老師為收穫舉辦了一場小型晚會；她的姪女來幫忙，帶來牛奶和一盞 LED 燈。"
+    },
+    {
+     "en": "Beforehand we helped with housework at home, cleaned the classroom, and took out garbage.",
+     "zh": "事先我們在家幫忙做家事、清理教室，並把垃圾拿出去。"
+    },
+    {
+     "en": "A class-library package arrived by express that day: a comic about a princess and prince protecting a garden from a wolf, like ours in pictures.",
+     "zh": "那天，一個班級圖書館的包裹以快遞送達：一本漫畫，講一位公主和王子保護花園不受狼侵害，就像我們花園的圖畫版。"
+    },
+    {
+     "en": "Kai read it aloud and blew a trumpet when the prince saved the garden. \"Even an army could not stop that wolf,\" he joked; everyone laughed, then checked our bean leaves.",
+     "zh": "小凱大聲讀出來，王子拯救花園時他吹起小號。「連一支軍隊都擋不住那隻狼。」他開玩笑說；大家都笑了，然後去查看我們的豆葉。"
+    },
+    {
+     "en": "At the table Yu-ting had no excuse to skip the harvest vegetables — corn, pumpkins, and tomatoes from the farm rows; she knew where they came from.",
+     "zh": "在餐桌上，郁婷沒有藉口不吃收穫的蔬菜——農場田裡的玉米、南瓜和番茄；她知道它們從哪裡來。"
+    },
+    {
+     "en": "Mrs. Lin blessed the food before dinner, as was her custom; others quietly thanked the farmers.",
+     "zh": "林太太依照自己的習慣，在晚餐前祝福食物；其他人安靜地感謝農夫。"
+    },
+    {
+     "en": "For dessert we shared mangoes, watermelon, and pineapple, and a peach, and left strawberries and oranges for winter; their sweet taste gave us joy, and the thirteen cooking-club students had eaten enough.",
+     "zh": "甜點我們分享了芒果、西瓜和鳳梨，還有一顆桃子，並把草莓和柳橙留到冬天；它們甜美的滋味帶給我們喜悅，十三位烹飪社學生都吃飽了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Next night at supper, Yu-ting told her family how sunlight, water, and carbon dioxide helped bean leaves make food.",
+     "zh": "隔天晚上吃晚餐時，郁婷告訴家人，陽光、水和二氧化碳如何幫助豆葉製造食物。"
+    },
+    {
+     "en": "Her mother said the family felt love in a meal prepared with care by many hands.",
+     "zh": "她媽媽說，家人從許多雙手用心準備的一餐中感受到愛。"
+    },
+    {
+     "en": "Yu-ting promised to support local farmers and to choose food that helped her body grow, and to waste less food at home.",
+     "zh": "郁婷承諾支持在地農夫，選擇能幫助身體成長的食物，並在家裡少浪費食物。"
+    },
+    {
+     "en": "She put the last seeds in a safe place and wrote the date on the packet, hoping some would grow next spring.",
+     "zh": "她把最後的種子放在安全的地方，在包裝上寫下日期，希望明年春天有些會生長。"
+    },
+    {
+     "en": "\"A bean seed is precious,\" she said, \"with a tiny embryo and food stored in two seed leaves for first growth.\"",
+     "zh": "「豆子種子很珍貴，」她說，「裡面有一株小小的胚，還有貯存在兩片子葉裡、供最初生長的食物。」"
+    },
+    {
+     "en": "When new leaves form under the sun, they will use light, water, and carbon dioxide to make food again.",
+     "zh": "當新葉在陽光下形成，它們會再次利用光、水和二氧化碳製造食物。"
+    },
+    {
+     "en": "Next morning her alarm rang at six to water the garden before school; she glanced at the clock and ran out.",
+     "zh": "隔天早上，她的鬧鐘六點響起，要在上學前去花園澆水；她看了一眼時鐘，就跑了出去。"
+    },
+    {
+     "en": "Yu-ting finally understood that her lunch began long before noon, with a green leaf using light to make food.",
+     "zh": "郁婷終於明白，她的午餐早在中午之前就開始了——從一片利用光製造食物的綠葉開始。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 1,
+   "form": "Monday",
+   "word": "Monday",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "星期一",
+   "example_en": "She has a meeting every Monday morning.",
+   "example_zh": "她每個星期一上午都有一次會議。",
+   "n": 17
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 3,
+   "form": "spring",
+   "word": "spring",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "春天",
+   "example_en": "They plant flowers in the spring.",
+   "example_zh": "他們在春天種花。",
+   "n": 30
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Hi",
+   "word": "hi",
+   "pos": "Interj.",
+   "unit_id": "U18",
+   "gloss_zh": "嗨",
+   "example_en": "\"Hi there,\" she said, waving.",
+   "example_zh": "「嗨，你好，」她揮手道。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 2,
+   "form": "she",
+   "word": "she",
+   "pos": "pron.",
+   "unit_id": "U16",
+   "gloss_zh": "她",
+   "example_en": "She is going to the party tonight.",
+   "example_zh": "她今晚要去參加聚會。",
+   "n": 27
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "attention",
+   "word": "attention",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "注意；專心",
+   "example_en": "Pay attention to the details.",
+   "example_zh": "注意細節。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 2,
+   "form": "nine",
+   "word": "nine",
+   "pos": "num.",
+   "unit_id": "U16",
+   "gloss_zh": "九（9）",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 13,
+   "form": "seeds",
+   "word": "seed",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "種子",
+   "example_en": "Plant the seeds in the soil and water them regularly.",
+   "example_zh": "把種子種在土裡，定期澆水。",
+   "n": 26
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 19,
+   "form": "cartoon",
+   "word": "cartoon",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "卡通",
+   "example_en": "She enjoys watching cartoons on Saturday morning.",
+   "example_zh": "她喜歡在星期六早上看卡通片。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 22,
+   "form": "flower",
+   "word": "flower",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "花",
+   "example_en": "The garden was filled with colorful flowers.",
+   "example_zh": "花園裡到處都是五彩繽紛的花朵。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "agreed",
+   "word": "agree",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "同意",
+   "example_en": "We all agree on this plan.",
+   "example_zh": "我們都同意這個計畫。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 11,
+   "form": "food",
+   "word": "food",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "食物",
+   "example_en": "This restaurant serves delicious food.",
+   "example_zh": "這家餐廳提供美味的食物。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Someone",
+   "word": "someone",
+   "pos": "pron.",
+   "unit_id": "U16",
+   "gloss_zh": "某人",
+   "example_en": "Someone is knocking on the door.",
+   "example_zh": "有人在敲門。",
+   "n": 29
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 14,
+   "form": "meal",
+   "word": "meal",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "一餐；膳食",
+   "example_en": "She cooked a delicious meal for her family.",
+   "example_zh": "她為她的家人做了一頓美味的餐點。",
+   "n": 23
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 4,
+   "form": "plant",
+   "word": "plant",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "栽種",
+   "example_en": "We decided to plant some flowers in the garden.",
+   "example_zh": "我們決定在花園裡種些花。",
+   "n": 22
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 12,
+   "form": "downstairs",
+   "word": "downstairs",
+   "pos": "adj./adv./n.",
+   "unit_id": "U16",
+   "gloss_zh": "樓下（的/地）",
+   "example_en": "The laundry room is downstairs.",
+   "example_zh": "洗衣房在樓下。",
+   "n": 5
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 13,
+   "form": "garden",
+   "word": "garden",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "花園",
+   "example_en": "They planted flowers in the garden.",
+   "example_zh": "他們在花園裡種植花卉。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 18,
+   "form": "paste",
+   "word": "paste",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "漿糊",
+   "example_en": "Use paste to stick the paper to the wall.",
+   "example_zh": "用膠水把紙貼在牆上。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 7,
+   "form": "mirror",
+   "word": "mirror",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "鏡子",
+   "example_en": "She looked at herself in the mirror.",
+   "example_zh": "她看著鏡子裡的自己。",
+   "n": 18
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 2,
+   "form": "leaf",
+   "word": "leaf",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "樹葉",
+   "example_en": "The tree's leaves rustled in the breeze.",
+   "example_zh": "樹葉在微風中沙沙作響。",
+   "n": 17
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 7,
+   "form": "sun",
+   "word": "sun",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "太陽",
+   "example_en": "The sun rose over the horizon, signaling the start of a new day.",
+   "example_zh": "太陽從地平線上升起，標誌著新的一天的開始。",
+   "n": 32
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 16,
+   "form": "sugar",
+   "word": "sugar",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "糖",
+   "example_en": "She added a spoonful of sugar to her tea.",
+   "example_zh": "她在茶裡加了一匙糖。",
+   "n": 29
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 1,
+   "form": "root",
+   "word": "root",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "根",
+   "example_en": "The tree's roots spread out far beneath the surface.",
+   "example_zh": "樹的根在地表下廣泛地展開。",
+   "n": 25
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 7,
+   "form": "below",
+   "word": "below",
+   "pos": "prep.",
+   "unit_id": "U19",
+   "gloss_zh": "在…下面",
+   "example_en": "The temperature dropped below freezing.",
+   "example_zh": "溫度降到了冰點以下。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 2,
+   "form": "everything",
+   "word": "everything",
+   "pos": "pron.",
+   "unit_id": "U16",
+   "gloss_zh": "每件事情",
+   "example_en": "She forgot to pack everything.",
+   "example_zh": "她忘記打包所有東西。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 8,
+   "form": "joke",
+   "word": "joke",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "笑話",
+   "example_en": "He told a funny joke at the party.",
+   "example_zh": "他在派對上講了一個有趣的笑話。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 1,
+   "form": "thunder",
+   "word": "thunder",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "雷",
+   "example_en": "The thunder rumbled ominously in the distance.",
+   "example_zh": "雷聲在遠處隆隆作響。",
+   "n": 33
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 2,
+   "form": "quit",
+   "word": "quit",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "放棄；離職",
+   "example_en": "She decided to quit her job.",
+   "example_zh": "她決定辭職。",
+   "n": 24
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 14,
+   "form": "care",
+   "word": "care",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "關心；看護",
+   "example_en": "She showed great care for her plants.",
+   "example_zh": "她對她的植物非常關心。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 5,
+   "form": "through",
+   "word": "through",
+   "pos": "prep.",
+   "unit_id": "U19",
+   "gloss_zh": "穿過；透過",
+   "example_en": "We walked through the forest.",
+   "example_zh": "我們穿過了森林。",
+   "n": 31
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 8,
+   "form": "eight",
+   "word": "eight",
+   "pos": "num.",
+   "unit_id": "U20",
+   "gloss_zh": "八（8）",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 4,
+   "form": "weekend",
+   "word": "weekend",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "週末",
+   "example_en": "They're going camping this weekend.",
+   "example_zh": "他們這個週末去露營。",
+   "n": 33
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 13,
+   "form": "see",
+   "word": "see",
+   "pos": "v.",
+   "unit_id": "U20",
+   "gloss_zh": "看見",
+   "example_en": "He couldn't see in the dark room.",
+   "example_zh": "他在昏暗的房間裡看不見。",
+   "n": 28
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 18,
+   "form": "lunch",
+   "word": "lunch",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "午餐",
+   "example_en": "Let's meet for lunch tomorrow.",
+   "example_zh": "我們明天去吃午餐吧。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 1,
+   "form": "walked",
+   "word": "walk",
+   "pos": "v.",
+   "unit_id": "U17",
+   "gloss_zh": "走路",
+   "example_en": "Let's walk to the park.",
+   "example_zh": "讓我們走去公園。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 4,
+   "form": "narrow",
+   "word": "narrow",
+   "pos": "adj.",
+   "unit_id": "U20",
+   "gloss_zh": "窄的",
+   "example_en": "The road became narrow as they entered the village.",
+   "example_zh": "他們進入村莊時，道路變窄了。",
+   "n": 18
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 5,
+   "form": "path",
+   "word": "path",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "小徑；小路",
+   "example_en": "They followed the path through the forest.",
+   "example_zh": "他們沿著小徑穿過森林。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "bridge",
+   "word": "bridge",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "橋",
+   "example_en": "They crossed the bridge to reach the other side.",
+   "example_zh": "他們穿過橋到達了另一邊。",
+   "n": 3
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 15,
+   "form": "farmer",
+   "word": "farmer",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "農夫",
+   "example_en": "He's a hardworking farmer.",
+   "example_zh": "他是一位勤勞的農夫。",
+   "n": 11
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 1,
+   "form": "dawn",
+   "word": "dawn",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "黎明",
+   "example_en": "They watched the sun rise at dawn.",
+   "example_zh": "他們在黎明時分看日出。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "fed",
+   "word": "feed",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "餵食；飼養",
+   "example_en": "Please remember to feed the cat.",
+   "example_zh": "請記得餵貓。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 6,
+   "form": "hens",
+   "word": "hen",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "母雞",
+   "example_en": "The hen laid an egg every morning.",
+   "example_zh": "母雞每天早上下蛋。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 15,
+   "form": "ox",
+   "word": "ox",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "公牛",
+   "example_en": "The ox pulled the plow through the field.",
+   "example_zh": "牛在田地裡拉著犁。",
+   "n": 22
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 1,
+   "form": "goat",
+   "word": "goat",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "山羊",
+   "example_en": "The goat nibbled on the grass in the meadow.",
+   "example_zh": "山羊在草地上咀嚼草。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 3,
+   "form": "sheep",
+   "word": "sheep",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "綿羊",
+   "example_en": "The sheep grazed peacefully in the meadow.",
+   "example_zh": "綿羊在草地上平靜地吃草。",
+   "n": 28
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 6,
+   "form": "lamb",
+   "word": "lamb",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "小羊",
+   "example_en": "We had roast lamb for dinner last night.",
+   "example_zh": "昨晚我們吃了烤羊肉。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 11,
+   "form": "pig",
+   "word": "pig",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "豬",
+   "example_en": "The pig wallowed happily in the mud.",
+   "example_zh": "豬高興地在泥濘中打滾。",
+   "n": 21
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 5,
+   "form": "bread",
+   "word": "bread",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "麵包",
+   "example_en": "She made sandwiches with fresh bread.",
+   "example_zh": "她用新鮮麵包做了三明治。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 7,
+   "form": "cake",
+   "word": "cake",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "蛋糕",
+   "example_en": "She baked a chocolate cake for his birthday.",
+   "example_zh": "她為他的生日烤了一個巧克力蛋糕。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 15,
+   "form": "affect",
+   "word": "affect",
+   "pos": "v.",
+   "unit_id": "U17",
+   "gloss_zh": "影響；感染",
+   "example_en": "The weather can affect our plans.",
+   "example_zh": "天氣對我們的計畫有所影響。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 9,
+   "form": "around",
+   "word": "around",
+   "pos": "prep.",
+   "unit_id": "U18",
+   "gloss_zh": "在…附近",
+   "example_en": "He looked around the room.",
+   "example_zh": "他四處看了看房間。",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 2,
+   "form": "dog",
+   "word": "dog",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "狗",
+   "example_en": "My dog loves to play fetch in the park.",
+   "example_zh": "我的狗喜歡在公園裡玩接球遊戲。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 14,
+   "form": "noisy",
+   "word": "noisy",
+   "pos": "adj.",
+   "unit_id": "U20",
+   "gloss_zh": "喧鬧的",
+   "example_en": "The party was too noisy for her.",
+   "example_zh": "派對對她來說太吵了。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 15,
+   "form": "turkey",
+   "word": "turkey",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "火雞",
+   "example_en": "We had roast turkey for Thanksgiving dinner.",
+   "example_zh": "感恩節晚餐我們吃了烤火雞。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 18,
+   "form": "wings",
+   "word": "wing",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "翅膀",
+   "example_en": "The bird spread its wings and took flight.",
+   "example_zh": "鳥展開了翅膀，飛了起來。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 1,
+   "form": "found",
+   "word": "find",
+   "pos": "v.",
+   "unit_id": "U17",
+   "gloss_zh": "發現",
+   "example_en": "I can't find my keys anywhere.",
+   "example_zh": "我找不到我的鑰匙了。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 4,
+   "form": "egg",
+   "word": "egg",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "蛋",
+   "example_en": "She boiled an egg for breakfast.",
+   "example_zh": "她煮了一個蛋當早餐。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 8,
+   "form": "laid",
+   "word": "lay",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "放置；產卵",
+   "example_en": "Please lay the table for dinner.",
+   "example_zh": "請為晚餐擺好桌子。",
+   "n": 16
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 10,
+   "form": "straw",
+   "word": "straw",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "吸管；稻草",
+   "example_en": "She sipped her drink through a straw.",
+   "example_zh": "她用吸管啜飲她的飲料。",
+   "n": 31
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 0,
+   "form": "OK",
+   "word": "OK",
+   "pos": "Interj.",
+   "unit_id": "U17",
+   "gloss_zh": "可以的；同意的",
+   "example_en": "\"OK, I understand,\" he said.",
+   "example_zh": "「好的，我明白了，」他說。",
+   "n": 26
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 7,
+   "form": "breakfast",
+   "word": "breakfast",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "早餐",
+   "example_en": "Breakfast is the most important meal of the day.",
+   "example_zh": "早餐是一天中最重要的一餐。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Vegetables",
+   "word": "vegetable",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "蔬菜",
+   "example_en": "She likes to eat a variety of vegetables.",
+   "example_zh": "她喜歡吃各種蔬菜。",
+   "n": 33
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 1,
+   "form": "grew",
+   "word": "grow",
+   "pos": "v.",
+   "unit_id": "U16",
+   "gloss_zh": "成長；種植",
+   "example_en": "Plants need sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "n": 13
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 9,
+   "form": "cabbage",
+   "word": "cabbage",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "高麗菜",
+   "example_en": "Cabbage is a versatile vegetable.",
+   "example_zh": "高麗菜是一種多用途的蔬菜。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 11,
+   "form": "lettuce",
+   "word": "lettuce",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "萵苣",
+   "example_en": "She made a salad with fresh lettuce.",
+   "example_zh": "她用新鮮萵苣做了一個沙拉。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 13,
+   "form": "corn",
+   "word": "corn",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "玉米",
+   "example_en": "Do you want corn on the cob?",
+   "example_zh": "你要不要玉米？",
+   "n": 5
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 14,
+   "form": "pumpkins",
+   "word": "pumpkin",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "南瓜",
+   "example_en": "She carved a spooky face on the pumpkin.",
+   "example_zh": "她在南瓜上雕刻了一個恐怖的面孔。",
+   "n": 26
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 15,
+   "form": "potatoes",
+   "word": "potato",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "馬鈴薯",
+   "example_en": "She mashed the potatoes for dinner.",
+   "example_zh": "她把馬鈴薯搗成泥來吃晚餐。",
+   "n": 25
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 16,
+   "form": "tomatoes",
+   "word": "tomato",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "番茄",
+   "example_en": "She sliced a tomato for the sandwich.",
+   "example_zh": "她切了一個番茄做三明治。",
+   "n": 33
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 3,
+   "form": "pick",
+   "word": "pick",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "摘取；挑選",
+   "example_en": "She picked some apples from the tree.",
+   "example_zh": "她從樹上摘了一些蘋果。",
+   "n": 22
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 5,
+   "form": "carrot",
+   "word": "carrot",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "紅蘿蔔",
+   "example_en": "Carrot is good for your eyes.",
+   "example_zh": "紅蘿蔔對眼睛有好處。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 7,
+   "form": "onion",
+   "word": "onion",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "洋蔥",
+   "example_en": "She chopped the onion for the soup.",
+   "example_zh": "她切碎了洋蔥做湯。",
+   "n": 23
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 0,
+   "form": "Guavas",
+   "word": "guava",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "芭樂",
+   "example_en": "Guava is a tropical fruit.",
+   "example_zh": "芭樂是一種熱帶水果。",
+   "n": 20
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 2,
+   "form": "papayas",
+   "word": "papaya",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "木瓜",
+   "example_en": "She sliced up a ripe papaya for breakfast.",
+   "example_zh": "她切了一個熟透的木瓜當早餐。",
+   "n": 27
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 5,
+   "form": "mangoes",
+   "word": "mango",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "芒果",
+   "example_en": "She bought a ripe mango from the market.",
+   "example_zh": "她從市場買了一個熟透的芒果。",
+   "n": 22
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 11,
+   "form": "tangerines",
+   "word": "tangerine",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "橘子",
+   "example_en": "She peeled a tangerine for a snack.",
+   "example_zh": "她剝了一個橘子吃點心。",
+   "n": 32
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Lemons",
+   "word": "lemon",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "檸檬",
+   "example_en": "She squeezed lemon juice into her tea.",
+   "example_zh": "她擠了檸檬汁進她的茶裡。",
+   "n": 21
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 4,
+   "form": "corner",
+   "word": "corner",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "轉角處；街角",
+   "example_en": "The store is located on the corner of the street.",
+   "example_zh": "商店位於街角。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 11,
+   "form": "grapes",
+   "word": "grape",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "葡萄",
+   "example_en": "She picked some grapes from the vine.",
+   "example_zh": "她從葡萄藤上摘了一些葡萄。",
+   "n": 19
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 12,
+   "form": "spread",
+   "word": "spread",
+   "pos": "v.",
+   "unit_id": "U18",
+   "gloss_zh": "蔓延；擴散",
+   "example_en": "The fire spread quickly through the forest.",
+   "example_zh": "火勢在森林裡迅速蔓延。",
+   "n": 29
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 15,
+   "form": "front",
+   "word": "front",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "前面；正面",
+   "example_en": "She stood at the front of the line.",
+   "example_zh": "她站在隊伍的最前面。",
+   "n": 13
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 3,
+   "form": "protect",
+   "word": "protect",
+   "pos": "v.",
+   "unit_id": "U20",
+   "gloss_zh": "保護",
+   "example_en": "It's important to protect the environment.",
+   "example_zh": "保護環境很重要。",
+   "n": 25
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 6,
+   "form": "during",
+   "word": "during",
+   "pos": "prep.",
+   "unit_id": "U20",
+   "gloss_zh": "在…期間",
+   "example_en": "They visited Paris during their vacation.",
+   "example_zh": "他們在度假期間參觀了巴黎。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 1,
+   "form": "offered",
+   "word": "offer",
+   "pos": "v.",
+   "unit_id": "U20",
+   "gloss_zh": "提供",
+   "example_en": "Can I offer you some advice?",
+   "example_zh": "我能給你一些建議嗎？",
+   "n": 21
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 3,
+   "form": "drink",
+   "word": "drink",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "飲料",
+   "example_en": "She ordered a cold drink at the bar.",
+   "example_zh": "她在酒吧點了一杯冷飲料。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 10,
+   "form": "sign",
+   "word": "sign",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "符號；標誌",
+   "example_en": "They saw a sign pointing to the beach.",
+   "example_zh": "他們看到了一個指向海灘的標誌。",
+   "n": 26
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 0,
+   "form": "None",
+   "word": "none",
+   "pos": "pron.",
+   "unit_id": "U20",
+   "gloss_zh": "沒有一個（人或物）",
+   "example_en": "None of the cakes were left.",
+   "example_zh": "這些蛋糕都沒有剩下。",
+   "n": 20
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 3,
+   "form": "fruit",
+   "word": "fruit",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "水果",
+   "example_en": "She bought a basket of fresh fruit.",
+   "example_zh": "她買了一籃新鮮水果。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "Sunday",
+   "word": "Sunday",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "星期日",
+   "example_en": "They usually have brunch together on Sundays.",
+   "example_zh": "他們通常在星期天一起吃早午餐。",
+   "n": 30
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 7,
+   "form": "brunch",
+   "word": "brunch",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "早午餐",
+   "example_en": "Let's meet for brunch on Sunday.",
+   "example_zh": "我們星期天去吃早午餐吧。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 14,
+   "form": "housewife",
+   "word": "housewife",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "家庭主婦",
+   "example_en": "She's a dedicated housewife.",
+   "example_zh": "她是一位盡責的家庭主婦。",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 3,
+   "form": "apple",
+   "word": "apple",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "蘋果",
+   "example_en": "She took a bite of the juicy apple.",
+   "example_zh": "她咬了一口多汁的蘋果。",
+   "n": 1
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "pear",
+   "word": "pear",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "梨子",
+   "example_en": "She sliced the pear into wedges.",
+   "example_zh": "她把梨切成了楔形。",
+   "n": 24
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 8,
+   "form": "banana",
+   "word": "banana",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "香蕉",
+   "example_en": "He likes to eat bananas for breakfast.",
+   "example_zh": "他喜歡早餐吃香蕉。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 12,
+   "form": "held",
+   "word": "hold",
+   "pos": "v.",
+   "unit_id": "U18",
+   "gloss_zh": "舉行；抓住",
+   "example_en": "Please hold the door open for me.",
+   "example_zh": "請為我把門打開。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 11,
+   "form": "humans",
+   "word": "human",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "人",
+   "example_en": "Humans are the only species that can build cities.",
+   "example_zh": "人類是唯一能建造城市的物種。",
+   "n": 18
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 1,
+   "form": "chose",
+   "word": "choose",
+   "pos": "v.",
+   "unit_id": "U18",
+   "gloss_zh": "選擇",
+   "example_en": "You need to choose between the two options.",
+   "example_zh": "你需要在兩個選項中做出選擇。",
+   "n": 8
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 2,
+   "form": "rice",
+   "word": "rice",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "飯（米）",
+   "example_en": "She cooked jasmine rice for dinner.",
+   "example_zh": "她做了香米飯來吃晚餐。",
+   "n": 25
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 3,
+   "form": "tofu",
+   "word": "tofu",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "豆腐",
+   "example_en": "She cooked tofu stir-fry for dinner.",
+   "example_zh": "她做了豆腐炒菜來吃晚餐。",
+   "n": 32
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 4,
+   "form": "beans",
+   "word": "bean",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "豆",
+   "example_en": "She cooked a pot of beans for dinner.",
+   "example_zh": "她煮了一鍋豆子來吃晚餐。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 9,
+   "form": "cheese",
+   "word": "cheese",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "起司",
+   "example_en": "Would you like some cheese on your sandwich?",
+   "example_zh": "你的三明治要加點起司嗎？",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 5,
+   "form": "beef",
+   "word": "beef",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "牛肉",
+   "example_en": "They had roast beef for Sunday dinner.",
+   "example_zh": "他們星期天晚餐吃烤牛肉。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 6,
+   "form": "pork",
+   "word": "pork",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "豬肉",
+   "example_en": "She marinated the pork chops overnight.",
+   "example_zh": "她將豬排醃過夜。",
+   "n": 29
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 7,
+   "form": "chicken",
+   "word": "chicken",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "小雞；雞肉",
+   "example_en": "We had fried chicken for dinner last night.",
+   "example_zh": "昨晚我們吃了炸雞。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 8,
+   "form": "fish",
+   "word": "fish",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "魚",
+   "example_en": "We caught some fish while fishing at the lake.",
+   "example_zh": "我們在湖裡釣魚時捕捉了一些魚。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 10,
+   "form": "seafood",
+   "word": "seafood",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "海鮮",
+   "example_en": "She ordered seafood pasta for dinner.",
+   "example_zh": "她點了海鮮義大利麵來吃晚餐。",
+   "n": 30
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 21,
+   "form": "meat",
+   "word": "meat",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "肉",
+   "example_en": "She doesn't eat meat.",
+   "example_zh": "她不吃肉。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 3,
+   "form": "oil",
+   "word": "oil",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "油",
+   "example_en": "She used olive oil for cooking.",
+   "example_zh": "她用橄欖油烹飪。",
+   "n": 18
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 5,
+   "form": "butter",
+   "word": "butter",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "奶油",
+   "example_en": "Would you like butter on your toast?",
+   "example_zh": "你的土司要不要加點奶油？",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 9,
+   "form": "saucer",
+   "word": "saucer",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "醬料碟",
+   "example_en": "She placed the teacup on the saucer.",
+   "example_zh": "她把茶杯放在茶碟上。",
+   "n": 27
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 17,
+   "form": "salt",
+   "word": "salt",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "鹽",
+   "example_en": "She added a pinch of salt to the soup.",
+   "example_zh": "她在湯裡加了一撮鹽。",
+   "n": 27
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 4,
+   "form": "hunger",
+   "word": "hunger",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "飢餓",
+   "example_en": "She felt a pang of hunger.",
+   "example_zh": "她感到一陣飢餓。",
+   "n": 19
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 9,
+   "form": "candy",
+   "word": "candy",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "糖果",
+   "example_en": "She loves to eat candy after dinner.",
+   "example_zh": "她喜歡在晚餐後吃糖果。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 12,
+   "form": "cookie",
+   "word": "cookie",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "餅乾",
+   "example_en": "She baked chocolate chip cookies.",
+   "example_zh": "她烤了巧克力餅乾。",
+   "n": 10
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 1,
+   "form": "snack",
+   "word": "snack",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "點心",
+   "example_en": "She packed some fruit for a mid-morning snack.",
+   "example_zh": "她帶了一些水果作為上午點心。",
+   "n": 28
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 8,
+   "form": "dessert",
+   "word": "dessert",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "甜點",
+   "example_en": "She ordered a chocolate dessert.",
+   "example_zh": "她點了一個巧克力甜點。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 7,
+   "form": "indicate",
+   "word": "indicate",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "指出",
+   "example_en": "The sign indicates the way to the beach.",
+   "example_zh": "標誌指示著去海灘的路。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 3,
+   "form": "swallow",
+   "word": "swallow",
+   "pos": "v.",
+   "unit_id": "U18",
+   "gloss_zh": "吞嚥",
+   "example_en": "He had to swallow his pride and apologize.",
+   "example_zh": "他不得不忍辱認錯。",
+   "n": 32
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 1,
+   "form": "objected",
+   "word": "object",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "反對",
+   "example_en": "She objected to the proposal.",
+   "example_zh": "她反對這個提議。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 1,
+   "form": "smiled",
+   "word": "smile",
+   "pos": "v./n.",
+   "unit_id": "U19",
+   "gloss_zh": "微笑",
+   "example_en": "She smiled at me as she walked by.",
+   "example_zh": "她走過時對我微笑了一下。",
+   "n": 27
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 6,
+   "form": "diet",
+   "word": "diet",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "飲食",
+   "example_en": "She's on a strict diet to control her weight.",
+   "example_zh": "她正在嚴格節食控制體重。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 14,
+   "form": "diet",
+   "word": "diet",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "節食",
+   "example_en": "She needs to diet and exercise to lose weight.",
+   "example_zh": "她需要節食和運動減肥。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 3,
+   "form": "store",
+   "word": "store",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "貯存",
+   "example_en": "They decided to store their luggage in the garage.",
+   "example_zh": "他們決定把行李存放在車庫裡。",
+   "n": 28
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 4,
+   "form": "daily",
+   "word": "daily",
+   "pos": "adj.",
+   "unit_id": "U20",
+   "gloss_zh": "每日的",
+   "example_en": "He follows a strict daily routine.",
+   "example_zh": "他遵循著嚴格的日常生活習慣。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 13,
+   "form": "strawberries",
+   "word": "strawberry",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "草莓",
+   "example_en": "She picked some strawberries from the garden.",
+   "example_zh": "她從花園裡摘了一些草莓。",
+   "n": 30
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 5,
+   "form": "watermelon",
+   "word": "watermelon",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "西瓜",
+   "example_en": "She cut up a ripe watermelon.",
+   "example_zh": "她切了一個熟透的西瓜。",
+   "n": 34
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 7,
+   "form": "pineapple",
+   "word": "pineapple",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "鳳梨",
+   "example_en": "She sliced up a fresh pineapple.",
+   "example_zh": "她切了一個新鮮的鳳梨。",
+   "n": 23
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 23,
+   "form": "joy",
+   "word": "joy",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "喜悅",
+   "example_en": "The birth of their child brought them joy.",
+   "example_zh": "孩子的出生給他們帶來了歡樂。",
+   "n": 15
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 10,
+   "form": "peach",
+   "word": "peach",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "桃子",
+   "example_en": "She bit into a juicy peach.",
+   "example_zh": "她咬了一口多汁的桃子。",
+   "n": 21
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 15,
+   "form": "oranges",
+   "word": "orange",
+   "pos": "n./adj.",
+   "unit_id": "U19",
+   "gloss_zh": "柳橙；橘色的",
+   "example_en": "She peeled an orange for a snack.",
+   "example_zh": "她剝了一個柳橙吃點心。",
+   "n": 19
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 26,
+   "form": "thirteen",
+   "word": "thirteen",
+   "pos": "num.",
+   "unit_id": "U19",
+   "gloss_zh": "十三（13）",
+   "example_en": "She's turning thirteen next month.",
+   "example_zh": "她下個月就滿十三歲了。",
+   "n": 30
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 5,
+   "form": "bakery",
+   "word": "bakery",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "麵包店",
+   "example_en": "The bakery sells fresh bread every morning.",
+   "example_zh": "這家麵包店每天早晨都賣新鮮的麵包。",
+   "n": 2
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 9,
+   "form": "center",
+   "word": "center",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "中心；中央",
+   "example_en": "The city center is always bustling with activity.",
+   "example_zh": "市中心總是熙熙攘攘。",
+   "n": 5
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 6,
+   "form": "stop",
+   "word": "stop",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "公車站牌",
+   "example_en": "The bus stop is ahead.",
+   "example_zh": "公車站就在前面。",
+   "n": 31
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 32,
+   "form": "drank",
+   "word": "drink",
+   "pos": "v.",
+   "unit_id": "U17",
+   "gloss_zh": "喝",
+   "example_en": "Don't forget to drink plenty of water.",
+   "example_zh": "別忘了多喝水。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 2,
+   "form": "costs",
+   "word": "cost",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "花費",
+   "example_en": "How much does it cost to repair the car?",
+   "example_zh": "修理汽車要多少錢？",
+   "n": 6
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 7,
+   "form": "noodles",
+   "word": "noodle",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "麵",
+   "example_en": "She made homemade noodles for dinner.",
+   "example_zh": "她做了自製麵條來吃晚餐。",
+   "n": 25
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 2,
+   "form": "ma'am",
+   "word": "ma'am",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "女士",
+   "example_en": "Yes, ma'am, I will get it done right away.",
+   "example_zh": "是的，女士，我會立刻處理的。",
+   "n": 16
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "chocolate",
+   "word": "chocolate",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "巧克力",
+   "example_en": "She bought a box of chocolates for her friend.",
+   "example_zh": "她給她的朋友買了一盒巧克力。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 8,
+   "form": "sale",
+   "word": "sale",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "出售",
+   "example_en": "There's a big sale at the department store.",
+   "example_zh": "百貨公司有一次大型的特賣會。",
+   "n": 26
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 12,
+   "form": "cream",
+   "word": "cream",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "鮮奶油；護膚霜",
+   "example_en": "Would you like whipped cream on your dessert?",
+   "example_zh": "你的甜點要加鮮奶油嗎？",
+   "n": 12
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 2,
+   "form": "directed",
+   "word": "direct",
+   "pos": "v.",
+   "unit_id": "U19",
+   "gloss_zh": "指揮",
+   "example_en": "She directed the school band at the concert.",
+   "example_zh": "她在音樂會上指揮學校樂團。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 12,
+   "form": "truth",
+   "word": "truth",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "事實；真相",
+   "example_en": "The truth will eventually come out.",
+   "example_zh": "真相終將大白。",
+   "n": 33
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 5,
+   "form": "department",
+   "word": "department",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "部門",
+   "example_en": "He works in the HR department.",
+   "example_zh": "他在人力資源部門工作。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "token_index": 16,
+   "form": "will",
+   "word": "will",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "意志",
+   "example_en": "She has a strong will to succeed.",
+   "example_zh": "她有強烈的成功意願。",
+   "n": 34
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 3,
+   "form": "summer",
+   "word": "summer",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "夏天",
+   "example_en": "They're planning a beach vacation for summer.",
+   "example_zh": "他們正計畫夏季去海灘度假。",
+   "n": 29
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 6,
+   "form": "party",
+   "word": "party",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "派對",
+   "example_en": "They're planning a birthday party for her.",
+   "example_zh": "他們正在為她計畫一個生日派對。",
+   "n": 28
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 11,
+   "form": "niece",
+   "word": "niece",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "姪女；外甥女",
+   "example_en": "His niece wants to become a doctor.",
+   "example_zh": "他的姪女想成為一名醫生。",
+   "n": 24
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 14,
+   "form": "milk",
+   "word": "milk",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "牛奶",
+   "example_en": "She poured a glass of milk for her son.",
+   "example_zh": "她給她兒子倒了一杯牛奶。",
+   "n": 22
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 4,
+   "form": "housework",
+   "word": "housework",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "家事",
+   "example_en": "She does the housework every Saturday morning.",
+   "example_zh": "她每個星期六早上做家事。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 13,
+   "form": "garbage",
+   "word": "garbage",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "垃圾",
+   "example_en": "He took out the garbage after dinner.",
+   "example_zh": "他晚餐後倒了垃圾。",
+   "n": 10
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 5,
+   "form": "express",
+   "word": "express",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "快遞",
+   "example_en": "The package was sent by express.",
+   "example_zh": "包裹是用快遞寄送的。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 9,
+   "form": "comic",
+   "word": "comic",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "漫畫",
+   "example_en": "She enjoys reading comic books.",
+   "example_zh": "她喜歡看漫畫書。",
+   "n": 11
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 12,
+   "form": "princess",
+   "word": "princess",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "公主",
+   "example_en": "The princess lived in a beautiful castle.",
+   "example_zh": "公主住在一座美麗的城堡裡。",
+   "n": 23
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 14,
+   "form": "prince",
+   "word": "prince",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "王子",
+   "example_en": "The prince rescued the princess from the tower.",
+   "example_zh": "王子從塔中救出了公主。",
+   "n": 24
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 20,
+   "form": "wolf",
+   "word": "wolf",
+   "pos": "n.",
+   "unit_id": "U16",
+   "gloss_zh": "野狼",
+   "example_en": "The lone wolf howled at the full moon.",
+   "example_zh": "孤獨的狼對著滿月嚎叫。",
+   "n": 35
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 7,
+   "form": "trumpet",
+   "word": "trumpet",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "小喇叭",
+   "example_en": "He plays the trumpet in the school band.",
+   "example_zh": "他在學校樂團中吹號。",
+   "n": 32
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 16,
+   "form": "army",
+   "word": "army",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "軍隊；大群",
+   "example_en": "The army was deployed to the border.",
+   "example_zh": "軍隊被派往邊境。",
+   "n": 1
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 25,
+   "form": "laughed",
+   "word": "laugh",
+   "pos": "v.",
+   "unit_id": "U18",
+   "gloss_zh": "笑",
+   "example_en": "The joke made everyone laugh.",
+   "example_zh": "這個笑話讓每個人都笑了。",
+   "n": 20
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 6,
+   "form": "excuse",
+   "word": "excuse",
+   "pos": "n.",
+   "unit_id": "U19",
+   "gloss_zh": "藉口",
+   "example_en": "That's not a valid excuse for being late.",
+   "example_zh": "那不是遲到的合理理由。",
+   "n": 10
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "token_index": 2,
+   "form": "blessed",
+   "word": "bless",
+   "pos": "v.",
+   "unit_id": "U17",
+   "gloss_zh": "祝福；保佑",
+   "example_en": "May God bless you on your journey.",
+   "example_zh": "願上帝保佑你的旅途。",
+   "n": 4
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "token_index": 6,
+   "form": "dinner",
+   "word": "dinner",
+   "pos": "n.",
+   "unit_id": "U17",
+   "gloss_zh": "晚餐",
+   "example_en": "What's for dinner tonight?",
+   "example_zh": "今晚吃什麼晚餐？",
+   "n": 14
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 3,
+   "form": "supper",
+   "word": "supper",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "晚餐",
+   "example_en": "We had a light supper before the concert.",
+   "example_zh": "我們在音樂會前吃了一頓輕食。",
+   "n": 31
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 6,
+   "form": "love",
+   "word": "love",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "愛",
+   "example_en": "His love for music started at a young age.",
+   "example_zh": "他對音樂的愛從小就開始了。",
+   "n": 21
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 3,
+   "form": "support",
+   "word": "support",
+   "pos": "v./n.",
+   "unit_id": "U20",
+   "gloss_zh": "支持",
+   "example_en": "I'll always support you, no matter what.",
+   "example_zh": "無論如何，我都會支持你。",
+   "n": 31
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 8,
+   "form": "place",
+   "word": "place",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "地方",
+   "example_en": "This is a great place for a vacation.",
+   "example_zh": "這是一個度假的好地方。",
+   "n": 23
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 4,
+   "form": "precious",
+   "word": "precious",
+   "pos": "adj.",
+   "unit_id": "U20",
+   "gloss_zh": "珍貴的",
+   "example_en": "Time with family is precious.",
+   "example_zh": "與家人在一起的時間是珍貴的。",
+   "n": 24
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 3,
+   "form": "form",
+   "word": "form",
+   "pos": "v./n.",
+   "unit_id": "U20",
+   "gloss_zh": "形成；表格",
+   "example_en": "Please fill out this form.",
+   "example_zh": "請填寫這份表格。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 3,
+   "form": "alarm",
+   "word": "alarm",
+   "pos": "n.",
+   "unit_id": "U20",
+   "gloss_zh": "鬧鐘；警鈴",
+   "example_en": "Set the alarm for 7 a.m.",
+   "example_zh": "將鬧鐘設置為上午7點。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 17,
+   "form": "clock",
+   "word": "clock",
+   "pos": "n.",
+   "unit_id": "U18",
+   "gloss_zh": "時鐘",
+   "example_en": "The clock on the wall chimed midnight.",
+   "example_zh": "牆上的時鐘敲響了午夜。",
+   "n": 9
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "U16",
+   "n": 1,
+   "word": "agree",
+   "pos": "v.",
+   "gloss_zh": "同意",
+   "example_en": "We all agree on this plan.",
+   "example_zh": "我們都同意這個計畫。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 2,
+   "word": "attention",
+   "pos": "n.",
+   "gloss_zh": "注意；專心",
+   "example_en": "Pay attention to the details.",
+   "example_zh": "注意細節。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 3,
+   "word": "cartoon",
+   "pos": "n.",
+   "gloss_zh": "卡通",
+   "example_en": "She enjoys watching cartoons on Saturday morning.",
+   "example_zh": "她喜歡在星期六早上看卡通片。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 4,
+   "word": "closet",
+   "pos": "n.",
+   "gloss_zh": "衣櫥",
+   "example_en": "She hung her clothes in the closet.",
+   "example_zh": "她把衣服掛在了衣櫥裡。",
+   "used": false
+  },
+  {
+   "unit_id": "U16",
+   "n": 5,
+   "word": "downstairs",
+   "pos": "adj./adv./n.",
+   "gloss_zh": "樓下（的/地）",
+   "example_en": "The laundry room is downstairs.",
+   "example_zh": "洗衣房在樓下。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 6,
+   "word": "everything",
+   "pos": "pron.",
+   "gloss_zh": "每件事情",
+   "example_en": "She forgot to pack everything.",
+   "example_zh": "她忘記打包所有東西。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 7,
+   "word": "express",
+   "pos": "n.",
+   "gloss_zh": "快遞",
+   "example_en": "The package was sent by express.",
+   "example_zh": "包裹是用快遞寄送的。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 8,
+   "word": "feed",
+   "pos": "v.",
+   "gloss_zh": "餵食；飼養",
+   "example_en": "Please remember to feed the cat.",
+   "example_zh": "請記得餵貓。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 9,
+   "word": "flower",
+   "pos": "n.",
+   "gloss_zh": "花",
+   "example_en": "The garden was filled with colorful flowers.",
+   "example_zh": "花園裡到處都是五彩繽紛的花朵。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 10,
+   "word": "garbage",
+   "pos": "n.",
+   "gloss_zh": "垃圾",
+   "example_en": "He took out the garbage after dinner.",
+   "example_zh": "他晚餐後倒了垃圾。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 11,
+   "word": "garden",
+   "pos": "n.",
+   "gloss_zh": "花園",
+   "example_en": "They planted flowers in the garden.",
+   "example_zh": "他們在花園裡種植花卉。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 12,
+   "word": "goat",
+   "pos": "n.",
+   "gloss_zh": "山羊",
+   "example_en": "The goat nibbled on the grass in the meadow.",
+   "example_zh": "山羊在草地上咀嚼草。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 13,
+   "word": "grow",
+   "pos": "v.",
+   "gloss_zh": "成長；種植",
+   "example_en": "Plants need sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 14,
+   "word": "housework",
+   "pos": "n.",
+   "gloss_zh": "家事",
+   "example_en": "She does the housework every Saturday morning.",
+   "example_zh": "她每個星期六早上做家事。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 15,
+   "word": "lamb",
+   "pos": "n.",
+   "gloss_zh": "小羊",
+   "example_en": "We had roast lamb for dinner last night.",
+   "example_zh": "昨晚我們吃了烤羊肉。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 16,
+   "word": "lay",
+   "pos": "v.",
+   "gloss_zh": "放置；產卵",
+   "example_en": "Please lay the table for dinner.",
+   "example_zh": "請為晚餐擺好桌子。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 17,
+   "word": "leaf",
+   "pos": "n.",
+   "gloss_zh": "樹葉",
+   "example_en": "The tree's leaves rustled in the breeze.",
+   "example_zh": "樹葉在微風中沙沙作響。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 18,
+   "word": "mirror",
+   "pos": "n.",
+   "gloss_zh": "鏡子",
+   "example_en": "She looked at herself in the mirror.",
+   "example_zh": "她看著鏡子裡的自己。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 19,
+   "word": "nine",
+   "pos": "num.",
+   "gloss_zh": "九（9）",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 20,
+   "word": "paste",
+   "pos": "n.",
+   "gloss_zh": "漿糊",
+   "example_en": "Use paste to stick the paper to the wall.",
+   "example_zh": "用膠水把紙貼在牆上。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 21,
+   "word": "pig",
+   "pos": "n.",
+   "gloss_zh": "豬",
+   "example_en": "The pig wallowed happily in the mud.",
+   "example_zh": "豬高興地在泥濘中打滾。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 22,
+   "word": "plant",
+   "pos": "v.",
+   "gloss_zh": "栽種",
+   "example_en": "We decided to plant some flowers in the garden.",
+   "example_zh": "我們決定在花園裡種些花。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 23,
+   "word": "princess",
+   "pos": "n.",
+   "gloss_zh": "公主",
+   "example_en": "The princess lived in a beautiful castle.",
+   "example_zh": "公主住在一座美麗的城堡裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 24,
+   "word": "quit",
+   "pos": "v.",
+   "gloss_zh": "放棄；離職",
+   "example_en": "She decided to quit her job.",
+   "example_zh": "她決定辭職。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 25,
+   "word": "root",
+   "pos": "n.",
+   "gloss_zh": "根",
+   "example_en": "The tree's roots spread out far beneath the surface.",
+   "example_zh": "樹的根在地表下廣泛地展開。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 26,
+   "word": "seed",
+   "pos": "n.",
+   "gloss_zh": "種子",
+   "example_en": "Plant the seeds in the soil and water them regularly.",
+   "example_zh": "把種子種在土裡，定期澆水。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 27,
+   "word": "she",
+   "pos": "pron.",
+   "gloss_zh": "她",
+   "example_en": "She is going to the party tonight.",
+   "example_zh": "她今晚要去參加聚會。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 28,
+   "word": "sheep",
+   "pos": "n.",
+   "gloss_zh": "綿羊",
+   "example_en": "The sheep grazed peacefully in the meadow.",
+   "example_zh": "綿羊在草地上平靜地吃草。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 29,
+   "word": "someone",
+   "pos": "pron.",
+   "gloss_zh": "某人",
+   "example_en": "Someone is knocking on the door.",
+   "example_zh": "有人在敲門。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 30,
+   "word": "spring",
+   "pos": "n.",
+   "gloss_zh": "春天",
+   "example_en": "They plant flowers in the spring.",
+   "example_zh": "他們在春天種花。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 31,
+   "word": "straw",
+   "pos": "n.",
+   "gloss_zh": "吸管；稻草",
+   "example_en": "She sipped her drink through a straw.",
+   "example_zh": "她用吸管啜飲她的飲料。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 32,
+   "word": "sun",
+   "pos": "n.",
+   "gloss_zh": "太陽",
+   "example_en": "The sun rose over the horizon, signaling the start of a new day.",
+   "example_zh": "太陽從地平線上升起，標誌著新的一天的開始。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 33,
+   "word": "thunder",
+   "pos": "n.",
+   "gloss_zh": "雷",
+   "example_en": "The thunder rumbled ominously in the distance.",
+   "example_zh": "雷聲在遠處隆隆作響。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 34,
+   "word": "will",
+   "pos": "n.",
+   "gloss_zh": "意志",
+   "example_en": "She has a strong will to succeed.",
+   "example_zh": "她有強烈的成功意願。",
+   "used": true
+  },
+  {
+   "unit_id": "U16",
+   "n": 35,
+   "word": "wolf",
+   "pos": "n.",
+   "gloss_zh": "野狼",
+   "example_en": "The lone wolf howled at the full moon.",
+   "example_zh": "孤獨的狼對著滿月嚎叫。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 1,
+   "word": "affect",
+   "pos": "v.",
+   "gloss_zh": "影響；感染",
+   "example_en": "The weather can affect our plans.",
+   "example_zh": "天氣對我們的計畫有所影響。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 2,
+   "word": "banana",
+   "pos": "n.",
+   "gloss_zh": "香蕉",
+   "example_en": "He likes to eat bananas for breakfast.",
+   "example_zh": "他喜歡早餐吃香蕉。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 3,
+   "word": "bean",
+   "pos": "n.",
+   "gloss_zh": "豆",
+   "example_en": "She cooked a pot of beans for dinner.",
+   "example_zh": "她煮了一鍋豆子來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 4,
+   "word": "bless",
+   "pos": "v.",
+   "gloss_zh": "祝福；保佑",
+   "example_en": "May God bless you on your journey.",
+   "example_zh": "願上帝保佑你的旅途。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 5,
+   "word": "bread",
+   "pos": "n.",
+   "gloss_zh": "麵包",
+   "example_en": "She made sandwiches with fresh bread.",
+   "example_zh": "她用新鮮麵包做了三明治。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 6,
+   "word": "breakfast",
+   "pos": "n.",
+   "gloss_zh": "早餐",
+   "example_en": "Breakfast is the most important meal of the day.",
+   "example_zh": "早餐是一天中最重要的一餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 7,
+   "word": "cake",
+   "pos": "n.",
+   "gloss_zh": "蛋糕",
+   "example_en": "She baked a chocolate cake for his birthday.",
+   "example_zh": "她為他的生日烤了一個巧克力蛋糕。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 8,
+   "word": "candle",
+   "pos": "n.",
+   "gloss_zh": "蠟燭",
+   "example_en": "She lit a candle to create a cozy atmosphere.",
+   "example_zh": "她點燃了一根蠟燭，營造了一種溫馨的氛圍。",
+   "used": false
+  },
+  {
+   "unit_id": "U17",
+   "n": 9,
+   "word": "chicken",
+   "pos": "n.",
+   "gloss_zh": "小雞；雞肉",
+   "example_en": "We had fried chicken for dinner last night.",
+   "example_zh": "昨晚我們吃了炸雞。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 10,
+   "word": "chocolate",
+   "pos": "n.",
+   "gloss_zh": "巧克力",
+   "example_en": "She bought a box of chocolates for her friend.",
+   "example_zh": "她給她的朋友買了一盒巧克力。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 11,
+   "word": "comic",
+   "pos": "n.",
+   "gloss_zh": "漫畫",
+   "example_en": "She enjoys reading comic books.",
+   "example_zh": "她喜歡看漫畫書。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 12,
+   "word": "cream",
+   "pos": "n.",
+   "gloss_zh": "鮮奶油；護膚霜",
+   "example_en": "Would you like whipped cream on your dessert?",
+   "example_zh": "你的甜點要加鮮奶油嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 13,
+   "word": "dawn",
+   "pos": "n.",
+   "gloss_zh": "黎明",
+   "example_en": "They watched the sun rise at dawn.",
+   "example_zh": "他們在黎明時分看日出。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 14,
+   "word": "dinner",
+   "pos": "n.",
+   "gloss_zh": "晚餐",
+   "example_en": "What's for dinner tonight?",
+   "example_zh": "今晚吃什麼晚餐？",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 15,
+   "word": "drink",
+   "pos": "v.",
+   "gloss_zh": "喝",
+   "example_en": "Don't forget to drink plenty of water.",
+   "example_zh": "別忘了多喝水。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 16,
+   "word": "drink",
+   "pos": "n.",
+   "gloss_zh": "飲料",
+   "example_en": "She ordered a cold drink at the bar.",
+   "example_zh": "她在酒吧點了一杯冷飲料。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 17,
+   "word": "find",
+   "pos": "v.",
+   "gloss_zh": "發現",
+   "example_en": "I can't find my keys anywhere.",
+   "example_zh": "我找不到我的鑰匙了。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 18,
+   "word": "food",
+   "pos": "n.",
+   "gloss_zh": "食物",
+   "example_en": "This restaurant serves delicious food.",
+   "example_zh": "這家餐廳提供美味的食物。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 19,
+   "word": "grape",
+   "pos": "n.",
+   "gloss_zh": "葡萄",
+   "example_en": "She picked some grapes from the vine.",
+   "example_zh": "她從葡萄藤上摘了一些葡萄。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 20,
+   "word": "guava",
+   "pos": "n.",
+   "gloss_zh": "芭樂",
+   "example_en": "Guava is a tropical fruit.",
+   "example_zh": "芭樂是一種熱帶水果。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 21,
+   "word": "lemon",
+   "pos": "n.",
+   "gloss_zh": "檸檬",
+   "example_en": "She squeezed lemon juice into her tea.",
+   "example_zh": "她擠了檸檬汁進她的茶裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 22,
+   "word": "mango",
+   "pos": "n.",
+   "gloss_zh": "芒果",
+   "example_en": "She bought a ripe mango from the market.",
+   "example_zh": "她從市場買了一個熟透的芒果。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 23,
+   "word": "meal",
+   "pos": "n.",
+   "gloss_zh": "一餐；膳食",
+   "example_en": "She cooked a delicious meal for her family.",
+   "example_zh": "她為她的家人做了一頓美味的餐點。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 24,
+   "word": "niece",
+   "pos": "n.",
+   "gloss_zh": "姪女；外甥女",
+   "example_en": "His niece wants to become a doctor.",
+   "example_zh": "他的姪女想成為一名醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 25,
+   "word": "noodle",
+   "pos": "n.",
+   "gloss_zh": "麵",
+   "example_en": "She made homemade noodles for dinner.",
+   "example_zh": "她做了自製麵條來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 26,
+   "word": "OK",
+   "pos": "Interj.",
+   "gloss_zh": "可以的；同意的",
+   "example_en": "\"OK, I understand,\" he said.",
+   "example_zh": "「好的，我明白了，」他說。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 27,
+   "word": "papaya",
+   "pos": "n.",
+   "gloss_zh": "木瓜",
+   "example_en": "She sliced up a ripe papaya for breakfast.",
+   "example_zh": "她切了一個熟透的木瓜當早餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 28,
+   "word": "party",
+   "pos": "n.",
+   "gloss_zh": "派對",
+   "example_en": "They're planning a birthday party for her.",
+   "example_zh": "他們正在為她計畫一個生日派對。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 29,
+   "word": "pork",
+   "pos": "n.",
+   "gloss_zh": "豬肉",
+   "example_en": "She marinated the pork chops overnight.",
+   "example_zh": "她將豬排醃過夜。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 30,
+   "word": "seafood",
+   "pos": "n.",
+   "gloss_zh": "海鮮",
+   "example_en": "She ordered seafood pasta for dinner.",
+   "example_zh": "她點了海鮮義大利麵來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 31,
+   "word": "stop",
+   "pos": "n.",
+   "gloss_zh": "公車站牌",
+   "example_en": "The bus stop is ahead.",
+   "example_zh": "公車站就在前面。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 32,
+   "word": "tangerine",
+   "pos": "n.",
+   "gloss_zh": "橘子",
+   "example_en": "She peeled a tangerine for a snack.",
+   "example_zh": "她剝了一個橘子吃點心。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 33,
+   "word": "vegetable",
+   "pos": "n.",
+   "gloss_zh": "蔬菜",
+   "example_en": "She likes to eat a variety of vegetables.",
+   "example_zh": "她喜歡吃各種蔬菜。",
+   "used": true
+  },
+  {
+   "unit_id": "U17",
+   "n": 34,
+   "word": "walk",
+   "pos": "v.",
+   "gloss_zh": "走路",
+   "example_en": "Let's walk to the park.",
+   "example_zh": "讓我們走去公園。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 1,
+   "word": "apple",
+   "pos": "n.",
+   "gloss_zh": "蘋果",
+   "example_en": "She took a bite of the juicy apple.",
+   "example_zh": "她咬了一口多汁的蘋果。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 2,
+   "word": "around",
+   "pos": "prep.",
+   "gloss_zh": "在…附近",
+   "example_en": "He looked around the room.",
+   "example_zh": "他四處看了看房間。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 3,
+   "word": "beef",
+   "pos": "n.",
+   "gloss_zh": "牛肉",
+   "example_en": "They had roast beef for Sunday dinner.",
+   "example_zh": "他們星期天晚餐吃烤牛肉。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 4,
+   "word": "brunch",
+   "pos": "n.",
+   "gloss_zh": "早午餐",
+   "example_en": "Let's meet for brunch on Sunday.",
+   "example_zh": "我們星期天去吃早午餐吧。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 5,
+   "word": "butter",
+   "pos": "n.",
+   "gloss_zh": "奶油",
+   "example_en": "Would you like butter on your toast?",
+   "example_zh": "你的土司要不要加點奶油？",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 6,
+   "word": "candy",
+   "pos": "n.",
+   "gloss_zh": "糖果",
+   "example_en": "She loves to eat candy after dinner.",
+   "example_zh": "她喜歡在晚餐後吃糖果。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 7,
+   "word": "carrot",
+   "pos": "n.",
+   "gloss_zh": "紅蘿蔔",
+   "example_en": "Carrot is good for your eyes.",
+   "example_zh": "紅蘿蔔對眼睛有好處。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 8,
+   "word": "choose",
+   "pos": "v.",
+   "gloss_zh": "選擇",
+   "example_en": "You need to choose between the two options.",
+   "example_zh": "你需要在兩個選項中做出選擇。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 9,
+   "word": "clock",
+   "pos": "n.",
+   "gloss_zh": "時鐘",
+   "example_en": "The clock on the wall chimed midnight.",
+   "example_zh": "牆上的時鐘敲響了午夜。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 10,
+   "word": "cookie",
+   "pos": "n.",
+   "gloss_zh": "餅乾",
+   "example_en": "She baked chocolate chip cookies.",
+   "example_zh": "她烤了巧克力餅乾。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 11,
+   "word": "dessert",
+   "pos": "n.",
+   "gloss_zh": "甜點",
+   "example_en": "She ordered a chocolate dessert.",
+   "example_zh": "她點了一個巧克力甜點。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 12,
+   "word": "diet",
+   "pos": "n.",
+   "gloss_zh": "飲食",
+   "example_en": "She's on a strict diet to control her weight.",
+   "example_zh": "她正在嚴格節食控制體重。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 13,
+   "word": "egg",
+   "pos": "n.",
+   "gloss_zh": "蛋",
+   "example_en": "She boiled an egg for breakfast.",
+   "example_zh": "她煮了一個蛋當早餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 14,
+   "word": "fruit",
+   "pos": "n.",
+   "gloss_zh": "水果",
+   "example_en": "She bought a basket of fresh fruit.",
+   "example_zh": "她買了一籃新鮮水果。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 15,
+   "word": "hi",
+   "pos": "Interj.",
+   "gloss_zh": "嗨",
+   "example_en": "\"Hi there,\" she said, waving.",
+   "example_zh": "「嗨，你好，」她揮手道。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 16,
+   "word": "hold",
+   "pos": "v.",
+   "gloss_zh": "舉行；抓住",
+   "example_en": "Please hold the door open for me.",
+   "example_zh": "請為我把門打開。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 17,
+   "word": "housewife",
+   "pos": "n.",
+   "gloss_zh": "家庭主婦",
+   "example_en": "She's a dedicated housewife.",
+   "example_zh": "她是一位盡責的家庭主婦。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 18,
+   "word": "human",
+   "pos": "n.",
+   "gloss_zh": "人",
+   "example_en": "Humans are the only species that can build cities.",
+   "example_zh": "人類是唯一能建造城市的物種。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 19,
+   "word": "hunger",
+   "pos": "n.",
+   "gloss_zh": "飢餓",
+   "example_en": "She felt a pang of hunger.",
+   "example_zh": "她感到一陣飢餓。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 20,
+   "word": "laugh",
+   "pos": "v.",
+   "gloss_zh": "笑",
+   "example_en": "The joke made everyone laugh.",
+   "example_zh": "這個笑話讓每個人都笑了。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 21,
+   "word": "love",
+   "pos": "n.",
+   "gloss_zh": "愛",
+   "example_en": "His love for music started at a young age.",
+   "example_zh": "他對音樂的愛從小就開始了。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 22,
+   "word": "milk",
+   "pos": "n.",
+   "gloss_zh": "牛奶",
+   "example_en": "She poured a glass of milk for her son.",
+   "example_zh": "她給她兒子倒了一杯牛奶。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 23,
+   "word": "onion",
+   "pos": "n.",
+   "gloss_zh": "洋蔥",
+   "example_en": "She chopped the onion for the soup.",
+   "example_zh": "她切碎了洋蔥做湯。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 24,
+   "word": "pear",
+   "pos": "n.",
+   "gloss_zh": "梨子",
+   "example_en": "She sliced the pear into wedges.",
+   "example_zh": "她把梨切成了楔形。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 25,
+   "word": "potato",
+   "pos": "n.",
+   "gloss_zh": "馬鈴薯",
+   "example_en": "She mashed the potatoes for dinner.",
+   "example_zh": "她把馬鈴薯搗成泥來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 26,
+   "word": "pumpkin",
+   "pos": "n.",
+   "gloss_zh": "南瓜",
+   "example_en": "She carved a spooky face on the pumpkin.",
+   "example_zh": "她在南瓜上雕刻了一個恐怖的面孔。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 27,
+   "word": "salt",
+   "pos": "n.",
+   "gloss_zh": "鹽",
+   "example_en": "She added a pinch of salt to the soup.",
+   "example_zh": "她在湯裡加了一撮鹽。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 28,
+   "word": "snack",
+   "pos": "n.",
+   "gloss_zh": "點心",
+   "example_en": "She packed some fruit for a mid-morning snack.",
+   "example_zh": "她帶了一些水果作為上午點心。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 29,
+   "word": "spread",
+   "pos": "v.",
+   "gloss_zh": "蔓延；擴散",
+   "example_en": "The fire spread quickly through the forest.",
+   "example_zh": "火勢在森林裡迅速蔓延。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 30,
+   "word": "strawberry",
+   "pos": "n.",
+   "gloss_zh": "草莓",
+   "example_en": "She picked some strawberries from the garden.",
+   "example_zh": "她從花園裡摘了一些草莓。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 31,
+   "word": "supper",
+   "pos": "n.",
+   "gloss_zh": "晚餐",
+   "example_en": "We had a light supper before the concert.",
+   "example_zh": "我們在音樂會前吃了一頓輕食。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 32,
+   "word": "swallow",
+   "pos": "v.",
+   "gloss_zh": "吞嚥",
+   "example_en": "He had to swallow his pride and apologize.",
+   "example_zh": "他不得不忍辱認錯。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 33,
+   "word": "tomato",
+   "pos": "n.",
+   "gloss_zh": "番茄",
+   "example_en": "She sliced a tomato for the sandwich.",
+   "example_zh": "她切了一個番茄做三明治。",
+   "used": true
+  },
+  {
+   "unit_id": "U18",
+   "n": 34,
+   "word": "watermelon",
+   "pos": "n.",
+   "gloss_zh": "西瓜",
+   "example_en": "She cut up a ripe watermelon.",
+   "example_zh": "她切了一個熟透的西瓜。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 1,
+   "word": "army",
+   "pos": "n.",
+   "gloss_zh": "軍隊；大群",
+   "example_en": "The army was deployed to the border.",
+   "example_zh": "軍隊被派往邊境。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 2,
+   "word": "below",
+   "pos": "prep.",
+   "gloss_zh": "在…下面",
+   "example_en": "The temperature dropped below freezing.",
+   "example_zh": "溫度降到了冰點以下。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 3,
+   "word": "cabbage",
+   "pos": "n.",
+   "gloss_zh": "高麗菜",
+   "example_en": "Cabbage is a versatile vegetable.",
+   "example_zh": "高麗菜是一種多用途的蔬菜。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 4,
+   "word": "cheese",
+   "pos": "n.",
+   "gloss_zh": "起司",
+   "example_en": "Would you like some cheese on your sandwich?",
+   "example_zh": "你的三明治要加點起司嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 5,
+   "word": "corn",
+   "pos": "n.",
+   "gloss_zh": "玉米",
+   "example_en": "Do you want corn on the cob?",
+   "example_zh": "你要不要玉米？",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 6,
+   "word": "cost",
+   "pos": "v.",
+   "gloss_zh": "花費",
+   "example_en": "How much does it cost to repair the car?",
+   "example_zh": "修理汽車要多少錢？",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 7,
+   "word": "diet",
+   "pos": "v.",
+   "gloss_zh": "節食",
+   "example_en": "She needs to diet and exercise to lose weight.",
+   "example_zh": "她需要節食和運動減肥。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 8,
+   "word": "direct",
+   "pos": "v.",
+   "gloss_zh": "指揮",
+   "example_en": "She directed the school band at the concert.",
+   "example_zh": "她在音樂會上指揮學校樂團。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 9,
+   "word": "dog",
+   "pos": "n.",
+   "gloss_zh": "狗",
+   "example_en": "My dog loves to play fetch in the park.",
+   "example_zh": "我的狗喜歡在公園裡玩接球遊戲。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 10,
+   "word": "excuse",
+   "pos": "n.",
+   "gloss_zh": "藉口",
+   "example_en": "That's not a valid excuse for being late.",
+   "example_zh": "那不是遲到的合理理由。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 11,
+   "word": "fish",
+   "pos": "n.",
+   "gloss_zh": "魚",
+   "example_en": "We caught some fish while fishing at the lake.",
+   "example_zh": "我們在湖裡釣魚時捕捉了一些魚。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 12,
+   "word": "indicate",
+   "pos": "v.",
+   "gloss_zh": "指出",
+   "example_en": "The sign indicates the way to the beach.",
+   "example_zh": "標誌指示著去海灘的路。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 13,
+   "word": "joke",
+   "pos": "n.",
+   "gloss_zh": "笑話",
+   "example_en": "He told a funny joke at the party.",
+   "example_zh": "他在派對上講了一個有趣的笑話。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 14,
+   "word": "lettuce",
+   "pos": "n.",
+   "gloss_zh": "萵苣",
+   "example_en": "She made a salad with fresh lettuce.",
+   "example_zh": "她用新鮮萵苣做了一個沙拉。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 15,
+   "word": "lunch",
+   "pos": "n.",
+   "gloss_zh": "午餐",
+   "example_en": "Let's meet for lunch tomorrow.",
+   "example_zh": "我們明天去吃午餐吧。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 16,
+   "word": "meat",
+   "pos": "n.",
+   "gloss_zh": "肉",
+   "example_en": "She doesn't eat meat.",
+   "example_zh": "她不吃肉。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 17,
+   "word": "object",
+   "pos": "v.",
+   "gloss_zh": "反對",
+   "example_en": "She objected to the proposal.",
+   "example_zh": "她反對這個提議。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 18,
+   "word": "oil",
+   "pos": "n.",
+   "gloss_zh": "油",
+   "example_en": "She used olive oil for cooking.",
+   "example_zh": "她用橄欖油烹飪。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 19,
+   "word": "orange",
+   "pos": "n./adj.",
+   "gloss_zh": "柳橙；橘色的",
+   "example_en": "She peeled an orange for a snack.",
+   "example_zh": "她剝了一個柳橙吃點心。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 20,
+   "word": "path",
+   "pos": "n.",
+   "gloss_zh": "小徑；小路",
+   "example_en": "They followed the path through the forest.",
+   "example_zh": "他們沿著小徑穿過森林。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 21,
+   "word": "peach",
+   "pos": "n.",
+   "gloss_zh": "桃子",
+   "example_en": "She bit into a juicy peach.",
+   "example_zh": "她咬了一口多汁的桃子。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 22,
+   "word": "pick",
+   "pos": "v.",
+   "gloss_zh": "摘取；挑選",
+   "example_en": "She picked some apples from the tree.",
+   "example_zh": "她從樹上摘了一些蘋果。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 23,
+   "word": "pineapple",
+   "pos": "n.",
+   "gloss_zh": "鳳梨",
+   "example_en": "She sliced up a fresh pineapple.",
+   "example_zh": "她切了一個新鮮的鳳梨。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 24,
+   "word": "prince",
+   "pos": "n.",
+   "gloss_zh": "王子",
+   "example_en": "The prince rescued the princess from the tower.",
+   "example_zh": "王子從塔中救出了公主。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 25,
+   "word": "rice",
+   "pos": "n.",
+   "gloss_zh": "飯（米）",
+   "example_en": "She cooked jasmine rice for dinner.",
+   "example_zh": "她做了香米飯來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 26,
+   "word": "sign",
+   "pos": "n.",
+   "gloss_zh": "符號；標誌",
+   "example_en": "They saw a sign pointing to the beach.",
+   "example_zh": "他們看到了一個指向海灘的標誌。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 27,
+   "word": "smile",
+   "pos": "v./n.",
+   "gloss_zh": "微笑",
+   "example_en": "She smiled at me as she walked by.",
+   "example_zh": "她走過時對我微笑了一下。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 28,
+   "word": "store",
+   "pos": "v.",
+   "gloss_zh": "貯存",
+   "example_en": "They decided to store their luggage in the garage.",
+   "example_zh": "他們決定把行李存放在車庫裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 29,
+   "word": "sugar",
+   "pos": "n.",
+   "gloss_zh": "糖",
+   "example_en": "She added a spoonful of sugar to her tea.",
+   "example_zh": "她在茶裡加了一匙糖。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 30,
+   "word": "thirteen",
+   "pos": "num.",
+   "gloss_zh": "十三（13）",
+   "example_en": "She's turning thirteen next month.",
+   "example_zh": "她下個月就滿十三歲了。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 31,
+   "word": "through",
+   "pos": "prep.",
+   "gloss_zh": "穿過；透過",
+   "example_en": "We walked through the forest.",
+   "example_zh": "我們穿過了森林。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 32,
+   "word": "trumpet",
+   "pos": "n.",
+   "gloss_zh": "小喇叭",
+   "example_en": "He plays the trumpet in the school band.",
+   "example_zh": "他在學校樂團中吹號。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 33,
+   "word": "weekend",
+   "pos": "n.",
+   "gloss_zh": "週末",
+   "example_en": "They're going camping this weekend.",
+   "example_zh": "他們這個週末去露營。",
+   "used": true
+  },
+  {
+   "unit_id": "U19",
+   "n": 34,
+   "word": "wing",
+   "pos": "n.",
+   "gloss_zh": "翅膀",
+   "example_en": "The bird spread its wings and took flight.",
+   "example_zh": "鳥展開了翅膀，飛了起來。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 1,
+   "word": "alarm",
+   "pos": "n.",
+   "gloss_zh": "鬧鐘；警鈴",
+   "example_en": "Set the alarm for 7 a.m.",
+   "example_zh": "將鬧鐘設置為上午7點。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 2,
+   "word": "bakery",
+   "pos": "n.",
+   "gloss_zh": "麵包店",
+   "example_en": "The bakery sells fresh bread every morning.",
+   "example_zh": "這家麵包店每天早晨都賣新鮮的麵包。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 3,
+   "word": "bridge",
+   "pos": "n.",
+   "gloss_zh": "橋",
+   "example_en": "They crossed the bridge to reach the other side.",
+   "example_zh": "他們穿過橋到達了另一邊。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 4,
+   "word": "care",
+   "pos": "n.",
+   "gloss_zh": "關心；看護",
+   "example_en": "She showed great care for her plants.",
+   "example_zh": "她對她的植物非常關心。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 5,
+   "word": "center",
+   "pos": "n.",
+   "gloss_zh": "中心；中央",
+   "example_en": "The city center is always bustling with activity.",
+   "example_zh": "市中心總是熙熙攘攘。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 6,
+   "word": "corner",
+   "pos": "n.",
+   "gloss_zh": "轉角處；街角",
+   "example_en": "The store is located on the corner of the street.",
+   "example_zh": "商店位於街角。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 7,
+   "word": "daily",
+   "pos": "adj.",
+   "gloss_zh": "每日的",
+   "example_en": "He follows a strict daily routine.",
+   "example_zh": "他遵循著嚴格的日常生活習慣。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 8,
+   "word": "department",
+   "pos": "n.",
+   "gloss_zh": "部門",
+   "example_en": "He works in the HR department.",
+   "example_zh": "他在人力資源部門工作。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 9,
+   "word": "during",
+   "pos": "prep.",
+   "gloss_zh": "在…期間",
+   "example_en": "They visited Paris during their vacation.",
+   "example_zh": "他們在度假期間參觀了巴黎。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 10,
+   "word": "eight",
+   "pos": "num.",
+   "gloss_zh": "八（8）",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 11,
+   "word": "farmer",
+   "pos": "n.",
+   "gloss_zh": "農夫",
+   "example_en": "He's a hardworking farmer.",
+   "example_zh": "他是一位勤勞的農夫。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 12,
+   "word": "form",
+   "pos": "v./n.",
+   "gloss_zh": "形成；表格",
+   "example_en": "Please fill out this form.",
+   "example_zh": "請填寫這份表格。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 13,
+   "word": "front",
+   "pos": "n.",
+   "gloss_zh": "前面；正面",
+   "example_en": "She stood at the front of the line.",
+   "example_zh": "她站在隊伍的最前面。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 14,
+   "word": "hen",
+   "pos": "n.",
+   "gloss_zh": "母雞",
+   "example_en": "The hen laid an egg every morning.",
+   "example_zh": "母雞每天早上下蛋。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 15,
+   "word": "joy",
+   "pos": "n.",
+   "gloss_zh": "喜悅",
+   "example_en": "The birth of their child brought them joy.",
+   "example_zh": "孩子的出生給他們帶來了歡樂。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 16,
+   "word": "ma'am",
+   "pos": "n.",
+   "gloss_zh": "女士",
+   "example_en": "Yes, ma'am, I will get it done right away.",
+   "example_zh": "是的，女士，我會立刻處理的。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 17,
+   "word": "Monday",
+   "pos": "n.",
+   "gloss_zh": "星期一",
+   "example_en": "She has a meeting every Monday morning.",
+   "example_zh": "她每個星期一上午都有一次會議。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 18,
+   "word": "narrow",
+   "pos": "adj.",
+   "gloss_zh": "窄的",
+   "example_en": "The road became narrow as they entered the village.",
+   "example_zh": "他們進入村莊時，道路變窄了。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 19,
+   "word": "noisy",
+   "pos": "adj.",
+   "gloss_zh": "喧鬧的",
+   "example_en": "The party was too noisy for her.",
+   "example_zh": "派對對她來說太吵了。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 20,
+   "word": "none",
+   "pos": "pron.",
+   "gloss_zh": "沒有一個（人或物）",
+   "example_en": "None of the cakes were left.",
+   "example_zh": "這些蛋糕都沒有剩下。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 21,
+   "word": "offer",
+   "pos": "v.",
+   "gloss_zh": "提供",
+   "example_en": "Can I offer you some advice?",
+   "example_zh": "我能給你一些建議嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 22,
+   "word": "ox",
+   "pos": "n.",
+   "gloss_zh": "公牛",
+   "example_en": "The ox pulled the plow through the field.",
+   "example_zh": "牛在田地裡拉著犁。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 23,
+   "word": "place",
+   "pos": "n.",
+   "gloss_zh": "地方",
+   "example_en": "This is a great place for a vacation.",
+   "example_zh": "這是一個度假的好地方。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 24,
+   "word": "precious",
+   "pos": "adj.",
+   "gloss_zh": "珍貴的",
+   "example_en": "Time with family is precious.",
+   "example_zh": "與家人在一起的時間是珍貴的。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 25,
+   "word": "protect",
+   "pos": "v.",
+   "gloss_zh": "保護",
+   "example_en": "It's important to protect the environment.",
+   "example_zh": "保護環境很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 26,
+   "word": "sale",
+   "pos": "n.",
+   "gloss_zh": "出售",
+   "example_en": "There's a big sale at the department store.",
+   "example_zh": "百貨公司有一次大型的特賣會。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 27,
+   "word": "saucer",
+   "pos": "n.",
+   "gloss_zh": "醬料碟",
+   "example_en": "She placed the teacup on the saucer.",
+   "example_zh": "她把茶杯放在茶碟上。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 28,
+   "word": "see",
+   "pos": "v.",
+   "gloss_zh": "看見",
+   "example_en": "He couldn't see in the dark room.",
+   "example_zh": "他在昏暗的房間裡看不見。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 29,
+   "word": "summer",
+   "pos": "n.",
+   "gloss_zh": "夏天",
+   "example_en": "They're planning a beach vacation for summer.",
+   "example_zh": "他們正計畫夏季去海灘度假。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 30,
+   "word": "Sunday",
+   "pos": "n.",
+   "gloss_zh": "星期日",
+   "example_en": "They usually have brunch together on Sundays.",
+   "example_zh": "他們通常在星期天一起吃早午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 31,
+   "word": "support",
+   "pos": "v./n.",
+   "gloss_zh": "支持",
+   "example_en": "I'll always support you, no matter what.",
+   "example_zh": "無論如何，我都會支持你。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 32,
+   "word": "tofu",
+   "pos": "n.",
+   "gloss_zh": "豆腐",
+   "example_en": "She cooked tofu stir-fry for dinner.",
+   "example_zh": "她做了豆腐炒菜來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 33,
+   "word": "truth",
+   "pos": "n.",
+   "gloss_zh": "事實；真相",
+   "example_en": "The truth will eventually come out.",
+   "example_zh": "真相終將大白。",
+   "used": true
+  },
+  {
+   "unit_id": "U20",
+   "n": 34,
+   "word": "turkey",
+   "pos": "n.",
+   "gloss_zh": "火雞",
+   "example_en": "We had roast turkey for Thanksgiving dinner.",
+   "example_zh": "感恩節晚餐我們吃了烤火雞。",
+   "used": true
+  }
+ ]
+}
