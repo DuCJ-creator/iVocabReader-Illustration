@@ -1,5 +1,5 @@
 /* Junior 2000 — static picture-book reader (no server, no build step).
-   Four books, 20 readings. English + per-sentence Traditional Chinese
+   Three sections, 60 units, 12 readings. English + per-sentence Traditional Chinese
    toggle + English read-aloud (en-US). Bold vocabulary words come from
    each story's marks[] (token_index counts word tokens only, punctuation
    excluded); tapping one shows its part of speech, Chinese meaning and
@@ -10,7 +10,7 @@
   var CATALOG = window.JUNIOR2000_CATALOG || [];
   var BY_ID = {};
   CATALOG.forEach(function (c) { BY_ID[c.id] = c; });
-  var BOOKS = ["I", "II", "III", "IV"];
+  var BOOKS = ["I", "II", "III"];
   var PROGRESS_KEY = "junior2000-progress";
   var ZH_KEY = "junior2000-show-zh";
   var SLOW_KEY = "junior2000-slow";
@@ -257,15 +257,15 @@
       '<p class="eyebrow">共舞科學園 · TO DANCE WITH SCIENCE</p>' +
       "<h1>Junior 2000 線上繪本</h1>" +
       '<p class="slogan">提問、觀察、發現。Ask. Observe. Discover.</p>' +
-      '<p class="meta">四冊共 20 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
+      '<p class="meta">三個 Section · 60 個單元 · 12 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
       "粗體單字點按看詞性與中文 · Tr. Shirley Du 杜老師</p>" +
       '<p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length +
       " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p></header>";
     BOOKS.forEach(function (book) {
       var items = CATALOG.filter(function (c) { return c.book === book; });
       if (!items.length) return;
-      html += '<section><div class="book-head"><h2>Book ' + book + "</h2>" +
-        "<span>第 " + book + " 冊 · " + items.length + " 篇 · " +
+      html += '<section><div class="book-head"><h2>Section ' + book + "</h2>" +
+        "<span>Section " + book + " · " + items.length + " 篇 · " +
         items[0].range + " – " + items[items.length - 1].range + "</span></div>" +
         '<div class="cards">';
       items.forEach(function (c) {
@@ -308,7 +308,7 @@
     var body = "";
     if (slide === 0) {
       body = '<div class="cover-slide">' +
-        '<span class="range">Book ' + story.book + " · " + story.id + " · " +
+        '<span class="range">Section ' + story.book + " · " + story.id + " · " +
         (meta.range || "") + " · 初三</span>" +
         "<h1>" + esc(story.title_en) + "</h1>" +
         '<p class="title-zh">' + esc(story.title_zh) + "</p>" +
@@ -507,7 +507,7 @@
     var chartBtn = document.getElementById("btn-storychart");
     if (chartBtn) chartBtn.addEventListener("click", function () {
       if (window.StoryChart) StoryChart.open({
-        book: "Junior2000", level: "Junior 2000 · Book " + story.book,
+        book: "Junior2000", level: "Junior 2000 · Section " + story.book,
         unit: story.id + "（" + story.unit_ids.join("、") + "）",
         unitKey: story.id, title: story.title_en
       });

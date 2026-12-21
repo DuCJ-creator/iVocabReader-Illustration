@@ -60,7 +60,7 @@
       '<button type="button" class="sc-btn" id="sc-close" aria-label="關閉">✕ 關閉</button>' +
       "</div>" +
       '<div class="sc-paper">' +
-      '<p class="sc-eyebrow">CHHS FRP Bi-Lingual Series · iVocab Reader Workbook</p>' +
+      '<p class="sc-eyebrow">CHHS FRP Bilingual Series · iVocab Reader Workbook</p>' +
       '<h2 class="sc-title">iVocab Story-Reading Chart</h2>' +
       '<p class="sc-intro">After reading the story, fill out the following chart for a more ' +
       "comprehensive understanding of the story.<br>讀完故事後，請填寫此表，以更完整地理解故事。" +
