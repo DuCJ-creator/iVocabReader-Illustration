@@ -1,0 +1,4171 @@
+{
+ "id": "R1",
+ "book": "I",
+ "section": "I",
+ "units": "U1-U5",
+ "unit_ids": [
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5"
+ ],
+ "title_en": "Who Eats Whom?",
+ "title_zh": "誰吃誰？",
+ "concept_en": "Ecology & Biodiversity",
+ "concept_zh": "生態與生物多樣性",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "In June, on Saturday, our class of forty met in the school garden at seven o'clock, before the heat.",
+     "zh": "六月的一個星期六，我們全班四十人早上七點在學校花園集合，趁天氣還沒熱的時候。"
+    },
+    {
+     "en": "Ms. Lin gave everyone one rule: follow it, look carefully, touch nothing without her, and leave living things untouched.",
+     "zh": "林老師給每個人一條規則：遵守它、仔細觀察，未經她同意不碰任何東西，讓生物不受打擾。"
+    },
+    {
+     "en": "Our activity was a field survey with one important question: who eats whom, and what if one link disappears?",
+     "zh": "我們的活動是一次野外調查，帶著一個重要的問題：誰吃誰？如果一環消失了呢？"
+    },
+    {
+     "en": "I stood by the pond with Xiao-Yu and An-Qi while frogs sang in the wet grass after rain had just passed.",
+     "zh": "我和小宇、安琪站在池塘邊；雨剛停，青蛙在潮濕的青草裡鳴叫。"
+    },
+    {
+     "en": "\"Such a small place can hold a whole world,\" An-Qi said, looking around slowly.",
+     "zh": "「這麼小的地方，竟然能容納一整個世界。」安琪慢慢環顧四周，說道。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Bees and butterflies moved from rose to rose with pollen; without insects, wind, or creatures to carry it, many plants make fewer seeds or none.",
+     "zh": "蜜蜂和蝴蝶帶著花粉在玫瑰花之間飛來飛去；如果沒有昆蟲、風或生物傳送，許多植物結的種子會變少，甚至完全不結籽。"
+    },
+    {
+     "en": "Xiao-Yu watered the roses the bees visited, and I closed the garden gate.",
+     "zh": "小宇澆了蜜蜂來訪的玫瑰，我關上花園門。"
+    },
+    {
+     "en": "Under a tree, ants carried seeds and crumbs along the ground to their nest, while a spider waited on a low branch for insects.",
+     "zh": "在一棵樹下，螞蟻沿著地面把種子和碎屑搬回巢裡，一隻蜘蛛在低矮的樹枝上等待昆蟲。"
+    },
+    {
+     "en": "Near wet stones, a snail ate a fallen leaf and a worm turned the soil, breaking down dead matter; mosquitoes over the pond-edge mud became food for frogs.",
+     "zh": "在潮濕的石頭旁，一隻蝸牛吃著落葉，一條蠕蟲翻動泥土，一起分解死去的物質；池邊泥巴上方的蚊子，則成了青蛙的食物。"
+    },
+    {
+     "en": "Pigeons pecked seeds by our shoes and a swallow caught insects over the pond, while one bird sang from behind the leaves; only the swallow was hunting.",
+     "zh": "鴿子在我們的鞋子旁啄食種子，一隻燕子在池塘上方捕捉昆蟲，一隻鳥在樹葉後面唱歌；只有燕子在獵食。"
+    },
+    {
+     "en": "A frog made a sudden jump at a fly and missed, and we laughed at its mistake.",
+     "zh": "一隻青蛙突然撲向一隻蒼蠅，卻撲了個空，我們笑它的失誤。"
+    },
+    {
+     "en": "\"Plants feed insects, insects feed frogs and birds, and some birds are hunted by eagles,\" Ms. Lin said. \"Each link is one path among many.\"",
+     "zh": "「植物餵飽昆蟲，昆蟲餵飽青蛙和鳥，有些鳥則被老鷹獵食，」林老師說，「而每一環只是眾多路徑中的一條。」"
+    },
+    {
+     "en": "During a dry period, plants may lack water and some frogs may not stay, though others shelter in mud until rain returns.",
+     "zh": "在乾旱的期間，植物可能缺乏水分，有些青蛙可能不留下來，不過也有些會躲在泥巴裡，等雨回來。"
+    },
+    {
+     "en": "With Ms. Lin watching, we used a net once to lift pond water into a clear tube, counted small creatures, poured everything back, and touched nothing else.",
+     "zh": "在林老師看著的情況下，我們只用一次網子把池水舀進透明管子，計數裡面的小生物，把一切倒回去，其他東西都不碰。"
+    },
+    {
+     "en": "Those in the tube were alive, and so were the plants; all life there was linked.",
+     "zh": "管子裡的那些都是活生生的，植物也是；那裡所有生命都彼此相連。"
+    },
+    {
+     "en": "An-Qi wrote the chain on a page and underlined the word bees twice, because bees were the link we could test.",
+     "zh": "安琪把這條食物鏈寫在一頁上，並在 bees 這個字下面畫了兩次底線，因為蜜蜂是我們能檢驗的一環。"
+    },
+    {
+     "en": "\"Lose bees, and some plants lose pollinators; lose ants, and some seeds they carry stay where they fell,\" An-Qi said.",
+     "zh": "「失去蜜蜂，有些植物就失去傳粉者；失去螞蟻，有些牠們搬運的種子就留在落下的地方。」安琪說。"
+    },
+    {
+     "en": "But bees were scarce that morning: three in ten minutes, far below An-Qi's twenty-six in ten minutes on the same roses a week earlier at the same hour; weather or fewer flowers might explain it, and that puzzled us.",
+     "zh": "但那天早上蜜蜂很少：十分鐘只數到三隻，遠低於安琪一週前同一時間在同一片玫瑰上十分鐘數到的二十六隻；天氣或花變少都可能造成差異，這使我們很困惑。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Later that morning we went to the zoo to see larger animals and their food; our former coach, Mr. Chen, now works there and made us wait, then waved one hand and let us in, smiling.",
+     "zh": "那天早上稍晚，我們去動物園看較大的動物和牠們的食物；我們以前的教練陳老師現在在那裡工作，他要我們等待，然後揮動一隻手，笑著讓我們進去。"
+    },
+    {
+     "en": "\"Search with your eyes first,\" he said. \"Focus on mouths and feet: they show what an animal eats and how it moves.\"",
+     "zh": "「先用眼睛搜尋。」他說。「專注在嘴巴和腳上：它們顯示動物吃什麼、如何移動。」"
+    },
+    {
+     "en": "A large elephant pulled leaves with its trunk; a deer tore hay quietly, a donkey chewed slowly, and a horse pulled grass with its front teeth.",
+     "zh": "一隻巨大的大象用鼻子拉扯樹葉；一隻鹿安靜地啃著乾草，一頭驢子慢慢咀嚼，一匹馬用門牙扯著青草。"
+    },
+    {
+     "en": "A cow chewed slowly, chewing its food twice; a zebra tore at dry grass, while a hippo rested mostly under water, eyes, ears, and nostrils above the surface.",
+     "zh": "一頭乳牛慢慢咀嚼，把食物嚼兩次；一隻斑馬啃著乾草；一隻河馬大半身體泡在水裡休息，眼睛、耳朵和鼻孔露出水面。"
+    },
+    {
+     "en": "Then the hunters: a lion and a tiger rested in shade on soft paws with hidden claws; in the wild they must catch prey and save strength between meals.",
+     "zh": "接著看獵食者：一隻獅子和一隻老虎在陰涼處休息，柔軟的腳掌裡藏著爪子；在野外，牠們必須捕捉獵物，並在兩餐之間保存體力。"
+    },
+    {
+     "en": "\"Sir, why does the lion sleep so much?\" Bo-Han asked. \"Wild lions hunt at night or dawn, then rest,\" Mr. Chen said.",
+     "zh": "「先生，為什麼獅子睡那麼多？」柏翰問。「野生獅子在夜裡或黎明獵食，然後休息。」陳老師說。"
+    },
+    {
+     "en": "Hands, beak, and teeth worked differently: a monkey reached for bananas with its fingers, a parrot cracked seeds with its beak, and a panda sat chewing bamboo.",
+     "zh": "手、喙和牙齒的工作方式不同：一隻猴子用手指伸手拿香蕉，一隻鸚鵡用喙咬開種子，一隻貓熊坐著嚼竹子。"
+    },
+    {
+     "en": "A koala slept in a tree, saving energy; a kangaroo hopped over a low log, and a fox rested, fed by keepers instead of hunting mice.",
+     "zh": "一隻無尾熊在樹上睡覺，節省能量；一隻袋鼠跳過一根低矮的原木；一隻狐狸休息著，由飼養員餵食，不必獵老鼠。"
+    },
+    {
+     "en": "On their pond, a swan and two ducks crossed slowly, searching the reeds for plants and insects.",
+     "zh": "在牠們的池塘上，一隻天鵝和兩隻鴨子慢慢游過，在蘆葦間尋找植物和昆蟲。"
+    },
+    {
+     "en": "A snake, a hunter of frogs and mice in the wild, was still waiting for prey on a warm rock when Xiao-Yu shouted, then apologized.",
+     "zh": "一條蛇——在野外獵捕青蛙和老鼠——仍然在溫暖的石頭上等待獵物，小宇大叫了一聲，隨後道歉。"
+    },
+    {
+     "en": "I borrowed Mr. Chen's binoculars and saw a bear, which eats plants and animals in the wild, scratching its back on a tree. An-Qi hugged me when the bear stood up.",
+     "zh": "我借了陳老師的望遠鏡，看見一隻熊——在野外植物和動物都吃——靠著樹抓自己的背。熊站起來時，安琪擁抱了我。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the zoo garden, a cockroach hid under bark and a tiny beetle cleaned its feet; both break down dead leaves, as in our school garden.",
+     "zh": "在動物園的花園裡，一隻蟑螂躲在樹皮下，一隻微小的甲蟲清理自己的腳；兩者都分解落葉，就像在我們學校花園裡一樣。"
+    },
+    {
+     "en": "An old turtle rested after eating greens; An-Qi called it cute, its shell pretty in the light, but Mr. Chen pointed to its beak. \"That shape suits this turtle's food; other turtles eat differently.\"",
+     "zh": "一隻老海龜吃完青菜後休息；安琪說牠很可愛，龜殼在光線下很漂亮，但陳老師指著牠的喙說：「這個形狀適合這隻海龜的食物；其他海龜吃得不一樣。」"
+    },
+    {
+     "en": "Mr. Chen's humor made us laugh, but then he was frank about what a zoo could not do.",
+     "zh": "陳老師的幽默逗得我們大笑，但接著他很坦白，談到動物園做不到的事。"
+    },
+    {
+     "en": "\"A zoo can protect some animals, but not replace a whole forest, with its woods and rivers,\" he said.",
+     "zh": "「動物園能保護一些動物，但不能取代一整片有樹林和河流的森林。」他說。"
+    },
+    {
+     "en": "On one island, he said, losing a fruit-eating bird was a great loss: fewer seeds were carried to new places, and young trees grew scarce where it had fed.",
+     "zh": "他說，在一座島上，失去一種吃果實的鳥是重大的損失：被帶到新地方的種子變少了，牠曾經覓食的地方，年輕的樹也變得稀少。"
+    },
+    {
+     "en": "\"That is how a chain breaks,\" he said. Silence followed.",
+     "zh": "「食物鏈就是這樣斷掉的。」他說。接著是一片沉默。"
+    },
+    {
+     "en": "\"People need to live with nature, not fight it,\" Ms. Lin said. We were thirsty, our legs sore, and the yummy rice rolls tasted even better in the shade, where Xiao-Yu and Bo-Han played chess and An-Qi played her flute softly.",
+     "zh": "「人需要與自然共存，而不是與它對抗。」林老師說。我們口渴，腿也痠，美味的飯糰在樹蔭下吃起來更好吃；小宇和柏翰在那裡下棋，安琪輕輕吹著長笛。"
+    },
+    {
+     "en": "Near the gate, a poster showing dinosaurs reminded us that even rulers can lose most kinds to death when the world changes. \"More than a thousand kinds are known over 160 million years,\" Ms. Lin said. \"Birds are living dinosaurs, from one small feathered branch; even giants must survive change.\"",
+     "zh": "大門附近的一張恐龍海報提醒我們，即使是統治者，當世界改變時，大多數種類也可能走向死亡。「已知超過一千種恐龍，牠們生活了超過一億六千萬年。」林老師說。「鳥是現存的恐龍，源自一支小型有羽毛的分支；即使是巨型動物，也必須在變化中倖存。」"
+    },
+    {
+     "en": "A sign said Taiwan's natural forests change with each season; in winter or autumn, some animals rest longer, some birds move to warmer places, and some store food in a pile.",
+     "zh": "一塊告示牌說，臺灣的天然森林隨每個季節變化；在冬天或秋天，有些動物休息得更久，有些鳥飛往較溫暖的地方，有些則把食物堆成一堆貯存起來。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A week later, with the same question, we reached the coast near Hualien, where a river meets the sea. Fog lay over the shore, and waves pushed foam onto the sand.",
+     "zh": "一週後，我們帶著同一個問題，抵達花蓮附近的海岸，河流在那裡與海相會。霧籠罩著岸邊，波浪把泡沫推上沙子。"
+    },
+    {
+     "en": "In rock pools, crabs picked at seaweed while shrimp hid from fish; behind us a goose honked, warning its flock — grazer, prey, and guard.",
+     "zh": "在潮間帶水窪裡，螃蟹啄食海藻，蝦子躲避魚類；我們身後一隻鵝鳴叫著，警告牠的同伴——吃草者、獵物和守衛，各有角色。"
+    },
+    {
+     "en": "We tied a string in a square on the sand and counted only whole shells inside it: thirty in that one square, a sample that could not speak for the whole shore.",
+     "zh": "我們用繩子在沙灘上圍出一個正方形，只數裡面完整的貝殼：那一個方格裡有三十個，這只是一個樣本，不能代表整片海岸。"
+    },
+    {
+     "en": "An old sailor said currents brought fish and plastic here; his grandfather's respect for a sea god still guided the sailor's work.",
+     "zh": "一位老水手說，洋流把魚和塑膠帶到這裡；他祖父對海神的敬重，至今仍指引著水手的工作。"
+    },
+    {
+     "en": "Far out, a dolphin jumped; neither the whale that sometimes passes nor a shark below the surface appeared, and one quiet day proved nothing.",
+     "zh": "遠處，一隻海豚躍出水面；偶爾經過的鯨魚沒有出現，水面下的鯊魚也沒有出現，而安靜的一天什麼也證明不了。"
+    },
+    {
+     "en": "\"A shark may attack a sick fish,\" he said, \"but sharks rarely hunt people; stories calling all sharks man-eaters are false.\"",
+     "zh": "「鯊魚可能會襲擊生病的魚，」他說，「但鯊魚很少獵捕人；把所有鯊魚都說成會吃人的故事是錯誤的。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Plastic waste lay on the beach beside a dead turtle; we could not tell how it died, so we called the rescue center.",
+     "zh": "塑膠廢棄物散落在海灘上，旁邊躺著一隻死去的海龜；我們無法判斷牠的死因，所以打電話給救援中心。"
+    },
+    {
+     "en": "A tear rolled down An-Qi's cheek, and we were all silent for a moment. \"Dirty water can pollute the bay,\" Ms. Lin said. \"Pollution can travel with the water.\"",
+     "zh": "一滴眼淚滑下安琪的臉頰，我們全都沉默了一會兒。「髒水會污染海灣，」林老師說。「污染會隨著水流擴散。」"
+    },
+    {
+     "en": "We picked up bottles along the shore and counted ninety in all for our survey.",
+     "zh": "我們沿著岸邊撿瓶子，總共數了九十件，記錄在調查裡。"
+    },
+    {
+     "en": "The work felt useful, and seeing the shore cleaner was wonderful; we had done a good thing, though plastic remained.",
+     "zh": "這份工作讓人覺得有用，看見岸邊變乾淨真是極好的；我們做了一件好事，雖然還留著一些塑膠。"
+    },
+    {
+     "en": "\"Currents bring food and plastic alike,\" the sailor said. \"Take from nature with care.\"",
+     "zh": "「洋流同時帶來食物和塑膠，」水手說，「向自然索取時要小心。」"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Following the water inland, we visited a small farm that a rich man wanted to buy for a parking lot.",
+     "zh": "我們沿著水往內陸走，拜訪一座小農場；一位富有的男子想買下它改建停車場。"
+    },
+    {
+     "en": "The farmer, a social woman who loved visitors, made us feel welcome with corn she had grown.",
+     "zh": "農場主人是位愛交際的女士，喜歡訪客；她用自己種的玉米讓我們感到受歡迎。"
+    },
+    {
+     "en": "\"I treasure this place,\" she said. \"My ducks eat insects below while swallows catch them above the fields.\"",
+     "zh": "「我珍愛這個地方，」她說，「我的鴨子在下方吃昆蟲，燕子在田地上方捕捉昆蟲。」"
+    },
+    {
+     "en": "\"If I sell, the pond and flowers may be paved over, and frogs and bees will lose their home,\" she said.",
+     "zh": "「如果我賣掉，池塘和花可能被鋪平，青蛙和蜜蜂就會失去家園。」她說。"
+    },
+    {
+     "en": "She refused the rich man's offer, keeping her personal reasons private; her decision protected the pond, flowers, and lives depending on them.",
+     "zh": "她拒絕了那位富有男子的出價，把私人的理由保密；她的決定保護了池塘、花，以及依賴它們的生命。"
+    },
+    {
+     "en": "We invited her to school on Monday with a hand-made invitation to see our posters, and she accepted. \"Have you ever thought that what happens on a farm could reach the coast?\" Xiao-Yu asked.",
+     "zh": "我們用手工製作的邀請卡邀請她星期一來學校看我們的海報，她接受了。「你曾經想過，農場發生的事會影響到海岸嗎？」小宇問。"
+    },
+    {
+     "en": "I had not thought of that, and our bees had not returned either; rain could carry farm soil and chemicals to the coast.",
+     "zh": "我沒有想過那一點，我們的蜜蜂也還沒有回來；雨水可能把農場的土壤和化學物質帶向海岸。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On Monday the farmer kept her promise and joined us; we made posters about the environment and also planted native flowers with her.",
+     "zh": "星期一，農場主人守約來和我們一起活動；我們製作了環境海報，也和她一起種了原生花卉。"
+    },
+    {
+     "en": "\"A chain can become as weak as a fraying rope, losing strength link by link,\" Ms. Lin said.",
+     "zh": "「食物鏈可能變得和磨損的繩子一樣脆弱，一環一環失去力量。」林老師說。"
+    },
+    {
+     "en": "Scarce bees can mean fewer seeds for plants that need them, and scarce frogs may leave more mosquitoes; scarce sharks can change fish numbers, depending on the place.",
+     "zh": "蜜蜂稀少可能表示需要牠們的植物種子變少，青蛙稀少可能留下更多蚊子；鯊魚稀少可能改變魚的數量，要看地點而定。"
+    },
+    {
+     "en": "If there were a mass loss of bees, it would become our problem: food, farms, and coast are tied together.",
+     "zh": "如果蜜蜂大量消失，那會成為我們的問題：食物、農場和海岸都彼此相連。"
+    },
+    {
+     "en": "Two weeks later, in ten minutes at the same hour on the same roses, twenty-two bees came back, alive and busy, but one count could not prove our flowers helped.",
+     "zh": "兩週後，在同一時間、同一片玫瑰上，十分鐘內二十二隻蜜蜂回來了，活生生又忙碌，但一次計數不能證明是我們種的花幫了忙。"
+    },
+    {
+     "en": "We were successful: we learned to see old links anew. Helping is possible: one garden, one beach, one meal.",
+     "zh": "我們成功了：我們學會重新看見舊的連結。幫助是可能的：一個花園、一片海灘、一餐飯。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When we finished, An-Qi stood on a step stool and pinned the poster by the door.",
+     "zh": "我們完成後，安琪站在踏腳凳上，把海報釘在門邊。"
+    },
+    {
+     "en": "Below she wrote: \"Treasure each link; the chain holds us too.\"",
+     "zh": "她在下方寫道：「珍愛每一環；這條鏈子也支撐著我們。」"
+    },
+    {
+     "en": "The next class read it, planted flowers themselves, and asked how to count visiting bees.",
+     "zh": "下一班讀了海報，自己種了花，還問如何數來訪的蜜蜂。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 1,
+   "form": "June",
+   "word": "June",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "六月",
+   "example_en": "Her wedding anniversary is in June.",
+   "example_zh": "她的結婚紀念日在六月份。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 3,
+   "form": "Saturday",
+   "word": "Saturday",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "星期六",
+   "example_en": "They usually go hiking on Saturdays.",
+   "example_zh": "他們通常在星期六去遠足。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 7,
+   "form": "forty",
+   "word": "forty",
+   "pos": "num.",
+   "unit_id": "U3",
+   "gloss_zh": "四十（40）",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
+   "n": 8
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 14,
+   "form": "seven",
+   "word": "seven",
+   "pos": "num.",
+   "unit_id": "U5",
+   "gloss_zh": "七（7）",
+   "example_en": "Seven is my lucky number.",
+   "example_zh": "七是我的幸運數字。",
+   "n": 22
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 15,
+   "form": "o'clock",
+   "word": "o' clock",
+   "pos": "adv.",
+   "unit_id": "U3",
+   "gloss_zh": "點鐘",
+   "example_en": "The train departs at nine o'clock.",
+   "example_zh": "火車九點鐘發車。",
+   "n": 14
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "everyone",
+   "word": "everyone",
+   "pos": "pron.",
+   "unit_id": "U3",
+   "gloss_zh": "每個人",
+   "example_en": "Everyone attended the meeting.",
+   "example_zh": "每個人都參加了會議。",
+   "n": 7
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 6,
+   "form": "follow",
+   "word": "follow",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "遵守；跟隨",
+   "example_en": "Please follow the instructions carefully.",
+   "example_zh": "請仔細遵從指示。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 1,
+   "form": "activity",
+   "word": "activity",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "活動",
+   "example_en": "Outdoor activities are good for health.",
+   "example_zh": "戶外活動對健康有益。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 3,
+   "form": "a",
+   "word": "a / an",
+   "pos": "det.",
+   "unit_id": "U1",
+   "gloss_zh": "一個",
+   "example_en": "He bought a book.",
+   "example_zh": "他買了一本書。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 8,
+   "form": "important",
+   "word": "important",
+   "pos": "adj.",
+   "unit_id": "U1",
+   "gloss_zh": "重要的",
+   "example_en": "It's important to study hard for exams.",
+   "example_zh": "學習考試很重要。",
+   "n": 17
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 18,
+   "form": "disappears",
+   "word": "disappear",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "消失",
+   "example_en": "The magician made the rabbit disappear.",
+   "example_zh": "魔術師讓兔子消失了。",
+   "n": 8
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "stood",
+   "word": "stand",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "站",
+   "example_en": "Please stand up for the national anthem.",
+   "example_zh": "請起立奏國歌。",
+   "n": 30
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 4,
+   "form": "pond",
+   "word": "pond",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "池塘",
+   "example_en": "There were ducks swimming in the pond.",
+   "example_zh": "池塘裡有鴨子在游泳。",
+   "n": 26
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 10,
+   "form": "frogs",
+   "word": "frog",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "青蛙",
+   "example_en": "The sound of frogs croaking filled the night air.",
+   "example_zh": "青蛙的叫聲充滿了夜空。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 15,
+   "form": "grass",
+   "word": "grass",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "青草",
+   "example_en": "The grass was soft and green under our feet.",
+   "example_zh": "草地在我們腳下柔軟而綠。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Such",
+   "word": "such",
+   "pos": "det.",
+   "unit_id": "U1",
+   "gloss_zh": "如此的",
+   "example_en": "She's never faced such a challenge before.",
+   "example_zh": "她以前從未遇到過這樣的挑戰。",
+   "n": 31
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "small",
+   "word": "small",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "小的",
+   "example_en": "She lives in a small apartment.",
+   "example_zh": "她住在一個小公寓裡。",
+   "n": 24
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Bees",
+   "word": "bee",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "蜜蜂",
+   "example_en": "Bees are important pollinators for many plants.",
+   "example_zh": "蜜蜂對許多植物來說是重要的授粉者。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 2,
+   "form": "butterflies",
+   "word": "butterfly",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "蝴蝶",
+   "example_en": "The butterfly gracefully fluttered from flower to flower.",
+   "example_zh": "蝴蝶優雅地從花朵飛舞到花朵。",
+   "n": 9
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "rose",
+   "word": "rose",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "玫瑰花",
+   "example_en": "She smelled the fragrance of the roses in the garden.",
+   "example_zh": "她聞到了花園裡玫瑰的香氣。",
+   "n": 27
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 6,
+   "form": "to",
+   "word": "to",
+   "pos": "prep.",
+   "unit_id": "U4",
+   "gloss_zh": "到；至",
+   "example_en": "He went to the store to buy groceries.",
+   "example_zh": "他去商店買菜。",
+   "n": 30
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 19,
+   "form": "plants",
+   "word": "plant",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "植物",
+   "example_en": "The plant needs sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "n": 25
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 1,
+   "form": "watered",
+   "word": "water",
+   "pos": "v.",
+   "unit_id": "U4",
+   "gloss_zh": "澆水",
+   "example_en": "Don't forget to water the plants.",
+   "example_zh": "別忘了給植物澆水。",
+   "n": 33
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 9,
+   "form": "closed",
+   "word": "close",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "關上",
+   "example_en": "Can you please close the door?",
+   "example_zh": "你能請關閉門嗎？",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "tree",
+   "word": "tree",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "樹",
+   "example_en": "The tree provided shade from the hot sun.",
+   "example_zh": "樹木為炎熱的太陽提供了陰涼。",
+   "n": 32
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 3,
+   "form": "ants",
+   "word": "ant",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "螞蟻",
+   "example_en": "Look at that ant carrying a big piece of food!",
+   "example_zh": "看那隻螞蟻在運送一大塊食物！",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 10,
+   "form": "ground",
+   "word": "ground",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "地面",
+   "example_en": "They played soccer on the school ground.",
+   "example_zh": "他們在學校的操場上踢足球。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 16,
+   "form": "spider",
+   "word": "spider",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "蜘蛛",
+   "example_en": "She screamed when she saw a spider crawling up the wall.",
+   "example_zh": "當她看到一隻蜘蛛沿著牆爬行時尖叫了。",
+   "n": 25
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 21,
+   "form": "branch",
+   "word": "branch",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "樹枝；分店",
+   "example_en": "The bank has a branch in the city center.",
+   "example_zh": "這家銀行在市中心設有一個分行。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 2,
+   "form": "stones",
+   "word": "stone",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "石頭",
+   "example_en": "We skipped stones across the surface of the lake.",
+   "example_zh": "我們在湖面上打水漂。",
+   "n": 26
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "snail",
+   "word": "snail",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "蝸牛",
+   "example_en": "The snail moved slowly across the garden path.",
+   "example_zh": "蝸牛在花園小徑上緩慢移動。",
+   "n": 24
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 11,
+   "form": "worm",
+   "word": "worm",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "蠕蟲",
+   "example_en": "The worm wriggled its way through the soil.",
+   "example_zh": "蠕蟲在泥土中扭動著身體。",
+   "n": 34
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 19,
+   "form": "mosquitoes",
+   "word": "mosquito",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "蚊子",
+   "example_en": "I got bitten by a mosquito while camping.",
+   "example_zh": "我在露營時被蚊子叮咬了。",
+   "n": 21
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 23,
+   "form": "mud",
+   "word": "mud",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "泥漿；泥巴",
+   "example_en": "The children played in the mud after the rain.",
+   "example_zh": "雨後孩子們在泥濘中玩耍。",
+   "n": 23
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Pigeons",
+   "word": "pigeon",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "鴿子",
+   "example_en": "Pigeons often gather in the city squares to feed.",
+   "example_zh": "鴿子經常聚集在城市廣場上覓食。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 8,
+   "form": "swallow",
+   "word": "swallow",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "燕子",
+   "example_en": "A swallow swooped down to catch insects in mid-air.",
+   "example_zh": "一隻燕子飛下來捉食空中的昆蟲。",
+   "n": 29
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 16,
+   "form": "bird",
+   "word": "bird",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "鳥",
+   "example_en": "I heard a bird singing outside my window this morning.",
+   "example_zh": "今天早上我聽到窗外有鳥在歌唱。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 19,
+   "form": "behind",
+   "word": "behind",
+   "pos": "prep.",
+   "unit_id": "U4",
+   "gloss_zh": "在…的後面",
+   "example_en": "He hid behind the tree.",
+   "example_zh": "他躲在樹後面。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 4,
+   "form": "sudden",
+   "word": "sudden",
+   "pos": "adj.",
+   "unit_id": "U2",
+   "gloss_zh": "突然的",
+   "example_en": "There was a sudden change in the weather.",
+   "example_zh": "天氣突然變化了。",
+   "n": 28
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 16,
+   "form": "mistake",
+   "word": "mistake",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "錯誤；過失",
+   "example_en": "It's easy to make mistakes when you're tired.",
+   "example_zh": "當你疲憊時容易犯錯。",
+   "n": 22
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 14,
+   "form": "eagles",
+   "word": "eagle",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "老鷹",
+   "example_en": "An eagle soared high above the mountains.",
+   "example_zh": "一隻鷹在山上高高飛翔。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 7,
+   "token_index": 3,
+   "form": "period",
+   "word": "period",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "期間；句點",
+   "example_en": "They're studying the Romantic period in class.",
+   "example_zh": "他們正在學習課上浪漫時期。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 7,
+   "token_index": 6,
+   "form": "lack",
+   "word": "lack",
+   "pos": "v./n.",
+   "unit_id": "U1",
+   "gloss_zh": "缺乏",
+   "example_en": "The team lacks experience in this area.",
+   "example_zh": "這個團隊在這個領域缺乏經驗。",
+   "n": 19
+  },
+  {
+   "para": 1,
+   "sent": 7,
+   "token_index": 13,
+   "form": "stay",
+   "word": "stay",
+   "pos": "v.",
+   "unit_id": "U4",
+   "gloss_zh": "停留；留下",
+   "example_en": "Would you like to stay for dinner?",
+   "example_zh": "你想留下來吃飯嗎？",
+   "n": 28
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "token_index": 5,
+   "form": "used",
+   "word": "use",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "使用",
+   "example_en": "Please use the back entrance.",
+   "example_zh": "請使用後門。",
+   "n": 33
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "token_index": 16,
+   "form": "tube",
+   "word": "tube",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "管子",
+   "example_en": "Please squeeze the toothpaste from the tube.",
+   "example_zh": "請擠出牙膏管中的牙膏。",
+   "n": 32
+  },
+  {
+   "para": 1,
+   "sent": 9,
+   "token_index": 0,
+   "form": "Those",
+   "word": "those",
+   "pos": "pron.",
+   "unit_id": "U2",
+   "gloss_zh": "那些",
+   "example_en": "Those are the flowers you planted.",
+   "example_zh": "那些是你種的花。",
+   "n": 30
+  },
+  {
+   "para": 1,
+   "sent": 10,
+   "token_index": 6,
+   "form": "page",
+   "word": "page",
+   "pos": "n.",
+   "unit_id": "U5",
+   "gloss_zh": "頁",
+   "example_en": "She turned the page of her book.",
+   "example_zh": "她翻開了書的一頁。",
+   "n": 17
+  },
+  {
+   "para": 1,
+   "sent": 10,
+   "token_index": 8,
+   "form": "underlined",
+   "word": "underline",
+   "pos": "v.",
+   "unit_id": "U5",
+   "gloss_zh": "在…畫底線；強調",
+   "example_en": "She underlined the important parts of the text.",
+   "example_zh": "她在文本的重要部分劃了底線。",
+   "n": 30
+  },
+  {
+   "para": 1,
+   "sent": 12,
+   "token_index": 37,
+   "form": "puzzled",
+   "word": "puzzle",
+   "pos": "v.",
+   "unit_id": "U5",
+   "gloss_zh": "使困惑",
+   "example_en": "His behavior puzzled me.",
+   "example_zh": "他的行為讓我感到困惑。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 11,
+   "form": "animals",
+   "word": "animal",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "動物",
+   "example_en": "The zoo is home to many different kinds of animals.",
+   "example_zh": "動物園裡有許多不同種類的動物。",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 16,
+   "form": "former",
+   "word": "former",
+   "pos": "adj.",
+   "unit_id": "U1",
+   "gloss_zh": "早前的",
+   "example_en": "He was the former CEO of the company.",
+   "example_zh": "他是這家公司的前執行長。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 17,
+   "form": "coach",
+   "word": "coach",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "教練",
+   "example_en": "He's a professional coach.",
+   "example_zh": "他是一位專業的教練。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 26,
+   "form": "wait",
+   "word": "wait",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "等待",
+   "example_en": "Please wait for me outside the store.",
+   "example_zh": "請在店外等我。",
+   "n": 33
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 28,
+   "form": "waved",
+   "word": "wave",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "揮舞；揮動",
+   "example_en": "She waved goodbye as the train pulled away.",
+   "example_zh": "火車駛離時，她揮手告別。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 0,
+   "form": "Search",
+   "word": "search",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "搜尋",
+   "example_en": "They searched the whole house but didn't find it.",
+   "example_zh": "他們搜索了整個房子，但沒有找到。",
+   "n": 24
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 7,
+   "form": "Focus",
+   "word": "focus",
+   "pos": "v./n.",
+   "unit_id": "U2",
+   "gloss_zh": "專注；焦點",
+   "example_en": "Let's focus on the task at hand.",
+   "example_zh": "讓我們專注於手頭的任務。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 1,
+   "form": "large",
+   "word": "large",
+   "pos": "adj.",
+   "unit_id": "U2",
+   "gloss_zh": "巨大的；龐大的",
+   "example_en": "She bought a large pizza for the party.",
+   "example_zh": "她為派對買了一個大披薩。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 2,
+   "form": "elephant",
+   "word": "elephant",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "大象",
+   "example_en": "Elephants are the largest land animals on earth.",
+   "example_zh": "象是地球上最大的陸地動物。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "deer",
+   "word": "deer",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "鹿",
+   "example_en": "We spotted a deer in the forest during our hike.",
+   "example_zh": "我們在遠足途中在森林裡發現了一隻鹿。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 14,
+   "form": "donkey",
+   "word": "donkey",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "驢子",
+   "example_en": "The donkey carried heavy loads up the mountain.",
+   "example_zh": "驢子背負著沉重的負荷上山。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 19,
+   "form": "horse",
+   "word": "horse",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "馬",
+   "example_en": "The horse galloped across the open field.",
+   "example_zh": "馬在開闊的田野上飛奔。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 1,
+   "form": "cow",
+   "word": "cow",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "母牛；乳牛",
+   "example_en": "The cows were grazing peacefully in the field.",
+   "example_zh": "牛在田裡平靜地吃草。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 9,
+   "form": "zebra",
+   "word": "zebra",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "斑馬",
+   "example_en": "We saw a herd of zebras grazing on the savannah.",
+   "example_zh": "我們看到一群斑馬在大草原上吃草。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 16,
+   "form": "hippo",
+   "word": "hippo",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "河馬",
+   "example_en": "The hippo submerged itself in the river to keep cool.",
+   "example_zh": "河馬浸泡在河裡，以保持涼爽。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 4,
+   "form": "lion",
+   "word": "lion",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "獅子",
+   "example_en": "The lion roared loudly in the jungle.",
+   "example_zh": "獅子在叢林中大聲吼叫。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 7,
+   "form": "tiger",
+   "word": "tiger",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "老虎",
+   "example_en": "The tiger prowled through the jungle, searching for prey.",
+   "example_zh": "老虎在叢林中徘徊，尋找獵物。",
+   "n": 29
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 25,
+   "form": "save",
+   "word": "save",
+   "pos": "v.",
+   "unit_id": "U4",
+   "gloss_zh": "節省；拯救；保存",
+   "example_en": "We need to save money for our vacation.",
+   "example_zh": "我們需要為度假存錢。",
+   "n": 25
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Sir",
+   "word": "sir",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "先生；長官",
+   "example_en": "Yes, sir, I understand.",
+   "example_zh": "是的，先生，我明白了。",
+   "n": 23
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 7,
+   "form": "monkey",
+   "word": "monkey",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "猴子",
+   "example_en": "The monkey swung from branch to branch in the trees.",
+   "example_zh": "猴子在樹上的枝條間搖擺著。",
+   "n": 16
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 15,
+   "form": "parrot",
+   "word": "parrot",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "鸚鵡",
+   "example_en": "The parrot mimicked the sound of the phone ringing.",
+   "example_zh": "鸚鵡模仿著電話鈴聲。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 23,
+   "form": "panda",
+   "word": "panda",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "貓熊",
+   "example_en": "Pandas are native to China and are a symbol of conservation.",
+   "example_zh": "貓熊是中國的特有物種，也是保育的象徵。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 1,
+   "form": "koala",
+   "word": "koala",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "無尾熊",
+   "example_en": "Koalas sleep for up to 18 hours a day.",
+   "example_zh": "無尾熊每天睡覺時間長達18個小時。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 9,
+   "form": "kangaroo",
+   "word": "kangaroo",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "袋鼠",
+   "example_en": "Kangaroos are native to Australia.",
+   "example_zh": "袋鼠是澳洲的特有動物。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 10,
+   "form": "hopped",
+   "word": "hop",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "跳過；躍過",
+   "example_en": "The rabbit likes to hop around in the garden.",
+   "example_zh": "兔子喜歡在花園裡跳來跳去。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 17,
+   "form": "fox",
+   "word": "fox",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "狐狸",
+   "example_en": "The fox darted into the bushes when it saw us.",
+   "example_zh": "當它看到我們時，狐狸跑進了灌木叢。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 4,
+   "form": "swan",
+   "word": "swan",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "天鵝",
+   "example_en": "The swan glided gracefully across the lake.",
+   "example_zh": "天鵝在湖面上優雅地滑行。",
+   "n": 29
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 7,
+   "form": "ducks",
+   "word": "duck",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "鴨子",
+   "example_en": "A duck swam across the pond.",
+   "example_zh": "一隻鴨子游過池塘。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 1,
+   "form": "snake",
+   "word": "snake",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "蛇",
+   "example_en": "Be careful not to step on the snake in the grass.",
+   "example_zh": "小心別踩到草地上的蛇。",
+   "n": 26
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 12,
+   "form": "still",
+   "word": "still",
+   "pos": "adv.",
+   "unit_id": "U2",
+   "gloss_zh": "仍然",
+   "example_en": "He is still waiting for your call.",
+   "example_zh": "他還在等你的電話。",
+   "n": 27
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 24,
+   "form": "apologized",
+   "word": "apologize",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "道歉",
+   "example_en": "I apologize for my mistake.",
+   "example_zh": "我要向你道歉，我弄錯了。",
+   "n": 3
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 1,
+   "form": "borrowed",
+   "word": "borrow",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "借（入）",
+   "example_en": "Can I borrow your pen for a moment?",
+   "example_zh": "我可以借用你的筆嗎？",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 8,
+   "form": "bear",
+   "word": "bear",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "熊",
+   "example_en": "We saw a bear in the forest while hiking.",
+   "example_zh": "我們在森林裡遠足時看到了一隻熊。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 19,
+   "form": "back",
+   "word": "back",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "背部",
+   "example_en": "He has a tattoo on his back.",
+   "example_zh": "他背上有一個刺青。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 24,
+   "form": "hugged",
+   "word": "hug",
+   "pos": "v.",
+   "unit_id": "U2",
+   "gloss_zh": "擁抱",
+   "example_en": "She hugged her friend tightly.",
+   "example_zh": "她緊緊地擁抱了她的朋友。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 5,
+   "form": "cockroach",
+   "word": "cockroach",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "蟑螂",
+   "example_en": "I found a cockroach in the kitchen and screamed.",
+   "example_zh": "我在廚房裡發現了一隻蟑螂，然後尖叫了。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 11,
+   "form": "tiny",
+   "word": "tiny",
+   "pos": "adj.",
+   "unit_id": "U3",
+   "gloss_zh": "微小的",
+   "example_en": "The kitten was tiny when it was born.",
+   "example_zh": "小貓出生時非常小。",
+   "n": 31
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 2,
+   "form": "turtle",
+   "word": "turtle",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "烏龜",
+   "example_en": "The turtle sunned itself on a rock by the pond.",
+   "example_zh": "烏龜在池塘邊的一塊岩石上曬太陽。",
+   "n": 32
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 10,
+   "form": "cute",
+   "word": "cute",
+   "pos": "adj.",
+   "unit_id": "U3",
+   "gloss_zh": "可愛的",
+   "example_en": "The puppy's cute antics melted everyone's heart.",
+   "example_zh": "小狗可愛的動作融化了每個人的心。",
+   "n": 5
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 13,
+   "form": "pretty",
+   "word": "pretty",
+   "pos": "adj.",
+   "unit_id": "U3",
+   "gloss_zh": "漂亮的",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿著新衣服看起來很漂亮。",
+   "n": 17
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 2,
+   "form": "humor",
+   "word": "humor",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "幽默",
+   "example_en": "His sense of humor always lightens the mood.",
+   "example_zh": "他的幽默感總是能讓情緒變得輕鬆。",
+   "n": 19
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 10,
+   "form": "frank",
+   "word": "frank",
+   "pos": "adj.",
+   "unit_id": "U3",
+   "gloss_zh": "坦白的",
+   "example_en": "He gave her a frank assessment.",
+   "example_zh": "他給了她一個坦誠的評估。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 11,
+   "form": "forest",
+   "word": "forest",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "森林",
+   "example_en": "We went for a hike in the forest yesterday.",
+   "example_zh": "我們昨天去森林裡遠足了。",
+   "n": 15
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 14,
+   "form": "woods",
+   "word": "woods",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "樹林",
+   "example_en": "We went for a walk in the woods and enjoyed the peace and quiet.",
+   "example_zh": "我們在樹林裡散步，享受著寧靜。",
+   "n": 35
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 2,
+   "form": "island",
+   "word": "island",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "島嶼",
+   "example_en": "We went snorkeling around the coral reef near the island.",
+   "example_zh": "我們在島附近的珊瑚礁周圍浮潛。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 11,
+   "form": "great",
+   "word": "great",
+   "pos": "adj.",
+   "unit_id": "U3",
+   "gloss_zh": "重大的；不錯的",
+   "example_en": "The party was a great success.",
+   "example_zh": "派對取得了巨大的成功。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 8,
+   "form": "Silence",
+   "word": "silence",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "寂靜",
+   "example_en": "The silence in the room was eerie.",
+   "example_zh": "房間裡的寂靜讓人感到怪異。",
+   "n": 29
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 14,
+   "form": "thirsty",
+   "word": "thirsty",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "口渴的",
+   "example_en": "He was thirsty after playing basketball.",
+   "example_zh": "打完籃球後他很口渴。",
+   "n": 28
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 17,
+   "form": "sore",
+   "word": "sore",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "疼痛的",
+   "example_en": "She had a sore throat and couldn't speak.",
+   "example_zh": "她喉嚨痛，說不出話來。",
+   "n": 25
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 20,
+   "form": "yummy",
+   "word": "yummy",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "好吃的",
+   "example_en": "The chocolate cake was so yummy.",
+   "example_zh": "這個巧克力蛋糕非常美味。",
+   "n": 34
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 34,
+   "form": "chess",
+   "word": "chess",
+   "pos": "n.",
+   "unit_id": "U5",
+   "gloss_zh": "西洋棋",
+   "example_en": "They play chess every Sunday afternoon.",
+   "example_zh": "他們每個星期天下午下棋。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 39,
+   "form": "flute",
+   "word": "flute",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "長笛",
+   "example_en": "She plays the flute in the school band.",
+   "example_zh": "她在學校樂團中吹笛子。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 6,
+   "form": "dinosaurs",
+   "word": "dinosaur",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "恐龍",
+   "example_en": "Dinosaurs roamed the earth millions of years ago.",
+   "example_zh": "恐龍在幾百萬年前漫遊在地球上。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 17,
+   "form": "death",
+   "word": "death",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "死亡",
+   "example_en": "The news of his death shocked everyone.",
+   "example_zh": "他去世的消息震驚了所有人。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 25,
+   "form": "thousand",
+   "word": "thousand",
+   "pos": "num.",
+   "unit_id": "U2",
+   "gloss_zh": "千",
+   "example_en": "The population of this city is over a thousand.",
+   "example_zh": "這個城市的人口超過了一千人。",
+   "n": 31
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 48,
+   "form": "survive",
+   "word": "survive",
+   "pos": "v.",
+   "unit_id": "U3",
+   "gloss_zh": "倖存",
+   "example_en": "He survived the accident with only minor injuries.",
+   "example_zh": "他在事故中僅受輕傷倖存下來。",
+   "n": 28
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 4,
+   "form": "natural",
+   "word": "natural",
+   "pos": "adj.",
+   "unit_id": "U2",
+   "gloss_zh": "自然的",
+   "example_en": "It's important to use natural ingredients in cooking.",
+   "example_zh": "烹飪中使用天然食材很重要。",
+   "n": 22
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 9,
+   "form": "season",
+   "word": "season",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "季節",
+   "example_en": "Summer is her favorite season.",
+   "example_zh": "夏天是她最喜歡的季節。",
+   "n": 26
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 11,
+   "form": "winter",
+   "word": "winter",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "冬天",
+   "example_en": "They're planning a ski trip for winter.",
+   "example_zh": "他們正計畫冬天去滑雪。",
+   "n": 35
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 13,
+   "form": "autumn",
+   "word": "autumn",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "秋天",
+   "example_en": "The leaves change color in autumn.",
+   "example_zh": "葉子在秋天變色。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 30,
+   "form": "pile",
+   "word": "pile",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "一堆",
+   "example_en": "There was a pile of books on the table.",
+   "example_zh": "桌子上堆滿了書。",
+   "n": 21
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 8,
+   "form": "reached",
+   "word": "reach",
+   "pos": "v.",
+   "unit_id": "U3",
+   "gloss_zh": "抵達；達到",
+   "example_en": "We reached the top of the mountain at noon.",
+   "example_zh": "我們中午抵達了山頂。",
+   "n": 18
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 10,
+   "form": "coast",
+   "word": "coast",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "海岸",
+   "example_en": "The beach house is right on the coast.",
+   "example_zh": "海灘別墅就在海岸邊。",
+   "n": 1
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 18,
+   "form": "sea",
+   "word": "sea",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "海",
+   "example_en": "We spent the day swimming and snorkeling in the sea.",
+   "example_zh": "我們整天在海裡游泳和浮潛。",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 19,
+   "form": "Fog",
+   "word": "fog",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "霧",
+   "example_en": "The fog enveloped the city.",
+   "example_zh": "霧籠罩著這座城市。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 23,
+   "form": "shore",
+   "word": "shore",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "岸邊",
+   "example_en": "We collected seashells along the shore.",
+   "example_zh": "我們沿著海岸收集貝殼。",
+   "n": 25
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 25,
+   "form": "waves",
+   "word": "wave",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "波浪",
+   "example_en": "The waves crashed against the rocks with tremendous force.",
+   "example_zh": "波浪猛烈地撞擊著岩石。",
+   "n": 34
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 30,
+   "form": "sand",
+   "word": "sand",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "沙子",
+   "example_en": "The children built sandcastles on the beach.",
+   "example_zh": "孩子們在沙灘上建造沙堡。",
+   "n": 28
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 3,
+   "form": "crabs",
+   "word": "crab",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "螃蟹",
+   "example_en": "We caught crabs at the beach yesterday.",
+   "example_zh": "昨天我們在海灘上捉了螃蟹。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 8,
+   "form": "shrimp",
+   "word": "shrimp",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "蝦子",
+   "example_en": "We ordered shrimp cocktail as an appetizer.",
+   "example_zh": "我們點了蝦尾酒作為開胃菜。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 15,
+   "form": "goose",
+   "word": "goose",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "鵝",
+   "example_en": "The mother goose led her goslings to the pond.",
+   "example_zh": "雌鵝帶著她的小雛鳥去了池塘。",
+   "n": 10
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "string",
+   "word": "string",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "細線；（樂器的）弦",
+   "example_en": "She plays the violin with a bow and string.",
+   "example_zh": "她用弓和弦拉小提琴。",
+   "n": 27
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 17,
+   "form": "thirty",
+   "word": "thirty",
+   "pos": "num.",
+   "unit_id": "U5",
+   "gloss_zh": "三十（30）",
+   "example_en": "Thirty is three times ten.",
+   "example_zh": "三十是十的三倍。",
+   "n": 29
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 2,
+   "form": "sailor",
+   "word": "sailor",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "水手",
+   "example_en": "He's a seasoned sailor.",
+   "example_zh": "他是一位經驗豐富的水手。",
+   "n": 24
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 16,
+   "form": "god",
+   "word": "god",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "神；上帝",
+   "example_en": "Many people turn to God in times of need.",
+   "example_zh": "許多人在需要的時候轉向上帝。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 3,
+   "form": "dolphin",
+   "word": "dolphin",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "海豚",
+   "example_en": "We saw dolphins swimming alongside our boat.",
+   "example_zh": "我們看到海豚在我們的船旁游泳。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 7,
+   "form": "whale",
+   "word": "whale",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "鯨魚",
+   "example_en": "We saw a pod of whales breaching in the distance.",
+   "example_zh": "我們看到一群鯨魚在遠處跳出水面。",
+   "n": 33
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 13,
+   "form": "shark",
+   "word": "shark",
+   "pos": "n.",
+   "unit_id": "U3",
+   "gloss_zh": "鯊魚",
+   "example_en": "The shark swam gracefully through the ocean waters.",
+   "example_zh": "鯊魚在海洋中優雅地遊動。",
+   "n": 21
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 3,
+   "form": "attack",
+   "word": "attack",
+   "pos": "v.",
+   "unit_id": "U5",
+   "gloss_zh": "進攻；襲擊",
+   "example_en": "The army plans to attack at dawn.",
+   "example_zh": "軍隊計畫在黎明時發動攻擊。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 20,
+   "form": "false",
+   "word": "false",
+   "pos": "adj.",
+   "unit_id": "U4",
+   "gloss_zh": "假的；錯誤的",
+   "example_en": "His accusations were false.",
+   "example_zh": "他的指控是虛假的。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 1,
+   "form": "waste",
+   "word": "waste",
+   "pos": "v./n.",
+   "unit_id": "U4",
+   "gloss_zh": "浪費；廢棄物",
+   "example_en": "Don't waste your time on trivial things.",
+   "example_zh": "不要浪費你的時間在瑣事上。",
+   "n": 32
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 5,
+   "form": "beach",
+   "word": "beach",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "海灘",
+   "example_en": "They spent the day relaxing on the beach.",
+   "example_zh": "他們在海灘上度過了一天。",
+   "n": 2
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 1,
+   "form": "tear",
+   "word": "tear",
+   "pos": "n.",
+   "unit_id": "U5",
+   "gloss_zh": "眼淚",
+   "example_en": "She wiped away a tear from her cheek.",
+   "example_zh": "她擦掉了臉上的一滴眼淚。",
+   "n": 27
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 10,
+   "form": "silent",
+   "word": "silent",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "寂靜的",
+   "example_en": "The room fell silent when she entered.",
+   "example_zh": "她進來時房間一片寂靜。",
+   "n": 23
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 17,
+   "form": "pollute",
+   "word": "pollute",
+   "pos": "v.",
+   "unit_id": "U4",
+   "gloss_zh": "汙染",
+   "example_en": "Factories often pollute the air and water.",
+   "example_zh": "工廠經常汙染空氣和水源。",
+   "n": 22
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 23,
+   "form": "Pollution",
+   "word": "pollution",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "汙染",
+   "example_en": "Pollution is a major environmental concern.",
+   "example_zh": "汙染是一個重大的環境問題。",
+   "n": 23
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 9,
+   "form": "ninety",
+   "word": "ninety",
+   "pos": "num.",
+   "unit_id": "U4",
+   "gloss_zh": "九十（90）",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 3,
+   "form": "useful",
+   "word": "useful",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "有用的；有益的",
+   "example_en": "She found the information very useful.",
+   "example_zh": "她發現這些資訊非常有用。",
+   "n": 31
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 10,
+   "form": "wonderful",
+   "word": "wonderful",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "極好的",
+   "example_en": "The weather was wonderful on their wedding day.",
+   "example_zh": "婚禮當天的天氣非常好。",
+   "n": 33
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 15,
+   "form": "good",
+   "word": "good",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "好的",
+   "example_en": "He has a good heart.",
+   "example_zh": "他有一顆好心。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 11,
+   "form": "nature",
+   "word": "nature",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "大自然；性質",
+   "example_en": "Nature has a way of healing and rejuvenating the soul.",
+   "example_zh": "自然有治癒和恢復靈魂的方式。",
+   "n": 17
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 8,
+   "form": "farm",
+   "word": "farm",
+   "pos": "n.",
+   "unit_id": "U1",
+   "gloss_zh": "農場；飼養場",
+   "example_en": "They live on a farm in the countryside.",
+   "example_zh": "他們住在鄉下的一個農場裡。",
+   "n": 11
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 11,
+   "form": "rich",
+   "word": "rich",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "富有的",
+   "example_en": "She comes from a rich family.",
+   "example_zh": "她來自一個富裕的家庭。",
+   "n": 21
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 3,
+   "form": "social",
+   "word": "social",
+   "pos": "adj.",
+   "unit_id": "U4",
+   "gloss_zh": "社會的；交際的",
+   "example_en": "She's very social and enjoys spending time with friends.",
+   "example_zh": "她很喜歡社交，喜歡和朋友們一起度過時間。",
+   "n": 27
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 11,
+   "form": "welcome",
+   "word": "welcome",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "受歡迎的",
+   "example_en": "You're always welcome here.",
+   "example_zh": "你隨時都歡迎來這裡。",
+   "n": 32
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 1,
+   "form": "treasure",
+   "word": "treasure",
+   "pos": "v./n.",
+   "unit_id": "U4",
+   "gloss_zh": "珍愛；寶藏",
+   "example_en": "She treasures her grandmother's ring.",
+   "example_zh": "她珍惜她祖母的戒指。",
+   "n": 31
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 8,
+   "form": "personal",
+   "word": "personal",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "私人的",
+   "example_en": "She kept her personal life private.",
+   "example_zh": "她把自己的私生活保持在私人領域。",
+   "n": 18
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 12,
+   "form": "decision",
+   "word": "decision",
+   "pos": "n.",
+   "unit_id": "U2",
+   "gloss_zh": "決定",
+   "example_en": "It's a difficult decision to make.",
+   "example_zh": "這是一個難以做出的決定。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 1,
+   "form": "invited",
+   "word": "invite",
+   "pos": "v.",
+   "unit_id": "U5",
+   "gloss_zh": "邀請；招待",
+   "example_en": "They invited me to their wedding.",
+   "example_zh": "他們邀請我去參加他們的婚禮。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 10,
+   "form": "invitation",
+   "word": "invitation",
+   "pos": "n.",
+   "unit_id": "U5",
+   "gloss_zh": "邀請",
+   "example_en": "She received an invitation to the party.",
+   "example_zh": "她收到了參加派對的邀請。",
+   "n": 14
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 20,
+   "form": "ever",
+   "word": "ever",
+   "pos": "adv.",
+   "unit_id": "U5",
+   "gloss_zh": "曾經",
+   "example_en": "Have you ever been to Paris?",
+   "example_zh": "你曾經去過巴黎嗎？",
+   "n": 9
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 12,
+   "form": "either",
+   "word": "either",
+   "pos": "adv.",
+   "unit_id": "U5",
+   "gloss_zh": "也（不）",
+   "example_en": "I don't like coffee, either.",
+   "example_zh": "我也不喜歡咖啡。",
+   "n": 8
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 15,
+   "form": "environment",
+   "word": "environment",
+   "pos": "n.",
+   "unit_id": "U4",
+   "gloss_zh": "環境",
+   "example_en": "It's important to protect the environment for future generations.",
+   "example_zh": "保護環境對未來的世代很重要。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 17,
+   "form": "also",
+   "word": "also",
+   "pos": "adv.",
+   "unit_id": "U5",
+   "gloss_zh": "也",
+   "example_en": "She is also attending the meeting.",
+   "example_zh": "她也參加了會議。",
+   "n": 3
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 4,
+   "form": "as",
+   "word": "as",
+   "pos": "adv.",
+   "unit_id": "U5",
+   "gloss_zh": "像…一樣",
+   "example_en": "He is as tall as his brother.",
+   "example_zh": "他和他哥哥一樣高。",
+   "n": 4
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 4,
+   "form": "mass",
+   "word": "mass",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "大量的",
+   "example_en": "The rock concert drew a mass audience.",
+   "example_zh": "搖滾音樂會吸引了大批觀眾。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 10,
+   "form": "become",
+   "word": "become",
+   "pos": "v.",
+   "unit_id": "U5",
+   "gloss_zh": "成為；變得",
+   "example_en": "He wants to become a doctor.",
+   "example_zh": "他想成為一名醫生。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 16,
+   "form": "came",
+   "word": "come",
+   "pos": "v.",
+   "unit_id": "U3",
+   "gloss_zh": "來",
+   "example_en": "He asked me to come to the party.",
+   "example_zh": "他邀請我參加派對。",
+   "n": 3
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 18,
+   "form": "alive",
+   "word": "alive",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "活著的",
+   "example_en": "The plant is still alive.",
+   "example_zh": "這棵植物還活著。",
+   "n": 2
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 2,
+   "form": "successful",
+   "word": "successful",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "成功的",
+   "example_en": "She's a successful businesswoman with her own company.",
+   "example_zh": "她是一個成功的女商人，擁有自己的公司。",
+   "n": 26
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 4,
+   "form": "learned",
+   "word": "learn",
+   "pos": "v.",
+   "unit_id": "U3",
+   "gloss_zh": "學習",
+   "example_en": "She learns quickly and remembers well.",
+   "example_zh": "她學得很快，記憶力也很好。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 12,
+   "form": "possible",
+   "word": "possible",
+   "pos": "adj.",
+   "unit_id": "U5",
+   "gloss_zh": "可能的",
+   "example_en": "Is it possible to finish this task today?",
+   "example_zh": "今天能完成這個任務嗎？",
+   "n": 19
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 2,
+   "form": "finished",
+   "word": "finish",
+   "pos": "v.",
+   "unit_id": "U1",
+   "gloss_zh": "結束；完成",
+   "example_en": "He finished his homework before dinner.",
+   "example_zh": "他在晚飯前完成了作業。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 7,
+   "form": "themselves",
+   "word": "themselves",
+   "pos": "pron.",
+   "unit_id": "U3",
+   "gloss_zh": "他們自己",
+   "example_en": "They painted the house themselves.",
+   "example_zh": "他們自己油漆了房子。",
+   "n": 30
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "U1",
+   "n": 1,
+   "word": "a / an",
+   "pos": "det.",
+   "gloss_zh": "一個",
+   "example_en": "He bought a book.",
+   "example_zh": "他買了一本書。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 2,
+   "word": "animal",
+   "pos": "n.",
+   "gloss_zh": "動物",
+   "example_en": "The zoo is home to many different kinds of animals.",
+   "example_zh": "動物園裡有許多不同種類的動物。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 3,
+   "word": "branch",
+   "pos": "n.",
+   "gloss_zh": "樹枝；分店",
+   "example_en": "The bank has a branch in the city center.",
+   "example_zh": "這家銀行在市中心設有一個分行。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 4,
+   "word": "close",
+   "pos": "v.",
+   "gloss_zh": "關上",
+   "example_en": "Can you please close the door?",
+   "example_zh": "你能請關閉門嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 5,
+   "word": "coach",
+   "pos": "n.",
+   "gloss_zh": "教練",
+   "example_en": "He's a professional coach.",
+   "example_zh": "他是一位專業的教練。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 6,
+   "word": "death",
+   "pos": "n.",
+   "gloss_zh": "死亡",
+   "example_en": "The news of his death shocked everyone.",
+   "example_zh": "他去世的消息震驚了所有人。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 7,
+   "word": "deer",
+   "pos": "n.",
+   "gloss_zh": "鹿",
+   "example_en": "We spotted a deer in the forest during our hike.",
+   "example_zh": "我們在遠足途中在森林裡發現了一隻鹿。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 8,
+   "word": "disappear",
+   "pos": "v.",
+   "gloss_zh": "消失",
+   "example_en": "The magician made the rabbit disappear.",
+   "example_zh": "魔術師讓兔子消失了。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 9,
+   "word": "donkey",
+   "pos": "n.",
+   "gloss_zh": "驢子",
+   "example_en": "The donkey carried heavy loads up the mountain.",
+   "example_zh": "驢子背負著沉重的負荷上山。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 10,
+   "word": "elephant",
+   "pos": "n.",
+   "gloss_zh": "大象",
+   "example_en": "Elephants are the largest land animals on earth.",
+   "example_zh": "象是地球上最大的陸地動物。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 11,
+   "word": "farm",
+   "pos": "n.",
+   "gloss_zh": "農場；飼養場",
+   "example_en": "They live on a farm in the countryside.",
+   "example_zh": "他們住在鄉下的一個農場裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 12,
+   "word": "finish",
+   "pos": "v.",
+   "gloss_zh": "結束；完成",
+   "example_en": "He finished his homework before dinner.",
+   "example_zh": "他在晚飯前完成了作業。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 13,
+   "word": "follow",
+   "pos": "v.",
+   "gloss_zh": "遵守；跟隨",
+   "example_en": "Please follow the instructions carefully.",
+   "example_zh": "請仔細遵從指示。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 14,
+   "word": "former",
+   "pos": "adj.",
+   "gloss_zh": "早前的",
+   "example_en": "He was the former CEO of the company.",
+   "example_zh": "他是這家公司的前執行長。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 15,
+   "word": "grass",
+   "pos": "n.",
+   "gloss_zh": "青草",
+   "example_en": "The grass was soft and green under our feet.",
+   "example_zh": "草地在我們腳下柔軟而綠。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 16,
+   "word": "ground",
+   "pos": "n.",
+   "gloss_zh": "地面",
+   "example_en": "They played soccer on the school ground.",
+   "example_zh": "他們在學校的操場上踢足球。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 17,
+   "word": "important",
+   "pos": "adj.",
+   "gloss_zh": "重要的",
+   "example_en": "It's important to study hard for exams.",
+   "example_zh": "學習考試很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 18,
+   "word": "island",
+   "pos": "n.",
+   "gloss_zh": "島嶼",
+   "example_en": "We went snorkeling around the coral reef near the island.",
+   "example_zh": "我們在島附近的珊瑚礁周圍浮潛。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 19,
+   "word": "lack",
+   "pos": "v./n.",
+   "gloss_zh": "缺乏",
+   "example_en": "The team lacks experience in this area.",
+   "example_zh": "這個團隊在這個領域缺乏經驗。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 20,
+   "word": "lion",
+   "pos": "n.",
+   "gloss_zh": "獅子",
+   "example_en": "The lion roared loudly in the jungle.",
+   "example_zh": "獅子在叢林中大聲吼叫。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 21,
+   "word": "little",
+   "pos": "adj.",
+   "gloss_zh": "一點點",
+   "example_en": "She has very little free time.",
+   "example_zh": "她幾乎沒有空檔時間。",
+   "used": false
+  },
+  {
+   "unit_id": "U1",
+   "n": 22,
+   "word": "mistake",
+   "pos": "n.",
+   "gloss_zh": "錯誤；過失",
+   "example_en": "It's easy to make mistakes when you're tired.",
+   "example_zh": "當你疲憊時容易犯錯。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 23,
+   "word": "mud",
+   "pos": "n.",
+   "gloss_zh": "泥漿；泥巴",
+   "example_en": "The children played in the mud after the rain.",
+   "example_zh": "雨後孩子們在泥濘中玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 24,
+   "word": "not",
+   "pos": "adv.",
+   "gloss_zh": "不是",
+   "example_en": "He's not happy with the decision.",
+   "example_zh": "他對這個決定不滿意。",
+   "used": false
+  },
+  {
+   "unit_id": "U1",
+   "n": 25,
+   "word": "plant",
+   "pos": "n.",
+   "gloss_zh": "植物",
+   "example_en": "The plant needs sunlight and water to grow.",
+   "example_zh": "植物需要陽光和水才能生長。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 26,
+   "word": "pond",
+   "pos": "n.",
+   "gloss_zh": "池塘",
+   "example_en": "There were ducks swimming in the pond.",
+   "example_zh": "池塘裡有鴨子在游泳。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 27,
+   "word": "rose",
+   "pos": "n.",
+   "gloss_zh": "玫瑰花",
+   "example_en": "She smelled the fragrance of the roses in the garden.",
+   "example_zh": "她聞到了花園裡玫瑰的香氣。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 28,
+   "word": "sand",
+   "pos": "n.",
+   "gloss_zh": "沙子",
+   "example_en": "The children built sandcastles on the beach.",
+   "example_zh": "孩子們在沙灘上建造沙堡。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 29,
+   "word": "silence",
+   "pos": "n.",
+   "gloss_zh": "寂靜",
+   "example_en": "The silence in the room was eerie.",
+   "example_zh": "房間裡的寂靜讓人感到怪異。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 30,
+   "word": "stand",
+   "pos": "v.",
+   "gloss_zh": "站",
+   "example_en": "Please stand up for the national anthem.",
+   "example_zh": "請起立奏國歌。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 31,
+   "word": "such",
+   "pos": "det.",
+   "gloss_zh": "如此的",
+   "example_en": "She's never faced such a challenge before.",
+   "example_zh": "她以前從未遇到過這樣的挑戰。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 32,
+   "word": "tree",
+   "pos": "n.",
+   "gloss_zh": "樹",
+   "example_en": "The tree provided shade from the hot sun.",
+   "example_zh": "樹木為炎熱的太陽提供了陰涼。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 33,
+   "word": "use",
+   "pos": "v.",
+   "gloss_zh": "使用",
+   "example_en": "Please use the back entrance.",
+   "example_zh": "請使用後門。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 34,
+   "word": "wave",
+   "pos": "v.",
+   "gloss_zh": "揮舞；揮動",
+   "example_en": "She waved goodbye as the train pulled away.",
+   "example_zh": "火車駛離時，她揮手告別。",
+   "used": true
+  },
+  {
+   "unit_id": "U1",
+   "n": 35,
+   "word": "winter",
+   "pos": "n.",
+   "gloss_zh": "冬天",
+   "example_en": "They're planning a ski trip for winter.",
+   "example_zh": "他們正計畫冬天去滑雪。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 1,
+   "word": "activity",
+   "pos": "n.",
+   "gloss_zh": "活動",
+   "example_en": "Outdoor activities are good for health.",
+   "example_zh": "戶外活動對健康有益。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 2,
+   "word": "ant",
+   "pos": "n.",
+   "gloss_zh": "螞蟻",
+   "example_en": "Look at that ant carrying a big piece of food!",
+   "example_zh": "看那隻螞蟻在運送一大塊食物！",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 3,
+   "word": "apologize",
+   "pos": "v.",
+   "gloss_zh": "道歉",
+   "example_en": "I apologize for my mistake.",
+   "example_zh": "我要向你道歉，我弄錯了。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 4,
+   "word": "back",
+   "pos": "n.",
+   "gloss_zh": "背部",
+   "example_en": "He has a tattoo on his back.",
+   "example_zh": "他背上有一個刺青。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 5,
+   "word": "bear",
+   "pos": "n.",
+   "gloss_zh": "熊",
+   "example_en": "We saw a bear in the forest while hiking.",
+   "example_zh": "我們在森林裡遠足時看到了一隻熊。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 6,
+   "word": "bee",
+   "pos": "n.",
+   "gloss_zh": "蜜蜂",
+   "example_en": "Bees are important pollinators for many plants.",
+   "example_zh": "蜜蜂對許多植物來說是重要的授粉者。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 7,
+   "word": "bird",
+   "pos": "n.",
+   "gloss_zh": "鳥",
+   "example_en": "I heard a bird singing outside my window this morning.",
+   "example_zh": "今天早上我聽到窗外有鳥在歌唱。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 8,
+   "word": "borrow",
+   "pos": "v.",
+   "gloss_zh": "借（入）",
+   "example_en": "Can I borrow your pen for a moment?",
+   "example_zh": "我可以借用你的筆嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 9,
+   "word": "butterfly",
+   "pos": "n.",
+   "gloss_zh": "蝴蝶",
+   "example_en": "The butterfly gracefully fluttered from flower to flower.",
+   "example_zh": "蝴蝶優雅地從花朵飛舞到花朵。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 10,
+   "word": "decision",
+   "pos": "n.",
+   "gloss_zh": "決定",
+   "example_en": "It's a difficult decision to make.",
+   "example_zh": "這是一個難以做出的決定。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 11,
+   "word": "dinosaur",
+   "pos": "n.",
+   "gloss_zh": "恐龍",
+   "example_en": "Dinosaurs roamed the earth millions of years ago.",
+   "example_zh": "恐龍在幾百萬年前漫遊在地球上。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 12,
+   "word": "eagle",
+   "pos": "n.",
+   "gloss_zh": "老鷹",
+   "example_en": "An eagle soared high above the mountains.",
+   "example_zh": "一隻鷹在山上高高飛翔。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 13,
+   "word": "focus",
+   "pos": "v./n.",
+   "gloss_zh": "專注；焦點",
+   "example_en": "Let's focus on the task at hand.",
+   "example_zh": "讓我們專注於手頭的任務。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 14,
+   "word": "fog",
+   "pos": "n.",
+   "gloss_zh": "霧",
+   "example_en": "The fog enveloped the city.",
+   "example_zh": "霧籠罩著這座城市。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 15,
+   "word": "forest",
+   "pos": "n.",
+   "gloss_zh": "森林",
+   "example_en": "We went for a hike in the forest yesterday.",
+   "example_zh": "我們昨天去森林裡遠足了。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 16,
+   "word": "frog",
+   "pos": "n.",
+   "gloss_zh": "青蛙",
+   "example_en": "The sound of frogs croaking filled the night air.",
+   "example_zh": "青蛙的叫聲充滿了夜空。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 17,
+   "word": "hop",
+   "pos": "v.",
+   "gloss_zh": "跳過；躍過",
+   "example_en": "The rabbit likes to hop around in the garden.",
+   "example_zh": "兔子喜歡在花園裡跳來跳去。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 18,
+   "word": "hug",
+   "pos": "v.",
+   "gloss_zh": "擁抱",
+   "example_en": "She hugged her friend tightly.",
+   "example_zh": "她緊緊地擁抱了她的朋友。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 19,
+   "word": "humor",
+   "pos": "n.",
+   "gloss_zh": "幽默",
+   "example_en": "His sense of humor always lightens the mood.",
+   "example_zh": "他的幽默感總是能讓情緒變得輕鬆。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 20,
+   "word": "large",
+   "pos": "adj.",
+   "gloss_zh": "巨大的；龐大的",
+   "example_en": "She bought a large pizza for the party.",
+   "example_zh": "她為派對買了一個大披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 21,
+   "word": "mosquito",
+   "pos": "n.",
+   "gloss_zh": "蚊子",
+   "example_en": "I got bitten by a mosquito while camping.",
+   "example_zh": "我在露營時被蚊子叮咬了。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 22,
+   "word": "natural",
+   "pos": "adj.",
+   "gloss_zh": "自然的",
+   "example_en": "It's important to use natural ingredients in cooking.",
+   "example_zh": "烹飪中使用天然食材很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 23,
+   "word": "peace",
+   "pos": "n.",
+   "gloss_zh": "和平",
+   "example_en": "We all long for world peace.",
+   "example_zh": "我們都渴望世界和平。",
+   "used": false
+  },
+  {
+   "unit_id": "U2",
+   "n": 24,
+   "word": "search",
+   "pos": "v.",
+   "gloss_zh": "搜尋",
+   "example_en": "They searched the whole house but didn't find it.",
+   "example_zh": "他們搜索了整個房子，但沒有找到。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 25,
+   "word": "shore",
+   "pos": "n.",
+   "gloss_zh": "岸邊",
+   "example_en": "We collected seashells along the shore.",
+   "example_zh": "我們沿著海岸收集貝殼。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 26,
+   "word": "snake",
+   "pos": "n.",
+   "gloss_zh": "蛇",
+   "example_en": "Be careful not to step on the snake in the grass.",
+   "example_zh": "小心別踩到草地上的蛇。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 27,
+   "word": "still",
+   "pos": "adv.",
+   "gloss_zh": "仍然",
+   "example_en": "He is still waiting for your call.",
+   "example_zh": "他還在等你的電話。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 28,
+   "word": "sudden",
+   "pos": "adj.",
+   "gloss_zh": "突然的",
+   "example_en": "There was a sudden change in the weather.",
+   "example_zh": "天氣突然變化了。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 29,
+   "word": "swan",
+   "pos": "n.",
+   "gloss_zh": "天鵝",
+   "example_en": "The swan glided gracefully across the lake.",
+   "example_zh": "天鵝在湖面上優雅地滑行。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 30,
+   "word": "those",
+   "pos": "pron.",
+   "gloss_zh": "那些",
+   "example_en": "Those are the flowers you planted.",
+   "example_zh": "那些是你種的花。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 31,
+   "word": "thousand",
+   "pos": "num.",
+   "gloss_zh": "千",
+   "example_en": "The population of this city is over a thousand.",
+   "example_zh": "這個城市的人口超過了一千人。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 32,
+   "word": "turtle",
+   "pos": "n.",
+   "gloss_zh": "烏龜",
+   "example_en": "The turtle sunned itself on a rock by the pond.",
+   "example_zh": "烏龜在池塘邊的一塊岩石上曬太陽。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 33,
+   "word": "wait",
+   "pos": "v.",
+   "gloss_zh": "等待",
+   "example_en": "Please wait for me outside the store.",
+   "example_zh": "請在店外等我。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 34,
+   "word": "wave",
+   "pos": "n.",
+   "gloss_zh": "波浪",
+   "example_en": "The waves crashed against the rocks with tremendous force.",
+   "example_zh": "波浪猛烈地撞擊著岩石。",
+   "used": true
+  },
+  {
+   "unit_id": "U2",
+   "n": 35,
+   "word": "woods",
+   "pos": "n.",
+   "gloss_zh": "樹林",
+   "example_en": "We went for a walk in the woods and enjoyed the peace and quiet.",
+   "example_zh": "我們在樹林裡散步，享受著寧靜。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 1,
+   "word": "coast",
+   "pos": "n.",
+   "gloss_zh": "海岸",
+   "example_en": "The beach house is right on the coast.",
+   "example_zh": "海灘別墅就在海岸邊。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 2,
+   "word": "cockroach",
+   "pos": "n.",
+   "gloss_zh": "蟑螂",
+   "example_en": "I found a cockroach in the kitchen and screamed.",
+   "example_zh": "我在廚房裡發現了一隻蟑螂，然後尖叫了。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 3,
+   "word": "come",
+   "pos": "v.",
+   "gloss_zh": "來",
+   "example_en": "He asked me to come to the party.",
+   "example_zh": "他邀請我參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 4,
+   "word": "crab",
+   "pos": "n.",
+   "gloss_zh": "螃蟹",
+   "example_en": "We caught crabs at the beach yesterday.",
+   "example_zh": "昨天我們在海灘上捉了螃蟹。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 5,
+   "word": "cute",
+   "pos": "adj.",
+   "gloss_zh": "可愛的",
+   "example_en": "The puppy's cute antics melted everyone's heart.",
+   "example_zh": "小狗可愛的動作融化了每個人的心。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 6,
+   "word": "dolphin",
+   "pos": "n.",
+   "gloss_zh": "海豚",
+   "example_en": "We saw dolphins swimming alongside our boat.",
+   "example_zh": "我們看到海豚在我們的船旁游泳。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 7,
+   "word": "everyone",
+   "pos": "pron.",
+   "gloss_zh": "每個人",
+   "example_en": "Everyone attended the meeting.",
+   "example_zh": "每個人都參加了會議。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 8,
+   "word": "forty",
+   "pos": "num.",
+   "gloss_zh": "四十（40）",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 9,
+   "word": "frank",
+   "pos": "adj.",
+   "gloss_zh": "坦白的",
+   "example_en": "He gave her a frank assessment.",
+   "example_zh": "他給了她一個坦誠的評估。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 10,
+   "word": "goose",
+   "pos": "n.",
+   "gloss_zh": "鵝",
+   "example_en": "The mother goose led her goslings to the pond.",
+   "example_zh": "雌鵝帶著她的小雛鳥去了池塘。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 11,
+   "word": "great",
+   "pos": "adj.",
+   "gloss_zh": "重大的；不錯的",
+   "example_en": "The party was a great success.",
+   "example_zh": "派對取得了巨大的成功。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 12,
+   "word": "June",
+   "pos": "n.",
+   "gloss_zh": "六月",
+   "example_en": "Her wedding anniversary is in June.",
+   "example_zh": "她的結婚紀念日在六月份。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 13,
+   "word": "learn",
+   "pos": "v.",
+   "gloss_zh": "學習",
+   "example_en": "She learns quickly and remembers well.",
+   "example_zh": "她學得很快，記憶力也很好。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 14,
+   "word": "o' clock",
+   "pos": "adv.",
+   "gloss_zh": "點鐘",
+   "example_en": "The train departs at nine o'clock.",
+   "example_zh": "火車九點鐘發車。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 15,
+   "word": "period",
+   "pos": "n.",
+   "gloss_zh": "期間；句點",
+   "example_en": "They're studying the Romantic period in class.",
+   "example_zh": "他們正在學習課上浪漫時期。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 16,
+   "word": "pigeon",
+   "pos": "n.",
+   "gloss_zh": "鴿子",
+   "example_en": "Pigeons often gather in the city squares to feed.",
+   "example_zh": "鴿子經常聚集在城市廣場上覓食。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 17,
+   "word": "pretty",
+   "pos": "adj.",
+   "gloss_zh": "漂亮的",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿著新衣服看起來很漂亮。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 18,
+   "word": "reach",
+   "pos": "v.",
+   "gloss_zh": "抵達；達到",
+   "example_en": "We reached the top of the mountain at noon.",
+   "example_zh": "我們中午抵達了山頂。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 19,
+   "word": "Saturday",
+   "pos": "n.",
+   "gloss_zh": "星期六",
+   "example_en": "They usually go hiking on Saturdays.",
+   "example_zh": "他們通常在星期六去遠足。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 20,
+   "word": "sea",
+   "pos": "n.",
+   "gloss_zh": "海",
+   "example_en": "We spent the day swimming and snorkeling in the sea.",
+   "example_zh": "我們整天在海裡游泳和浮潛。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 21,
+   "word": "shark",
+   "pos": "n.",
+   "gloss_zh": "鯊魚",
+   "example_en": "The shark swam gracefully through the ocean waters.",
+   "example_zh": "鯊魚在海洋中優雅地遊動。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 22,
+   "word": "shrimp",
+   "pos": "n.",
+   "gloss_zh": "蝦子",
+   "example_en": "We ordered shrimp cocktail as an appetizer.",
+   "example_zh": "我們點了蝦尾酒作為開胃菜。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 23,
+   "word": "sir",
+   "pos": "n.",
+   "gloss_zh": "先生；長官",
+   "example_en": "Yes, sir, I understand.",
+   "example_zh": "是的，先生，我明白了。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 24,
+   "word": "snail",
+   "pos": "n.",
+   "gloss_zh": "蝸牛",
+   "example_en": "The snail moved slowly across the garden path.",
+   "example_zh": "蝸牛在花園小徑上緩慢移動。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 25,
+   "word": "spider",
+   "pos": "n.",
+   "gloss_zh": "蜘蛛",
+   "example_en": "She screamed when she saw a spider crawling up the wall.",
+   "example_zh": "當她看到一隻蜘蛛沿著牆爬行時尖叫了。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 26,
+   "word": "stone",
+   "pos": "n.",
+   "gloss_zh": "石頭",
+   "example_en": "We skipped stones across the surface of the lake.",
+   "example_zh": "我們在湖面上打水漂。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 27,
+   "word": "string",
+   "pos": "n.",
+   "gloss_zh": "細線；（樂器的）弦",
+   "example_en": "She plays the violin with a bow and string.",
+   "example_zh": "她用弓和弦拉小提琴。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 28,
+   "word": "survive",
+   "pos": "v.",
+   "gloss_zh": "倖存",
+   "example_en": "He survived the accident with only minor injuries.",
+   "example_zh": "他在事故中僅受輕傷倖存下來。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 29,
+   "word": "swallow",
+   "pos": "n.",
+   "gloss_zh": "燕子",
+   "example_en": "A swallow swooped down to catch insects in mid-air.",
+   "example_zh": "一隻燕子飛下來捉食空中的昆蟲。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 30,
+   "word": "themselves",
+   "pos": "pron.",
+   "gloss_zh": "他們自己",
+   "example_en": "They painted the house themselves.",
+   "example_zh": "他們自己油漆了房子。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 31,
+   "word": "tiny",
+   "pos": "adj.",
+   "gloss_zh": "微小的",
+   "example_en": "The kitten was tiny when it was born.",
+   "example_zh": "小貓出生時非常小。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 32,
+   "word": "tube",
+   "pos": "n.",
+   "gloss_zh": "管子",
+   "example_en": "Please squeeze the toothpaste from the tube.",
+   "example_zh": "請擠出牙膏管中的牙膏。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 33,
+   "word": "whale",
+   "pos": "n.",
+   "gloss_zh": "鯨魚",
+   "example_en": "We saw a pod of whales breaching in the distance.",
+   "example_zh": "我們看到一群鯨魚在遠處跳出水面。",
+   "used": true
+  },
+  {
+   "unit_id": "U3",
+   "n": 34,
+   "word": "worm",
+   "pos": "n.",
+   "gloss_zh": "蠕蟲",
+   "example_en": "The worm wriggled its way through the soil.",
+   "example_zh": "蠕蟲在泥土中扭動著身體。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 1,
+   "word": "autumn",
+   "pos": "n.",
+   "gloss_zh": "秋天",
+   "example_en": "The leaves change color in autumn.",
+   "example_zh": "葉子在秋天變色。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 2,
+   "word": "beach",
+   "pos": "n.",
+   "gloss_zh": "海灘",
+   "example_en": "They spent the day relaxing on the beach.",
+   "example_zh": "他們在海灘上度過了一天。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 3,
+   "word": "behind",
+   "pos": "prep.",
+   "gloss_zh": "在…的後面",
+   "example_en": "He hid behind the tree.",
+   "example_zh": "他躲在樹後面。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 4,
+   "word": "cow",
+   "pos": "n.",
+   "gloss_zh": "母牛；乳牛",
+   "example_en": "The cows were grazing peacefully in the field.",
+   "example_zh": "牛在田裡平靜地吃草。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 5,
+   "word": "duck",
+   "pos": "n.",
+   "gloss_zh": "鴨子",
+   "example_en": "A duck swam across the pond.",
+   "example_zh": "一隻鴨子游過池塘。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 6,
+   "word": "environment",
+   "pos": "n.",
+   "gloss_zh": "環境",
+   "example_en": "It's important to protect the environment for future generations.",
+   "example_zh": "保護環境對未來的世代很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 7,
+   "word": "false",
+   "pos": "adj.",
+   "gloss_zh": "假的；錯誤的",
+   "example_en": "His accusations were false.",
+   "example_zh": "他的指控是虛假的。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 8,
+   "word": "few",
+   "pos": "adj.",
+   "gloss_zh": "一些",
+   "example_en": "She has a few friends in this city.",
+   "example_zh": "她在這個城市有一些朋友。",
+   "used": false
+  },
+  {
+   "unit_id": "U4",
+   "n": 9,
+   "word": "flute",
+   "pos": "n.",
+   "gloss_zh": "長笛",
+   "example_en": "She plays the flute in the school band.",
+   "example_zh": "她在學校樂團中吹笛子。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 10,
+   "word": "fox",
+   "pos": "n.",
+   "gloss_zh": "狐狸",
+   "example_en": "The fox darted into the bushes when it saw us.",
+   "example_zh": "當它看到我們時，狐狸跑進了灌木叢。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 11,
+   "word": "god",
+   "pos": "n.",
+   "gloss_zh": "神；上帝",
+   "example_en": "Many people turn to God in times of need.",
+   "example_zh": "許多人在需要的時候轉向上帝。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 12,
+   "word": "hippo",
+   "pos": "n.",
+   "gloss_zh": "河馬",
+   "example_en": "The hippo submerged itself in the river to keep cool.",
+   "example_zh": "河馬浸泡在河裡，以保持涼爽。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 13,
+   "word": "horse",
+   "pos": "n.",
+   "gloss_zh": "馬",
+   "example_en": "The horse galloped across the open field.",
+   "example_zh": "馬在開闊的田野上飛奔。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 14,
+   "word": "kangaroo",
+   "pos": "n.",
+   "gloss_zh": "袋鼠",
+   "example_en": "Kangaroos are native to Australia.",
+   "example_zh": "袋鼠是澳洲的特有動物。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 15,
+   "word": "koala",
+   "pos": "n.",
+   "gloss_zh": "無尾熊",
+   "example_en": "Koalas sleep for up to 18 hours a day.",
+   "example_zh": "無尾熊每天睡覺時間長達18個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 16,
+   "word": "monkey",
+   "pos": "n.",
+   "gloss_zh": "猴子",
+   "example_en": "The monkey swung from branch to branch in the trees.",
+   "example_zh": "猴子在樹上的枝條間搖擺著。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 17,
+   "word": "nature",
+   "pos": "n.",
+   "gloss_zh": "大自然；性質",
+   "example_en": "Nature has a way of healing and rejuvenating the soul.",
+   "example_zh": "自然有治癒和恢復靈魂的方式。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 18,
+   "word": "ninety",
+   "pos": "num.",
+   "gloss_zh": "九十（90）",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 19,
+   "word": "panda",
+   "pos": "n.",
+   "gloss_zh": "貓熊",
+   "example_en": "Pandas are native to China and are a symbol of conservation.",
+   "example_zh": "貓熊是中國的特有物種，也是保育的象徵。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 20,
+   "word": "parrot",
+   "pos": "n.",
+   "gloss_zh": "鸚鵡",
+   "example_en": "The parrot mimicked the sound of the phone ringing.",
+   "example_zh": "鸚鵡模仿著電話鈴聲。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 21,
+   "word": "pile",
+   "pos": "n.",
+   "gloss_zh": "一堆",
+   "example_en": "There was a pile of books on the table.",
+   "example_zh": "桌子上堆滿了書。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 22,
+   "word": "pollute",
+   "pos": "v.",
+   "gloss_zh": "汙染",
+   "example_en": "Factories often pollute the air and water.",
+   "example_zh": "工廠經常汙染空氣和水源。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 23,
+   "word": "pollution",
+   "pos": "n.",
+   "gloss_zh": "汙染",
+   "example_en": "Pollution is a major environmental concern.",
+   "example_zh": "汙染是一個重大的環境問題。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 24,
+   "word": "sailor",
+   "pos": "n.",
+   "gloss_zh": "水手",
+   "example_en": "He's a seasoned sailor.",
+   "example_zh": "他是一位經驗豐富的水手。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 25,
+   "word": "save",
+   "pos": "v.",
+   "gloss_zh": "節省；拯救；保存",
+   "example_en": "We need to save money for our vacation.",
+   "example_zh": "我們需要為度假存錢。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 26,
+   "word": "season",
+   "pos": "n.",
+   "gloss_zh": "季節",
+   "example_en": "Summer is her favorite season.",
+   "example_zh": "夏天是她最喜歡的季節。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 27,
+   "word": "social",
+   "pos": "adj.",
+   "gloss_zh": "社會的；交際的",
+   "example_en": "She's very social and enjoys spending time with friends.",
+   "example_zh": "她很喜歡社交，喜歡和朋友們一起度過時間。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 28,
+   "word": "stay",
+   "pos": "v.",
+   "gloss_zh": "停留；留下",
+   "example_en": "Would you like to stay for dinner?",
+   "example_zh": "你想留下來吃飯嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 29,
+   "word": "tiger",
+   "pos": "n.",
+   "gloss_zh": "老虎",
+   "example_en": "The tiger prowled through the jungle, searching for prey.",
+   "example_zh": "老虎在叢林中徘徊，尋找獵物。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 30,
+   "word": "to",
+   "pos": "prep.",
+   "gloss_zh": "到；至",
+   "example_en": "He went to the store to buy groceries.",
+   "example_zh": "他去商店買菜。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 31,
+   "word": "treasure",
+   "pos": "v./n.",
+   "gloss_zh": "珍愛；寶藏",
+   "example_en": "She treasures her grandmother's ring.",
+   "example_zh": "她珍惜她祖母的戒指。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 32,
+   "word": "waste",
+   "pos": "v./n.",
+   "gloss_zh": "浪費；廢棄物",
+   "example_en": "Don't waste your time on trivial things.",
+   "example_zh": "不要浪費你的時間在瑣事上。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 33,
+   "word": "water",
+   "pos": "v.",
+   "gloss_zh": "澆水",
+   "example_en": "Don't forget to water the plants.",
+   "example_zh": "別忘了給植物澆水。",
+   "used": true
+  },
+  {
+   "unit_id": "U4",
+   "n": 34,
+   "word": "zebra",
+   "pos": "n.",
+   "gloss_zh": "斑馬",
+   "example_en": "We saw a herd of zebras grazing on the savannah.",
+   "example_zh": "我們看到一群斑馬在大草原上吃草。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 1,
+   "word": "a few",
+   "pos": "adj.",
+   "gloss_zh": "一些；幾個",
+   "example_en": "She has a few friends.",
+   "example_zh": "她有一些朋友。",
+   "used": false
+  },
+  {
+   "unit_id": "U5",
+   "n": 2,
+   "word": "alive",
+   "pos": "adj.",
+   "gloss_zh": "活著的",
+   "example_en": "The plant is still alive.",
+   "example_zh": "這棵植物還活著。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 3,
+   "word": "also",
+   "pos": "adv.",
+   "gloss_zh": "也",
+   "example_en": "She is also attending the meeting.",
+   "example_zh": "她也參加了會議。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 4,
+   "word": "as",
+   "pos": "adv.",
+   "gloss_zh": "像…一樣",
+   "example_en": "He is as tall as his brother.",
+   "example_zh": "他和他哥哥一樣高。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 5,
+   "word": "attack",
+   "pos": "v.",
+   "gloss_zh": "進攻；襲擊",
+   "example_en": "The army plans to attack at dawn.",
+   "example_zh": "軍隊計畫在黎明時發動攻擊。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 6,
+   "word": "become",
+   "pos": "v.",
+   "gloss_zh": "成為；變得",
+   "example_en": "He wants to become a doctor.",
+   "example_zh": "他想成為一名醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 7,
+   "word": "chess",
+   "pos": "n.",
+   "gloss_zh": "西洋棋",
+   "example_en": "They play chess every Sunday afternoon.",
+   "example_zh": "他們每個星期天下午下棋。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 8,
+   "word": "either",
+   "pos": "adv.",
+   "gloss_zh": "也（不）",
+   "example_en": "I don't like coffee, either.",
+   "example_zh": "我也不喜歡咖啡。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 9,
+   "word": "ever",
+   "pos": "adv.",
+   "gloss_zh": "曾經",
+   "example_en": "Have you ever been to Paris?",
+   "example_zh": "你曾經去過巴黎嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 10,
+   "word": "every",
+   "pos": "adj.",
+   "gloss_zh": "每個",
+   "example_en": "He goes to the gym every day.",
+   "example_zh": "他每天都去健身房。",
+   "used": false
+  },
+  {
+   "unit_id": "U5",
+   "n": 11,
+   "word": "genius",
+   "pos": "n.",
+   "gloss_zh": "天才",
+   "example_en": "He is a genius in mathematics.",
+   "example_zh": "他在數學方面是個天才。",
+   "used": false
+  },
+  {
+   "unit_id": "U5",
+   "n": 12,
+   "word": "good",
+   "pos": "adj.",
+   "gloss_zh": "好的",
+   "example_en": "He has a good heart.",
+   "example_zh": "他有一顆好心。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 13,
+   "word": "his",
+   "pos": "adj.",
+   "gloss_zh": "他的",
+   "example_en": "He lost his keys.",
+   "example_zh": "他丟了他的鑰匙。",
+   "used": false
+  },
+  {
+   "unit_id": "U5",
+   "n": 14,
+   "word": "invitation",
+   "pos": "n.",
+   "gloss_zh": "邀請",
+   "example_en": "She received an invitation to the party.",
+   "example_zh": "她收到了參加派對的邀請。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 15,
+   "word": "invite",
+   "pos": "v.",
+   "gloss_zh": "邀請；招待",
+   "example_en": "They invited me to their wedding.",
+   "example_zh": "他們邀請我去參加他們的婚禮。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 16,
+   "word": "mass",
+   "pos": "adj.",
+   "gloss_zh": "大量的",
+   "example_en": "The rock concert drew a mass audience.",
+   "example_zh": "搖滾音樂會吸引了大批觀眾。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 17,
+   "word": "page",
+   "pos": "n.",
+   "gloss_zh": "頁",
+   "example_en": "She turned the page of her book.",
+   "example_zh": "她翻開了書的一頁。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 18,
+   "word": "personal",
+   "pos": "adj.",
+   "gloss_zh": "私人的",
+   "example_en": "She kept her personal life private.",
+   "example_zh": "她把自己的私生活保持在私人領域。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 19,
+   "word": "possible",
+   "pos": "adj.",
+   "gloss_zh": "可能的",
+   "example_en": "Is it possible to finish this task today?",
+   "example_zh": "今天能完成這個任務嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 20,
+   "word": "puzzle",
+   "pos": "v.",
+   "gloss_zh": "使困惑",
+   "example_en": "His behavior puzzled me.",
+   "example_zh": "他的行為讓我感到困惑。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 21,
+   "word": "rich",
+   "pos": "adj.",
+   "gloss_zh": "富有的",
+   "example_en": "She comes from a rich family.",
+   "example_zh": "她來自一個富裕的家庭。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 22,
+   "word": "seven",
+   "pos": "num.",
+   "gloss_zh": "七（7）",
+   "example_en": "Seven is my lucky number.",
+   "example_zh": "七是我的幸運數字。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 23,
+   "word": "silent",
+   "pos": "adj.",
+   "gloss_zh": "寂靜的",
+   "example_en": "The room fell silent when she entered.",
+   "example_zh": "她進來時房間一片寂靜。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 24,
+   "word": "small",
+   "pos": "adj.",
+   "gloss_zh": "小的",
+   "example_en": "She lives in a small apartment.",
+   "example_zh": "她住在一個小公寓裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 25,
+   "word": "sore",
+   "pos": "adj.",
+   "gloss_zh": "疼痛的",
+   "example_en": "She had a sore throat and couldn't speak.",
+   "example_zh": "她喉嚨痛，說不出話來。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 26,
+   "word": "successful",
+   "pos": "adj.",
+   "gloss_zh": "成功的",
+   "example_en": "She's a successful businesswoman with her own company.",
+   "example_zh": "她是一個成功的女商人，擁有自己的公司。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 27,
+   "word": "tear",
+   "pos": "n.",
+   "gloss_zh": "眼淚",
+   "example_en": "She wiped away a tear from her cheek.",
+   "example_zh": "她擦掉了臉上的一滴眼淚。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 28,
+   "word": "thirsty",
+   "pos": "adj.",
+   "gloss_zh": "口渴的",
+   "example_en": "He was thirsty after playing basketball.",
+   "example_zh": "打完籃球後他很口渴。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 29,
+   "word": "thirty",
+   "pos": "num.",
+   "gloss_zh": "三十（30）",
+   "example_en": "Thirty is three times ten.",
+   "example_zh": "三十是十的三倍。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 30,
+   "word": "underline",
+   "pos": "v.",
+   "gloss_zh": "在…畫底線；強調",
+   "example_en": "She underlined the important parts of the text.",
+   "example_zh": "她在文本的重要部分劃了底線。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 31,
+   "word": "useful",
+   "pos": "adj.",
+   "gloss_zh": "有用的；有益的",
+   "example_en": "She found the information very useful.",
+   "example_zh": "她發現這些資訊非常有用。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 32,
+   "word": "welcome",
+   "pos": "adj.",
+   "gloss_zh": "受歡迎的",
+   "example_en": "You're always welcome here.",
+   "example_zh": "你隨時都歡迎來這裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 33,
+   "word": "wonderful",
+   "pos": "adj.",
+   "gloss_zh": "極好的",
+   "example_en": "The weather was wonderful on their wedding day.",
+   "example_zh": "婚禮當天的天氣非常好。",
+   "used": true
+  },
+  {
+   "unit_id": "U5",
+   "n": 34,
+   "word": "yummy",
+   "pos": "adj.",
+   "gloss_zh": "好吃的",
+   "example_en": "The chocolate cake was so yummy.",
+   "example_zh": "這個巧克力蛋糕非常美味。",
+   "used": true
+  }
+ ]
+}
