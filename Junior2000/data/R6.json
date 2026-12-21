@@ -1,0 +1,4350 @@
+{
+ "id": "R6",
+ "book": "II",
+ "section": "II",
+ "units": "U26-U30",
+ "unit_ids": [
+  "U26",
+  "U27",
+  "U28",
+  "U29",
+  "U30"
+ ],
+ "title_en": "Motion Everywhere",
+ "title_zh": "到處都是運動",
+ "concept_en": "Motion, Forces & Energy",
+ "concept_zh": "運動、力與能量",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "In January, Wei's class began studying the motion of objects on the school playground.",
+     "zh": "一月，威的班級在學校操場開始研究物體的運動。"
+    },
+    {
+     "en": "\"What makes things move, stop, or change direction?\" Teacher Wu asked.",
+     "zh": "「什麼讓東西移動、停止或改變方向？」吳老師問。"
+    },
+    {
+     "en": "\"We will measure how far the same ball goes on each surface, and time our runners later,\" Teacher Wu said. \"An action is what happens; a force is a push or a pull, and a net force starts, stops, or turns motion.\"",
+     "zh": "「我們要測量同一顆球在每種表面上能走多遠，之後也要為跑者計時，」吳老師說。「動作是發生的事；力是推或拉，淨力讓運動開始、停止或轉向。」"
+    },
+    {
+     "en": "Each team chose a role for each player: starter, recorder, or measurer.",
+     "zh": "每一隊為每位選手選擇一個角色：出發員、記錄員或測量員。"
+    },
+    {
+     "en": "Wei was active, not passive, and offered to measure first; he loved sports but often made an error in his notes.",
+     "zh": "威很主動，不被動，先提出要測量；他喜歡運動，但常在筆記裡出錯。"
+    },
+    {
+     "en": "An kept stationery for the recorder in a basket, so results would not be lost.",
+     "zh": "安把記錄員用的文具放在籃子裡，以免結果遺失。"
+    },
+    {
+     "en": "Their aim was to roll the same ball in a straight line across grass, a wooden board, and the smooth floor of the hall, from the same 30-centimeter ramp height each time.",
+     "zh": "他們的目標是每次從相同的三十公分斜坡高度放開同一顆球，讓它沿直線滾過草地、木板和大廳的光滑地板。"
+    },
+    {
+     "en": "They marked the near end of the track with a piece of chalk.",
+     "zh": "他們用一塊粉筆標記跑道近端的位置。"
+    },
+    {
+     "en": "The movement of the ball on each surface would be measured by the distance it covered before stopping, three trials each, then averaged.",
+     "zh": "球在每種表面上的運動，要用它停下來之前走的距離來測量，每種表面做三次，再取平均。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Before the test, the class exercised and jogged around the track.",
+     "zh": "測試前，全班運動並繞著跑道慢跑。"
+    },
+    {
+     "en": "Warming up on the grass, Wei caught the frisbee, jumped over a cone, and kicked a ball toward the goal.",
+     "zh": "在草地上暖身時，威接住飛盤、跳過三角錐、把球踢向球門。"
+    },
+    {
+     "en": "An threw a baseball to Wei, and he caught it with his hands.",
+     "zh": "安把一顆棒球丟給威，他用雙手接住。"
+    },
+    {
+     "en": "That term they practiced basketball and volleyball on the wooden floor of the gym, and tennis and badminton on courts, feeling how each surface gripped.",
+     "zh": "那個學期，他們在體育館的木地板上練習籃球和排球，在球場上練習網球和羽球，感受每種表面抓地的不同。"
+    },
+    {
+     "en": "They rejected a football, whose pointed shape bounced in changing directions, and a ball made for bowling, too heavy to release the same way.",
+     "zh": "他們不用美式足球，因為尖形會往不同方向彈跳；也不用保齡球用的球，太重、每次放法不一。"
+    },
+    {
+     "en": "On the slide, friction slowed children; on the swing, with nobody pushing, air resistance and friction in the chains gradually took energy away.",
+     "zh": "溜滑梯上，摩擦力讓孩子慢下來；鞦韆上沒人推時，空氣阻力和鍊條摩擦逐漸帶走能量。"
+    },
+    {
+     "en": "Then they ran the test. With the same release from the ramp, the ball rolled farther on the smooth floor (4.9 meters, averaged over three trials) than on the wooden board (3.6 meters) or rough grass (1.8 meters): farther meant less friction held it back.",
+     "zh": "然後他們做測試。從斜坡用相同方式放開時，球在光滑地板上滾得最遠（三次平均四點九公尺），比木板（三點六公尺）和粗糙草地（一點八公尺）都遠：滾得越遠，表示讓它慢下來的摩擦力越小。"
+    },
+    {
+     "en": "\"Friction is a force against motion, and your push is a force too,\" An said. \"On the same floor, a heavier box usually requires a stronger push to start, because friction is greater.\"",
+     "zh": "「摩擦力是與運動方向相反的力，你的推也是一種力，」安說。「在同一地板上，較重的箱子通常需要更強的推力才能開始移動，因為摩擦力較大。」"
+    },
+    {
+     "en": "Wei wrote the result on a sheet of paper; before every trial he had checked the size of the ball, so they had not swapped it.",
+     "zh": "威把結果寫在一張紙上；每次測試前他都先檢查過球的尺寸，確定他們沒有換成另一顆球。"
+    },
+    {
+     "en": "Wei then pushed off three times in the same shoes on each surface; they slipped least on grass, more on wood and the smooth hall floor, so he chose the grass to play soccer.",
+     "zh": "威接著穿同一雙鞋，在每種表面各蹬地三次；鞋在草地滑得最少，在木地板和大廳光滑地板上滑得較多，所以他選草地踢足球。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The next week, from Monday, the class took trips around their city in Taiwan to study vehicles, one place a day.",
+     "zh": "隔週從星期一開始，全班在臺灣的城市裡校外教學研究車輛，一天一個地方。"
+    },
+    {
+     "en": "They rode bicycles to the station for the metro, then watched a train move along the railway.",
+     "zh": "他們騎腳踏車到搭捷運的車站，然後看著一列火車沿著鐵路移動。"
+    },
+    {
+     "en": "At the platform, a passenger with a bundle waited beside a row of seats.",
+     "zh": "在月台上，一位帶著一捆東西的乘客在一排座位旁等待。"
+    },
+    {
+     "en": "An announcement reminded them to stand behind the white line.",
+     "zh": "廣播提醒他們站在白線後面。"
+    },
+    {
+     "en": "A driver in a uniform opened the doors, and the train began to move.",
+     "zh": "一位穿制服的司機打開車門，火車開始移動。"
+    },
+    {
+     "en": "Through the window they saw a truck and a motorcycle on the highway, and a taxi at a red light below an overpass.",
+     "zh": "透過窗戶，他們看到公路上的卡車和機車，還有天橋下等紅燈的計程車。"
+    },
+    {
+     "en": "Below, traffic slowed near an underpass; the teacher pointed out how friction between tires and road helped vehicles stop safely.",
+     "zh": "他們下方，地下道附近的交通慢了下來；老師指出輪胎和路面之間的摩擦力如何幫助車輛安全停下。"
+    },
+    {
+     "en": "\"Every vehicle needs energy,\" she said, \"and the tire on every wheel meets friction from the road.\"",
+     "zh": "「每輛車都需要能量，」她說，「每個輪子上的輪胎都會遇到路面給的摩擦力。」"
+    },
+    {
+     "en": "Wei counted eighteen bicycles near the station.",
+     "zh": "威數了數車站附近的十八輛腳踏車。"
+    },
+    {
+     "en": "An found their route's next section on a map.",
+     "zh": "安在地圖上找到他們路線的下一段。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On Thursday they visited the viewing area at the airport and watched an airplane speed up, ready to fly.",
+     "zh": "星期四他們參觀機場觀景區，看著一架飛機加速，準備起飛。"
+    },
+    {
+     "en": "A board showed flights from an airline to cities.",
+     "zh": "看板顯示一家航空公司前往各城市的航班。"
+    },
+    {
+     "en": "\"Please call your group leader on the phone if you cannot find your group,\" the guide said, giving them her number.",
+     "zh": "「如果你找不到你的組別，請打電話給組長，」嚮導說，並把她的號碼給他們。"
+    },
+    {
+     "en": "Their teacher's guest, Mr. Chen, joined them and showed them where passengers checked in.",
+     "zh": "老師的客人陳先生和他們會合，帶他們看乘客在哪裡辦理登機手續。"
+    },
+    {
+     "en": "Outside, a helicopter rose; under its turning blades, grass flattened and moving air pressed Wei's cap.",
+     "zh": "外面，一架直升機升起；在它轉動的旋翼下方，草被壓平，流動的空氣推著威的帽子。"
+    },
+    {
+     "en": "The following Saturday they reached the harbor, where a small boat and a large ship waited to sail toward the west.",
+     "zh": "接下來的星期六他們到達港口，那裡一艘小船和一艘大船等著向西方航行。"
+    },
+    {
+     "en": "A strong current pushed the boat along the shore, while a man rowed a smaller boat.",
+     "zh": "一股強勁的水流沿著岸邊推動小船，一位男子在附近划著一艘更小的船。"
+    },
+    {
+     "en": "The sun began to shine on the water; a couple by the shore yelled with joy.",
+     "zh": "太陽開始照耀水面，岸邊的一對人高興地大喊。"
+    },
+    {
+     "en": "\"This is great fun,\" Wei said.",
+     "zh": "「這真是太有趣了，」威說。"
+    },
+    {
+     "en": "A bug landed on An's hat, and an insect flew past her glasses, both moving without wheels.",
+     "zh": "一隻蟲子落在安的帽子上，一隻昆蟲飛過她的眼鏡旁，兩者移動都不靠輪子。"
+    },
+    {
+     "en": "After lunch, they crossed the street and walked along the sidewalk to the transport museum.",
+     "zh": "吃完午餐後，他們過馬路，沿著人行道走到交通博物館。"
+    },
+    {
+     "en": "In the museum, an old train stood beside a railway map; a stamp from the R. O. C. showed the same kind of train.",
+     "zh": "博物館裡，一列舊火車停在鐵路地圖旁；一張中華民國的郵票畫著同樣的火車。"
+    },
+    {
+     "en": "Signs pointed to the subway and the toilet; everyone except Wei hurried to the platform, but he needed the toilet first, so the teacher stayed until the train arrived.",
+     "zh": "標誌指向捷運和廁所；除了威，大家都趕往月台，但他要先上廁所，老師陪著他，直到火車到達。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Back at school, a worker showed them an engine from a car and a flat tire, and explained how friction wears a tire.",
+     "zh": "回到學校，一位維修人員向他們展示一具汽車的引擎和一個爆胎，並解釋摩擦力如何磨損輪胎。"
+    },
+    {
+     "en": "\"Fuel gives the engine energy, but friction turns some of it into heat,\" he explained.",
+     "zh": "「燃料給引擎能量，但摩擦會把其中一部分轉成熱，」他解釋。"
+    },
+    {
+     "en": "The workshop felt cool, so Wei kept his warm coat on and wore gloves behind the safety line, then took the coat off before the engine started so sleeves would not catch.",
+     "zh": "工作坊很涼爽，威穿著暖和的大衣、戴手套，站在安全線後；引擎發動前，他脫掉大衣，以免袖子勾到東西。"
+    },
+    {
+     "en": "Tools had come up in the school lift, the elevator by the stairs, but the battery was too heavy to carry, so a worker lifted it with a hoist.",
+     "zh": "工具是搭學校電梯上來的，就是樓梯旁那部電梯，但電池太重搬不動，工人用吊具把它舉起來。"
+    },
+    {
+     "en": "An charged a small toy electric car during lunch, then watched it rush 6 meters across the smooth hall floor in 3 seconds, about 2 meters per second.",
+     "zh": "安在午餐時為一輛小型玩具電動車充電，之後看著它三秒衝過大廳光滑地板六公尺，約每秒兩公尺。"
+    },
+    {
+     "en": "A model tunnel showed trains passing under mountains, not over them.",
+     "zh": "一個隧道模型展示火車從山下通過，而不是越過山頂。"
+    },
+    {
+     "en": "\"Energy changes form,\" Teacher Wu said. \"It does not simply disappear.\"",
+     "zh": "「能量會改變形式，」吳老師說，「它不會就這樣消失。」"
+    },
+    {
+     "en": "Something in Wei's notes finally made sense: motion, heat, and light were connected.",
+     "zh": "威筆記裡的某件事終於說得通了：運動、熱和光是相連的。"
+    },
+    {
+     "en": "A bus driver must drive carefully and leave room to stop, because passengers have the right to a safe trip.",
+     "zh": "公車司機必須小心駕駛並留出停車距離，因為乘客有權利享有安全的旅程。"
+    },
+    {
+     "en": "Wei pushed a toy car, An pulled a wagon, and both watched friction slow them.",
+     "zh": "威推玩具車，安拉著小推車，兩人都看著摩擦力讓它們慢下來。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The following week, on the morning of the race, Wei ate cereal and felt cold before the first heat.",
+     "zh": "下一個星期，賽跑那天早上，威吃了麥片，在第一場預賽前覺得冷。"
+    },
+    {
+     "en": "A light wind on his face felt good as he ran, and An cheered.",
+     "zh": "他跑步時，微風吹在臉上很舒服，安為他加油。"
+    },
+    {
+     "en": "\"Run like the wind, but stay honest and follow the rules,\" An said.",
+     "zh": "「像風一樣跑，但要誠實並遵守規則，」安說。"
+    },
+    {
+     "en": "After the first heat, Wei was third, and he did not lose hope for the relay.",
+     "zh": "第一場預賽後，威是第三名，他沒有失去對接力賽的希望。"
+    },
+    {
+     "en": "He had a dream of victory, yet he knew a fast start was not everything.",
+     "zh": "他夢想勝利，但他知道快的起步不是一切。"
+    },
+    {
+     "en": "In the relay, he used all the power in his legs, beat the runner beside him, and ran his 100-meter leg in 14.5 seconds, about 6.9 meters per second, his own best.",
+     "zh": "在接力賽中，他用盡雙腿的力量，擊敗身旁的跑者，以十四點五秒跑完自己一百公尺那一棒，約每秒六點九公尺，是他自己的最佳成績。"
+    },
+    {
+     "en": "An enjoyed cheering, and her voice excited the whole class.",
+     "zh": "安享受加油的樂趣，她的聲音讓全班興奮起來。"
+    },
+    {
+     "en": "One runner failed to finish, but classmates helped him to the table for water.",
+     "zh": "一位跑者沒能完成比賽，但同學們幫助他走到桌邊喝水。"
+    },
+    {
+     "en": "\"A slow finish is still a finish,\" Teacher Wu said.",
+     "zh": "「慢慢完成也是完成，」吳老師說。"
+    },
+    {
+     "en": "Later that day, Wei took his position for the final 60-meter race and finished second in 8.6 seconds, about 7.0 meters per second; An timed every runner, and the winner's 8.4 seconds was about 7.1 meters per second.",
+     "zh": "當天稍後，威站到最後一場六十公尺比賽的位置，以八點六秒第二名完賽，約每秒七點零公尺；安為每位跑者計時，冠軍八點四秒，約每秒七點一公尺。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On the weekend after the race, Wei and An hiked on a hill trail near home.",
+     "zh": "比賽後的週末，威和安在住家附近的山丘步道健行。"
+    },
+    {
+     "en": "That afternoon at the park, An insisted everyone wear a helmet before skating; some wore roller blades, others roller skates.",
+     "zh": "那天下午在公園，安堅持每個人溜冰前戴安全帽；有些人穿直排輪，有些穿輪式溜冰鞋。"
+    },
+    {
+     "en": "Wearing a helmet the school had provided, Wei learned to skate slowly while An guided him.",
+     "zh": "威戴著學校提供的安全帽慢慢學習溜冰，安引導他滑行。"
+    },
+    {
+     "en": "An shot photos of a dog that chased a ball; a kitten fled from the dog and gripped tree bark with its claws.",
+     "zh": "安拍下狗追球的照片；一隻小貓躲開狗，用爪子抓住樹皮。"
+    },
+    {
+     "en": "\"Do not pull the dog's leash,\" its master said, calling it before it reached the skaters.",
+     "zh": "「不要拉狗的牽繩，」狗主人說，並在狗跑到溜冰的人那裡之前叫住牠。"
+    },
+    {
+     "en": "That evening, they played a board game, and Wei finally won.",
+     "zh": "那天晚上，他們玩桌遊，威終於獲勝了。"
+    },
+    {
+     "en": "Before bed they wrote the day's results in their notebook, the board game on the table.",
+     "zh": "睡前，他們把當天的結果寫進筆記本，桌遊還放在桌上。"
+    },
+    {
+     "en": "Friction helped shoes grip, slowed the ball on grass, and let skates roll; they planned to travel to the coast in summer, where Wei wanted to surf, feeling water carry and slow his board.",
+     "zh": "摩擦力幫助鞋子抓地、讓球在草地上慢下來、讓溜冰鞋滾動；他們計畫夏天去海邊旅行，威想衝浪，感受水既帶著衝浪板走、也讓它慢下來。"
+    },
+    {
+     "en": "The next morning, they returned the helmets to the school box.",
+     "zh": "隔天早上，他們把安全帽還回學校的箱子。"
+    },
+    {
+     "en": "An wrote the helmet rule at the top of the report so nobody would forget it.",
+     "zh": "安把安全帽規則寫在報告最上方，這樣沒有人會忘記。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The next weekend, after a hike, Wei and An joined a class picnic under the trees.",
+     "zh": "下一個週末，健行後，威和安參加全班在樹下的野餐。"
+    },
+    {
+     "en": "An had written the picnic menu: Teacher Wu sliced a loaf for sandwiches with steak, and An spread jam on two slices for classmates who did not eat steak.",
+     "zh": "安寫了野餐菜單：吳老師切吐司做夾牛排的三明治，安在兩片吐司上塗果醬，給不吃牛排的同學。"
+    },
+    {
+     "en": "Wei shared ten grapes with An and drank water.",
+     "zh": "威和安分享十顆葡萄，並喝了水。"
+    },
+    {
+     "en": "They had chosen the smaller tent before setting it up in afternoon sun, then hung thermometers inside and outside at the same height, each shaded by a card; after ten minutes with nobody inside, they compared temperatures.",
+     "zh": "他們在午後陽光下搭帳篷之前就選了小一點的那頂，搭好後裡外各掛一支溫度計，高度相同、都用卡片遮蔭；十分鐘後、沒人進去，他們比較溫度。"
+    },
+    {
+     "en": "The large tent they had rejected could weigh seventy pounds, too much to carry, so the smaller one had been the right choice.",
+     "zh": "他們先前淘汰的大帳篷可能重七十磅，搬不動，所以小一點的那頂選對了。"
+    },
+    {
+     "en": "Inside was 31.5°C and outside 30.2°C: the sun heated the fabric, slowing mixing with the fresh air outside.",
+     "zh": "裡面三十一點五度、外面三十點二度：陽光加熱布面，減慢與外面新鮮空氣的混合。"
+    },
+    {
+     "en": "\"Insulation slows heat moving either way,\" An said, wrapping a cold drink in cloth to keep it cold.",
+     "zh": "「保溫能減慢熱往任一方向移動，」安說，一邊用布包住冷飲，讓它保持冰涼。"
+    },
+    {
+     "en": "At the picnic Wei showed a toy vehicle from his hobby of building them; released the same way once on each surface, it rolled 2.4 meters on the path but only 0.9 meters on grass.",
+     "zh": "野餐時，威展示他做玩具車的嗜好所做的車；用相同方式在每種表面各放開一次，它在小徑上滾了二點四公尺，在草地上只滾零點九公尺。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the report, Wei and An drew arrows showing energy changing from fuel to motion and heat.",
+     "zh": "在報告裡，威和安畫箭頭，顯示能量從燃料變成運動和熱。"
+    },
+    {
+     "en": "\"Friction can help shoes grip, but it can also waste energy as heat in a wheel,\" An wrote.",
+     "zh": "「摩擦力能幫助鞋子抓緊地面，但也會在輪子裡以熱的形式浪費能量，」安寫道。"
+    },
+    {
+     "en": "They suggested walking, riding bicycles, and taking the metro for short trips.",
+     "zh": "他們建議短程旅行用走路、騎腳踏車和搭捷運。"
+    },
+    {
+     "en": "Neither the fastest car nor the strongest runner can keep moving forever without energy.",
+     "zh": "最快的車和最強的跑者，沒有能量都不能永遠一直移動。"
+    },
+    {
+     "en": "\"Saving energy does not mean stopping life,\" Wei said. \"It means choosing how we move.\"",
+     "zh": "「節約能源不代表停止生活，」威說，「而是選擇我們如何移動。」"
+    },
+    {
+     "en": "Teacher Wu gave their team the highest mark for explaining why friction sometimes helps and sometimes wastes energy.",
+     "zh": "吳老師給他們隊最高的成績，因為他們說明了摩擦力為什麼有時有幫助、有時浪費能量。"
+    },
+    {
+     "en": "That evening Wei asked when they would test motion again, then looked at the playground and saw motion everywhere.",
+     "zh": "那天傍晚，威問他們何時再測試運動，然後看著操場，看見到處都是運動。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 1,
+   "form": "January",
+   "word": "January",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "一月",
+   "example_en": "She starts her new job in January.",
+   "example_zh": "她一月份開始她的新工作。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 7,
+   "form": "motion",
+   "word": "motion",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "動作；運動",
+   "example_en": "He detected a slight motion in the bushes.",
+   "example_zh": "他察覺到灌木叢中有輕微的動靜。",
+   "n": 17
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 8,
+   "form": "of",
+   "word": "of",
+   "pos": "prep.",
+   "unit_id": "U26",
+   "gloss_zh": "…的；屬於",
+   "example_en": "The cup is made of glass.",
+   "example_zh": "這個杯子是玻璃製的。",
+   "n": 20
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 13,
+   "form": "playground",
+   "word": "playground",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "操場",
+   "example_en": "The children played on the playground.",
+   "example_zh": "孩子們在遊樂場玩耍。",
+   "n": 22
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 0,
+   "form": "What",
+   "word": "what",
+   "pos": "pron.",
+   "unit_id": "U30",
+   "gloss_zh": "什麼",
+   "example_en": "What do you want for dinner?",
+   "example_zh": "你想吃什麼晚餐？",
+   "n": 33
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "move",
+   "word": "move",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "行動；移動",
+   "example_en": "It's hard to move heavy furniture alone.",
+   "example_zh": "獨自搬動重家具很難。",
+   "n": 22
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 7,
+   "form": "direction",
+   "word": "direction",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "方向；說明",
+   "example_en": "Can you give me directions to the nearest gas station?",
+   "example_zh": "你能告訴我去最近的加油站的路嗎？",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 0,
+   "form": "We",
+   "word": "we",
+   "pos": "pron.",
+   "unit_id": "U30",
+   "gloss_zh": "我們",
+   "example_en": "We are going to the beach tomorrow.",
+   "example_zh": "我們明天要去海灘。",
+   "n": 32
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 21,
+   "form": "action",
+   "word": "action",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "活動；行動",
+   "example_en": "He took swift action to resolve the issue.",
+   "example_zh": "他迅速採取行動解決了問題。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "team",
+   "word": "team",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "團隊",
+   "example_en": "They're part of the same team.",
+   "example_zh": "他們是同一個團隊的一部分。",
+   "n": 26
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 4,
+   "form": "role",
+   "word": "role",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "角色",
+   "example_en": "What is your role in this project?",
+   "example_zh": "你在這個專案中扮演的角色是什麼？",
+   "n": 25
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 7,
+   "form": "player",
+   "word": "player",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "選手",
+   "example_en": "He is a skilled player in the game.",
+   "example_zh": "他是遊戲中的一個技藝高超的玩家。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "active",
+   "word": "active",
+   "pos": "adj.",
+   "unit_id": "U26",
+   "gloss_zh": "主動的",
+   "example_en": "She leads an active lifestyle.",
+   "example_zh": "她過著充滿活力的生活。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 12,
+   "form": "sports",
+   "word": "sports",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "運動",
+   "example_en": "He enjoys watching sports on TV.",
+   "example_zh": "他喜歡看電視上的體育節目。",
+   "n": 23
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 17,
+   "form": "error",
+   "word": "error",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "錯誤；差錯",
+   "example_en": "We apologize for the error in your bill.",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 2,
+   "form": "stationery",
+   "word": "stationery",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "文具",
+   "example_en": "She bought new stationery for school.",
+   "example_zh": "她買了新的文具去上學。",
+   "n": 28
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 8,
+   "form": "basket",
+   "word": "basket",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "籃子",
+   "example_en": "She carried a basket of fruit.",
+   "example_zh": "她提著一籃水果。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 1,
+   "form": "aim",
+   "word": "aim",
+   "pos": "v./n.",
+   "unit_id": "U26",
+   "gloss_zh": "瞄準；目標",
+   "example_en": "His aim is to become a great artist.",
+   "example_zh": "他的目標是成為一名優秀的藝術家。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 10,
+   "form": "straight",
+   "word": "straight",
+   "pos": "adj.",
+   "unit_id": "U26",
+   "gloss_zh": "直的",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
+   "n": 29
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 3,
+   "form": "near",
+   "word": "near",
+   "pos": "adj.",
+   "unit_id": "U26",
+   "gloss_zh": "近的",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 10,
+   "form": "piece",
+   "word": "piece",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "一張（片、塊）",
+   "example_en": "She cut a piece of cake for herself.",
+   "example_zh": "她切了一塊蛋糕給自己。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 8,
+   "token_index": 1,
+   "form": "movement",
+   "word": "movement",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "運動；活動",
+   "example_en": "The dance had graceful movements.",
+   "example_zh": "這支舞蹈有優美的舞姿。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 8,
+   "token_index": 13,
+   "form": "distance",
+   "word": "distance",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "距離",
+   "example_en": "The distance from here to the city center is 10 miles.",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "exercised",
+   "word": "exercise",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "運動",
+   "example_en": "She exercises for an hour every morning.",
+   "example_zh": "她每天早上運動一小時。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 7,
+   "form": "jogged",
+   "word": "jog",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "慢跑",
+   "example_en": "She likes to jog in the park every morning.",
+   "example_zh": "她喜歡每天早上在公園裡慢跑。",
+   "n": 14
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 6,
+   "form": "caught",
+   "word": "catch",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "抓住；趕上",
+   "example_en": "I tried to catch the ball, but I missed.",
+   "example_zh": "我試圖接住球，但我沒成功。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "frisbee",
+   "word": "frisbee",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "飛盤",
+   "example_en": "Let's play frisbee at the beach.",
+   "example_zh": "我們在沙灘上玩飛盤吧。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 9,
+   "form": "jumped",
+   "word": "jump",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "跳",
+   "example_en": "The cat jumped onto the table.",
+   "example_zh": "貓跳到了桌子上。",
+   "n": 19
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 10,
+   "form": "over",
+   "word": "over",
+   "pos": "prep.",
+   "unit_id": "U26",
+   "gloss_zh": "在…之上",
+   "example_en": "He climbed over the fence.",
+   "example_zh": "他爬過了籬笆。",
+   "n": 21
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 14,
+   "form": "kicked",
+   "word": "kick",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "踢",
+   "example_en": "He kicked the ball into the goal.",
+   "example_zh": "他將球踢進了球門。",
+   "n": 9
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 19,
+   "form": "goal",
+   "word": "goal",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "目標；球門",
+   "example_en": "Setting clear goals helps with motivation.",
+   "example_zh": "設定明確的目標有助於提高動機。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 1,
+   "form": "threw",
+   "word": "throw",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "投擲；丟出",
+   "example_en": "He threw the ball to me.",
+   "example_zh": "他把球扔給了我。",
+   "n": 29
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 3,
+   "form": "baseball",
+   "word": "baseball",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "棒球",
+   "example_en": "He plays baseball every weekend.",
+   "example_zh": "他每個週末都打棒球。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 1,
+   "form": "term",
+   "word": "term",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "期限；學期",
+   "example_en": "She's been busy this term with her classes.",
+   "example_zh": "這學期她的課程很忙。",
+   "n": 31
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 3,
+   "form": "practiced",
+   "word": "practice",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "練習",
+   "example_en": "You need to practice your guitar every day.",
+   "example_zh": "你需要每天練習你的吉他。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "basketball",
+   "word": "basketball",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "籃球",
+   "example_en": "She enjoys playing basketball with her friends.",
+   "example_zh": "她喜歡和她的朋友打籃球。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "volleyball",
+   "word": "volleyball",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "排球",
+   "example_en": "They play volleyball on the beach.",
+   "example_zh": "他們在沙灘上打排球。",
+   "n": 33
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 13,
+   "form": "gym",
+   "word": "gym",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "體育館",
+   "example_en": "She goes to the gym every morning.",
+   "example_zh": "她每天早上都去健身房。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 15,
+   "form": "tennis",
+   "word": "tennis",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "網球",
+   "example_en": "He plays tennis with his friends every weekend.",
+   "example_zh": "他每個週末和朋友一起打網球。",
+   "n": 31
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 17,
+   "form": "badminton",
+   "word": "badminton",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "羽球",
+   "example_en": "Let's play badminton this afternoon.",
+   "example_zh": "今天下午我們來打羽球吧。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 3,
+   "form": "football",
+   "word": "football",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "美式足球",
+   "example_en": "They played football in the park.",
+   "example_zh": "他們在公園裡踢足球。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 16,
+   "form": "bowling",
+   "word": "bowling",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "保齡球",
+   "example_en": "Let's go bowling this weekend.",
+   "example_zh": "這個週末我們去打保齡球吧。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 2,
+   "form": "slide",
+   "word": "slide",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "溜滑梯",
+   "example_en": "The children went down the slide at the park.",
+   "example_zh": "孩子們在公園裡滑溜溜滑梯。",
+   "n": 27
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 4,
+   "form": "slowed",
+   "word": "slow",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "放慢",
+   "example_en": "Can you slow down? I can't keep up.",
+   "example_zh": "你能慢一點嗎？我跟不上。",
+   "n": 28
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 8,
+   "form": "swing",
+   "word": "swing",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "鞦韆",
+   "example_en": "They had fun on the swing set at the park.",
+   "example_zh": "他們在公園的鞦韆上玩得很開心。",
+   "n": 30
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 14,
+   "form": "rolled",
+   "word": "roll",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "滾動；打滾",
+   "example_en": "The ball rolled down the hill.",
+   "example_zh": "球從山上滾了下來。",
+   "n": 17
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 26,
+   "form": "than",
+   "word": "than",
+   "pos": "conj.",
+   "unit_id": "U29",
+   "gloss_zh": "比",
+   "example_en": "She is taller than her sister.",
+   "example_zh": "她比她妹妹高。",
+   "n": 31
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "token_index": 6,
+   "form": "sheet",
+   "word": "sheet",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "一張（紙）；被單",
+   "example_en": "Please change the bed sheet.",
+   "example_zh": "請換床單。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "token_index": 16,
+   "form": "size",
+   "word": "size",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "尺寸；大小",
+   "example_en": "Can you tell me the size of this shirt?",
+   "example_zh": "你能告訴我這件襯衫的尺寸嗎？",
+   "n": 21
+  },
+  {
+   "para": 1,
+   "sent": 9,
+   "token_index": 32,
+   "form": "play",
+   "word": "play",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "玩（彈奏）",
+   "example_en": "They play tennis every Saturday.",
+   "example_zh": "他們每個星期六打網球。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 9,
+   "token_index": 33,
+   "form": "soccer",
+   "word": "soccer",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "足球",
+   "example_en": "They play soccer in the field.",
+   "example_zh": "他們在操場上踢足球。",
+   "n": 28
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 8,
+   "form": "trips",
+   "word": "trip",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "旅程",
+   "example_en": "We went on a road trip last summer.",
+   "example_zh": "我們去年夏天進行了一次公路旅行。",
+   "n": 33
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 13,
+   "form": "Taiwan",
+   "word": "Taiwan",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "臺灣",
+   "example_en": "He's traveling to Taiwan next week.",
+   "example_zh": "他下週將前往臺灣旅行。",
+   "n": 28
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 1,
+   "form": "rode",
+   "word": "ride",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "騎",
+   "example_en": "She likes to ride her bike in the park.",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
+   "n": 24
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 2,
+   "form": "bicycles",
+   "word": "bicycle",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "腳踏車",
+   "example_en": "He rides his bicycle to work.",
+   "example_zh": "他騎腳踏車上班。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 8,
+   "form": "metro",
+   "word": "metro",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "捷運",
+   "example_en": "She commutes by metro.",
+   "example_zh": "她搭乘捷運上下班。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 12,
+   "form": "train",
+   "word": "train",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "火車",
+   "example_en": "We caught the last train home.",
+   "example_zh": "我們趕上了最後一班回家的火車。",
+   "n": 32
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 16,
+   "form": "railway",
+   "word": "railway",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "鐵路",
+   "example_en": "The railway connects the cities.",
+   "example_zh": "鐵路連接了各個城市。",
+   "n": 23
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 2,
+   "form": "platform",
+   "word": "platform",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "月台；平台",
+   "example_en": "We're waiting on the platform.",
+   "example_zh": "我們在月台等待。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "passenger",
+   "word": "passenger",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "乘客",
+   "example_en": "There were many passengers on the train.",
+   "example_zh": "火車上有許多乘客。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 7,
+   "form": "bundle",
+   "word": "bundle",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "捆；捲",
+   "example_en": "She carried a bundle of firewood.",
+   "example_zh": "她拿著一捆木柴。",
+   "n": 6
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 11,
+   "form": "row",
+   "word": "row",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "排；列",
+   "example_en": "She sat in the front row.",
+   "example_zh": "她坐在前排。",
+   "n": 25
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 2,
+   "form": "reminded",
+   "word": "remind",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "提醒",
+   "example_en": "Let me remind you about the meeting tomorrow.",
+   "example_zh": "讓我提醒你明天的會議。",
+   "n": 21
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 8,
+   "form": "white",
+   "word": "white",
+   "pos": "adj.",
+   "unit_id": "U27",
+   "gloss_zh": "白色的",
+   "example_en": "She wore a white dress to the party.",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
+   "n": 35
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 1,
+   "form": "driver",
+   "word": "driver",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "司機",
+   "example_en": "He's a taxi driver.",
+   "example_zh": "他是一位計程車司機。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 4,
+   "form": "uniform",
+   "word": "uniform",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "制服",
+   "example_en": "He wore a school uniform every day.",
+   "example_zh": "他每天穿著制服。",
+   "n": 31
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 6,
+   "form": "truck",
+   "word": "truck",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "卡車",
+   "example_en": "The truck was loaded with goods.",
+   "example_zh": "卡車裝滿了貨物。",
+   "n": 30
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 9,
+   "form": "motorcycle",
+   "word": "motorcycle",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "機車",
+   "example_en": "He rides his motorcycle to work.",
+   "example_zh": "他騎機車上班。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 12,
+   "form": "highway",
+   "word": "highway",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "公路；幹道",
+   "example_en": "The highway was closed due to an accident.",
+   "example_zh": "高速公路因事故而封閉。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 15,
+   "form": "taxi",
+   "word": "taxi",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "計程車",
+   "example_en": "She hailed a taxi.",
+   "example_zh": "她叫了一輛計程車。",
+   "n": 30
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 22,
+   "form": "overpass",
+   "word": "overpass",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "天橋",
+   "example_en": "They crossed the overpass to reach the other side of the highway.",
+   "example_zh": "他們穿過高架橋到達高速公路的另一邊。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 1,
+   "form": "traffic",
+   "word": "traffic",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "交通",
+   "example_en": "There was heavy traffic.",
+   "example_zh": "交通非常擁擠。",
+   "n": 29
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 5,
+   "form": "underpass",
+   "word": "underpass",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "地下道",
+   "example_en": "We walked through the underpass.",
+   "example_zh": "我們走過地下道。",
+   "n": 34
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 2,
+   "form": "needs",
+   "word": "need",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "需要",
+   "example_en": "I need your help with this project.",
+   "example_zh": "我需要你幫忙這個專案。",
+   "n": 18
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 11,
+   "form": "wheel",
+   "word": "wheel",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "輪子；車輪",
+   "example_en": "The front wheel of the bicycle was loose.",
+   "example_zh": "腳踏車的前輪鬆了。",
+   "n": 33
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 2,
+   "form": "eighteen",
+   "word": "eighteen",
+   "pos": "num.",
+   "unit_id": "U28",
+   "gloss_zh": "十八（18）",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 5,
+   "form": "section",
+   "word": "section",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "節；段",
+   "example_en": "The library has a section dedicated to history.",
+   "example_zh": "圖書館有一個專門為歷史而設的部分。",
+   "n": 27
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 8,
+   "form": "map",
+   "word": "map",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "地圖",
+   "example_en": "Can you show me on the map where we are?",
+   "example_zh": "你能在地圖上給我看我們在哪裡嗎？",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 9,
+   "form": "airport",
+   "word": "airport",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "機場",
+   "example_en": "They arrived at the airport early.",
+   "example_zh": "他們早早到達了機場。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 13,
+   "form": "airplane",
+   "word": "airplane",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "飛機",
+   "example_en": "We're traveling by airplane.",
+   "example_zh": "我們正在乘坐飛機旅行。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 18,
+   "form": "fly",
+   "word": "fly",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "飛",
+   "example_en": "Birds fly south for the winter.",
+   "example_zh": "鳥在冬季南飛。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 3,
+   "form": "flights",
+   "word": "flight",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "飛機班次",
+   "example_en": "Our flight is delayed.",
+   "example_zh": "我們的航班延誤了。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 6,
+   "form": "airline",
+   "word": "airline",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "航線；航空公司",
+   "example_en": "She works for a major airline.",
+   "example_zh": "她在一家主要的航空公司工作。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 1,
+   "form": "call",
+   "word": "call",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "打電話",
+   "example_en": "I'll call you later.",
+   "example_zh": "我會晚點打電話給你。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 15,
+   "form": "guide",
+   "word": "guide",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "嚮導",
+   "example_en": "She's a knowledgeable guide.",
+   "example_zh": "她是一位知識豐富的導遊。",
+   "n": 13
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 2,
+   "form": "guest",
+   "word": "guest",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "客人",
+   "example_en": "The host welcomed the guests warmly.",
+   "example_zh": "主人熱情地歡迎客人。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 2,
+   "form": "helicopter",
+   "word": "helicopter",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "直升機",
+   "example_en": "The helicopter landed nearby.",
+   "example_zh": "直升機降落在附近。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 4,
+   "form": "under",
+   "word": "under",
+   "pos": "prep.",
+   "unit_id": "U28",
+   "gloss_zh": "在…下面",
+   "example_en": "The cat hid under the bed.",
+   "example_zh": "貓躲在床下面。",
+   "n": 31
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 10,
+   "form": "boat",
+   "word": "boat",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "小船",
+   "example_en": "They went fishing on a boat.",
+   "example_zh": "他們搭船去釣魚。",
+   "n": 4
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 14,
+   "form": "ship",
+   "word": "ship",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "大船",
+   "example_en": "The ship sailed across the ocean.",
+   "example_zh": "該船航行過大洋。",
+   "n": 25
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 17,
+   "form": "sail",
+   "word": "sail",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "揚帆；航行",
+   "example_en": "They plan to sail around the world.",
+   "example_zh": "他們計畫環遊世界。",
+   "n": 23
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 20,
+   "form": "west",
+   "word": "west",
+   "pos": "n./adj.",
+   "unit_id": "U28",
+   "gloss_zh": "西方；西邊的",
+   "example_en": "The sun sets in the west.",
+   "example_zh": "太陽從西方落下。",
+   "n": 32
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 2,
+   "form": "current",
+   "word": "current",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "水流；電流",
+   "example_en": "The boat was pulled by a strong ocean current.",
+   "example_zh": "船被強大的海流拉住。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 3,
+   "form": "pushed",
+   "word": "push",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "推；推動",
+   "example_en": "Push the door to open it.",
+   "example_zh": "推開門。",
+   "n": 24
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 12,
+   "form": "rowed",
+   "word": "row",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "划（船）",
+   "example_en": "They rowed across the lake.",
+   "example_zh": "他們划船穿過湖泊。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 4,
+   "form": "shine",
+   "word": "shine",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "發光；照耀",
+   "example_en": "The sun shone brightly in the clear blue sky.",
+   "example_zh": "太陽在晴朗的藍天中燦爛照耀。",
+   "n": 24
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 9,
+   "form": "couple",
+   "word": "couple",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "對；雙",
+   "example_en": "They spent a couple of hours at the museum.",
+   "example_zh": "他們在博物館待了幾個小時。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 13,
+   "form": "yelled",
+   "word": "yell",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "吼叫",
+   "example_en": "Please don't yell, it's rude.",
+   "example_zh": "請不要大聲喊叫，這是不禮貌的。",
+   "n": 34
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 3,
+   "form": "fun",
+   "word": "fun",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "樂趣；娛樂",
+   "example_en": "The amusement park was a lot of fun.",
+   "example_zh": "遊樂園非常有趣。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 9,
+   "token_index": 1,
+   "form": "bug",
+   "word": "bug",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "蟲子",
+   "example_en": "There's a bug crawling across the kitchen floor.",
+   "example_zh": "有一隻蟲子在廚房地板上爬行。",
+   "n": 5
+  },
+  {
+   "para": 3,
+   "sent": 9,
+   "token_index": 5,
+   "form": "hat",
+   "word": "hat",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "帽子",
+   "example_en": "She wore a hat to protect herself from the sun.",
+   "example_zh": "她戴著帽子保護自己免受太陽的曬傷。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 9,
+   "token_index": 8,
+   "form": "insect",
+   "word": "insect",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "昆蟲",
+   "example_en": "Insects play an important role in pollinating flowers.",
+   "example_zh": "昆蟲在授粉花朵中發揮著重要作用。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 9,
+   "token_index": 12,
+   "form": "glasses",
+   "word": "glasses",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "眼鏡",
+   "example_en": "He wears glasses for reading.",
+   "example_zh": "他戴著眼鏡看書。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 10,
+   "token_index": 3,
+   "form": "crossed",
+   "word": "cross",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "過（河、街）",
+   "example_en": "Be careful when you cross the street.",
+   "example_zh": "穿越馬路時要小心。",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 10,
+   "token_index": 10,
+   "form": "sidewalk",
+   "word": "sidewalk",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "人行道",
+   "example_en": "She walks on the sidewalk.",
+   "example_zh": "她走在人行道上。",
+   "n": 26
+  },
+  {
+   "para": 3,
+   "sent": 11,
+   "token_index": 12,
+   "form": "stamp",
+   "word": "stamp",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "郵票",
+   "example_en": "He collects rare stamps from around the world.",
+   "example_zh": "他收集來自世界各地的稀有郵票。",
+   "n": 24
+  },
+  {
+   "para": 3,
+   "sent": 11,
+   "token_index": 15,
+   "form": "R. O. C.",
+   "word": "R. O. C.",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "中華民國",
+   "example_en": "He's a citizen of the R. O. C.",
+   "example_zh": "他是中華民國的公民。",
+   "n": 22
+  },
+  {
+   "para": 3,
+   "sent": 12,
+   "token_index": 4,
+   "form": "subway",
+   "word": "subway",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "捷運；地下道",
+   "example_en": "He takes the subway to work.",
+   "example_zh": "他搭捷運上班。",
+   "n": 27
+  },
+  {
+   "para": 3,
+   "sent": 12,
+   "token_index": 7,
+   "form": "toilet",
+   "word": "toilet",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "廁所；馬桶",
+   "example_en": "Please flush the toilet after use.",
+   "example_zh": "使用後請沖洗馬桶。",
+   "n": 32
+  },
+  {
+   "para": 3,
+   "sent": 12,
+   "token_index": 9,
+   "form": "except",
+   "word": "except",
+   "pos": "prep.",
+   "unit_id": "U29",
+   "gloss_zh": "除…之外",
+   "example_en": "Everyone went except for John.",
+   "example_zh": "除了約翰以外，每個人都去了。",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 12,
+   "token_index": 28,
+   "form": "arrived",
+   "word": "arrive",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "到達",
+   "example_en": "They arrived at their destination late.",
+   "example_zh": "他們到達目的地晚了。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 8,
+   "form": "engine",
+   "word": "engine",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "引擎",
+   "example_en": "The car's engine needs repair.",
+   "example_zh": "車子的引擎需要修理。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 11,
+   "form": "car",
+   "word": "car",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "汽車",
+   "example_en": "He drives a red car.",
+   "example_zh": "他開一輛紅色汽車。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 14,
+   "form": "flat tire",
+   "word": "flat tire",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "爆胎",
+   "example_en": "We got a flat tire on the way.",
+   "example_zh": "我們途中車胎爆了。",
+   "n": 10
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "cool",
+   "word": "cool",
+   "pos": "adj.",
+   "unit_id": "U30",
+   "gloss_zh": "涼爽的",
+   "example_en": "The weather is cool today.",
+   "example_zh": "今天天氣很涼爽。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 8,
+   "form": "warm",
+   "word": "warm",
+   "pos": "adj.",
+   "unit_id": "U27",
+   "gloss_zh": "溫暖的",
+   "example_en": "The weather is warm today.",
+   "example_zh": "今天天氣很暖和。",
+   "n": 34
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 9,
+   "form": "coat",
+   "word": "coat",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "大衣",
+   "example_en": "He put on his coat before going outside.",
+   "example_zh": "他在外出前穿上了外套。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 13,
+   "form": "gloves",
+   "word": "glove",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "手套",
+   "example_en": "She put on her gloves before going outside.",
+   "example_zh": "她在外出前戴上了手套。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 7,
+   "form": "lift",
+   "word": "lift",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "電梯",
+   "example_en": "They took the lift to the tenth floor.",
+   "example_zh": "他們搭電梯到了十樓。",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 24,
+   "form": "lifted",
+   "word": "lift",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "舉起",
+   "example_en": "Can you lift this box for me?",
+   "example_zh": "你能幫我把這個箱子抬起來嗎？",
+   "n": 15
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 1,
+   "form": "charged",
+   "word": "charge",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "充電；索費",
+   "example_en": "They charge extra for shipping.",
+   "example_zh": "他們對運費收取額外費用。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 12,
+   "form": "rush",
+   "word": "rush",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "催促；衝",
+   "example_en": "I rushed to catch the bus.",
+   "example_zh": "我匆忙去趕公車。",
+   "n": 26
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "tunnel",
+   "word": "tunnel",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "隧道",
+   "example_en": "They drove through the tunnel.",
+   "example_zh": "他們開車穿過了隧道。",
+   "n": 33
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 0,
+   "form": "Something",
+   "word": "something",
+   "pos": "pron.",
+   "unit_id": "U29",
+   "gloss_zh": "某事",
+   "example_en": "She has something to tell you.",
+   "example_zh": "她有事情要告訴你。",
+   "n": 29
+  },
+  {
+   "para": 4,
+   "sent": 8,
+   "token_index": 4,
+   "form": "drive",
+   "word": "drive",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "駕駛",
+   "example_en": "She learned to drive last year.",
+   "example_zh": "她去年學會了開車。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 8,
+   "token_index": 15,
+   "form": "right",
+   "word": "right",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "權利",
+   "example_en": "Everyone has the right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 9,
+   "token_index": 6,
+   "form": "pulled",
+   "word": "pull",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "拉；拉回",
+   "example_en": "He pulled the rope with all his strength.",
+   "example_zh": "他用盡全力拉著繩子。",
+   "n": 21
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 8,
+   "form": "race",
+   "word": "race",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "賽跑",
+   "example_en": "The race to space was a significant milestone.",
+   "example_zh": "太空競賽是一個重要的里程碑。",
+   "n": 16
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 11,
+   "form": "cereal",
+   "word": "cereal",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "麥片",
+   "example_en": "He eats cereal with milk every morning.",
+   "example_zh": "他每天早上都吃牛奶麥片。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 14,
+   "form": "cold",
+   "word": "cold",
+   "pos": "adj.",
+   "unit_id": "U30",
+   "gloss_zh": "冷的",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "n": 2
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 1,
+   "form": "like",
+   "word": "like",
+   "pos": "prep.",
+   "unit_id": "U27",
+   "gloss_zh": "和…一樣",
+   "example_en": "He looks like his father.",
+   "example_zh": "他看起來像他父親。",
+   "n": 21
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 6,
+   "form": "honest",
+   "word": "honest",
+   "pos": "adj.",
+   "unit_id": "U27",
+   "gloss_zh": "誠實的",
+   "example_en": "He's an honest person who always tells the truth.",
+   "example_zh": "他是一個誠實的人，總是說實話。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 0,
+   "form": "After",
+   "word": "after",
+   "pos": "prep.",
+   "unit_id": "U27",
+   "gloss_zh": "在…以後（之後）",
+   "example_en": "We went for a walk after dinner.",
+   "example_zh": "我們在晚餐後去散步。",
+   "n": 1
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 6,
+   "form": "third",
+   "word": "third",
+   "pos": "num.",
+   "unit_id": "U27",
+   "gloss_zh": "第三的",
+   "example_en": "He won third place in the swimming competition.",
+   "example_zh": "他在游泳比賽中得到第三名。",
+   "n": 32
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 11,
+   "form": "lose",
+   "word": "lose",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "失去；喪失",
+   "example_en": "I always lose my keys.",
+   "example_zh": "我總是丟了我的鑰匙。",
+   "n": 16
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 3,
+   "form": "dream",
+   "word": "dream",
+   "pos": "v./n.",
+   "unit_id": "U26",
+   "gloss_zh": "作夢；夢想",
+   "example_en": "I often dream about flying.",
+   "example_zh": "我經常夢到自己飛行。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 5,
+   "form": "victory",
+   "word": "victory",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "勝利",
+   "example_en": "They celebrated their victory with champagne.",
+   "example_zh": "他們用香檳慶祝他們的勝利。",
+   "n": 34
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "fast",
+   "word": "fast",
+   "pos": "adj.",
+   "unit_id": "U27",
+   "gloss_zh": "快的",
+   "example_en": "He drives a fast car.",
+   "example_zh": "他開一輛很快的車。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 7,
+   "form": "power",
+   "word": "power",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "力量",
+   "example_en": "With great power comes great responsibility.",
+   "example_zh": "有大權必有大責任。",
+   "n": 23
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 11,
+   "form": "beat",
+   "word": "beat",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "擊敗；敲打",
+   "example_en": "She beat him in the race.",
+   "example_zh": "她在比賽中打敗了他。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "token_index": 1,
+   "form": "enjoyed",
+   "word": "enjoy",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "喜愛；享受；欣賞",
+   "example_en": "I enjoy reading books in my free time.",
+   "example_zh": "我喜歡在空檔時間讀書。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "token_index": 6,
+   "form": "excited",
+   "word": "excite",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "使興奮",
+   "example_en": "The news excited her beyond measure.",
+   "example_zh": "這個消息讓她興奮不已。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "token_index": 2,
+   "form": "failed",
+   "word": "fail",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "失敗",
+   "example_en": "He failed the exam miserably.",
+   "example_zh": "他考試失敗得很慘。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "token_index": 11,
+   "form": "table",
+   "word": "table",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "桌子",
+   "example_en": "They sat at a table near the window.",
+   "example_zh": "他們坐在靠窗的一張桌子旁。",
+   "n": 30
+  },
+  {
+   "para": 5,
+   "sent": 8,
+   "token_index": 1,
+   "form": "slow",
+   "word": "slow",
+   "pos": "adj.",
+   "unit_id": "U27",
+   "gloss_zh": "慢慢的",
+   "example_en": "The traffic was slow moving.",
+   "example_zh": "交通很緩慢。",
+   "n": 27
+  },
+  {
+   "para": 5,
+   "sent": 9,
+   "token_index": 6,
+   "form": "position",
+   "word": "position",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "位置",
+   "example_en": "He's in a high-ranking position at the company.",
+   "example_zh": "他在公司擁有高級職位。",
+   "n": 23
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 9,
+   "form": "hiked",
+   "word": "hike",
+   "pos": "v./n.",
+   "unit_id": "U26",
+   "gloss_zh": "健行；遠足",
+   "example_en": "They went for a hike in the mountains.",
+   "example_zh": "他們去山上遠足了。",
+   "n": 12
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 6,
+   "form": "insisted",
+   "word": "insist",
+   "pos": "v.",
+   "unit_id": "U28",
+   "gloss_zh": "堅持",
+   "example_en": "She insists on doing things her own way.",
+   "example_zh": "她堅持按照她自己的方式做事。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 15,
+   "form": "roller blades",
+   "word": "roller blade",
+   "pos": "n.",
+   "unit_id": "U26",
+   "gloss_zh": "直排輪",
+   "example_en": "She bought a new pair of roller blades yesterday.",
+   "example_zh": "她昨天買了一雙新的直排輪。",
+   "n": 26
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 18,
+   "form": "roller skates",
+   "word": "roller skate",
+   "pos": "n.",
+   "unit_id": "U27",
+   "gloss_zh": "輪式溜冰鞋",
+   "example_en": "He put on his roller skates and went to the park.",
+   "example_zh": "他穿上輪式溜冰鞋，去了公園。",
+   "n": 25
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 6,
+   "form": "provided",
+   "word": "provide",
+   "pos": "v.",
+   "unit_id": "U26",
+   "gloss_zh": "提供；供給",
+   "example_en": "The hotel will provide towels for guests.",
+   "example_zh": "飯店會為客人提供毛巾。",
+   "n": 24
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 10,
+   "form": "skate",
+   "word": "skate",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "溜冰",
+   "example_en": "They skate at the ice rink every weekend.",
+   "example_zh": "他們每個週末都在溜冰場溜冰。",
+   "n": 22
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 14,
+   "form": "guided",
+   "word": "guide",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "引導",
+   "example_en": "He will guide you through the process.",
+   "example_zh": "他會指導你完成這個過程。",
+   "n": 17
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 1,
+   "form": "shot",
+   "word": "shoot",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "注射；射擊；拍攝",
+   "example_en": "He shot the target with perfect aim.",
+   "example_zh": "他用完美的瞄準射中了目標。",
+   "n": 26
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 7,
+   "form": "chased",
+   "word": "chase",
+   "pos": "v.",
+   "unit_id": "U29",
+   "gloss_zh": "追逐",
+   "example_en": "The dog chased the cat up the tree.",
+   "example_zh": "狗追逐著貓爬上樹。",
+   "n": 3
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 11,
+   "form": "kitten",
+   "word": "kitten",
+   "pos": "n.",
+   "unit_id": "U29",
+   "gloss_zh": "小貓",
+   "example_en": "The kitten played with a ball of yarn.",
+   "example_zh": "小貓和一團毛線玩耍。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 7,
+   "form": "master",
+   "word": "master",
+   "pos": "n.",
+   "unit_id": "U28",
+   "gloss_zh": "主人",
+   "example_en": "The dog obeyed its master's command.",
+   "example_zh": "這隻狗服從了它主人的命令。",
+   "n": 16
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 10,
+   "form": "won",
+   "word": "win",
+   "pos": "v.",
+   "unit_id": "U30",
+   "gloss_zh": "獲勝；贏",
+   "example_en": "They won the championship last year.",
+   "example_zh": "他們去年贏得了錦標賽。",
+   "n": 34
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "token_index": 16,
+   "form": "travel",
+   "word": "travel",
+   "pos": "v./n.",
+   "unit_id": "U30",
+   "gloss_zh": "旅行",
+   "example_en": "They love to travel to exotic places.",
+   "example_zh": "他們喜歡去異國他鄉旅遊。",
+   "n": 30
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "token_index": 26,
+   "form": "surf",
+   "word": "surf",
+   "pos": "v.",
+   "unit_id": "U27",
+   "gloss_zh": "衝浪",
+   "example_en": "They surfed the waves at the beach.",
+   "example_zh": "他們在海灘上衝浪。",
+   "n": 29
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 5,
+   "form": "menu",
+   "word": "menu",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "菜單",
+   "example_en": "Have you decided what to order from the menu?",
+   "example_zh": "你決定好從菜單上點什麼了嗎？",
+   "n": 11
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 10,
+   "form": "loaf",
+   "word": "loaf",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "條（吐司）",
+   "example_en": "She bought a loaf of bread.",
+   "example_zh": "她買了一條麵包。",
+   "n": 10
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 14,
+   "form": "steak",
+   "word": "steak",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "牛排",
+   "example_en": "She ordered a medium-rare steak.",
+   "example_zh": "她點了一塊五分熟的牛排。",
+   "n": 25
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 18,
+   "form": "jam",
+   "word": "jam",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "果醬；擁塞",
+   "example_en": "There's a traffic jam on the highway.",
+   "example_zh": "高速公路上塞車了。",
+   "n": 8
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 2,
+   "form": "ten",
+   "word": "ten",
+   "pos": "num.",
+   "unit_id": "U30",
+   "gloss_zh": "十（10）",
+   "example_en": "Ten is my favorite number.",
+   "example_zh": "十是我最喜歡的數字。",
+   "n": 27
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 5,
+   "form": "tent",
+   "word": "tent",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "帳篷",
+   "example_en": "They set up a tent in the woods.",
+   "example_zh": "他們在樹林裡搭起了一個帳篷。",
+   "n": 28
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 8,
+   "form": "seventy",
+   "word": "seventy",
+   "pos": "num.",
+   "unit_id": "U30",
+   "gloss_zh": "七十（70）",
+   "example_en": "Seventy is seven times ten.",
+   "example_zh": "七十是七的十倍。",
+   "n": 19
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 9,
+   "form": "pounds",
+   "word": "pound",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "磅（重量）；英鎊",
+   "example_en": "The apples cost two pounds per kilogram.",
+   "example_zh": "蘋果每公斤兩英鎊。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 10,
+   "form": "hobby",
+   "word": "hobby",
+   "pos": "n.",
+   "unit_id": "U30",
+   "gloss_zh": "嗜好",
+   "example_en": "Photography is her hobby.",
+   "example_zh": "攝影是她的興趣。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 4,
+   "form": "nor",
+   "word": "nor",
+   "pos": "conj.",
+   "unit_id": "U28",
+   "gloss_zh": "也不",
+   "example_en": "She didn't know him, nor did she care to.",
+   "example_zh": "她不認識他，也不關心他。",
+   "n": 18
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 4,
+   "form": "when",
+   "word": "when",
+   "pos": "adv./conj.",
+   "unit_id": "U26",
+   "gloss_zh": "何時",
+   "example_en": "When will you arrive?",
+   "example_zh": "你什麼時候會到達？",
+   "n": 35
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "U26",
+   "n": 1,
+   "word": "action",
+   "pos": "n.",
+   "gloss_zh": "活動；行動",
+   "example_en": "He took swift action to resolve the issue.",
+   "example_zh": "他迅速採取行動解決了問題。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 2,
+   "word": "active",
+   "pos": "adj.",
+   "gloss_zh": "主動的",
+   "example_en": "She leads an active lifestyle.",
+   "example_zh": "她過著充滿活力的生活。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 3,
+   "word": "aim",
+   "pos": "v./n.",
+   "gloss_zh": "瞄準；目標",
+   "example_en": "His aim is to become a great artist.",
+   "example_zh": "他的目標是成為一名優秀的藝術家。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 4,
+   "word": "basketball",
+   "pos": "n.",
+   "gloss_zh": "籃球",
+   "example_en": "She enjoys playing basketball with her friends.",
+   "example_zh": "她喜歡和她的朋友打籃球。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 5,
+   "word": "bowling",
+   "pos": "n.",
+   "gloss_zh": "保齡球",
+   "example_en": "Let's go bowling this weekend.",
+   "example_zh": "這個週末我們去打保齡球吧。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 6,
+   "word": "catch",
+   "pos": "v.",
+   "gloss_zh": "抓住；趕上",
+   "example_en": "I tried to catch the ball, but I missed.",
+   "example_zh": "我試圖接住球，但我沒成功。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 7,
+   "word": "charge",
+   "pos": "v.",
+   "gloss_zh": "充電；索費",
+   "example_en": "They charge extra for shipping.",
+   "example_zh": "他們對運費收取額外費用。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 8,
+   "word": "dream",
+   "pos": "v./n.",
+   "gloss_zh": "作夢；夢想",
+   "example_en": "I often dream about flying.",
+   "example_zh": "我經常夢到自己飛行。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 9,
+   "word": "error",
+   "pos": "n.",
+   "gloss_zh": "錯誤；差錯",
+   "example_en": "We apologize for the error in your bill.",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 10,
+   "word": "exercise",
+   "pos": "v.",
+   "gloss_zh": "運動",
+   "example_en": "She exercises for an hour every morning.",
+   "example_zh": "她每天早上運動一小時。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 11,
+   "word": "frisbee",
+   "pos": "n.",
+   "gloss_zh": "飛盤",
+   "example_en": "Let's play frisbee at the beach.",
+   "example_zh": "我們在沙灘上玩飛盤吧。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 12,
+   "word": "hike",
+   "pos": "v./n.",
+   "gloss_zh": "健行；遠足",
+   "example_en": "They went for a hike in the mountains.",
+   "example_zh": "他們去山上遠足了。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 13,
+   "word": "January",
+   "pos": "n.",
+   "gloss_zh": "一月",
+   "example_en": "She starts her new job in January.",
+   "example_zh": "她一月份開始她的新工作。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 14,
+   "word": "jog",
+   "pos": "v.",
+   "gloss_zh": "慢跑",
+   "example_en": "She likes to jog in the park every morning.",
+   "example_zh": "她喜歡每天早上在公園裡慢跑。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 15,
+   "word": "lift",
+   "pos": "v.",
+   "gloss_zh": "舉起",
+   "example_en": "Can you lift this box for me?",
+   "example_zh": "你能幫我把這個箱子抬起來嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 16,
+   "word": "lose",
+   "pos": "v.",
+   "gloss_zh": "失去；喪失",
+   "example_en": "I always lose my keys.",
+   "example_zh": "我總是丟了我的鑰匙。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 17,
+   "word": "motion",
+   "pos": "n.",
+   "gloss_zh": "動作；運動",
+   "example_en": "He detected a slight motion in the bushes.",
+   "example_zh": "他察覺到灌木叢中有輕微的動靜。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 18,
+   "word": "movement",
+   "pos": "n.",
+   "gloss_zh": "運動；活動",
+   "example_en": "The dance had graceful movements.",
+   "example_zh": "這支舞蹈有優美的舞姿。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 19,
+   "word": "near",
+   "pos": "adj.",
+   "gloss_zh": "近的",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 20,
+   "word": "of",
+   "pos": "prep.",
+   "gloss_zh": "…的；屬於",
+   "example_en": "The cup is made of glass.",
+   "example_zh": "這個杯子是玻璃製的。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 21,
+   "word": "over",
+   "pos": "prep.",
+   "gloss_zh": "在…之上",
+   "example_en": "He climbed over the fence.",
+   "example_zh": "他爬過了籬笆。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 22,
+   "word": "playground",
+   "pos": "n.",
+   "gloss_zh": "操場",
+   "example_en": "The children played on the playground.",
+   "example_zh": "孩子們在遊樂場玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 23,
+   "word": "position",
+   "pos": "n.",
+   "gloss_zh": "位置",
+   "example_en": "He's in a high-ranking position at the company.",
+   "example_zh": "他在公司擁有高級職位。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 24,
+   "word": "provide",
+   "pos": "v.",
+   "gloss_zh": "提供；供給",
+   "example_en": "The hotel will provide towels for guests.",
+   "example_zh": "飯店會為客人提供毛巾。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 25,
+   "word": "role",
+   "pos": "n.",
+   "gloss_zh": "角色",
+   "example_en": "What is your role in this project?",
+   "example_zh": "你在這個專案中扮演的角色是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 26,
+   "word": "roller blade",
+   "pos": "n.",
+   "gloss_zh": "直排輪",
+   "example_en": "She bought a new pair of roller blades yesterday.",
+   "example_zh": "她昨天買了一雙新的直排輪。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 27,
+   "word": "slide",
+   "pos": "n.",
+   "gloss_zh": "溜滑梯",
+   "example_en": "The children went down the slide at the park.",
+   "example_zh": "孩子們在公園裡滑溜溜滑梯。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 28,
+   "word": "stationery",
+   "pos": "n.",
+   "gloss_zh": "文具",
+   "example_en": "She bought new stationery for school.",
+   "example_zh": "她買了新的文具去上學。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 29,
+   "word": "straight",
+   "pos": "adj.",
+   "gloss_zh": "直的",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 30,
+   "word": "swing",
+   "pos": "n.",
+   "gloss_zh": "鞦韆",
+   "example_en": "They had fun on the swing set at the park.",
+   "example_zh": "他們在公園的鞦韆上玩得很開心。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 31,
+   "word": "tennis",
+   "pos": "n.",
+   "gloss_zh": "網球",
+   "example_en": "He plays tennis with his friends every weekend.",
+   "example_zh": "他每個週末和朋友一起打網球。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 32,
+   "word": "train",
+   "pos": "n.",
+   "gloss_zh": "火車",
+   "example_en": "We caught the last train home.",
+   "example_zh": "我們趕上了最後一班回家的火車。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 33,
+   "word": "trip",
+   "pos": "n.",
+   "gloss_zh": "旅程",
+   "example_en": "We went on a road trip last summer.",
+   "example_zh": "我們去年夏天進行了一次公路旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 34,
+   "word": "victory",
+   "pos": "n.",
+   "gloss_zh": "勝利",
+   "example_en": "They celebrated their victory with champagne.",
+   "example_zh": "他們用香檳慶祝他們的勝利。",
+   "used": true
+  },
+  {
+   "unit_id": "U26",
+   "n": 35,
+   "word": "when",
+   "pos": "adv./conj.",
+   "gloss_zh": "何時",
+   "example_en": "When will you arrive?",
+   "example_zh": "你什麼時候會到達？",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 1,
+   "word": "after",
+   "pos": "prep.",
+   "gloss_zh": "在…以後（之後）",
+   "example_en": "We went for a walk after dinner.",
+   "example_zh": "我們在晚餐後去散步。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 2,
+   "word": "airline",
+   "pos": "n.",
+   "gloss_zh": "航線；航空公司",
+   "example_en": "She works for a major airline.",
+   "example_zh": "她在一家主要的航空公司工作。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 3,
+   "word": "badminton",
+   "pos": "n.",
+   "gloss_zh": "羽球",
+   "example_en": "Let's play badminton this afternoon.",
+   "example_zh": "今天下午我們來打羽球吧。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 4,
+   "word": "beat",
+   "pos": "v.",
+   "gloss_zh": "擊敗；敲打",
+   "example_en": "She beat him in the race.",
+   "example_zh": "她在比賽中打敗了他。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 5,
+   "word": "bicycle",
+   "pos": "n.",
+   "gloss_zh": "腳踏車",
+   "example_en": "He rides his bicycle to work.",
+   "example_zh": "他騎腳踏車上班。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 6,
+   "word": "bundle",
+   "pos": "n.",
+   "gloss_zh": "捆；捲",
+   "example_en": "She carried a bundle of firewood.",
+   "example_zh": "她拿著一捆木柴。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 7,
+   "word": "cereal",
+   "pos": "n.",
+   "gloss_zh": "麥片",
+   "example_en": "He eats cereal with milk every morning.",
+   "example_zh": "他每天早上都吃牛奶麥片。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 8,
+   "word": "climb",
+   "pos": "v.",
+   "gloss_zh": "攀登；攀爬",
+   "example_en": "They climbed to the top of the mountain.",
+   "example_zh": "他們爬到了山頂。",
+   "used": false
+  },
+  {
+   "unit_id": "U27",
+   "n": 9,
+   "word": "current",
+   "pos": "n.",
+   "gloss_zh": "水流；電流",
+   "example_en": "The boat was pulled by a strong ocean current.",
+   "example_zh": "船被強大的海流拉住。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 10,
+   "word": "driver",
+   "pos": "n.",
+   "gloss_zh": "司機",
+   "example_en": "He's a taxi driver.",
+   "example_zh": "他是一位計程車司機。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 11,
+   "word": "enjoy",
+   "pos": "v.",
+   "gloss_zh": "喜愛；享受；欣賞",
+   "example_en": "I enjoy reading books in my free time.",
+   "example_zh": "我喜歡在空檔時間讀書。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 12,
+   "word": "fail",
+   "pos": "v.",
+   "gloss_zh": "失敗",
+   "example_en": "He failed the exam miserably.",
+   "example_zh": "他考試失敗得很慘。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 13,
+   "word": "fast",
+   "pos": "adj.",
+   "gloss_zh": "快的",
+   "example_en": "He drives a fast car.",
+   "example_zh": "他開一輛很快的車。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 14,
+   "word": "flight",
+   "pos": "n.",
+   "gloss_zh": "飛機班次",
+   "example_en": "Our flight is delayed.",
+   "example_zh": "我們的航班延誤了。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 15,
+   "word": "goal",
+   "pos": "n.",
+   "gloss_zh": "目標；球門",
+   "example_en": "Setting clear goals helps with motivation.",
+   "example_zh": "設定明確的目標有助於提高動機。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 16,
+   "word": "guest",
+   "pos": "n.",
+   "gloss_zh": "客人",
+   "example_en": "The host welcomed the guests warmly.",
+   "example_zh": "主人熱情地歡迎客人。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 17,
+   "word": "guide",
+   "pos": "v.",
+   "gloss_zh": "引導",
+   "example_en": "He will guide you through the process.",
+   "example_zh": "他會指導你完成這個過程。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 18,
+   "word": "honest",
+   "pos": "adj.",
+   "gloss_zh": "誠實的",
+   "example_en": "He's an honest person who always tells the truth.",
+   "example_zh": "他是一個誠實的人，總是說實話。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 19,
+   "word": "jump",
+   "pos": "v.",
+   "gloss_zh": "跳",
+   "example_en": "The cat jumped onto the table.",
+   "example_zh": "貓跳到了桌子上。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 20,
+   "word": "lift",
+   "pos": "n.",
+   "gloss_zh": "電梯",
+   "example_en": "They took the lift to the tenth floor.",
+   "example_zh": "他們搭電梯到了十樓。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 21,
+   "word": "like",
+   "pos": "prep.",
+   "gloss_zh": "和…一樣",
+   "example_en": "He looks like his father.",
+   "example_zh": "他看起來像他父親。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 22,
+   "word": "move",
+   "pos": "v.",
+   "gloss_zh": "行動；移動",
+   "example_en": "It's hard to move heavy furniture alone.",
+   "example_zh": "獨自搬動重家具很難。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 23,
+   "word": "power",
+   "pos": "n.",
+   "gloss_zh": "力量",
+   "example_en": "With great power comes great responsibility.",
+   "example_zh": "有大權必有大責任。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 24,
+   "word": "push",
+   "pos": "v.",
+   "gloss_zh": "推；推動",
+   "example_en": "Push the door to open it.",
+   "example_zh": "推開門。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 25,
+   "word": "roller skate",
+   "pos": "n.",
+   "gloss_zh": "輪式溜冰鞋",
+   "example_en": "He put on his roller skates and went to the park.",
+   "example_zh": "他穿上輪式溜冰鞋，去了公園。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 26,
+   "word": "shoot",
+   "pos": "v.",
+   "gloss_zh": "注射；射擊；拍攝",
+   "example_en": "He shot the target with perfect aim.",
+   "example_zh": "他用完美的瞄準射中了目標。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 27,
+   "word": "slow",
+   "pos": "adj.",
+   "gloss_zh": "慢慢的",
+   "example_en": "The traffic was slow moving.",
+   "example_zh": "交通很緩慢。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 28,
+   "word": "soccer",
+   "pos": "n.",
+   "gloss_zh": "足球",
+   "example_en": "They play soccer in the field.",
+   "example_zh": "他們在操場上踢足球。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 29,
+   "word": "surf",
+   "pos": "v.",
+   "gloss_zh": "衝浪",
+   "example_en": "They surfed the waves at the beach.",
+   "example_zh": "他們在海灘上衝浪。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 30,
+   "word": "table",
+   "pos": "n.",
+   "gloss_zh": "桌子",
+   "example_en": "They sat at a table near the window.",
+   "example_zh": "他們坐在靠窗的一張桌子旁。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 31,
+   "word": "term",
+   "pos": "n.",
+   "gloss_zh": "期限；學期",
+   "example_en": "She's been busy this term with her classes.",
+   "example_zh": "這學期她的課程很忙。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 32,
+   "word": "third",
+   "pos": "num.",
+   "gloss_zh": "第三的",
+   "example_en": "He won third place in the swimming competition.",
+   "example_zh": "他在游泳比賽中得到第三名。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 33,
+   "word": "volleyball",
+   "pos": "n.",
+   "gloss_zh": "排球",
+   "example_en": "They play volleyball on the beach.",
+   "example_zh": "他們在沙灘上打排球。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 34,
+   "word": "warm",
+   "pos": "adj.",
+   "gloss_zh": "溫暖的",
+   "example_en": "The weather is warm today.",
+   "example_zh": "今天天氣很暖和。",
+   "used": true
+  },
+  {
+   "unit_id": "U27",
+   "n": 35,
+   "word": "white",
+   "pos": "adj.",
+   "gloss_zh": "白色的",
+   "example_en": "She wore a white dress to the party.",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 1,
+   "word": "airplane",
+   "pos": "n.",
+   "gloss_zh": "飛機",
+   "example_en": "We're traveling by airplane.",
+   "example_zh": "我們正在乘坐飛機旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 2,
+   "word": "airport",
+   "pos": "n.",
+   "gloss_zh": "機場",
+   "example_en": "They arrived at the airport early.",
+   "example_zh": "他們早早到達了機場。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 3,
+   "word": "arrive",
+   "pos": "v.",
+   "gloss_zh": "到達",
+   "example_en": "They arrived at their destination late.",
+   "example_zh": "他們到達目的地晚了。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 4,
+   "word": "boat",
+   "pos": "n.",
+   "gloss_zh": "小船",
+   "example_en": "They went fishing on a boat.",
+   "example_zh": "他們搭船去釣魚。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 5,
+   "word": "bug",
+   "pos": "n.",
+   "gloss_zh": "蟲子",
+   "example_en": "There's a bug crawling across the kitchen floor.",
+   "example_zh": "有一隻蟲子在廚房地板上爬行。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 6,
+   "word": "call",
+   "pos": "v.",
+   "gloss_zh": "打電話",
+   "example_en": "I'll call you later.",
+   "example_zh": "我會晚點打電話給你。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 7,
+   "word": "couple",
+   "pos": "n.",
+   "gloss_zh": "對；雙",
+   "example_en": "They spent a couple of hours at the museum.",
+   "example_zh": "他們在博物館待了幾個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 8,
+   "word": "cross",
+   "pos": "v.",
+   "gloss_zh": "過（河、街）",
+   "example_en": "Be careful when you cross the street.",
+   "example_zh": "穿越馬路時要小心。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 9,
+   "word": "direction",
+   "pos": "n.",
+   "gloss_zh": "方向；說明",
+   "example_en": "Can you give me directions to the nearest gas station?",
+   "example_zh": "你能告訴我去最近的加油站的路嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 10,
+   "word": "eighteen",
+   "pos": "num.",
+   "gloss_zh": "十八（18）",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 11,
+   "word": "fly",
+   "pos": "v.",
+   "gloss_zh": "飛",
+   "example_en": "Birds fly south for the winter.",
+   "example_zh": "鳥在冬季南飛。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 12,
+   "word": "fun",
+   "pos": "n.",
+   "gloss_zh": "樂趣；娛樂",
+   "example_en": "The amusement park was a lot of fun.",
+   "example_zh": "遊樂園非常有趣。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 13,
+   "word": "highway",
+   "pos": "n.",
+   "gloss_zh": "公路；幹道",
+   "example_en": "The highway was closed due to an accident.",
+   "example_zh": "高速公路因事故而封閉。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 14,
+   "word": "insect",
+   "pos": "n.",
+   "gloss_zh": "昆蟲",
+   "example_en": "Insects play an important role in pollinating flowers.",
+   "example_zh": "昆蟲在授粉花朵中發揮著重要作用。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 15,
+   "word": "insist",
+   "pos": "v.",
+   "gloss_zh": "堅持",
+   "example_en": "She insists on doing things her own way.",
+   "example_zh": "她堅持按照她自己的方式做事。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 16,
+   "word": "master",
+   "pos": "n.",
+   "gloss_zh": "主人",
+   "example_en": "The dog obeyed its master's command.",
+   "example_zh": "這隻狗服從了它主人的命令。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 17,
+   "word": "metro",
+   "pos": "n.",
+   "gloss_zh": "捷運",
+   "example_en": "She commutes by metro.",
+   "example_zh": "她搭乘捷運上下班。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 18,
+   "word": "nor",
+   "pos": "conj.",
+   "gloss_zh": "也不",
+   "example_en": "She didn't know him, nor did she care to.",
+   "example_zh": "她不認識他，也不關心他。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 19,
+   "word": "piece",
+   "pos": "n.",
+   "gloss_zh": "一張（片、塊）",
+   "example_en": "She cut a piece of cake for herself.",
+   "example_zh": "她切了一塊蛋糕給自己。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 20,
+   "word": "platform",
+   "pos": "n.",
+   "gloss_zh": "月台；平台",
+   "example_en": "We're waiting on the platform.",
+   "example_zh": "我們在月台等待。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 21,
+   "word": "remind",
+   "pos": "v.",
+   "gloss_zh": "提醒",
+   "example_en": "Let me remind you about the meeting tomorrow.",
+   "example_zh": "讓我提醒你明天的會議。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 22,
+   "word": "right",
+   "pos": "n.",
+   "gloss_zh": "權利",
+   "example_en": "Everyone has the right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 23,
+   "word": "sail",
+   "pos": "v.",
+   "gloss_zh": "揚帆；航行",
+   "example_en": "They plan to sail around the world.",
+   "example_zh": "他們計畫環遊世界。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 24,
+   "word": "shine",
+   "pos": "v.",
+   "gloss_zh": "發光；照耀",
+   "example_en": "The sun shone brightly in the clear blue sky.",
+   "example_zh": "太陽在晴朗的藍天中燦爛照耀。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 25,
+   "word": "ship",
+   "pos": "n.",
+   "gloss_zh": "大船",
+   "example_en": "The ship sailed across the ocean.",
+   "example_zh": "該船航行過大洋。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 26,
+   "word": "sidewalk",
+   "pos": "n.",
+   "gloss_zh": "人行道",
+   "example_en": "She walks on the sidewalk.",
+   "example_zh": "她走在人行道上。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 27,
+   "word": "subway",
+   "pos": "n.",
+   "gloss_zh": "捷運；地下道",
+   "example_en": "He takes the subway to work.",
+   "example_zh": "他搭捷運上班。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 28,
+   "word": "Taiwan",
+   "pos": "n.",
+   "gloss_zh": "臺灣",
+   "example_en": "He's traveling to Taiwan next week.",
+   "example_zh": "他下週將前往臺灣旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 29,
+   "word": "traffic",
+   "pos": "n.",
+   "gloss_zh": "交通",
+   "example_en": "There was heavy traffic.",
+   "example_zh": "交通非常擁擠。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 30,
+   "word": "truck",
+   "pos": "n.",
+   "gloss_zh": "卡車",
+   "example_en": "The truck was loaded with goods.",
+   "example_zh": "卡車裝滿了貨物。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 31,
+   "word": "under",
+   "pos": "prep.",
+   "gloss_zh": "在…下面",
+   "example_en": "The cat hid under the bed.",
+   "example_zh": "貓躲在床下面。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 32,
+   "word": "west",
+   "pos": "n./adj.",
+   "gloss_zh": "西方；西邊的",
+   "example_en": "The sun sets in the west.",
+   "example_zh": "太陽從西方落下。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 33,
+   "word": "wheel",
+   "pos": "n.",
+   "gloss_zh": "輪子；車輪",
+   "example_en": "The front wheel of the bicycle was loose.",
+   "example_zh": "腳踏車的前輪鬆了。",
+   "used": true
+  },
+  {
+   "unit_id": "U28",
+   "n": 34,
+   "word": "yell",
+   "pos": "v.",
+   "gloss_zh": "吼叫",
+   "example_en": "Please don't yell, it's rude.",
+   "example_zh": "請不要大聲喊叫，這是不禮貌的。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 1,
+   "word": "basket",
+   "pos": "n.",
+   "gloss_zh": "籃子",
+   "example_en": "She carried a basket of fruit.",
+   "example_zh": "她提著一籃水果。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 2,
+   "word": "car",
+   "pos": "n.",
+   "gloss_zh": "汽車",
+   "example_en": "He drives a red car.",
+   "example_zh": "他開一輛紅色汽車。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 3,
+   "word": "chase",
+   "pos": "v.",
+   "gloss_zh": "追逐",
+   "example_en": "The dog chased the cat up the tree.",
+   "example_zh": "狗追逐著貓爬上樹。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 4,
+   "word": "coat",
+   "pos": "n.",
+   "gloss_zh": "大衣",
+   "example_en": "He put on his coat before going outside.",
+   "example_zh": "他在外出前穿上了外套。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 5,
+   "word": "distance",
+   "pos": "n.",
+   "gloss_zh": "距離",
+   "example_en": "The distance from here to the city center is 10 miles.",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 6,
+   "word": "drive",
+   "pos": "v.",
+   "gloss_zh": "駕駛",
+   "example_en": "She learned to drive last year.",
+   "example_zh": "她去年學會了開車。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 7,
+   "word": "engine",
+   "pos": "n.",
+   "gloss_zh": "引擎",
+   "example_en": "The car's engine needs repair.",
+   "example_zh": "車子的引擎需要修理。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 8,
+   "word": "except",
+   "pos": "prep.",
+   "gloss_zh": "除…之外",
+   "example_en": "Everyone went except for John.",
+   "example_zh": "除了約翰以外，每個人都去了。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 9,
+   "word": "excite",
+   "pos": "v.",
+   "gloss_zh": "使興奮",
+   "example_en": "The news excited her beyond measure.",
+   "example_zh": "這個消息讓她興奮不已。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 10,
+   "word": "flat tire",
+   "pos": "n.",
+   "gloss_zh": "爆胎",
+   "example_en": "We got a flat tire on the way.",
+   "example_zh": "我們途中車胎爆了。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 11,
+   "word": "glasses",
+   "pos": "n.",
+   "gloss_zh": "眼鏡",
+   "example_en": "He wears glasses for reading.",
+   "example_zh": "他戴著眼鏡看書。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 12,
+   "word": "glove",
+   "pos": "n.",
+   "gloss_zh": "手套",
+   "example_en": "She put on her gloves before going outside.",
+   "example_zh": "她在外出前戴上了手套。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 13,
+   "word": "guide",
+   "pos": "n.",
+   "gloss_zh": "嚮導",
+   "example_en": "She's a knowledgeable guide.",
+   "example_zh": "她是一位知識豐富的導遊。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 14,
+   "word": "helicopter",
+   "pos": "n.",
+   "gloss_zh": "直升機",
+   "example_en": "The helicopter landed nearby.",
+   "example_zh": "直升機降落在附近。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 15,
+   "word": "kitten",
+   "pos": "n.",
+   "gloss_zh": "小貓",
+   "example_en": "The kitten played with a ball of yarn.",
+   "example_zh": "小貓和一團毛線玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 16,
+   "word": "map",
+   "pos": "n.",
+   "gloss_zh": "地圖",
+   "example_en": "Can you show me on the map where we are?",
+   "example_zh": "你能在地圖上給我看我們在哪裡嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 17,
+   "word": "motorcycle",
+   "pos": "n.",
+   "gloss_zh": "機車",
+   "example_en": "He rides his motorcycle to work.",
+   "example_zh": "他騎機車上班。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 18,
+   "word": "need",
+   "pos": "v.",
+   "gloss_zh": "需要",
+   "example_en": "I need your help with this project.",
+   "example_zh": "我需要你幫忙這個專案。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 19,
+   "word": "overpass",
+   "pos": "n.",
+   "gloss_zh": "天橋",
+   "example_en": "They crossed the overpass to reach the other side of the highway.",
+   "example_zh": "他們穿過高架橋到達高速公路的另一邊。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 20,
+   "word": "passenger",
+   "pos": "n.",
+   "gloss_zh": "乘客",
+   "example_en": "There were many passengers on the train.",
+   "example_zh": "火車上有許多乘客。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 21,
+   "word": "pull",
+   "pos": "v.",
+   "gloss_zh": "拉；拉回",
+   "example_en": "He pulled the rope with all his strength.",
+   "example_zh": "他用盡全力拉著繩子。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 22,
+   "word": "R. O. C.",
+   "pos": "n.",
+   "gloss_zh": "中華民國",
+   "example_en": "He's a citizen of the R. O. C.",
+   "example_zh": "他是中華民國的公民。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 23,
+   "word": "railway",
+   "pos": "n.",
+   "gloss_zh": "鐵路",
+   "example_en": "The railway connects the cities.",
+   "example_zh": "鐵路連接了各個城市。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 24,
+   "word": "ride",
+   "pos": "v.",
+   "gloss_zh": "騎",
+   "example_en": "She likes to ride her bike in the park.",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 25,
+   "word": "row",
+   "pos": "n.",
+   "gloss_zh": "排；列",
+   "example_en": "She sat in the front row.",
+   "example_zh": "她坐在前排。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 26,
+   "word": "rush",
+   "pos": "v.",
+   "gloss_zh": "催促；衝",
+   "example_en": "I rushed to catch the bus.",
+   "example_zh": "我匆忙去趕公車。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 27,
+   "word": "section",
+   "pos": "n.",
+   "gloss_zh": "節；段",
+   "example_en": "The library has a section dedicated to history.",
+   "example_zh": "圖書館有一個專門為歷史而設的部分。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 28,
+   "word": "slow",
+   "pos": "v.",
+   "gloss_zh": "放慢",
+   "example_en": "Can you slow down? I can't keep up.",
+   "example_zh": "你能慢一點嗎？我跟不上。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 29,
+   "word": "something",
+   "pos": "pron.",
+   "gloss_zh": "某事",
+   "example_en": "She has something to tell you.",
+   "example_zh": "她有事情要告訴你。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 30,
+   "word": "taxi",
+   "pos": "n.",
+   "gloss_zh": "計程車",
+   "example_en": "She hailed a taxi.",
+   "example_zh": "她叫了一輛計程車。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 31,
+   "word": "than",
+   "pos": "conj.",
+   "gloss_zh": "比",
+   "example_en": "She is taller than her sister.",
+   "example_zh": "她比她妹妹高。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 32,
+   "word": "toilet",
+   "pos": "n.",
+   "gloss_zh": "廁所；馬桶",
+   "example_en": "Please flush the toilet after use.",
+   "example_zh": "使用後請沖洗馬桶。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 33,
+   "word": "tunnel",
+   "pos": "n.",
+   "gloss_zh": "隧道",
+   "example_en": "They drove through the tunnel.",
+   "example_zh": "他們開車穿過了隧道。",
+   "used": true
+  },
+  {
+   "unit_id": "U29",
+   "n": 34,
+   "word": "underpass",
+   "pos": "n.",
+   "gloss_zh": "地下道",
+   "example_en": "We walked through the underpass.",
+   "example_zh": "我們走過地下道。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 1,
+   "word": "baseball",
+   "pos": "n.",
+   "gloss_zh": "棒球",
+   "example_en": "He plays baseball every weekend.",
+   "example_zh": "他每個週末都打棒球。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 2,
+   "word": "cold",
+   "pos": "adj.",
+   "gloss_zh": "冷的",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 3,
+   "word": "cool",
+   "pos": "adj.",
+   "gloss_zh": "涼爽的",
+   "example_en": "The weather is cool today.",
+   "example_zh": "今天天氣很涼爽。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 4,
+   "word": "football",
+   "pos": "n.",
+   "gloss_zh": "美式足球",
+   "example_en": "They played football in the park.",
+   "example_zh": "他們在公園裡踢足球。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 5,
+   "word": "gym",
+   "pos": "n.",
+   "gloss_zh": "體育館",
+   "example_en": "She goes to the gym every morning.",
+   "example_zh": "她每天早上都去健身房。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 6,
+   "word": "hat",
+   "pos": "n.",
+   "gloss_zh": "帽子",
+   "example_en": "She wore a hat to protect herself from the sun.",
+   "example_zh": "她戴著帽子保護自己免受太陽的曬傷。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 7,
+   "word": "hobby",
+   "pos": "n.",
+   "gloss_zh": "嗜好",
+   "example_en": "Photography is her hobby.",
+   "example_zh": "攝影是她的興趣。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 8,
+   "word": "jam",
+   "pos": "n.",
+   "gloss_zh": "果醬；擁塞",
+   "example_en": "There's a traffic jam on the highway.",
+   "example_zh": "高速公路上塞車了。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 9,
+   "word": "kick",
+   "pos": "v.",
+   "gloss_zh": "踢",
+   "example_en": "He kicked the ball into the goal.",
+   "example_zh": "他將球踢進了球門。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 10,
+   "word": "loaf",
+   "pos": "n.",
+   "gloss_zh": "條（吐司）",
+   "example_en": "She bought a loaf of bread.",
+   "example_zh": "她買了一條麵包。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 11,
+   "word": "menu",
+   "pos": "n.",
+   "gloss_zh": "菜單",
+   "example_en": "Have you decided what to order from the menu?",
+   "example_zh": "你決定好從菜單上點什麼了嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 12,
+   "word": "play",
+   "pos": "v.",
+   "gloss_zh": "玩（彈奏）",
+   "example_en": "They play tennis every Saturday.",
+   "example_zh": "他們每個星期六打網球。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 13,
+   "word": "player",
+   "pos": "n.",
+   "gloss_zh": "選手",
+   "example_en": "He is a skilled player in the game.",
+   "example_zh": "他是遊戲中的一個技藝高超的玩家。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 14,
+   "word": "pound",
+   "pos": "n.",
+   "gloss_zh": "磅（重量）；英鎊",
+   "example_en": "The apples cost two pounds per kilogram.",
+   "example_zh": "蘋果每公斤兩英鎊。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 15,
+   "word": "practice",
+   "pos": "v.",
+   "gloss_zh": "練習",
+   "example_en": "You need to practice your guitar every day.",
+   "example_zh": "你需要每天練習你的吉他。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 16,
+   "word": "race",
+   "pos": "n.",
+   "gloss_zh": "賽跑",
+   "example_en": "The race to space was a significant milestone.",
+   "example_zh": "太空競賽是一個重要的里程碑。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 17,
+   "word": "roll",
+   "pos": "v.",
+   "gloss_zh": "滾動；打滾",
+   "example_en": "The ball rolled down the hill.",
+   "example_zh": "球從山上滾了下來。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 18,
+   "word": "row",
+   "pos": "v.",
+   "gloss_zh": "划（船）",
+   "example_en": "They rowed across the lake.",
+   "example_zh": "他們划船穿過湖泊。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 19,
+   "word": "seventy",
+   "pos": "num.",
+   "gloss_zh": "七十（70）",
+   "example_en": "Seventy is seven times ten.",
+   "example_zh": "七十是七的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 20,
+   "word": "sheet",
+   "pos": "n.",
+   "gloss_zh": "一張（紙）；被單",
+   "example_en": "Please change the bed sheet.",
+   "example_zh": "請換床單。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 21,
+   "word": "size",
+   "pos": "n.",
+   "gloss_zh": "尺寸；大小",
+   "example_en": "Can you tell me the size of this shirt?",
+   "example_zh": "你能告訴我這件襯衫的尺寸嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 22,
+   "word": "skate",
+   "pos": "v.",
+   "gloss_zh": "溜冰",
+   "example_en": "They skate at the ice rink every weekend.",
+   "example_zh": "他們每個週末都在溜冰場溜冰。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 23,
+   "word": "sports",
+   "pos": "n.",
+   "gloss_zh": "運動",
+   "example_en": "He enjoys watching sports on TV.",
+   "example_zh": "他喜歡看電視上的體育節目。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 24,
+   "word": "stamp",
+   "pos": "n.",
+   "gloss_zh": "郵票",
+   "example_en": "He collects rare stamps from around the world.",
+   "example_zh": "他收集來自世界各地的稀有郵票。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 25,
+   "word": "steak",
+   "pos": "n.",
+   "gloss_zh": "牛排",
+   "example_en": "She ordered a medium-rare steak.",
+   "example_zh": "她點了一塊五分熟的牛排。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 26,
+   "word": "team",
+   "pos": "n.",
+   "gloss_zh": "團隊",
+   "example_en": "They're part of the same team.",
+   "example_zh": "他們是同一個團隊的一部分。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 27,
+   "word": "ten",
+   "pos": "num.",
+   "gloss_zh": "十（10）",
+   "example_en": "Ten is my favorite number.",
+   "example_zh": "十是我最喜歡的數字。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 28,
+   "word": "tent",
+   "pos": "n.",
+   "gloss_zh": "帳篷",
+   "example_en": "They set up a tent in the woods.",
+   "example_zh": "他們在樹林裡搭起了一個帳篷。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 29,
+   "word": "throw",
+   "pos": "v.",
+   "gloss_zh": "投擲；丟出",
+   "example_en": "He threw the ball to me.",
+   "example_zh": "他把球扔給了我。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 30,
+   "word": "travel",
+   "pos": "v./n.",
+   "gloss_zh": "旅行",
+   "example_en": "They love to travel to exotic places.",
+   "example_zh": "他們喜歡去異國他鄉旅遊。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 31,
+   "word": "uniform",
+   "pos": "n.",
+   "gloss_zh": "制服",
+   "example_en": "He wore a school uniform every day.",
+   "example_zh": "他每天穿著制服。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 32,
+   "word": "we",
+   "pos": "pron.",
+   "gloss_zh": "我們",
+   "example_en": "We are going to the beach tomorrow.",
+   "example_zh": "我們明天要去海灘。",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 33,
+   "word": "what",
+   "pos": "pron.",
+   "gloss_zh": "什麼",
+   "example_en": "What do you want for dinner?",
+   "example_zh": "你想吃什麼晚餐？",
+   "used": true
+  },
+  {
+   "unit_id": "U30",
+   "n": 34,
+   "word": "win",
+   "pos": "v.",
+   "gloss_zh": "獲勝；贏",
+   "example_en": "They won the championship last year.",
+   "example_zh": "他們去年贏得了錦標賽。",
+   "used": true
+  }
+ ]
+}
