@@ -1,0 +1,4298 @@
+{
+ "id": "R12",
+ "book": "III",
+ "section": "III",
+ "units": "U56-U60",
+ "unit_ids": [
+  "U56",
+  "U57",
+  "U58",
+  "U59",
+  "U60"
+ ],
+ "title_en": "The Weeks the Class Got Better",
+ "title_zh": "全班逐漸好轉的幾週",
+ "concept_en": "Health, Disease & a Sustainable Future",
+ "concept_zh": "健康、疾病與永續未來",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "In March, Bo-Han felt dizzy, his stomach ached, and he stayed home because he had a fever, his bag on his knees.",
+     "zh": "三月，柏翰感到暈眩、胃痛，並因為發燒待在家裡，包包放在膝蓋上。"
+    },
+    {
+     "en": "A stomachache and a painful throat sent Bo-Han, a usually cheerful guy, to the nurse.",
+     "zh": "胃痛和疼痛的喉嚨把平常開朗的傢伙柏翰送到護士那裡。"
+    },
+    {
+     "en": "The nurse called a doctor and wrote his temperature on a blank form.",
+     "zh": "護士打電話給醫生，並把他的體溫寫在空白表格上。"
+    },
+    {
+     "en": "“My head feels heavy, and swallowing is painful. My throat feels as if a stone is in it,” Bo-Han said softly.",
+     "zh": "「我的頭覺得很重，吞嚥會痛。我的喉嚨感覺像有一顆石頭在裡面，」柏翰輕聲說。"
+    },
+    {
+     "en": "Two rapid flu tests were the same—neither showed flu; the first sample was too small, so the doctor repeated it. The pathogen was still unknown, and recovery mattered more than a negative attitude.",
+     "zh": "兩次流感快篩結果相同——都未顯示流感；第一份檢體太少，所以醫師重做。病原仍未知，康復比消極態度更重要。"
+    },
+    {
+     "en": "The doctor said a rapid test can fail to show flu early and does not name every germ, prescribed medicine for fever and pain—not a cure—and said, “Wash your hands often.”",
+     "zh": "醫師說快篩在早期可能漏掉流感，也不能指出每一種病菌，開了退燒止痛藥——不是治癒藥——並說：「常洗手。」"
+    },
+    {
+     "en": "A warm bath helped his muscles relax and helped him sleep; it did not cure illness.",
+     "zh": "溫水沐浴幫助他的肌肉放鬆、幫助他入睡；它不能治癒疾病。"
+    },
+    {
+     "en": "Later, he used his toothbrush as part of his usual bedtime routine and went to bed early.",
+     "zh": "之後，他照平常睡前習慣用牙刷刷牙，早早上床睡覺。"
+    },
+    {
+     "en": "Yi-Ting was sorry she had teased him about coughing; she left soup at his door without going in.",
+     "zh": "怡婷為自己曾取笑他咳嗽感到抱歉；她把湯放在他家門口，沒有進去。"
+    },
+    {
+     "en": "The next morning, another student stayed home with a sore throat and cough. Bo-Han, with fever of at least thirty-eight degrees and a sore throat with cough, was only the first case noticed, not proof he was the source.",
+     "zh": "隔天早上，另一位學生因喉嚨痛和咳嗽留在家裡。柏翰發燒至少三十八度，並有喉嚨痛和咳嗽，他只是注意到的第一個病例，不能證明他是來源。"
+    },
+    {
+     "en": "Soon all of the students wondered if sickness spread through shared cups, close seats, or the air when someone coughed—and the germ itself was still unknown.",
+     "zh": "很快，所有學生都想知道疾病是否透過共用杯子、太近的座位，或有人咳嗽時的空氣傳播——病菌本身仍未知。"
+    },
+    {
+     "en": "Ms. Wu asked them to stay in their seats, far apart, and to check facts, not rumors.",
+     "zh": "吳老師請他們留在座位上、彼此保持距離，並查核事實，不要散播謠言。"
+    },
+    {
+     "en": "They would arrange the desks apart and open the windows wide for fresh air.",
+     "zh": "他們會把桌子分開安排，並打開窗戶讓新鮮空氣進來。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The nurse would upload true information as anonymous daily totals—cases out of thirty-two, no names—to the school health page.",
+     "zh": "護士會把真實資訊以匿名每日總數上傳到學校健康頁面——三十二人中的病例數、不含姓名。"
+    },
+    {
+     "en": "The cause might be germs in close-range air and on hands; shared cups could add risk, but no test had identified the pathogen.",
+     "zh": "原因可能是近距離空氣和手上的病菌；共用杯子可能增加風險，但沒有檢測找出病原。"
+    },
+    {
+     "en": "Most new cases came from one lunch table: five of eight there first met the case definition that week, and eight of thirty-two in class did. The definition, applied to Bo-Han and everyone else alike, was fever of at least thirty-eight degrees, or sore throat with cough. The weekly numerator counted only students first meeting it that week; students still recovering were tracked separately for staying home and were not counted again.",
+     "zh": "大多數新病例來自同一張午餐桌：那裡八人中有五人在該週首次符合病例定義，全班三十二人中有八人。定義對柏翰和所有人都一樣：發燒至少三十八度，或喉嚨痛加咳嗽。每週分子只計算該週首次符合定義的學生；仍在康復的學生另外記錄以便留在家裡，不重複計算。"
+    },
+    {
+     "en": "Cup-sharers got sick more often but also sat close, so seat distance could explain part of the pattern; bottle users staying well was an association, not proof about cups.",
+     "zh": "共用杯子的學生比較常生病，但他們也坐得很近，所以座位距離可能解釋一部分模式；帶水瓶的學生保持健康是關聯，不是關於杯子的證據。"
+    },
+    {
+     "en": "Their plan could not test cups by itself: their method recorded seat, cup use, and symptoms for two weeks, gave everyone bottles, handwashing, fresh air, spaced desks, and masks when coughing at once, and compared weekly new-case counts before and after, knowing cases might fall on their own. No single measure could take the credit.",
+     "zh": "他們的計畫本身無法單獨測試杯子：方法是在兩週內記錄座位、杯子使用和症狀，同時給所有人水瓶、洗手、新鮮空氣、拉開距離的課桌和咳嗽時戴口罩，並比較前後的每週新病例數，同時知道病例可能自行減少。沒有任何單一措施能獨占功勞。"
+    },
+    {
+     "en": "With daily temperature and symptom checks, they would quickly notice new patterns, though fever checks could miss students without fever yet.",
+     "zh": "每天檢查體溫和症狀，他們能迅速注意到新模式，不過體溫檢查可能漏掉還沒發燒的學生。"
+    },
+    {
+     "en": "A famous doctor from a hospital visited their class on Wednesday in the second week of March.",
+     "zh": "一位來自醫院的著名醫生在三月第二週的星期三拜訪他們班。"
+    },
+    {
+     "en": "She did not treat illnesses herself; she checked who needed care and sent them to their own doctors instead of prescribing.",
+     "zh": "她沒有親自治療疾病；她檢查誰需要照護，並請他們去看自己的醫生，而不是自己開藥。"
+    },
+    {
+     "en": "She told them a patient needs rest, fluids, and time.",
+     "zh": "她告訴他們，病人需要休息、水分和時間。"
+    },
+    {
+     "en": "She compared March with records from November at the clinic, using the same case definition and weekly new-case numerator on paper, but a different class of thirty-two whose symptoms may have been recorded differently.",
+     "zh": "她把三月與診所十一月的紀錄比較，紙面上使用相同病例定義和每週新病例分子，但那是另一個三十二人的班級，症狀記錄方式可能不同。"
+    },
+    {
+     "en": "November's worst week had nine new cases of thirty-two, compared with eight in March—a gap of only one student. Different students, age, weather, closed windows, and recording meant only a rough comparison, not evidence November was truly worse.",
+     "zh": "十一月最嚴重的一週有三十二人中的九例新病例，三月是八例——只差一位學生。學生、年齡、天氣、關窗和記錄方式都不同，只能粗略比較，不能證明十一月真的比較嚴重。"
+    },
+    {
+     "en": "After class, she briefly told a grandparent that an operation was a separate decision, unrelated to this outbreak, and that screening can find some cancers earlier, but elders need advice from a doctor about benefits and harms.",
+     "zh": "課後她簡短告訴一位祖父母輩的家長：手術是另一項決定，與這次疫情無關；篩檢能較早發現某些癌症，但長輩需要向醫師諮詢好處和壞處。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A poor family nearby received free masks from the school office.",
+     "zh": "附近一個貧困的家庭從學校辦公室收到免費口罩。"
+    },
+    {
+     "en": "Nobody should feel shame for being sick or needing help.",
+     "zh": "沒有人應該因為生病或需要幫助而感到羞恥。"
+    },
+    {
+     "en": "Bo-Han returned after a fever-free day without medicine, symptoms better, and he could pass the nurse's checks; coughing, he wore a mask.",
+     "zh": "柏翰在不用藥退燒一天、症狀好轉後回來，能通過護理師檢查；咳嗽時他戴口罩。"
+    },
+    {
+     "en": "His correct handwashing answer made Yi-Ting smile proudly.",
+     "zh": "他關於洗手的正確回答讓怡婷驕傲地笑了。"
+    },
+    {
+     "en": "They cleaned door handles and desks daily, knowing hands and fresh air mattered more.",
+     "zh": "他們每天清潔門把和課桌，知道手和新鮮空氣更重要。"
+    },
+    {
+     "en": "They saw health needed many habits together, not one pill—and a later fall in cases would not show which habit did it.",
+     "zh": "他們看見，健康需要許多習慣一起配合，而不是一顆藥丸——之後病例下降，也不會顯示是哪個習慣造成的。"
+    },
+    {
+     "en": "In late March, exam week brought nervous feelings and many felt sleepy; twenty-eight of thirty-two answered an anonymous survey. Twenty of the twenty-eight said sleep was hardest, and eighteen asked for quiet review time; Ms. Wu reported both counts to the class.",
+     "zh": "三月下旬，考試週帶來緊張感受，許多人覺得想睡；三十二人中有二十八人回答匿名問卷。二十八人中有二十人說睡眠最難，十八人希望有安靜複習時間；吳老師把兩個數字都報告給全班。"
+    },
+    {
+     "en": "Yi-Ting felt afraid of failing, and angry at herself for worrying.",
+     "zh": "宜婷害怕失敗，也因擔心而生自己的氣。"
+    },
+    {
+     "en": "After school she stared at an empty page, feeling lonely and sad.",
+     "zh": "放學後她盯著空白頁，感到孤單和難過。"
+    },
+    {
+     "en": "Calm classmates made her jealous, and she unfairly called herself stupid for needing a break.",
+     "zh": "她嫉妒冷靜的同學，還不公平地因需要休息而罵自己笨。"
+    },
+    {
+     "en": "Bo-Han shared a secret: he cried before big exams too.",
+     "zh": "柏翰分享一個祕密：他大考前也會哭。"
+    },
+    {
+     "en": "Their friendship grew as honesty replaced pretending.",
+     "zh": "當誠實取代假裝，他們的友誼加深了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Stress could make her stomach feel worse; it was not Yi-Ting's fault, and lasting pain would need a doctor.",
+     "zh": "壓力可能讓她的胃更不舒服；那不是宜婷的錯，持續疼痛需要看醫師。"
+    },
+    {
+     "en": "The reason was simple: bodies and feelings affect each other.",
+     "zh": "原因很簡單：身體和感受會互相影響。"
+    },
+    {
+     "en": "Ms. Wu was sincere when they talked, and that helped.",
+     "zh": "吳老師談話時很真誠，那有幫助。"
+    },
+    {
+     "en": "After asking for help early, she felt glad and proud.",
+     "zh": "提早求助後，她感到高興和自豪。"
+    },
+    {
+     "en": "Asking early was brave, not weak.",
+     "zh": "提早求助是勇敢，不是軟弱。"
+    },
+    {
+     "en": "They rested between lessons, then reviewed together.",
+     "zh": "他們在課間休息，然後一起複習。"
+    },
+    {
+     "en": "Students would spend twenty lunch minutes outside, not cramming.",
+     "zh": "學生午餐時在戶外待二十分鐘，不填鴨讀書。"
+    },
+    {
+     "en": "On campus at lunch they would dance to jazz for one song—a short break, not medicine.",
+     "zh": "午餐時他們在校園裡跟著爵士樂跳一首歌——是短暫休息，不是藥。"
+    },
+    {
+     "en": "Bo-Han played the guitar; Yi-Ting kept time on the piano.",
+     "zh": "柏翰彈吉他；宜婷用鋼琴打拍子。"
+    },
+    {
+     "en": "They learned to control their breathing when panic rose before exams.",
+     "zh": "他們學會在考前恐慌上升時控制呼吸。"
+    },
+    {
+     "en": "Her notebook lay upon the desk when Yi-Ting woke; she stretched and drank water.",
+     "zh": "怡婷醒來時，筆記本放在桌上；她伸展身體，喝水。"
+    },
+    {
+     "en": "Sleep can help memory more than another hour of midnight fear, though it guarantees no score.",
+     "zh": "睡眠對記憶的幫助，可能比另一個午夜恐懼的小時更大，不過它不保證分數。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "They promised to sleep earlier, even though homework felt endless.",
+     "zh": "他們承諾早點睡，即使功課感覺無止盡。"
+    },
+    {
+     "en": "A diligent student still needs rest; effort without sleep breaks down.",
+     "zh": "勤勉的學生仍需要休息；沒有睡眠的努力會崩潰。"
+    },
+    {
+     "en": "Their latest chart, early to late March, showed weekly new cases down from eight to five of thirty-two—with every measure bundled together and no comparison class, the chart by itself could not say why.",
+     "zh": "他們最新的圖表顯示，三月初到下旬，每週新病例從三十二人中的八例降到五例——所有措施同時推行且沒有對照班級，光靠圖表不能說明原因。"
+    },
+    {
+     "en": "A cousin in China joined by video and shared her school's habits.",
+     "zh": "一位在中國的表親透過視訊加入，分享她學校的習慣。"
+    },
+    {
+     "en": "The difference was small and proved nothing by itself: her class exercised between lessons.",
+     "zh": "差別很小，本身證明不了什麼：她的班級在課與課之間運動。"
+    },
+    {
+     "en": "Yi-Ting could imagine health reaching beyond the school gate.",
+     "zh": "宜婷能想像健康延伸到校門之外。"
+    },
+    {
+     "en": "They would believe the doctor when she showed data, and doubt rumors.",
+     "zh": "醫師出示資料時他們相信她，並懷疑謠言。"
+    },
+    {
+     "en": "Some students hate being sick, but wore masks for their grandparents.",
+     "zh": "有些學生討厭生病，但為了祖父母戴口罩。"
+    },
+    {
+     "en": "The nurse cleaned the cut; he was polite when he thanked her.",
+     "zh": "護士清潔傷口；他感謝她時很有禮貌。"
+    },
+    {
+     "en": "A careless student shared a cup again and felt sorry afterward.",
+     "zh": "一位粗心的學生又共用了杯子，事後感到抱歉。"
+    },
+    {
+     "en": "They would not punish students for being sick; they would teach safer habits.",
+     "zh": "他們不會因生病處罰學生；他們會教更安全的習慣。"
+    },
+    {
+     "en": "Ms. Wu checked each reminder word by word before lunch; her clear reminder worked better than anger or shame.",
+     "zh": "吳老師在午餐前逐字檢查每則提醒；她清楚的提醒比憤怒或羞恥更有效。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Each choice at lunch could protect someone at home later.",
+     "zh": "午餐時的每個抉擇，之後都能保護家裡的某個人。"
+    },
+    {
+     "en": "The health day was first planned for early April, but that week still had five new cases of thirty-two—not below the doctor's threshold—so it waited. It was held during a real festival in late April, only after weekly new-case counts fell to four, then three, of thirty-two and absences returned to normal; students wrote a play about daily habits, and recovering students stayed home.",
+     "zh": "健康日原定四月初舉行，但該週仍有三十二人中的五例新病例——未低於醫師的門檻——所以延後。直到每週新病例數先降到三十二人中的四例、再降到三例，缺席也恢復正常，才在四月下旬一個真正的節日期間舉行；學生寫了一齣關於日常習慣的戲，康復中的學生留在家裡。"
+    },
+    {
+     "en": "Each character showed a habit: a greedy boy, a lazy girl skipping breakfast, a rude man coughing uncovered—each changed by the ending.",
+     "zh": "每個角色呈現一種習慣：貪吃的男孩、懶惰不吃早餐的女孩、粗魯咳嗽不遮掩的男人——每個人到結尾都改變了。"
+    },
+    {
+     "en": "A friendly nurse, a funny doctor, and a kind teacher helped them.",
+     "zh": "一位友善的護理師、一位有趣的醫師和一位親切的老師幫助他們。"
+    },
+    {
+     "en": "A shy student played the germ; a smart narrator explained how soap can break some viruses' coats and wash germs away, without claiming to know this pathogen.",
+     "zh": "一位害羞的學生演病菌；一位聰明的旁白說明肥皂如何破壞某些病毒的外層並洗掉病菌，但不宣稱知道這次的病原。"
+    },
+    {
+     "en": "A wise grandmother in the play reminded everyone to rest.",
+     "zh": "戲中一位明智的祖母提醒大家休息。"
+    },
+    {
+     "en": "A curious child asked why soap needed twenty whole seconds.",
+     "zh": "一個好奇的孩子問為什麼肥皂需要整整二十秒。"
+    },
+    {
+     "en": "A serious illness at the end showed a character resting at home, seeing a doctor, and returning after a fever-free day.",
+     "zh": "結尾一場嚴重的疾病呈現角色在家休息、看醫師，並在退燒一天後回來。"
+    },
+    {
+     "en": "Their usual jokes returned, and their habits really had changed after the laughter.",
+     "zh": "他們通常的玩笑回來了，笑聲之後，他們的習慣也真的改變了。"
+    },
+    {
+     "en": "A visitor, an adult, sat on a bench and watched rehearsal quietly.",
+     "zh": "一位訪客——一位成人——坐在長椅上，安靜地看排練。"
+    },
+    {
+     "en": "She was the female doctor who had visited their class earlier.",
+     "zh": "她是先前拜訪他們班的那位女醫生。"
+    },
+    {
+     "en": "Her opinion mattered: the play taught without scaring small children.",
+     "zh": "她的意見很重要：這齣戲在不嚇到小孩子的情況下教學。"
+    },
+    {
+     "en": "On the eve of the late-April health day they would hang posters beside the school gate.",
+     "zh": "在四月下旬健康日前夕，他們會在校門旁掛海報。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A girl, the host, practiced her lines; a handsome man tuned the microphone.",
+     "zh": "一位女孩主持人練習台詞；一位英俊的男人調整麥克風。"
+    },
+    {
+     "en": "The host welcomed families as they began to gather outdoors, spaced apart, and explained the topic; recovering students stayed home and were not in that week's new-case count.",
+     "zh": "主持人歡迎在戶外保持距離聚集的家人，並說明主題；康復中的學生留在家裡，不列入該週新病例數。"
+    },
+    {
+     "en": "The plan for the project included handwashing with a twenty-second timer and a recycling game.",
+     "zh": "這個專案的計畫包括用二十秒計時器洗手和回收遊戲。"
+    },
+    {
+     "en": "At a soup table, students opened a can of beans, rinsed the empty can, and collected more empty cans by the dozen; the first twelve filled a box.",
+     "zh": "在湯品攤位，學生打開一罐豆子，洗淨空罐，並一打一打收集更多空罐；前十二個裝滿一箱。"
+    },
+    {
+     "en": "A neighbor, an elder, brought her grandson to learn the handwashing song.",
+     "zh": "一位鄰居——一位長輩——帶孫子來學洗手歌。"
+    },
+    {
+     "en": "A baby sitter from next door watched twins so their parents could join.",
+     "zh": "隔壁的保母照顧雙胞胎，讓他們的父母能參加。"
+    },
+    {
+     "en": "Yi-Ting's sister helped Grandmother to a seat where she could rest.",
+     "zh": "宜婷的姊姊扶祖母到能休息的座位。"
+    },
+    {
+     "en": "Families sealed health promises in a paper envelope to check next month.",
+     "zh": "家人把健康承諾封進紙信封，下個月檢查。"
+    },
+    {
+     "en": "A generous shop owner donated soap; an excited crowd, spaced outdoors, clapped.",
+     "zh": "一位慷慨的店主捐贈肥皂；戶外保持距離的興奮人群鼓掌。"
+    },
+    {
+     "en": "After a shower at home for comfort, not disinfection, Bo-Han felt happy and surprised by how much habits mattered.",
+     "zh": "在家洗澡是為了舒服，不是消毒；之後柏翰感到快樂，也驚訝習慣有多重要。"
+    },
+    {
+     "en": "On a poster made before the exams, one student had written, “To cheat is a horrible thing,” yet fear had tempted him.",
+     "zh": "在一張考試前做的海報上，一位學生寫道：「作弊是可怕的事」，但恐懼曾誘惑他。"
+    },
+    {
+     "en": "Yi-Ting thought that honesty mattered more than a perfect score: cheating would break honesty and faith.",
+     "zh": "怡婷認為誠實比滿分更重要：作弊會破壞誠實和信任。"
+    },
+    {
+     "en": "They would tell the truth and trust their teacher's review plan more than panic.",
+     "zh": "他們會說實話，並信任老師的複習計畫勝過恐慌。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "A patient teacher let them decide a fair review schedule.",
+     "zh": "一位有耐心的老師讓他們決定公平的複習時間表。"
+    },
+    {
+     "en": "Nobody would knock on doors at midnight begging for answers.",
+     "zh": "沒有人會在午夜敲門求答案。"
+    },
+    {
+     "en": "They made a promise to say when stress became too much.",
+     "zh": "他們承諾，當壓力太大時會說出來。"
+    },
+    {
+     "en": "Adults would understand feelings if students named them early.",
+     "zh": "如果學生及早說出感受，大人會理解。"
+    },
+    {
+     "en": "They regretted silent weeks when nobody asked for help.",
+     "zh": "他們後悔那些沒人求助的沉默週。"
+    },
+    {
+     "en": "They planned to camp near a river in May, only if weekly new-case counts stayed below five of thirty-two, and breathe deeply then.",
+     "zh": "他們計畫五月在河邊露營，前提是每週新病例數維持低於三十二人中的五例，到時深呼吸。"
+    },
+    {
+     "en": "They were busy, but a rope for jumping replaced phones for ten minutes.",
+     "zh": "他們很忙，但一條用來跳的繩子取代手機十分鐘。"
+    },
+    {
+     "en": "Masks waited in a drawer; one had a hole and was thrown away.",
+     "zh": "口罩放在抽屜裡；一個有破洞，被丟掉了。"
+    },
+    {
+     "en": "By then, part of the class still wore masks and some students were still recovering at home—separate from the weekly new-case count, and not yet all well.",
+     "zh": "到那時，班上一部分人仍戴口罩，一些學生仍在家康復——與每週新病例數分開計算，也還沒有全部痊癒。"
+    },
+    {
+     "en": "Students were tired but less afraid, and those still recovering were not forgotten.",
+     "zh": "學生疲倦但較不害怕，仍在康復的人也沒有被遺忘。"
+    },
+    {
+     "en": "Being independent meant noticing symptoms early and asking for help, which protected the whole class.",
+     "zh": "獨立表示提早注意到症狀並尋求幫助，而這保護了全班。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The true story was habits working together; no single habit, and not cups alone, could take the credit for a fall that might also have come on its own.",
+     "zh": "真正的故事是習慣一起發揮作用；沒有單一習慣，也不是只靠杯子，能獨占功勞，因為下降也可能自行發生。"
+    },
+    {
+     "en": "They stood against sharing cups and crowding around sick students, and said to stay home when ill.",
+     "zh": "他們反對共用杯子和圍在生病學生身邊，並說生病時留在家裡。"
+    },
+    {
+     "en": "The doctor checked weekly new-case counts for a month; results would satisfy her only if two counts in a row stayed below five of thirty-two and absences returned to usual—which is why the festival waited until late April. In the five reported weeks—eight, five, five, four, and three new cases—at least twenty-five of thirty-two students, about seventy-eight percent, had met the definition at some point.",
+     "zh": "醫師檢查一個月的每週新病例數；只有連續兩次低於三十二人中的五例、缺席恢復正常，結果才會讓她滿意——這就是節慶等到四月下旬的原因。在五個有報告的週次中——新病例八、五、五、四、三例——三十二位學生中至少二十五位、約百分之七十八，曾在某個時候符合定義。"
+    },
+    {
+     "en": "Anything could change, so they kept soap, sleep, and honesty ready.",
+     "zh": "任何事情都可能改變，所以他們準備好肥皂、睡眠和誠實。"
+    },
+    {
+     "en": "A student absent in March returned to a complete set of notes.",
+     "zh": "一位三月缺席的學生回來，拿到完整筆記。"
+    },
+    {
+     "en": "No student had to be alone at home without help, or hide any symptoms.",
+     "zh": "沒有學生必須獨自在家無人幫助，或隱藏任何症狀。"
+    },
+    {
+     "en": "They would not miss the chance to rest; early symptoms were a signal to ask for help.",
+     "zh": "他們不會錯過休息機會；早期症狀是求助訊號。"
+    },
+    {
+     "en": "Small habits could change daily life.",
+     "zh": "小習慣能改變日常生活。"
+    },
+    {
+     "en": "Nothing they learned required costly equipment.",
+     "zh": "他們學到的都不需要昂貴設備。"
+    },
+    {
+     "en": "At the gate Yi-Ting waved and called, “Goodbye!” and Bo-Han smiled back.",
+     "zh": "在校門口，怡婷揮手喊道：「再見！」柏翰也微笑回應。"
+    },
+    {
+     "en": "Health is not only luck or effort; thoughtful choices can lower risk, though not remove it, and nobody should be blamed for being sick.",
+     "zh": "健康不只是運氣或努力；用心的抉擇能降低風險，雖然不能完全消除，而且沒有人該因生病被責備。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 1,
+   "form": "March",
+   "word": "March",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "三月",
+   "example_en": "They're expecting a baby in March.",
+   "example_zh": "他們預計三月份會有一個嬰兒。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 4,
+   "form": "dizzy",
+   "word": "dizzy",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "暈眩的",
+   "example_en": "She felt dizzy and had to sit down.",
+   "example_zh": "她感到頭暈，不得不坐下來。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 19,
+   "form": "on",
+   "word": "on",
+   "pos": "prep.",
+   "unit_id": "U59",
+   "gloss_zh": "在…上面",
+   "example_en": "The book is on the table.",
+   "example_zh": "這本書在桌子上。",
+   "n": 20
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 12,
+   "form": "because",
+   "word": "because",
+   "pos": "conj.",
+   "unit_id": "U56",
+   "gloss_zh": "因為",
+   "example_en": "He left because he was tired.",
+   "example_zh": "他離開是因為他累了。",
+   "n": 5
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 1,
+   "form": "stomachache",
+   "word": "stomachache",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "胃痛",
+   "example_en": "He had a stomachache after eating too much cake.",
+   "example_zh": "他吃了太多蛋糕後胃痛。",
+   "n": 30
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 4,
+   "form": "painful",
+   "word": "painful",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "痛苦的",
+   "example_en": "The injury was so painful he couldn't walk.",
+   "example_zh": "傷痛如此之重，他無法行走。",
+   "n": 24
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "guy",
+   "word": "guy",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "傢伙；人（口語）",
+   "example_en": "He's a nice guy once you get to know him.",
+   "example_zh": "一旦你了解他，他是一個很好的人。",
+   "n": 14
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 4,
+   "form": "doctor",
+   "word": "doctor",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "醫生",
+   "example_en": "She's a kind doctor.",
+   "example_zh": "她是一位和善的醫生。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 11,
+   "form": "blank",
+   "word": "blank",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "空白的",
+   "example_en": "She stared at the blank page.",
+   "example_zh": "她盯著空白的頁面看。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 0,
+   "form": "My",
+   "word": "my",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "我的",
+   "example_en": "My car is parked outside.",
+   "example_zh": "我的車停在外面。",
+   "n": 25
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 17,
+   "form": "it",
+   "word": "it",
+   "pos": "pron.",
+   "unit_id": "U60",
+   "gloss_zh": "它（牠）",
+   "example_en": "It is raining outside.",
+   "example_zh": "外面正在下雨。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 19,
+   "form": "said",
+   "word": "say",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "說；講",
+   "example_en": "She didn't know what to say in response.",
+   "example_zh": "她不知道如何回答。",
+   "n": 25
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 3,
+   "form": "tests",
+   "word": "test",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "測試；小考",
+   "example_en": "She's worried about the upcoming test.",
+   "example_zh": "她擔心即將來臨的測驗。",
+   "n": 31
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 4,
+   "form": "were",
+   "word": "were",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "是",
+   "example_en": "They were at the park yesterday.",
+   "example_zh": "他們昨天在公園。",
+   "n": 34
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 31,
+   "form": "negative",
+   "word": "negative",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "否定的；負面的",
+   "example_en": "The test results came back negative.",
+   "example_zh": "測試結果是陰性的。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 19,
+   "form": "medicine",
+   "word": "medicine",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "藥物",
+   "example_en": "Take this medicine three times a day.",
+   "example_zh": "每天服用這種藥物三次。",
+   "n": 20
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 27,
+   "form": "Wash",
+   "word": "wash",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "洗",
+   "example_en": "Can you wash the dishes, please?",
+   "example_zh": "你能洗一下碗碟嗎？",
+   "n": 35
+  },
+  {
+   "para": 6,
+   "sent": 9,
+   "token_index": 2,
+   "form": "shower",
+   "word": "shower",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "陣雨；淋浴",
+   "example_en": "She took a quick shower before work.",
+   "example_zh": "她上班前快速沖了個淋浴。",
+   "n": 28
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 4,
+   "form": "toothbrush",
+   "word": "toothbrush",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "牙刷",
+   "example_en": "She brushed her teeth with a toothbrush.",
+   "example_zh": "她用牙刷刷牙。",
+   "n": 32
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 2,
+   "form": "bath",
+   "word": "bath",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "沐浴",
+   "example_en": "She took a relaxing bath after work.",
+   "example_zh": "她下班後泡了一個放鬆的澡。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 3,
+   "form": "helped",
+   "word": "help",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "幫助",
+   "example_en": "Can you help me move this table?",
+   "example_zh": "你能幫我搬這張桌子嗎？",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 8,
+   "token_index": 2,
+   "form": "sorry",
+   "word": "sorry",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "抱歉的",
+   "example_en": "He felt sorry for his mistake.",
+   "example_zh": "他為自己的錯誤感到抱歉。",
+   "n": 29
+  },
+  {
+   "para": 0,
+   "sent": 9,
+   "token_index": 3,
+   "form": "another",
+   "word": "another",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "另一個",
+   "example_en": "He needs another chance.",
+   "example_zh": "他需要另一次機會。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 10,
+   "token_index": 1,
+   "form": "all",
+   "word": "all",
+   "pos": "n./adj.",
+   "unit_id": "U56",
+   "gloss_zh": "全部（的）",
+   "example_en": "All the students participated in the activity.",
+   "example_zh": "所有學生都參加了這個活動。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 8,
+   "form": "gather",
+   "word": "gather",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "聚集",
+   "example_en": "Let's gather all the necessary materials.",
+   "example_zh": "讓我們收集所有必要的材料。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 12,
+   "token_index": 2,
+   "form": "arrange",
+   "word": "arrange",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "安排；整理",
+   "example_en": "She arranged the flowers beautifully.",
+   "example_zh": "她把花安排得很美。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 3,
+   "form": "upload",
+   "word": "upload",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "上傳",
+   "example_en": "Can you upload these files to the server?",
+   "example_zh": "你能把這些文件上傳到伺服器嗎？",
+   "n": 34
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "information",
+   "word": "information",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "資訊",
+   "example_en": "He's searching for information.",
+   "example_zh": "他正在尋找資訊。",
+   "n": 17
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 1,
+   "form": "cause",
+   "word": "cause",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "原因",
+   "example_en": "Pollution is a major cause of climate change.",
+   "example_zh": "汙染是氣候變化的主要原因。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 9,
+   "form": "method",
+   "word": "method",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "方法",
+   "example_en": "She uses a unique method.",
+   "example_zh": "她使用了一種獨特的方法。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 11,
+   "token_index": 13,
+   "form": "check",
+   "word": "check",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "檢查",
+   "example_en": "Please check the spelling of your essay.",
+   "example_zh": "請檢查你文章的拼字。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 9,
+   "form": "notice",
+   "word": "notice",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "注意到；告知",
+   "example_en": "Did you notice anything strange?",
+   "example_zh": "你有沒有注意到任何奇怪的地方？",
+   "n": 22
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 1,
+   "form": "famous",
+   "word": "famous",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "著名的",
+   "example_en": "She is a famous actress.",
+   "example_zh": "她是一位著名的女演員。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 5,
+   "form": "hospital",
+   "word": "hospital",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "醫院",
+   "example_en": "He's in the hospital recovering from surgery.",
+   "example_zh": "他在醫院復原手術。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 10,
+   "form": "Wednesday",
+   "word": "Wednesday",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "星期三",
+   "example_en": "They usually go grocery shopping on Wednesdays.",
+   "example_zh": "他們通常星期三去購物。",
+   "n": 34
+  },
+  {
+   "para": 1,
+   "sent": 7,
+   "token_index": 3,
+   "form": "treat",
+   "word": "treat",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "治療；對待；看待",
+   "example_en": "The doctor treated her cold with medicine.",
+   "example_zh": "醫生用藥治療她的感冒。",
+   "n": 33
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "token_index": 4,
+   "form": "patient",
+   "word": "patient",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "病人",
+   "example_en": "The doctor saw several patients in the morning.",
+   "example_zh": "醫生在早上看了幾位病人。",
+   "n": 26
+  },
+  {
+   "para": 1,
+   "sent": 9,
+   "token_index": 6,
+   "form": "November",
+   "word": "November",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "十一月",
+   "example_en": "They're planning a trip for November.",
+   "example_zh": "他們正計畫十一月份去旅行。",
+   "n": 22
+  },
+  {
+   "para": 1,
+   "sent": 11,
+   "token_index": 9,
+   "form": "operation",
+   "word": "operation",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "手術；操作",
+   "example_en": "He had to undergo a delicate operation on his heart.",
+   "example_zh": "他必須接受對心臟進行的一次精密手術。",
+   "n": 23
+  },
+  {
+   "para": 1,
+   "sent": 11,
+   "token_index": 24,
+   "form": "cancers",
+   "word": "cancer",
+   "pos": "n.",
+   "unit_id": "U56",
+   "gloss_zh": "癌症",
+   "example_en": "She's undergoing treatment for breast cancer.",
+   "example_zh": "她正在接受乳癌治療。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 11,
+   "token_index": 27,
+   "form": "elders",
+   "word": "elder",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "長輩",
+   "example_en": "The village elder is respected by all.",
+   "example_zh": "村裡的長者受到大家的尊敬。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 1,
+   "form": "poor",
+   "word": "poor",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "貧困的",
+   "example_en": "They lived in a poor neighborhood.",
+   "example_zh": "他們住在一個貧窮的社區。",
+   "n": 27
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 5,
+   "form": "free",
+   "word": "free",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "自由的；免費的",
+   "example_en": "Admission is free for children under five.",
+   "example_zh": "五歲以下兒童免費入場。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 1,
+   "form": "should",
+   "word": "should",
+   "pos": "Aux.",
+   "unit_id": "U58",
+   "gloss_zh": "應該",
+   "example_en": "You should listen to your parents.",
+   "example_zh": "你應該聽你的父母的話。",
+   "n": 29
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 13,
+   "form": "pass",
+   "word": "pass",
+   "pos": "v.",
+   "unit_id": "U56",
+   "gloss_zh": "通過",
+   "example_en": "We pass a park on our way to school.",
+   "example_zh": "我們上學途中會經過一座公園。",
+   "n": 25
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 1,
+   "form": "correct",
+   "word": "correct",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "正確的",
+   "example_en": "His answer was correct.",
+   "example_zh": "他的答案是正確的。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 3,
+   "form": "handles",
+   "word": "handle",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "把手",
+   "example_en": "He grabbed the handle and pulled the door open.",
+   "example_zh": "他抓住把手，把門拉開了。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 6,
+   "form": "nervous",
+   "word": "nervous",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "緊張的",
+   "example_en": "She was nervous before her presentation.",
+   "example_zh": "她在演講前感到緊張。",
+   "n": 18
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 7,
+   "form": "feelings",
+   "word": "feeling",
+   "pos": "n.",
+   "unit_id": "U59",
+   "gloss_zh": "感覺；感受",
+   "example_en": "She couldn't shake the feeling of unease.",
+   "example_zh": "她無法擺脫不安的感覺。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 11,
+   "form": "sleepy",
+   "word": "sleepy",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "想睡的",
+   "example_en": "She felt sleepy after staying up all night studying.",
+   "example_zh": "她整晚熬夜讀書後感到昏昏欲睡。",
+   "n": 29
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 2,
+   "form": "afraid",
+   "word": "afraid",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "害怕的",
+   "example_en": "He is afraid of spiders.",
+   "example_zh": "他害怕蜘蛛。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 6,
+   "form": "angry",
+   "word": "angry",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "生氣的",
+   "example_en": "He was angry at the unfair treatment.",
+   "example_zh": "他對不公平對待感到生氣。",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 6,
+   "form": "empty",
+   "word": "empty",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "空白的；空洞的",
+   "example_en": "The room was empty when they arrived.",
+   "example_zh": "當他們到達時房間是空的。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 9,
+   "form": "lonely",
+   "word": "lonely",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "寂寞的",
+   "example_en": "She felt lonely in the big city.",
+   "example_zh": "她在大城市裡感到孤單。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 8,
+   "token_index": 11,
+   "form": "sad",
+   "word": "sad",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "悲傷的",
+   "example_en": "She felt sad after hearing the news.",
+   "example_zh": "她聽到這個消息後感到悲傷。",
+   "n": 27
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 4,
+   "form": "jealous",
+   "word": "jealous",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "嫉妒的",
+   "example_en": "He felt jealous of his friend's success.",
+   "example_zh": "他因為朋友的成功而感到嫉妒。",
+   "n": 18
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 10,
+   "form": "stupid",
+   "word": "stupid",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "愚笨的",
+   "example_en": "It was stupid of him to jump into the water without checking.",
+   "example_zh": "他沒有檢查就跳進水裡是愚蠢的。",
+   "n": 30
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 3,
+   "form": "secret",
+   "word": "secret",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "秘密",
+   "example_en": "She revealed her deepest secret to her best friend.",
+   "example_zh": "她向她最好的朋友透露了她最深的秘密。",
+   "n": 28
+  },
+  {
+   "para": 2,
+   "sent": 11,
+   "token_index": 1,
+   "form": "friendship",
+   "word": "friendship",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "友誼",
+   "example_en": "They have a strong friendship.",
+   "example_zh": "他們有一個堅固的友誼。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 11,
+   "token_index": 4,
+   "form": "honesty",
+   "word": "honesty",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "誠實",
+   "example_en": "Honesty is the best policy.",
+   "example_zh": "誠實是最好的策略。",
+   "n": 19
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 11,
+   "form": "fault",
+   "word": "fault",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "過錯",
+   "example_en": "It's not your fault; accidents happen.",
+   "example_zh": "這不是你的錯，意外情況總會發生。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 1,
+   "form": "reason",
+   "word": "reason",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "原因",
+   "example_en": "What's the reason for your absence?",
+   "example_zh": "你缺席的原因是什麼？",
+   "n": 25
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 3,
+   "form": "sincere",
+   "word": "sincere",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "真誠的",
+   "example_en": "Her sincere apology was accepted by everyone.",
+   "example_zh": "她真誠的道歉被所有人接受了。",
+   "n": 29
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 7,
+   "form": "glad",
+   "word": "glad",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "高興的",
+   "example_en": "They were glad to see each other again.",
+   "example_zh": "他們很高興再次見面。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 9,
+   "form": "proud",
+   "word": "proud",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "驕傲的",
+   "example_en": "She was proud of her son's achievements.",
+   "example_zh": "她為兒子的成就感到自豪。",
+   "n": 24
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 3,
+   "form": "brave",
+   "word": "brave",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "勇敢的",
+   "example_en": "The soldier showed brave determination in battle.",
+   "example_zh": "這名士兵在戰鬥中展現了勇敢的決心。",
+   "n": 4
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 1,
+   "form": "rested",
+   "word": "rest",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "休息",
+   "example_en": "I need to rest for a while.",
+   "example_zh": "我需要休息一下。",
+   "n": 27
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 5,
+   "form": "reviewed",
+   "word": "review",
+   "pos": "v./n.",
+   "unit_id": "U58",
+   "gloss_zh": "複習",
+   "example_en": "She spent the weekend reviewing for the test.",
+   "example_zh": "她花了週末時間複習考試。",
+   "n": 25
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 2,
+   "form": "spend",
+   "word": "spend",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "花（錢、時間）",
+   "example_en": "He spends a lot of money on gadgets.",
+   "example_zh": "他在小東西上花了很多錢。",
+   "n": 30
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 1,
+   "form": "campus",
+   "word": "campus",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "校園",
+   "example_en": "The campus is quiet on weekends.",
+   "example_zh": "週末校園很安靜。",
+   "n": 4
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 6,
+   "form": "dance",
+   "word": "dance",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "跳舞",
+   "example_en": "They danced together at the party.",
+   "example_zh": "他們在派對上一起跳舞。",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "token_index": 8,
+   "form": "jazz",
+   "word": "jazz",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "爵士樂",
+   "example_en": "They enjoy listening to jazz music.",
+   "example_zh": "他們喜歡聽爵士樂。",
+   "n": 19
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 3,
+   "form": "guitar",
+   "word": "guitar",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "吉他",
+   "example_en": "She loves to play the guitar.",
+   "example_zh": "她喜歡彈吉他。",
+   "n": 15
+  },
+  {
+   "para": 3,
+   "sent": 8,
+   "token_index": 9,
+   "form": "piano",
+   "word": "piano",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "鋼琴",
+   "example_en": "He plays the piano beautifully.",
+   "example_zh": "他彈鋼琴彈得很好。",
+   "n": 24
+  },
+  {
+   "para": 3,
+   "sent": 9,
+   "token_index": 3,
+   "form": "control",
+   "word": "control",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "控制",
+   "example_en": "It's important to control your emotions.",
+   "example_zh": "控制情緒是很重要的。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 10,
+   "token_index": 3,
+   "form": "upon",
+   "word": "upon",
+   "pos": "prep.",
+   "unit_id": "U57",
+   "gloss_zh": "在…之上",
+   "example_en": "The knight rode upon his horse.",
+   "example_zh": "騎士騎在他的馬上。",
+   "n": 33
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "promised",
+   "word": "promise",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "承諾",
+   "example_en": "He promised to come to my birthday party.",
+   "example_zh": "他答應來參加我的生日派對。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 3,
+   "form": "sleep",
+   "word": "sleep",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "睡",
+   "example_en": "She couldn't sleep because of the noise.",
+   "example_zh": "她因為噪音無法入睡。",
+   "n": 28
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "diligent",
+   "word": "diligent",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "勤勉的",
+   "example_en": "She was praised for her diligent work ethic.",
+   "example_zh": "她因勤勉的工作態度而受到表揚。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 1,
+   "form": "latest",
+   "word": "latest",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "最新的",
+   "example_en": "Have you heard the latest news?",
+   "example_zh": "你聽到最新消息了嗎？",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 3,
+   "form": "China",
+   "word": "China",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "中國",
+   "example_en": "He's traveling to China next month.",
+   "example_zh": "他下個月將前往中國旅行。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 1,
+   "form": "difference",
+   "word": "difference",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "差別",
+   "example_en": "What's the difference between these two products?",
+   "example_zh": "這兩種產品之間有什麼區別？",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "imagine",
+   "word": "imagine",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "想像",
+   "example_en": "Can you imagine living on another planet?",
+   "example_zh": "你能想像在另一個星球上生活嗎？",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 5,
+   "form": "beyond",
+   "word": "beyond",
+   "pos": "prep.",
+   "unit_id": "U57",
+   "gloss_zh": "越過",
+   "example_en": "Their knowledge goes beyond what is expected.",
+   "example_zh": "他們的知識超出了預期。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 2,
+   "form": "believe",
+   "word": "believe",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "相信",
+   "example_en": "I believe in you.",
+   "example_zh": "我相信你。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 10,
+   "form": "doubt",
+   "word": "doubt",
+   "pos": "v./n.",
+   "unit_id": "U58",
+   "gloss_zh": "懷疑",
+   "example_en": "I doubt his intentions.",
+   "example_zh": "我懷疑他的意圖。",
+   "n": 8
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 2,
+   "form": "hate",
+   "word": "hate",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "仇恨；憎恨",
+   "example_en": "She hated doing the dishes.",
+   "example_zh": "她討厭洗碗。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 8,
+   "token_index": 7,
+   "form": "polite",
+   "word": "polite",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "有禮貌的",
+   "example_en": "He's always polite and respectful to everyone.",
+   "example_zh": "他對每個人都禮貌而尊重。",
+   "n": 21
+  },
+  {
+   "para": 4,
+   "sent": 9,
+   "token_index": 1,
+   "form": "careless",
+   "word": "careless",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "粗心的",
+   "example_en": "He made a careless mistake on the test.",
+   "example_zh": "他在測驗中犯了一個粗心的錯誤。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 10,
+   "token_index": 3,
+   "form": "punish",
+   "word": "punish",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "處罰",
+   "example_en": "He was punished for breaking the rules.",
+   "example_zh": "他因為違反規則而受到懲罰。",
+   "n": 23
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 1,
+   "form": "choice",
+   "word": "choice",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "抉擇",
+   "example_en": "You have a choice to make.",
+   "example_zh": "你需要做出選擇。",
+   "n": 6
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 31,
+   "form": "festival",
+   "word": "festival",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "節日",
+   "example_en": "They celebrate the festival with fireworks.",
+   "example_zh": "他們用煙火來慶祝這個節日。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 1,
+   "form": "character",
+   "word": "character",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "角色；性格",
+   "example_en": "The novel has many interesting characters.",
+   "example_zh": "這部小說有許多有趣的人物。",
+   "n": 5
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 6,
+   "form": "greedy",
+   "word": "greedy",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "貪婪的",
+   "example_en": "The greedy businessman only cared about money.",
+   "example_zh": "這個貪婪的商人只關心錢。",
+   "n": 14
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 9,
+   "form": "lazy",
+   "word": "lazy",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "懶惰的",
+   "example_en": "He's too lazy to do his homework.",
+   "example_zh": "他太懶了，不想做作業。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 14,
+   "form": "rude",
+   "word": "rude",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "無禮的",
+   "example_en": "His rude behavior offended everyone at the party.",
+   "example_zh": "他粗魯的行為冒犯了派對上的所有人。",
+   "n": 24
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 1,
+   "form": "friendly",
+   "word": "friendly",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "親切的",
+   "example_en": "She's very friendly and easy to talk to.",
+   "example_zh": "她非常友善，很容易交談。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 4,
+   "form": "funny",
+   "word": "funny",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "滑稽的",
+   "example_en": "His jokes always make everyone laugh; he's very funny.",
+   "example_zh": "他的笑話總是讓每個人笑，他很有趣。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 8,
+   "form": "kind",
+   "word": "kind",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "親切的；友善的",
+   "example_en": "He's always been kind to animals.",
+   "example_zh": "他一直對動物很友善。",
+   "n": 15
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 1,
+   "form": "shy",
+   "word": "shy",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "害羞的",
+   "example_en": "He's too shy to speak up in class.",
+   "example_zh": "他太害羞了，不敢在課堂上發言。",
+   "n": 27
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 7,
+   "form": "smart",
+   "word": "smart",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "聰明的",
+   "example_en": "She's a smart student who always gets top grades.",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
+   "n": 30
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 1,
+   "form": "wise",
+   "word": "wise",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "有智慧的",
+   "example_en": "He's a wise old man with a lot of life experience.",
+   "example_zh": "他是一個聰明的老人，擁有豐富的人生經驗。",
+   "n": 34
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "token_index": 1,
+   "form": "curious",
+   "word": "curious",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "好奇的",
+   "example_en": "Children are naturally curious about the world around them.",
+   "example_zh": "孩子們對周圍的世界自然而然地充滿了好奇。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "token_index": 1,
+   "form": "serious",
+   "word": "serious",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "嚴重的",
+   "example_en": "She had a serious expression on her face.",
+   "example_zh": "她的表情很嚴肅。",
+   "n": 26
+  },
+  {
+   "para": 5,
+   "sent": 8,
+   "token_index": 1,
+   "form": "usual",
+   "word": "usual",
+   "pos": "adj.",
+   "unit_id": "U59",
+   "gloss_zh": "通常的",
+   "example_en": "He arrived at his usual time.",
+   "example_zh": "他按照他通常的時間到達。",
+   "n": 33
+  },
+  {
+   "para": 5,
+   "sent": 9,
+   "token_index": 3,
+   "form": "adult",
+   "word": "adult",
+   "pos": "n.",
+   "unit_id": "U59",
+   "gloss_zh": "成人",
+   "example_en": "The movie is only suitable for adults.",
+   "example_zh": "這部電影只適合成人觀看。",
+   "n": 1
+  },
+  {
+   "para": 5,
+   "sent": 9,
+   "token_index": 7,
+   "form": "bench",
+   "word": "bench",
+   "pos": "n.",
+   "unit_id": "U59",
+   "gloss_zh": "長椅",
+   "example_en": "They sat on the bench in the park.",
+   "example_zh": "他們坐在公園的長椅上。",
+   "n": 2
+  },
+  {
+   "para": 5,
+   "sent": 10,
+   "token_index": 3,
+   "form": "female",
+   "word": "female",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "女性的",
+   "example_en": "The female character is very brave.",
+   "example_zh": "這個女性角色非常勇敢。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 11,
+   "token_index": 1,
+   "form": "opinion",
+   "word": "opinion",
+   "pos": "n.",
+   "unit_id": "U57",
+   "gloss_zh": "意見",
+   "example_en": "Everyone has a right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "n": 22
+  },
+  {
+   "para": 5,
+   "sent": 12,
+   "token_index": 2,
+   "form": "eve",
+   "word": "eve",
+   "pos": "n.",
+   "unit_id": "U59",
+   "gloss_zh": "前夕",
+   "example_en": "They have a party on Christmas Eve.",
+   "example_zh": "他們在聖誕前夕舉辦派對。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 12,
+   "token_index": 10,
+   "form": "hang",
+   "word": "hang",
+   "pos": "v.",
+   "unit_id": "U60",
+   "gloss_zh": "把…掛起",
+   "example_en": "Hang your coat on the hook, please.",
+   "example_zh": "請把你的外套掛在掛鉤上。",
+   "n": 18
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 1,
+   "form": "girl",
+   "word": "girl",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "女孩",
+   "example_en": "The little girl is playing in the park.",
+   "example_zh": "小女孩正在公園裡玩耍。",
+   "n": 14
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 3,
+   "form": "host",
+   "word": "host",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "主人；主持人",
+   "example_en": "The host served delicious food to the guests.",
+   "example_zh": "主人為客人提供了美味的食物。",
+   "n": 20
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 9,
+   "form": "man",
+   "word": "man",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "男人",
+   "example_en": "He is a hardworking man who provides for his family.",
+   "example_zh": "他是一個辛勤工作的男人，為他的家人提供生活。",
+   "n": 23
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 15,
+   "form": "topic",
+   "word": "topic",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "主題",
+   "example_en": "The teacher introduced a new topic in class.",
+   "example_zh": "老師在課堂上介紹了一個新話題。",
+   "n": 32
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 4,
+   "form": "project",
+   "word": "project",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "專案；企劃案",
+   "example_en": "We're working on a new project.",
+   "example_zh": "我們正在進行一個新專案。",
+   "n": 28
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 1,
+   "form": "plan",
+   "word": "plan",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "計畫；方案",
+   "example_en": "Let's discuss the plan.",
+   "example_zh": "讓我們討論一下這個計畫。",
+   "n": 27
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 21,
+   "form": "dozen",
+   "word": "dozen",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "一打；十二個",
+   "example_en": "He bought a dozen eggs.",
+   "example_zh": "他買了一打蛋。",
+   "n": 9
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 7,
+   "form": "can",
+   "word": "can",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "罐頭；桶子",
+   "example_en": "He put the empty can in the recycling bin.",
+   "example_zh": "他把空罐子放進了回收箱。",
+   "n": 6
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 1,
+   "form": "neighbor",
+   "word": "neighbor",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "鄰居",
+   "example_en": "Our neighbors are having a barbecue.",
+   "example_zh": "我們的鄰居正在舉行烤肉。",
+   "n": 26
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 6,
+   "form": "grandson",
+   "word": "grandson",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "（外）孫子",
+   "example_en": "Her grandson gave her a handmade card.",
+   "example_zh": "她的孫子送給她一張手工製作的卡片。",
+   "n": 16
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 1,
+   "form": "baby sitter",
+   "word": "baby sitter",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "保母",
+   "example_en": "She hired a baby sitter.",
+   "example_zh": "她僱了一位保母。",
+   "n": 4
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 1,
+   "form": "sister",
+   "word": "sister",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "姊妹",
+   "example_en": "His sister is a talented musician.",
+   "example_zh": "他的妹妹是一位有才華的音樂家。",
+   "n": 29
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "token_index": 7,
+   "form": "envelope",
+   "word": "envelope",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "信封",
+   "example_en": "Please put the letter in the envelope.",
+   "example_zh": "請把信放在信封裡。",
+   "n": 11
+  },
+  {
+   "para": 6,
+   "sent": 8,
+   "token_index": 1,
+   "form": "generous",
+   "word": "generous",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "慷慨的",
+   "example_en": "She's always very generous with her time and money.",
+   "example_zh": "她總是非常慷慨地花自己的時間和金錢。",
+   "n": 12
+  },
+  {
+   "para": 6,
+   "sent": 8,
+   "token_index": 7,
+   "form": "excited",
+   "word": "excited",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "感到興奮的",
+   "example_en": "They were excited about the trip.",
+   "example_zh": "他們對這次旅行感到興奮。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 9,
+   "token_index": 11,
+   "form": "happy",
+   "word": "happy",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "快樂的",
+   "example_en": "She felt happy after receiving good news.",
+   "example_zh": "她收到好消息後感到開心。",
+   "n": 13
+  },
+  {
+   "para": 6,
+   "sent": 9,
+   "token_index": 13,
+   "form": "surprised",
+   "word": "surprised",
+   "pos": "adj.",
+   "unit_id": "U58",
+   "gloss_zh": "感到驚訝的",
+   "example_en": "They were surprised by the sudden storm.",
+   "example_zh": "他們對突然的風暴感到驚訝。",
+   "n": 31
+  },
+  {
+   "para": 6,
+   "sent": 10,
+   "token_index": 12,
+   "form": "cheat",
+   "word": "cheat",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "詐欺；作弊；欺騙",
+   "example_en": "It's not fair to cheat on exams.",
+   "example_zh": "考試作弊是不公平的。",
+   "n": 5
+  },
+  {
+   "para": 6,
+   "sent": 10,
+   "token_index": 15,
+   "form": "horrible",
+   "word": "horrible",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "可怕的",
+   "example_en": "The food at that restaurant was horrible.",
+   "example_zh": "那家餐廳的食物很可怕。",
+   "n": 16
+  },
+  {
+   "para": 6,
+   "sent": 11,
+   "token_index": 1,
+   "form": "thought",
+   "word": "think",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "認為",
+   "example_en": "What do you think about this idea?",
+   "example_zh": "你對這個想法有什麼想法？",
+   "n": 32
+  },
+  {
+   "para": 6,
+   "sent": 12,
+   "token_index": 2,
+   "form": "tell",
+   "word": "tell",
+   "pos": "v.",
+   "unit_id": "U60",
+   "gloss_zh": "告訴",
+   "example_en": "She couldn't tell if he was joking or serious.",
+   "example_zh": "她無法判斷他是在開玩笑還是認真的。",
+   "n": 31
+  },
+  {
+   "para": 6,
+   "sent": 12,
+   "token_index": 6,
+   "form": "trust",
+   "word": "trust",
+   "pos": "v.",
+   "unit_id": "U60",
+   "gloss_zh": "信任",
+   "example_en": "I trust you to keep this secret.",
+   "example_zh": "我相信你能保守這個秘密。",
+   "n": 33
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 1,
+   "form": "patient",
+   "word": "patient",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "有耐心的",
+   "example_en": "She was very patient with her students.",
+   "example_zh": "她對她的學生非常耐心。",
+   "n": 23
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 5,
+   "form": "decide",
+   "word": "decide",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "決定",
+   "example_en": "It's time to decide on a plan of action.",
+   "example_zh": "是時候決定採取行動計畫了。",
+   "n": 8
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 2,
+   "form": "knock",
+   "word": "knock",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "敲；擊；打",
+   "example_en": "Someone knocked on the door.",
+   "example_zh": "有人敲了門。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 2,
+   "form": "understand",
+   "word": "understand",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "理解",
+   "example_en": "She doesn't understand the assignment.",
+   "example_zh": "她不理解這個作業。",
+   "n": 32
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 1,
+   "form": "regretted",
+   "word": "regret",
+   "pos": "v.",
+   "unit_id": "U57",
+   "gloss_zh": "懊悔",
+   "example_en": "He regretted not taking the job offer.",
+   "example_zh": "他後悔沒有接受這份工作提議。",
+   "n": 26
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 3,
+   "form": "camp",
+   "word": "camp",
+   "pos": "v.",
+   "unit_id": "U59",
+   "gloss_zh": "露營",
+   "example_en": "We plan to camp by the lake this summer.",
+   "example_zh": "我們計畫今年夏天在湖邊露營。",
+   "n": 3
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "token_index": 5,
+   "form": "rope",
+   "word": "rope",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "繩索",
+   "example_en": "We tied the boat to the dock with a rope.",
+   "example_zh": "我們用繩子把船綁在碼頭上。",
+   "n": 26
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "token_index": 2,
+   "form": "busy",
+   "word": "busy",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "忙碌的",
+   "example_en": "She's always busy with work.",
+   "example_zh": "她總是忙於工作。",
+   "n": 5
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 4,
+   "form": "drawer",
+   "word": "drawer",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "抽屜",
+   "example_en": "He keeps his socks in the top drawer.",
+   "example_zh": "他把襪子放在上抽屜裡。",
+   "n": 9
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 8,
+   "form": "hole",
+   "word": "hole",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "洞",
+   "example_en": "Watch out for that hole in the ground.",
+   "example_zh": "小心地面上的那個洞。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 8,
+   "form": "five",
+   "word": "five",
+   "pos": "num.",
+   "unit_id": "U58",
+   "gloss_zh": "五（5）",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
+   "n": 11
+  },
+  {
+   "para": 7,
+   "sent": 8,
+   "token_index": 2,
+   "form": "part",
+   "word": "part",
+   "pos": "n.",
+   "unit_id": "U58",
+   "gloss_zh": "一部分",
+   "example_en": "He played a crucial part in the project.",
+   "example_zh": "他在專案中發揮了關鍵作用。",
+   "n": 23
+  },
+  {
+   "para": 7,
+   "sent": 10,
+   "token_index": 1,
+   "form": "independent",
+   "word": "independent",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "獨立的",
+   "example_en": "She's fiercely independent and likes to do things her own way.",
+   "example_zh": "她非常獨立，喜歡按照自己的方式做事。",
+   "n": 18
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 4,
+   "form": "true",
+   "word": "true",
+   "pos": "adj.",
+   "unit_id": "U57",
+   "gloss_zh": "真的；真實的",
+   "example_en": "His words rang true in her ears.",
+   "example_zh": "他的話在她耳邊回響。",
+   "n": 31
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 2,
+   "form": "story",
+   "word": "story",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "故事",
+   "example_en": "She wrote a short story about her childhood.",
+   "example_zh": "她寫了一個關於她童年的短篇故事。",
+   "n": 30
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 2,
+   "form": "against",
+   "word": "against",
+   "pos": "prep.",
+   "unit_id": "U58",
+   "gloss_zh": "反對",
+   "example_en": "Are you against the plan?",
+   "example_zh": "你反對這個計畫嗎？",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 11,
+   "form": "satisfy",
+   "word": "satisfy",
+   "pos": "v.",
+   "unit_id": "U58",
+   "gloss_zh": "使滿意",
+   "example_en": "This meal doesn't satisfy my hunger.",
+   "example_zh": "這頓飯沒有滿足我的飢餓感。",
+   "n": 28
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Anything",
+   "word": "anything",
+   "pos": "pron.",
+   "unit_id": "U58",
+   "gloss_zh": "任何事情",
+   "example_en": "Did you find anything interesting in the book?",
+   "example_zh": "你在書裡找到了什麼有趣的東西嗎？",
+   "n": 2
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 2,
+   "form": "absent",
+   "word": "absent",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "缺席的；不在場",
+   "example_en": "He was absent from school yesterday.",
+   "example_zh": "他昨天缺席了學校。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 8,
+   "form": "complete",
+   "word": "complete",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "完整的",
+   "example_en": "The project is now complete.",
+   "example_zh": "專案現在已經完成。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 5,
+   "form": "alone",
+   "word": "alone",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "單獨的",
+   "example_en": "She prefers to be alone sometimes.",
+   "example_zh": "她有時候喜歡獨處。",
+   "n": 2
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 12,
+   "form": "any",
+   "word": "any",
+   "pos": "adj.",
+   "unit_id": "U60",
+   "gloss_zh": "任何一個",
+   "example_en": "Do you have any questions?",
+   "example_zh": "你有什麼問題嗎？",
+   "n": 3
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 3,
+   "form": "miss",
+   "word": "miss",
+   "pos": "v.",
+   "unit_id": "U60",
+   "gloss_zh": "錯過",
+   "example_en": "Hurry up, or you will miss the bus.",
+   "example_zh": "快一點，不然你會錯過公車。",
+   "n": 24
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 2,
+   "form": "change",
+   "word": "change",
+   "pos": "v.",
+   "unit_id": "U60",
+   "gloss_zh": "改變",
+   "example_en": "Can we change the meeting time?",
+   "example_zh": "我們能改變會議時間嗎？",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 7,
+   "token_index": 5,
+   "form": "life",
+   "word": "life",
+   "pos": "n.",
+   "unit_id": "U60",
+   "gloss_zh": "生活",
+   "example_en": "He lived a long and happy life.",
+   "example_zh": "他過著幸福的長壽生活。",
+   "n": 22
+  },
+  {
+   "para": 8,
+   "sent": 8,
+   "token_index": 0,
+   "form": "Nothing",
+   "word": "nothing",
+   "pos": "pron.",
+   "unit_id": "U59",
+   "gloss_zh": "沒有什麼",
+   "example_en": "There's nothing to worry about.",
+   "example_zh": "沒有什麼好擔心的。",
+   "n": 19
+  },
+  {
+   "para": 8,
+   "sent": 9,
+   "token_index": 7,
+   "form": "Goodbye",
+   "word": "goodbye",
+   "pos": "Interj.",
+   "unit_id": "U60",
+   "gloss_zh": "再見",
+   "example_en": "\"Goodbye,\" she said, as she waved.",
+   "example_zh": "「再見，」她揮手道。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "form": "handsome",
+   "word": "handsome",
+   "pos": "adj.",
+   "unit_id": "U56",
+   "gloss_zh": "英俊的",
+   "token_index": 8,
+   "example_en": "He's a tall, handsome man with piercing blue eyes.",
+   "example_zh": "他是一個高大、英俊的男人，眼睛是炯炯有神的藍色。",
+   "n": 15
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "U56",
+   "n": 1,
+   "word": "all",
+   "pos": "n./adj.",
+   "gloss_zh": "全部（的）",
+   "example_en": "All the students participated in the activity.",
+   "example_zh": "所有學生都參加了這個活動。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 2,
+   "word": "another",
+   "pos": "adj.",
+   "gloss_zh": "另一個",
+   "example_en": "He needs another chance.",
+   "example_zh": "他需要另一次機會。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 3,
+   "word": "arrange",
+   "pos": "v.",
+   "gloss_zh": "安排；整理",
+   "example_en": "She arranged the flowers beautifully.",
+   "example_zh": "她把花安排得很美。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 4,
+   "word": "bath",
+   "pos": "n.",
+   "gloss_zh": "沐浴",
+   "example_en": "She took a relaxing bath after work.",
+   "example_zh": "她下班後泡了一個放鬆的澡。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 5,
+   "word": "because",
+   "pos": "conj.",
+   "gloss_zh": "因為",
+   "example_en": "He left because he was tired.",
+   "example_zh": "他離開是因為他累了。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 6,
+   "word": "blank",
+   "pos": "adj.",
+   "gloss_zh": "空白的",
+   "example_en": "She stared at the blank page.",
+   "example_zh": "她盯著空白的頁面看。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 7,
+   "word": "cancer",
+   "pos": "n.",
+   "gloss_zh": "癌症",
+   "example_en": "She's undergoing treatment for breast cancer.",
+   "example_zh": "她正在接受乳癌治療。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 8,
+   "word": "cause",
+   "pos": "n.",
+   "gloss_zh": "原因",
+   "example_en": "Pollution is a major cause of climate change.",
+   "example_zh": "汙染是氣候變化的主要原因。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 9,
+   "word": "correct",
+   "pos": "adj.",
+   "gloss_zh": "正確的",
+   "example_en": "His answer was correct.",
+   "example_zh": "他的答案是正確的。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 10,
+   "word": "dizzy",
+   "pos": "adj.",
+   "gloss_zh": "暈眩的",
+   "example_en": "She felt dizzy and had to sit down.",
+   "example_zh": "她感到頭暈，不得不坐下來。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 11,
+   "word": "doctor",
+   "pos": "n.",
+   "gloss_zh": "醫生",
+   "example_en": "She's a kind doctor.",
+   "example_zh": "她是一位和善的醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 12,
+   "word": "famous",
+   "pos": "adj.",
+   "gloss_zh": "著名的",
+   "example_en": "She is a famous actress.",
+   "example_zh": "她是一位著名的女演員。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 13,
+   "word": "gather",
+   "pos": "v.",
+   "gloss_zh": "聚集",
+   "example_en": "Let's gather all the necessary materials.",
+   "example_zh": "讓我們收集所有必要的材料。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 14,
+   "word": "guy",
+   "pos": "n.",
+   "gloss_zh": "傢伙；人（口語）",
+   "example_en": "He's a nice guy once you get to know him.",
+   "example_zh": "一旦你了解他，他是一個很好的人。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 15,
+   "word": "handsome",
+   "pos": "adj.",
+   "gloss_zh": "英俊的",
+   "example_en": "He's a tall, handsome man with piercing blue eyes.",
+   "example_zh": "他是一個高大、英俊的男人，眼睛是炯炯有神的藍色。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 16,
+   "word": "hospital",
+   "pos": "n.",
+   "gloss_zh": "醫院",
+   "example_en": "He's in the hospital recovering from surgery.",
+   "example_zh": "他在醫院復原手術。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 17,
+   "word": "information",
+   "pos": "n.",
+   "gloss_zh": "資訊",
+   "example_en": "He's searching for information.",
+   "example_zh": "他正在尋找資訊。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 18,
+   "word": "major",
+   "pos": "adj.",
+   "gloss_zh": "大多數的",
+   "example_en": "The major part of the work is done.",
+   "example_zh": "這項工作的大部分已經完成了。",
+   "used": false
+  },
+  {
+   "unit_id": "U56",
+   "n": 19,
+   "word": "March",
+   "pos": "n.",
+   "gloss_zh": "三月",
+   "example_en": "They're expecting a baby in March.",
+   "example_zh": "他們預計三月份會有一個嬰兒。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 20,
+   "word": "medicine",
+   "pos": "n.",
+   "gloss_zh": "藥物",
+   "example_en": "Take this medicine three times a day.",
+   "example_zh": "每天服用這種藥物三次。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 21,
+   "word": "negative",
+   "pos": "adj.",
+   "gloss_zh": "否定的；負面的",
+   "example_en": "The test results came back negative.",
+   "example_zh": "測試結果是陰性的。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 22,
+   "word": "November",
+   "pos": "n.",
+   "gloss_zh": "十一月",
+   "example_en": "They're planning a trip for November.",
+   "example_zh": "他們正計畫十一月份去旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 23,
+   "word": "operation",
+   "pos": "n.",
+   "gloss_zh": "手術；操作",
+   "example_en": "He had to undergo a delicate operation on his heart.",
+   "example_zh": "他必須接受對心臟進行的一次精密手術。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 24,
+   "word": "painful",
+   "pos": "adj.",
+   "gloss_zh": "痛苦的",
+   "example_en": "The injury was so painful he couldn't walk.",
+   "example_zh": "傷痛如此之重，他無法行走。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 25,
+   "word": "pass",
+   "pos": "v.",
+   "gloss_zh": "通過",
+   "example_en": "We pass a park on our way to school.",
+   "example_zh": "我們上學途中會經過一座公園。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 26,
+   "word": "patient",
+   "pos": "n.",
+   "gloss_zh": "病人",
+   "example_en": "The doctor saw several patients in the morning.",
+   "example_zh": "醫生在早上看了幾位病人。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 27,
+   "word": "poor",
+   "pos": "adj.",
+   "gloss_zh": "貧困的",
+   "example_en": "They lived in a poor neighborhood.",
+   "example_zh": "他們住在一個貧窮的社區。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 28,
+   "word": "shower",
+   "pos": "n.",
+   "gloss_zh": "陣雨；淋浴",
+   "example_en": "She took a quick shower before work.",
+   "example_zh": "她上班前快速沖了個淋浴。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 29,
+   "word": "sorry",
+   "pos": "adj.",
+   "gloss_zh": "抱歉的",
+   "example_en": "He felt sorry for his mistake.",
+   "example_zh": "他為自己的錯誤感到抱歉。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 30,
+   "word": "stomachache",
+   "pos": "n.",
+   "gloss_zh": "胃痛",
+   "example_en": "He had a stomachache after eating too much cake.",
+   "example_zh": "他吃了太多蛋糕後胃痛。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 31,
+   "word": "test",
+   "pos": "n.",
+   "gloss_zh": "測試；小考",
+   "example_en": "She's worried about the upcoming test.",
+   "example_zh": "她擔心即將來臨的測驗。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 32,
+   "word": "toothbrush",
+   "pos": "n.",
+   "gloss_zh": "牙刷",
+   "example_en": "She brushed her teeth with a toothbrush.",
+   "example_zh": "她用牙刷刷牙。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 33,
+   "word": "treat",
+   "pos": "v.",
+   "gloss_zh": "治療；對待；看待",
+   "example_en": "The doctor treated her cold with medicine.",
+   "example_zh": "醫生用藥治療她的感冒。",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 34,
+   "word": "upload",
+   "pos": "v.",
+   "gloss_zh": "上傳",
+   "example_en": "Can you upload these files to the server?",
+   "example_zh": "你能把這些文件上傳到伺服器嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U56",
+   "n": 35,
+   "word": "wash",
+   "pos": "v.",
+   "gloss_zh": "洗",
+   "example_en": "Can you wash the dishes, please?",
+   "example_zh": "你能洗一下碗碟嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 1,
+   "word": "afraid",
+   "pos": "adj.",
+   "gloss_zh": "害怕的",
+   "example_en": "He is afraid of spiders.",
+   "example_zh": "他害怕蜘蛛。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 2,
+   "word": "angry",
+   "pos": "adj.",
+   "gloss_zh": "生氣的",
+   "example_en": "He was angry at the unfair treatment.",
+   "example_zh": "他對不公平對待感到生氣。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 3,
+   "word": "beyond",
+   "pos": "prep.",
+   "gloss_zh": "越過",
+   "example_en": "Their knowledge goes beyond what is expected.",
+   "example_zh": "他們的知識超出了預期。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 4,
+   "word": "campus",
+   "pos": "n.",
+   "gloss_zh": "校園",
+   "example_en": "The campus is quiet on weekends.",
+   "example_zh": "週末校園很安靜。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 5,
+   "word": "character",
+   "pos": "n.",
+   "gloss_zh": "角色；性格",
+   "example_en": "The novel has many interesting characters.",
+   "example_zh": "這部小說有許多有趣的人物。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 6,
+   "word": "China",
+   "pos": "n.",
+   "gloss_zh": "中國",
+   "example_en": "He's traveling to China next month.",
+   "example_zh": "他下個月將前往中國旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 7,
+   "word": "control",
+   "pos": "v.",
+   "gloss_zh": "控制",
+   "example_en": "It's important to control your emotions.",
+   "example_zh": "控制情緒是很重要的。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 8,
+   "word": "dance",
+   "pos": "v.",
+   "gloss_zh": "跳舞",
+   "example_en": "They danced together at the party.",
+   "example_zh": "他們在派對上一起跳舞。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 9,
+   "word": "difference",
+   "pos": "n.",
+   "gloss_zh": "差別",
+   "example_en": "What's the difference between these two products?",
+   "example_zh": "這兩種產品之間有什麼區別？",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 10,
+   "word": "empty",
+   "pos": "adj.",
+   "gloss_zh": "空白的；空洞的",
+   "example_en": "The room was empty when they arrived.",
+   "example_zh": "當他們到達時房間是空的。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 11,
+   "word": "fault",
+   "pos": "n.",
+   "gloss_zh": "過錯",
+   "example_en": "It's not your fault; accidents happen.",
+   "example_zh": "這不是你的錯，意外情況總會發生。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 12,
+   "word": "free",
+   "pos": "adj.",
+   "gloss_zh": "自由的；免費的",
+   "example_en": "Admission is free for children under five.",
+   "example_zh": "五歲以下兒童免費入場。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 13,
+   "word": "friendship",
+   "pos": "n.",
+   "gloss_zh": "友誼",
+   "example_en": "They have a strong friendship.",
+   "example_zh": "他們有一個堅固的友誼。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 14,
+   "word": "glad",
+   "pos": "adj.",
+   "gloss_zh": "高興的",
+   "example_en": "They were glad to see each other again.",
+   "example_zh": "他們很高興再次見面。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 15,
+   "word": "guitar",
+   "pos": "n.",
+   "gloss_zh": "吉他",
+   "example_en": "She loves to play the guitar.",
+   "example_zh": "她喜歡彈吉他。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 16,
+   "word": "horrible",
+   "pos": "adj.",
+   "gloss_zh": "可怕的",
+   "example_en": "The food at that restaurant was horrible.",
+   "example_zh": "那家餐廳的食物很可怕。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 17,
+   "word": "imagine",
+   "pos": "v.",
+   "gloss_zh": "想像",
+   "example_en": "Can you imagine living on another planet?",
+   "example_zh": "你能想像在另一個星球上生活嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 18,
+   "word": "independent",
+   "pos": "adj.",
+   "gloss_zh": "獨立的",
+   "example_en": "She's fiercely independent and likes to do things her own way.",
+   "example_zh": "她非常獨立，喜歡按照自己的方式做事。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 19,
+   "word": "jazz",
+   "pos": "n.",
+   "gloss_zh": "爵士樂",
+   "example_en": "They enjoy listening to jazz music.",
+   "example_zh": "他們喜歡聽爵士樂。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 20,
+   "word": "latest",
+   "pos": "adj.",
+   "gloss_zh": "最新的",
+   "example_en": "Have you heard the latest news?",
+   "example_zh": "你聽到最新消息了嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 21,
+   "word": "monster",
+   "pos": "n.",
+   "gloss_zh": "怪物",
+   "example_en": "The monster roared loudly.",
+   "example_zh": "怪獸大聲地吼叫著。",
+   "used": false
+  },
+  {
+   "unit_id": "U57",
+   "n": 22,
+   "word": "opinion",
+   "pos": "n.",
+   "gloss_zh": "意見",
+   "example_en": "Everyone has a right to their own opinion.",
+   "example_zh": "每個人都有自己的觀點。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 23,
+   "word": "patient",
+   "pos": "adj.",
+   "gloss_zh": "有耐心的",
+   "example_en": "She was very patient with her students.",
+   "example_zh": "她對她的學生非常耐心。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 24,
+   "word": "piano",
+   "pos": "n.",
+   "gloss_zh": "鋼琴",
+   "example_en": "He plays the piano beautifully.",
+   "example_zh": "他彈鋼琴彈得很好。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 25,
+   "word": "reason",
+   "pos": "n.",
+   "gloss_zh": "原因",
+   "example_en": "What's the reason for your absence?",
+   "example_zh": "你缺席的原因是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 26,
+   "word": "regret",
+   "pos": "v.",
+   "gloss_zh": "懊悔",
+   "example_en": "He regretted not taking the job offer.",
+   "example_zh": "他後悔沒有接受這份工作提議。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 27,
+   "word": "rest",
+   "pos": "v.",
+   "gloss_zh": "休息",
+   "example_en": "I need to rest for a while.",
+   "example_zh": "我需要休息一下。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 28,
+   "word": "secret",
+   "pos": "n.",
+   "gloss_zh": "秘密",
+   "example_en": "She revealed her deepest secret to her best friend.",
+   "example_zh": "她向她最好的朋友透露了她最深的秘密。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 29,
+   "word": "sincere",
+   "pos": "adj.",
+   "gloss_zh": "真誠的",
+   "example_en": "Her sincere apology was accepted by everyone.",
+   "example_zh": "她真誠的道歉被所有人接受了。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 30,
+   "word": "spend",
+   "pos": "v.",
+   "gloss_zh": "花（錢、時間）",
+   "example_en": "He spends a lot of money on gadgets.",
+   "example_zh": "他在小東西上花了很多錢。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 31,
+   "word": "true",
+   "pos": "adj.",
+   "gloss_zh": "真的；真實的",
+   "example_en": "His words rang true in her ears.",
+   "example_zh": "他的話在她耳邊回響。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 32,
+   "word": "ugly",
+   "pos": "adj.",
+   "gloss_zh": "醜的；難看的",
+   "example_en": "He called her ugly names when he was angry.",
+   "example_zh": "他在生氣時用難聽的詞稱呼她。",
+   "used": false
+  },
+  {
+   "unit_id": "U57",
+   "n": 33,
+   "word": "upon",
+   "pos": "prep.",
+   "gloss_zh": "在…之上",
+   "example_en": "The knight rode upon his horse.",
+   "example_zh": "騎士騎在他的馬上。",
+   "used": true
+  },
+  {
+   "unit_id": "U57",
+   "n": 34,
+   "word": "were",
+   "pos": "v.",
+   "gloss_zh": "是",
+   "example_en": "They were at the park yesterday.",
+   "example_zh": "他們昨天在公園。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 1,
+   "word": "against",
+   "pos": "prep.",
+   "gloss_zh": "反對",
+   "example_en": "Are you against the plan?",
+   "example_zh": "你反對這個計畫嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 2,
+   "word": "anything",
+   "pos": "pron.",
+   "gloss_zh": "任何事情",
+   "example_en": "Did you find anything interesting in the book?",
+   "example_zh": "你在書裡找到了什麼有趣的東西嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 3,
+   "word": "believe",
+   "pos": "v.",
+   "gloss_zh": "相信",
+   "example_en": "I believe in you.",
+   "example_zh": "我相信你。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 4,
+   "word": "brave",
+   "pos": "adj.",
+   "gloss_zh": "勇敢的",
+   "example_en": "The soldier showed brave determination in battle.",
+   "example_zh": "這名士兵在戰鬥中展現了勇敢的決心。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 5,
+   "word": "cheat",
+   "pos": "v.",
+   "gloss_zh": "詐欺；作弊；欺騙",
+   "example_en": "It's not fair to cheat on exams.",
+   "example_zh": "考試作弊是不公平的。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 6,
+   "word": "choice",
+   "pos": "n.",
+   "gloss_zh": "抉擇",
+   "example_en": "You have a choice to make.",
+   "example_zh": "你需要做出選擇。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 7,
+   "word": "diligent",
+   "pos": "adj.",
+   "gloss_zh": "勤勉的",
+   "example_en": "She was praised for her diligent work ethic.",
+   "example_zh": "她因勤勉的工作態度而受到表揚。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 8,
+   "word": "doubt",
+   "pos": "v./n.",
+   "gloss_zh": "懷疑",
+   "example_en": "I doubt his intentions.",
+   "example_zh": "我懷疑他的意圖。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 9,
+   "word": "drawer",
+   "pos": "n.",
+   "gloss_zh": "抽屜",
+   "example_en": "He keeps his socks in the top drawer.",
+   "example_zh": "他把襪子放在上抽屜裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 10,
+   "word": "excited",
+   "pos": "adj.",
+   "gloss_zh": "感到興奮的",
+   "example_en": "They were excited about the trip.",
+   "example_zh": "他們對這次旅行感到興奮。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 11,
+   "word": "five",
+   "pos": "num.",
+   "gloss_zh": "五（5）",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 12,
+   "word": "generous",
+   "pos": "adj.",
+   "gloss_zh": "慷慨的",
+   "example_en": "She's always very generous with her time and money.",
+   "example_zh": "她總是非常慷慨地花自己的時間和金錢。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 13,
+   "word": "happy",
+   "pos": "adj.",
+   "gloss_zh": "快樂的",
+   "example_en": "She felt happy after receiving good news.",
+   "example_zh": "她收到好消息後感到開心。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 14,
+   "word": "hate",
+   "pos": "v.",
+   "gloss_zh": "仇恨；憎恨",
+   "example_en": "She hated doing the dishes.",
+   "example_zh": "她討厭洗碗。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 15,
+   "word": "help",
+   "pos": "v.",
+   "gloss_zh": "幫助",
+   "example_en": "Can you help me move this table?",
+   "example_zh": "你能幫我搬這張桌子嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 16,
+   "word": "hole",
+   "pos": "n.",
+   "gloss_zh": "洞",
+   "example_en": "Watch out for that hole in the ground.",
+   "example_zh": "小心地面上的那個洞。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 17,
+   "word": "hurt",
+   "pos": "v.",
+   "gloss_zh": "受傷",
+   "example_en": "She hurt her knee while playing soccer.",
+   "example_zh": "她在踢足球時傷了膝蓋。",
+   "used": false
+  },
+  {
+   "unit_id": "U58",
+   "n": 18,
+   "word": "jealous",
+   "pos": "adj.",
+   "gloss_zh": "嫉妒的",
+   "example_en": "He felt jealous of his friend's success.",
+   "example_zh": "他因為朋友的成功而感到嫉妒。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 19,
+   "word": "lonely",
+   "pos": "adj.",
+   "gloss_zh": "寂寞的",
+   "example_en": "She felt lonely in the big city.",
+   "example_zh": "她在大城市裡感到孤單。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 20,
+   "word": "loser",
+   "pos": "n.",
+   "gloss_zh": "輸家",
+   "example_en": "Don't be a sore loser if you lose the game.",
+   "example_zh": "如果你輸了比賽，不要當個輸不起的人。",
+   "used": false
+  },
+  {
+   "unit_id": "U58",
+   "n": 21,
+   "word": "method",
+   "pos": "n.",
+   "gloss_zh": "方法",
+   "example_en": "She uses a unique method.",
+   "example_zh": "她使用了一種獨特的方法。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 22,
+   "word": "notice",
+   "pos": "v.",
+   "gloss_zh": "注意到；告知",
+   "example_en": "Did you notice anything strange?",
+   "example_zh": "你有沒有注意到任何奇怪的地方？",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 23,
+   "word": "part",
+   "pos": "n.",
+   "gloss_zh": "一部分",
+   "example_en": "He played a crucial part in the project.",
+   "example_zh": "他在專案中發揮了關鍵作用。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 24,
+   "word": "proud",
+   "pos": "adj.",
+   "gloss_zh": "驕傲的",
+   "example_en": "She was proud of her son's achievements.",
+   "example_zh": "她為兒子的成就感到自豪。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 25,
+   "word": "review",
+   "pos": "v./n.",
+   "gloss_zh": "複習",
+   "example_en": "She spent the weekend reviewing for the test.",
+   "example_zh": "她花了週末時間複習考試。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 26,
+   "word": "rope",
+   "pos": "n.",
+   "gloss_zh": "繩索",
+   "example_en": "We tied the boat to the dock with a rope.",
+   "example_zh": "我們用繩子把船綁在碼頭上。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 27,
+   "word": "sad",
+   "pos": "adj.",
+   "gloss_zh": "悲傷的",
+   "example_en": "She felt sad after hearing the news.",
+   "example_zh": "她聽到這個消息後感到悲傷。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 28,
+   "word": "satisfy",
+   "pos": "v.",
+   "gloss_zh": "使滿意",
+   "example_en": "This meal doesn't satisfy my hunger.",
+   "example_zh": "這頓飯沒有滿足我的飢餓感。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 29,
+   "word": "should",
+   "pos": "Aux.",
+   "gloss_zh": "應該",
+   "example_en": "You should listen to your parents.",
+   "example_zh": "你應該聽你的父母的話。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 30,
+   "word": "stupid",
+   "pos": "adj.",
+   "gloss_zh": "愚笨的",
+   "example_en": "It was stupid of him to jump into the water without checking.",
+   "example_zh": "他沒有檢查就跳進水裡是愚蠢的。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 31,
+   "word": "surprised",
+   "pos": "adj.",
+   "gloss_zh": "感到驚訝的",
+   "example_en": "They were surprised by the sudden storm.",
+   "example_zh": "他們對突然的風暴感到驚訝。",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 32,
+   "word": "think",
+   "pos": "v.",
+   "gloss_zh": "認為",
+   "example_en": "What do you think about this idea?",
+   "example_zh": "你對這個想法有什麼想法？",
+   "used": true
+  },
+  {
+   "unit_id": "U58",
+   "n": 33,
+   "word": "trouble",
+   "pos": "n.",
+   "gloss_zh": "麻煩",
+   "example_en": "He's always getting into trouble.",
+   "example_zh": "他總是惹麻煩。",
+   "used": false
+  },
+  {
+   "unit_id": "U58",
+   "n": 34,
+   "word": "Wednesday",
+   "pos": "n.",
+   "gloss_zh": "星期三",
+   "example_en": "They usually go grocery shopping on Wednesdays.",
+   "example_zh": "他們通常星期三去購物。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 1,
+   "word": "adult",
+   "pos": "n.",
+   "gloss_zh": "成人",
+   "example_en": "The movie is only suitable for adults.",
+   "example_zh": "這部電影只適合成人觀看。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 2,
+   "word": "bench",
+   "pos": "n.",
+   "gloss_zh": "長椅",
+   "example_en": "They sat on the bench in the park.",
+   "example_zh": "他們坐在公園的長椅上。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 3,
+   "word": "camp",
+   "pos": "v.",
+   "gloss_zh": "露營",
+   "example_en": "We plan to camp by the lake this summer.",
+   "example_zh": "我們計畫今年夏天在湖邊露營。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 4,
+   "word": "careful",
+   "pos": "adj.",
+   "gloss_zh": "仔細的",
+   "example_en": "Be careful not to spill the water.",
+   "example_zh": "小心不要濺水。",
+   "used": false
+  },
+  {
+   "unit_id": "U59",
+   "n": 5,
+   "word": "careless",
+   "pos": "adj.",
+   "gloss_zh": "粗心的",
+   "example_en": "He made a careless mistake on the test.",
+   "example_zh": "他在測驗中犯了一個粗心的錯誤。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 6,
+   "word": "check",
+   "pos": "v.",
+   "gloss_zh": "檢查",
+   "example_en": "Please check the spelling of your essay.",
+   "example_zh": "請檢查你文章的拼字。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 7,
+   "word": "curious",
+   "pos": "adj.",
+   "gloss_zh": "好奇的",
+   "example_en": "Children are naturally curious about the world around them.",
+   "example_zh": "孩子們對周圍的世界自然而然地充滿了好奇。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 8,
+   "word": "decide",
+   "pos": "v.",
+   "gloss_zh": "決定",
+   "example_en": "It's time to decide on a plan of action.",
+   "example_zh": "是時候決定採取行動計畫了。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 9,
+   "word": "eve",
+   "pos": "n.",
+   "gloss_zh": "前夕",
+   "example_en": "They have a party on Christmas Eve.",
+   "example_zh": "他們在聖誕前夕舉辦派對。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 10,
+   "word": "feeling",
+   "pos": "n.",
+   "gloss_zh": "感覺；感受",
+   "example_en": "She couldn't shake the feeling of unease.",
+   "example_zh": "她無法擺脫不安的感覺。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 11,
+   "word": "foolish",
+   "pos": "adj.",
+   "gloss_zh": "愚蠢的",
+   "example_en": "It was foolish of him to think he could cheat and not get caught.",
+   "example_zh": "他認為自己可以欺騙而不會被抓是愚蠢的。",
+   "used": false
+  },
+  {
+   "unit_id": "U59",
+   "n": 12,
+   "word": "friendly",
+   "pos": "adj.",
+   "gloss_zh": "親切的",
+   "example_en": "She's very friendly and easy to talk to.",
+   "example_zh": "她非常友善，很容易交談。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 13,
+   "word": "funny",
+   "pos": "adj.",
+   "gloss_zh": "滑稽的",
+   "example_en": "His jokes always make everyone laugh; he's very funny.",
+   "example_zh": "他的笑話總是讓每個人笑，他很有趣。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 14,
+   "word": "greedy",
+   "pos": "adj.",
+   "gloss_zh": "貪婪的",
+   "example_en": "The greedy businessman only cared about money.",
+   "example_zh": "這個貪婪的商人只關心錢。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 15,
+   "word": "kind",
+   "pos": "adj.",
+   "gloss_zh": "親切的；友善的",
+   "example_en": "He's always been kind to animals.",
+   "example_zh": "他一直對動物很友善。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 16,
+   "word": "knock",
+   "pos": "v.",
+   "gloss_zh": "敲；擊；打",
+   "example_en": "Someone knocked on the door.",
+   "example_zh": "有人敲了門。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 17,
+   "word": "lazy",
+   "pos": "adj.",
+   "gloss_zh": "懶惰的",
+   "example_en": "He's too lazy to do his homework.",
+   "example_zh": "他太懶了，不想做作業。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 18,
+   "word": "nervous",
+   "pos": "adj.",
+   "gloss_zh": "緊張的",
+   "example_en": "She was nervous before her presentation.",
+   "example_zh": "她在演講前感到緊張。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 19,
+   "word": "nothing",
+   "pos": "pron.",
+   "gloss_zh": "沒有什麼",
+   "example_en": "There's nothing to worry about.",
+   "example_zh": "沒有什麼好擔心的。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 20,
+   "word": "on",
+   "pos": "prep.",
+   "gloss_zh": "在…上面",
+   "example_en": "The book is on the table.",
+   "example_zh": "這本書在桌子上。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 21,
+   "word": "polite",
+   "pos": "adj.",
+   "gloss_zh": "有禮貌的",
+   "example_en": "He's always polite and respectful to everyone.",
+   "example_zh": "他對每個人都禮貌而尊重。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 22,
+   "word": "promise",
+   "pos": "v.",
+   "gloss_zh": "承諾",
+   "example_en": "He promised to come to my birthday party.",
+   "example_zh": "他答應來參加我的生日派對。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 23,
+   "word": "punish",
+   "pos": "v.",
+   "gloss_zh": "處罰",
+   "example_en": "He was punished for breaking the rules.",
+   "example_zh": "他因為違反規則而受到懲罰。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 24,
+   "word": "rude",
+   "pos": "adj.",
+   "gloss_zh": "無禮的",
+   "example_en": "His rude behavior offended everyone at the party.",
+   "example_zh": "他粗魯的行為冒犯了派對上的所有人。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 25,
+   "word": "say",
+   "pos": "v.",
+   "gloss_zh": "說；講",
+   "example_en": "She didn't know what to say in response.",
+   "example_zh": "她不知道如何回答。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 26,
+   "word": "serious",
+   "pos": "adj.",
+   "gloss_zh": "嚴重的",
+   "example_en": "She had a serious expression on her face.",
+   "example_zh": "她的表情很嚴肅。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 27,
+   "word": "shy",
+   "pos": "adj.",
+   "gloss_zh": "害羞的",
+   "example_en": "He's too shy to speak up in class.",
+   "example_zh": "他太害羞了，不敢在課堂上發言。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 28,
+   "word": "sleep",
+   "pos": "v.",
+   "gloss_zh": "睡",
+   "example_en": "She couldn't sleep because of the noise.",
+   "example_zh": "她因為噪音無法入睡。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 29,
+   "word": "sleepy",
+   "pos": "adj.",
+   "gloss_zh": "想睡的",
+   "example_en": "She felt sleepy after staying up all night studying.",
+   "example_zh": "她整晚熬夜讀書後感到昏昏欲睡。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 30,
+   "word": "smart",
+   "pos": "adj.",
+   "gloss_zh": "聰明的",
+   "example_en": "She's a smart student who always gets top grades.",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 31,
+   "word": "thief",
+   "pos": "n.",
+   "gloss_zh": "小偷",
+   "example_en": "The thief stole the jewelry from the store.",
+   "example_zh": "小偷從商店裡偷了珠寶。",
+   "used": false
+  },
+  {
+   "unit_id": "U59",
+   "n": 32,
+   "word": "understand",
+   "pos": "v.",
+   "gloss_zh": "理解",
+   "example_en": "She doesn't understand the assignment.",
+   "example_zh": "她不理解這個作業。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 33,
+   "word": "usual",
+   "pos": "adj.",
+   "gloss_zh": "通常的",
+   "example_en": "He arrived at his usual time.",
+   "example_zh": "他按照他通常的時間到達。",
+   "used": true
+  },
+  {
+   "unit_id": "U59",
+   "n": 34,
+   "word": "wise",
+   "pos": "adj.",
+   "gloss_zh": "有智慧的",
+   "example_en": "He's a wise old man with a lot of life experience.",
+   "example_zh": "他是一個聰明的老人，擁有豐富的人生經驗。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 1,
+   "word": "absent",
+   "pos": "adj.",
+   "gloss_zh": "缺席的；不在場",
+   "example_en": "He was absent from school yesterday.",
+   "example_zh": "他昨天缺席了學校。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 2,
+   "word": "alone",
+   "pos": "adj.",
+   "gloss_zh": "單獨的",
+   "example_en": "She prefers to be alone sometimes.",
+   "example_zh": "她有時候喜歡獨處。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 3,
+   "word": "any",
+   "pos": "adj.",
+   "gloss_zh": "任何一個",
+   "example_en": "Do you have any questions?",
+   "example_zh": "你有什麼問題嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 4,
+   "word": "baby sitter",
+   "pos": "n.",
+   "gloss_zh": "保母",
+   "example_en": "She hired a baby sitter.",
+   "example_zh": "她僱了一位保母。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 5,
+   "word": "busy",
+   "pos": "adj.",
+   "gloss_zh": "忙碌的",
+   "example_en": "She's always busy with work.",
+   "example_zh": "她總是忙於工作。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 6,
+   "word": "can",
+   "pos": "n.",
+   "gloss_zh": "罐頭；桶子",
+   "example_en": "He put the empty can in the recycling bin.",
+   "example_zh": "他把空罐子放進了回收箱。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 7,
+   "word": "change",
+   "pos": "v.",
+   "gloss_zh": "改變",
+   "example_en": "Can we change the meeting time?",
+   "example_zh": "我們能改變會議時間嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 8,
+   "word": "complete",
+   "pos": "adj.",
+   "gloss_zh": "完整的",
+   "example_en": "The project is now complete.",
+   "example_zh": "專案現在已經完成。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 9,
+   "word": "dozen",
+   "pos": "n.",
+   "gloss_zh": "一打；十二個",
+   "example_en": "He bought a dozen eggs.",
+   "example_zh": "他買了一打蛋。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 10,
+   "word": "elder",
+   "pos": "n.",
+   "gloss_zh": "長輩",
+   "example_en": "The village elder is respected by all.",
+   "example_zh": "村裡的長者受到大家的尊敬。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 11,
+   "word": "envelope",
+   "pos": "n.",
+   "gloss_zh": "信封",
+   "example_en": "Please put the letter in the envelope.",
+   "example_zh": "請把信放在信封裡。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 12,
+   "word": "female",
+   "pos": "adj.",
+   "gloss_zh": "女性的",
+   "example_en": "The female character is very brave.",
+   "example_zh": "這個女性角色非常勇敢。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 13,
+   "word": "festival",
+   "pos": "n.",
+   "gloss_zh": "節日",
+   "example_en": "They celebrate the festival with fireworks.",
+   "example_zh": "他們用煙火來慶祝這個節日。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 14,
+   "word": "girl",
+   "pos": "n.",
+   "gloss_zh": "女孩",
+   "example_en": "The little girl is playing in the park.",
+   "example_zh": "小女孩正在公園裡玩耍。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 15,
+   "word": "goodbye",
+   "pos": "Interj.",
+   "gloss_zh": "再見",
+   "example_en": "\"Goodbye,\" she said, as she waved.",
+   "example_zh": "「再見，」她揮手道。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 16,
+   "word": "grandson",
+   "pos": "n.",
+   "gloss_zh": "（外）孫子",
+   "example_en": "Her grandson gave her a handmade card.",
+   "example_zh": "她的孫子送給她一張手工製作的卡片。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 17,
+   "word": "handle",
+   "pos": "n.",
+   "gloss_zh": "把手",
+   "example_en": "He grabbed the handle and pulled the door open.",
+   "example_zh": "他抓住把手，把門拉開了。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 18,
+   "word": "hang",
+   "pos": "v.",
+   "gloss_zh": "把…掛起",
+   "example_en": "Hang your coat on the hook, please.",
+   "example_zh": "請把你的外套掛在掛鉤上。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 19,
+   "word": "honesty",
+   "pos": "n.",
+   "gloss_zh": "誠實",
+   "example_en": "Honesty is the best policy.",
+   "example_zh": "誠實是最好的策略。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 20,
+   "word": "host",
+   "pos": "n.",
+   "gloss_zh": "主人；主持人",
+   "example_en": "The host served delicious food to the guests.",
+   "example_zh": "主人為客人提供了美味的食物。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 21,
+   "word": "it",
+   "pos": "pron.",
+   "gloss_zh": "它（牠）",
+   "example_en": "It is raining outside.",
+   "example_zh": "外面正在下雨。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 22,
+   "word": "life",
+   "pos": "n.",
+   "gloss_zh": "生活",
+   "example_en": "He lived a long and happy life.",
+   "example_zh": "他過著幸福的長壽生活。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 23,
+   "word": "man",
+   "pos": "n.",
+   "gloss_zh": "男人",
+   "example_en": "He is a hardworking man who provides for his family.",
+   "example_zh": "他是一個辛勤工作的男人，為他的家人提供生活。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 24,
+   "word": "miss",
+   "pos": "v.",
+   "gloss_zh": "錯過",
+   "example_en": "Hurry up, or you will miss the bus.",
+   "example_zh": "快一點，不然你會錯過公車。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 25,
+   "word": "my",
+   "pos": "adj.",
+   "gloss_zh": "我的",
+   "example_en": "My car is parked outside.",
+   "example_zh": "我的車停在外面。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 26,
+   "word": "neighbor",
+   "pos": "n.",
+   "gloss_zh": "鄰居",
+   "example_en": "Our neighbors are having a barbecue.",
+   "example_zh": "我們的鄰居正在舉行烤肉。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 27,
+   "word": "plan",
+   "pos": "n.",
+   "gloss_zh": "計畫；方案",
+   "example_en": "Let's discuss the plan.",
+   "example_zh": "讓我們討論一下這個計畫。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 28,
+   "word": "project",
+   "pos": "n.",
+   "gloss_zh": "專案；企劃案",
+   "example_en": "We're working on a new project.",
+   "example_zh": "我們正在進行一個新專案。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 29,
+   "word": "sister",
+   "pos": "n.",
+   "gloss_zh": "姊妹",
+   "example_en": "His sister is a talented musician.",
+   "example_zh": "他的妹妹是一位有才華的音樂家。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 30,
+   "word": "story",
+   "pos": "n.",
+   "gloss_zh": "故事",
+   "example_en": "She wrote a short story about her childhood.",
+   "example_zh": "她寫了一個關於她童年的短篇故事。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 31,
+   "word": "tell",
+   "pos": "v.",
+   "gloss_zh": "告訴",
+   "example_en": "She couldn't tell if he was joking or serious.",
+   "example_zh": "她無法判斷他是在開玩笑還是認真的。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 32,
+   "word": "topic",
+   "pos": "n.",
+   "gloss_zh": "主題",
+   "example_en": "The teacher introduced a new topic in class.",
+   "example_zh": "老師在課堂上介紹了一個新話題。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 33,
+   "word": "trust",
+   "pos": "v.",
+   "gloss_zh": "信任",
+   "example_en": "I trust you to keep this secret.",
+   "example_zh": "我相信你能保守這個秘密。",
+   "used": true
+  },
+  {
+   "unit_id": "U60",
+   "n": 34,
+   "word": "wedding",
+   "pos": "n.",
+   "gloss_zh": "婚禮",
+   "example_en": "They're planning a big wedding.",
+   "example_zh": "他們正在策劃一場盛大的婚禮。",
+   "used": false
+  }
+ ]
+}
