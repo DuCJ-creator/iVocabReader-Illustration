@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var BOOK = { titleEn: "iVocab Reader Level 1", titleZh: "初一英文繪本", totalStories: 50 };
+  var BOOK = { titleEn: "iVocab Reader 線上繪本：基礎字彙 Level 1", titleZh: "基礎字彙 Level 1", totalStories: 50 };
   var CATALOG = window.IVOCAB_CATALOG || [];
   var CATALOG_BY_UNIT = {};
   CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
@@ -235,7 +235,7 @@
   var storyCache = {};
   function loadStory(unit) {
     if (storyCache[unit]) return Promise.resolve(storyCache[unit]);
-    var url = "data/story-" + pad2(unit) + ".json?v=12";
+    var url = "data/story-" + pad2(unit) + ".json?v=9";
     var fromFallback = function () {
       var s = (window.IVOCAB_STORIES || {})[unit];
       if (!s) throw new Error("找不到故事資料");
@@ -308,7 +308,7 @@
     var doneCount = CATALOG.filter(function (m) { var pp = progress[m.unit]; return pp && pp.finished; }).length;
     app.innerHTML =
       '<main class="wrap">' +
-      '<header class="shelf-head"><p class="eyebrow">漫遊故事林 · To Wander in Stories</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      '<header class="shelf-head"><p class="eyebrow">iVocab Reader 線上繪本</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
       '<p class="tagline">循著文字的小徑，走進故事深處。Follow the trail of words into the stories.</p><p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length + " 個故事</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
@@ -319,7 +319,7 @@
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
       '<section aria-label="故事封面"><div class="card-grid">' + cards + "</div></section>" +
-      '<footer class="site">每個故事都會留下一條路徑。Every story leaves a trail.<br>iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
+      '<footer class="site">每個故事都會留下一條路徑。Every story leaves a trail.<br>iVocab Reader 線上繪本：基礎字彙 Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
       "</main>";
     var input = document.getElementById("search");
     input.addEventListener("input", function () {
@@ -571,7 +571,7 @@
     var chartBtn = document.getElementById("btn-storychart");
     if (chartBtn) chartBtn.addEventListener("click", function () {
       if (window.StoryChart) StoryChart.open({
-        book: "L1", level: "Level 1", unit: "Unit " + story.unit,
+        book: "L1", level: "基礎字彙 Level 1", unit: "Unit " + story.unit,
         unitKey: String(story.unit), title: story.titleEn
       });
     });

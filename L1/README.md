@@ -1,6 +1,6 @@
-# 初一英文繪本 · iVocab Reader Level 1
+# iVocab Reader 線上繪本：基礎字彙 Level 1
 
-國中一年級英文繪本教材《iVocab Reader Level 1》的線上閱讀版，共 **50 個故事**（Unit 1–50）。每個故事都有水彩插圖（封面＋每頁一幅）、逐句中文翻譯，以及英文朗讀，適合學生自學與課堂輔助閱讀。
+英文繪本教材《iVocab Reader 線上繪本：基礎字彙 Level 1》的線上閱讀版，共 **50 個故事**（Unit 1–50）。每個故事都有水彩插圖（封面＋每頁一幅）、逐句中文翻譯，以及英文朗讀，適合學生自學與課堂輔助閱讀。
 
 線上閱讀：https://ducj-creator.github.io/iVocabReader-Illustration/L1/
 
@@ -47,4 +47,4 @@ images/story-01/ … story-50/ 每課封面 cover.webp ＋內頁 p1.webp…
 
 ---
 
-iVocab Reader Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權
+iVocab Reader 線上繪本：基礎字彙 Level 1 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權

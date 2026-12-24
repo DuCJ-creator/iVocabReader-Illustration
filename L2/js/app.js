@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var BOOK = { titleEn: "iVocab Reader Level 2", titleZh: "初二英文繪本", totalStories: 50 };
+  var BOOK = { titleEn: "iVocab Reader 線上繪本：基礎字彙 Level 2", titleZh: "基礎字彙 Level 2", totalStories: 50 };
   var CATALOG = window.IVOCAB_CATALOG || [];
   var CATALOG_BY_UNIT = {};
   CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
@@ -318,7 +318,7 @@
     var doneCount = CATALOG.filter(function (m) { var pp = progress[m.unit]; return pp && pp.finished; }).length;
     app.innerHTML =
       '<main class="wrap">' +
-      '<header class="shelf-head"><p class="eyebrow">縱覽人間世 · To Explore the World</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      '<header class="shelf-head"><p class="eyebrow">iVocab Reader 線上繪本</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
       '<p class="tagline">把世界化作一張可展開的地圖，看見文化與生活的多種樣貌。Explore the many ways people, cultures, and communities shape our world.</p><p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length + " 個故事</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
@@ -329,7 +329,7 @@
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
       '<section aria-label="故事封面"><div class="card-grid">' + cards + "</div></section>" +
-      '<footer class="site">看得更近，走得更遠。Look closer. Travel further.<br>iVocab Reader Level 2 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
+      '<footer class="site">看得更近，走得更遠。Look closer. Travel further.<br>iVocab Reader 線上繪本：基礎字彙 Level 2 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
       "</main>";
     var input = document.getElementById("search");
     input.addEventListener("input", function () {
@@ -581,7 +581,7 @@
     var chartBtn = document.getElementById("btn-storychart");
     if (chartBtn) chartBtn.addEventListener("click", function () {
       if (window.StoryChart) StoryChart.open({
-        book: "L2", level: "Level 2", unit: "Unit " + story.unit,
+        book: "L2", level: "基礎字彙 Level 2", unit: "Unit " + story.unit,
         unitKey: String(story.unit), title: story.titleEn
       });
     });

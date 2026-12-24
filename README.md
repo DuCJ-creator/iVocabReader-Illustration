@@ -1,4 +1,4 @@
-# iVocab Reader 繪本
+# iVocab Reader 線上繪本
 
 英文繪本教材的線上閱讀版：英文故事＋逐句中文翻譯＋英文朗讀，附水彩插圖與生詞標示。
 
@@ -6,8 +6,10 @@
 
 | Level | 內容 | 網址 |
 |---|---|---|
-| Level 1 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L1/ |
-| Level 2 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L2/ |
+| 基礎字彙 Level 1 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L1/ |
+| 基礎字彙 Level 2 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L2/ |
+| 核心字彙 Level 3 | 50 個故事（Unit 1–50） | https://ducj-creator.github.io/iVocabReader-Illustration/L3/ |
+| Level 4–6 | 即將推出 |  |
 
 ## 功能
 

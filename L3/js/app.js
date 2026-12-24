@@ -1,4 +1,4 @@
-/* iVocab Reader Essential Level 3 — static reader (no server, no build step).
+/* iVocab Reader 線上繪本：核心字彙 Level 3 — static reader (no server, no build step).
    Feature port of the Muse space preview:
    - bookshelf with search + per-story progress (localStorage)
    - reader: cover -> pages -> vocabulary list
@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var BOOK = { titleEn: "iVocab Reader Essential Level 3", titleZh: "高中核心單字三級", totalStories: 50 };
+  var BOOK = { titleEn: "iVocab Reader 線上繪本：核心字彙 Level 3", titleZh: "核心字彙 Level 3", totalStories: 50 };
   var CATALOG = window.IVOCAB_CATALOG || [];
   var CATALOG_BY_UNIT = {};
   CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
@@ -316,7 +316,7 @@
     var doneCount = CATALOG.filter(function (m) { var pp = progress[m.unit]; return pp && pp.finished; }).length;
     app.innerHTML =
       '<main class="wrap">' +
-      '<header class="shelf-head"><p class="eyebrow">高中核心單字三級 · Essential Level 3</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      '<header class="shelf-head"><p class="eyebrow">iVocab Reader 線上繪本</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
       '<p class="tagline">走進更寬廣的世界，讀懂更深的故事。Step into a wider world, and read deeper stories.</p><p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length + " 個故事</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
@@ -327,7 +327,7 @@
       (!anyMatch && shelfQuery.trim() !== "" ? '<p class="empty-note">找不到符合的故事。</p>' : "") +
       "</section>" +
       '<section aria-label="故事封面"><div class="card-grid">' + cards + "</div></section>" +
-      '<footer class="site">走得更遠，讀得更深。Travel further. Read deeper.<br>iVocab Reader Essential Level 3 · 高中核心單字三級 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
+      '<footer class="site">走得更遠，讀得更深。Travel further. Read deeper.<br>iVocab Reader 線上繪本：核心字彙 Level 3 · Tr. Shirley Du 杜老師 · 線上閱讀，尊重版權</footer>' +
       "</main>";
     var input = document.getElementById("search");
     input.addEventListener("input", function () {
@@ -579,7 +579,7 @@
     var chartBtn = document.getElementById("btn-storychart");
     if (chartBtn) chartBtn.addEventListener("click", function () {
       if (window.StoryChart) StoryChart.open({
-        book: "L3", level: "Essential Level 3", unit: "Unit " + story.unit,
+        book: "L3", level: "核心字彙 Level 3", unit: "Unit " + story.unit,
         unitKey: String(story.unit), title: story.titleEn
       });
     });
